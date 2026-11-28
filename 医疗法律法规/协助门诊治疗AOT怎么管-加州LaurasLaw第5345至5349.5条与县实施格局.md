@@ -134,3 +134,22 @@ Sổ cuối cùng là bản đồ triển khai, vì AOT có trên giấy mà qu�
 本仓库为个人学习笔记，不构成医疗建议（This repository contains personal study notes only and does not constitute medical advice），亦不构成法律建议。具体个案请咨询持牌律师与医疗专业人士，并以加州法典与所在县行为健康部门的官方口径为准；出现紧急危险请立即拨打 911，心理危机可拨打或短信 988。
 
 *Notas personales de estudio; no constituye asesoría médica ni legal. Para casos concretos, consulte a profesionales licenciados y los criterios oficiales del código de California y del departamento condal de salud conductual; ante peligro inmediato llame al 911 y para crisis de salud mental llame o envíe un mensaje al 988.*
+
+---
+
+## 补译增量（2026-11-28 10:55轮）
+
+本节为补译增量：补中文主文已有、而韩／越／印旧译同缺的两项事实——其一，分工对照中 988 危机线见本仓《自杀预防与危机热线怎么管》篇；其二，《福利与机构法典》第 5346 条现行文本经 2024 年 AB 2119 修订、2025 年 1 月 1 日生效。补前经 grep 核：三语旧译中均无「988」与「2119」两个锚点。纯增量、只加不删、不新增中文主文之外的数字、不写剂量，标初译待校。
+
+### 한국어 (初译待校)
+
+보충 두 가지입니다. 첫째, 업무 분담 대조에서 988 위기 상담 전화는 본 저장소의 자살 예방과 위기 상담 전화 노트를 따릅니다. 둘째, 복지·기관법전 제5346조의 현행 문안은 2024년 AB 2119로 개정되어 2025년 1월 1일부터 시행되고 있습니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Bổ sung hai điểm. Một, trong đối chiếu phân công, đường dây khủng hoảng 988 đi theo ghi chú về phòng ngừa tự tử và đường dây nóng khủng hoảng của kho này. Hai, văn bản hiện hành của Điều 5346 Bộ luật Phúc lợi và Định chế đã được AB 2119 năm 2024 sửa đổi và có hiệu lực từ ngày 1 tháng 1 năm 2025. (初译待校)
+
+### हिन्दी (初译待校)
+
+दो पूरक बिंदु। पहला, कार्य-विभाजन तुलना में 988 संकट लाइन इस भंडार की आत्महत्या रोकथाम और संकट हॉटलाइन वाली नोट के अनुसार है। दूसरा, कल्याण और संस्था संहिता की धारा 5346 का वर्तमान पाठ 2024 के AB 2119 द्वारा संशोधित हुआ है और 1 जनवरी 2025 से प्रभावी है। (初译待校)
+
