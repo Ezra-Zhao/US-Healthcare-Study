@@ -1,0 +1,42 @@
+# USMLE血液系统考点深挖：贫血模式、溶血四联与凝血判读及加州衔接
+
+仓内 USMLE 已有心血管、呼吸、肾脏、神经、消化、生殖等系统专篇，血液系统尚无。本篇补血液判读链：先分大小、再分生成与破坏、最后看凝血。来源口径：USMLE 由 FSMB 与 NBME 共同主办；Step 1 自 2022 年 1 月 26 日起为通过／不通过制。
+
+## 中文
+**贫血先看 MCV。** 小细胞（MCV 偏低）四联：缺铁、珠蛋白生成障碍（地中海贫血）、铁粒幼细胞、铅中毒——缺铁看铁蛋白降低与 RDW 升高，地中海贫血看红细胞计数相对偏高与血红蛋白电泳。正细胞看网织红：低为生成不足（再障、肾性），高为失血或溶血。大细胞分巨幼与非巨幼：B12 与叶酸缺乏同为巨幼，**B12 缺乏另有神经症状与甲基丙二酸升高**，叶酸缺乏甲基丙二酸正常——此为高频分界点。
+
+## English
+**Start with MCV.** Microcytic patterns: iron deficiency (low ferritin, high RDW), thalassemia (relatively high RBC count, hemoglobin electrophoresis), sideroblastic anemia, and lead poisoning. Normocytic anemia turns on reticulocytes: low means underproduction, high means blood loss or hemolysis. In megaloblastic anemia, **vitamin B12 deficiency adds neurologic symptoms and elevated methylmalonic acid**, while folate deficiency leaves methylmalonic acid normal.
+
+## Español（初译待校）
+**Empiece por el MCV.** Microcíticas: ferropenia, talasemia, sideroblástica y plomo. En la megaloblástica, la **deficiencia de B12 suma síntomas neurológicos y ácido metilmalónico elevado**; el folato no.
+
+## 한국어（初译待校）
+**MCV부터 본다.** 소구성: 철결핍, 지중해빈혈, 철적혈모구성, 납중독. 거대적혈모구성에서 **B12 결핍은 신경 증상과 메틸말론산 상승**을 동반하고 엽산 결핍은 그렇지 않다.
+
+## Tiếng Việt（初译待校）
+**Bắt đầu với MCV.** Hồng cầu nhỏ: thiếu sắt, thalassemia, nguyên hồng cầu sắt, ngộ độc chì. Trong thiếu máu nguyên bào khổng lồ, **thiếu B12 có thêm triệu chứng thần kinh và axit methylmalonic tăng**, thiếu folate thì không.
+
+## हिन्दी（初译待校）
+**MCV से शुरू करें।** सूक्ष्म-कोशिकीय: लौह-कमी, थैलेसीमिया, सिडरोब्लास्टिक, सीसा विषाक्तता। मेगालोब्लास्टिक में **B12 की कमी में तंत्रिका लक्षण और मेथिलमैलोनिक अम्ल बढ़ा** होता है, फोलेट में नहीं।
+
+## 中文
+**溶血四联与凝血。** 溶血判读四件：LDH 升高、间接胆红素升高、网织红升高、**结合珠蛋白降低**；再以 Coombs 分免疫与非免疫（微血管病看裂红细胞）。凝血：PT 延长看外源路径（VII 与华法林、肝病），aPTT 延长看内源路径（VIII/IX/XI 与肝素）；血小板减少伴裂红细胞与肾损指向 TTP/HUS 类微血管病。**加州衔接：** 加州医师执照由加州医学委员会（Medical Board of California）核发，通过 USMLE 全部 Step 为执照要件之一（以委员会现行规则为准）。
+
+## English
+**Hemolysis and coagulation.** Hemolysis shows raised LDH, raised indirect bilirubin, reticulocytosis, and **low haptoglobin**; the Coombs test separates immune from non-immune causes, and schistocytes point to microangiopathy. PT prolongation implicates the extrinsic pathway (factor VII, warfarin, liver disease); aPTT prolongation the intrinsic pathway (VIII/IX/XI, heparin). **California:** physician licensure is issued by the Medical Board of California, and passing all USMLE Steps is one requirement (verify current Board rules).
+
+## Español（初译待校）
+**Hemólisis y coagulación.** LDH e bilirrubina indirecta altas, reticulocitosis y **haptoglobina baja**; Coombs separa causas inmunes. En California, la licencia la emite el Medical Board of California y exige aprobar todos los Steps.
+
+## 한국어（初译待校）
+**용혈과 응고.** LDH·간접 빌리루빈·망상적혈구 상승과 **합토글로빈 감소**가 용혈의 표지이며 Coombs로 면역성 여부를 가른다. 캘리포니아 의사면허는 Medical Board of California가 발급하며 전 Step 합격이 요건 중 하나다.
+
+## Tiếng Việt（初译待校）
+**Tan máu và đông máu.** LDH, bilirubin gián tiếp, hồng cầu lưới tăng và **haptoglobin giảm**; Coombs phân biệt nguyên nhân miễn dịch. California: giấy phép hành nghề do Medical Board of California cấp, yêu cầu đỗ tất cả các Step.
+
+## हिन्दी（初译待校）
+**रक्त-अपघटन और स्कंदन.** LDH, अप्रत्यक्ष बिलीरुबिन, रेटिकुलोसाइट बढ़े और **हैप्टोग्लोबिन घटा** हो; Coombs प्रतिरक्षा कारण अलग करता है। कैलिफ़ोर्निया में लाइसेंस Medical Board of California देता है और सभी Steps उत्तीर्ण करना आवश्यक है।
+
+---
+*声明：个人学习笔记，不构成医疗建议；病例为虚构教学病例。 / Disclaimer: Personal study notes only; not medical advice. The case is fictional and for teaching only.*
