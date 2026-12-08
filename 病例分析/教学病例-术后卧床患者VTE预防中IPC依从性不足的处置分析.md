@@ -52,3 +52,18 @@ Ca bệnh giảng dạy hư cấu, không phải bệnh nhân thật. Bệnh nh�
 काल्पनिक शिक्षण मामला, वास्तविक रोगी नहीं। 68 वर्षीय महिला, संपूर्ण कूल्हा प्रतिस्थापन के बाद तीसरे दिन छुट्टी, आदेश: रक्त-थक्कारोधी रोकथाम के साथ आंतरायिक वायवीय संपीड़न (IPC); विशिष्ट दवा, आवृत्ति, दैनिक लक्ष्य अवधि और कोर्स मूल आदेश में लिखे अनुसार हैं, और यह लेख दवा की खुराक, आवृत्ति या उपचार मापदंड नहीं देता। पाँचवें दिन घर-भेंट में नर्स पाती है कि स्लीव गर्म लगने और शोर से नींद खराब होने के कारण IPC दो दिन से अप्रयुक्त है, और दर्द के कारण दो इंजेक्शन छूट गए हैं; रोगी बिना लक्षणों के है और रोकथाम को वैकल्पिक मानती है। शिक्षण बिंदु: कूल्हा प्रतिस्थापन उच्च VTE जोखिम वाली शल्य है और जोखिम छुट्टी के बाद सप्ताहों तक रहता है, इसलिए संयुक्त आदेश का एक अंग छोड़ना पर्चा बदलने जैसा है। पहले चेतावनी लक्षणों की जाँच, फिर बाधाओं का वर्गीकरण: आराम, समझ — रोकथाम लक्षण-रहित अवधि के लिए होती है, teach-back से पुष्टि — और इंजेक्शन तकनीक। प्रणालीगत सबक: छुट्टी से पहले IPC का व्यावहारिक teach-back, 48 से 72 घंटे में अनुवर्ती संपर्क और आदेश देने वाले चिकित्सक को प्रतिपुष्टि।
 
 *个人学习笔记，不构成法律、税务或医疗建议。Personal study notes only; not legal, tax, or medical advice.*
+
+
+## 补译增量（2026-12-08 13:55轮）·六语核心摘要
+
+中文：术后卧床患者 VTE 预防教学病例核心：风险分层（如 Caprini）决定药物预防与机械预防（IPC 间歇充气加压）的组合，IPC 依从性不足先查设备与流程原因（佩戴时长、脱机时段、患者不适），再以医嘱重申、护理核查与记录闭环纠正，出血风险变化时动态重估药物预防——本摘要不写剂量。
+
+English: Core of the teaching case on inadequate IPC adherence in postoperative VTE prophylaxis: risk stratification (e.g., Caprini) drives the combination of pharmacologic prophylaxis and mechanical IPC; poor adherence is worked up first at the device-and-workflow level (wear time, off-body intervals, patient discomfort), then corrected through re-orders, nursing checks, and documentation loops, with pharmacologic prophylaxis re-weighed as bleeding risk changes — no doses in this summary.
+
+Español（初译待校）: Núcleo del caso docente sobre adherencia insuficiente a la compresión neumática intermitente (IPC) en la profilaxis de TEV posoperatoria: la estratificación de riesgo (p. ej., Caprini) define la combinación de profilaxis farmacológica y mecánica; la mala adherencia se corrige primero revisando equipo y flujo de trabajo.
+
+한국어（初译待校）: 수술 후 침상 환자의 VTE 예방에서 IPC 순응도 부족 교육 증례의 핵심: 위험 층화(예: Caprini)가 약물 예방과 기계적 예방(IPC)의 조합을 정하고, 순응도 부족은 먼저 기기와 절차 원인(착용 시간, 이탈 시간, 환자 불편)을 확인한 뒤 지시 재확인·간호 점검·기록 폐쇄로 교정합니다. 용량은 쓰지 않습니다.
+
+Tiếng Việt（初译待校）: Cốt lõi ca dạy học về tuân thủ IPC kém trong dự phòng VTE sau mổ: phân tầng nguy cơ (ví dụ Caprini) quyết định phối hợp dự phòng bằng thuốc và cơ học (IPC); tuân thủ kém trước hết được xử lý ở cấp thiết bị và quy trình (thời gian đeo, khoảng tháo máy, khó chịu của bệnh nhân) — tóm tắt không nêu liều.
+
+हिन्दी（初译待校）: शल्योत्तर बिस्तर-बद्ध रोगी में VTE रोकथाम हेतु IPC पालन अपर्याप्तता के शिक्षण-प्रकरण का सार: जोखिम स्तरीकरण (जैसे Caprini) औषधीय और यांत्रिक (IPC) रोकथाम का संयोजन तय करता है; खराब पालन पहले उपकरण व कार्यप्रवाह स्तर पर जाँचा जाता है — इस सार में खुराक नहीं है।
