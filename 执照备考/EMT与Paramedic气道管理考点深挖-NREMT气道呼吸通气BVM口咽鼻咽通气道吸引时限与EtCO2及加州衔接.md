@@ -50,3 +50,17 @@ Capnography là chủ đề phân định ở cấp Paramedic: CO2 cuối thì t
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not legal, tax, or medical advice.
+
+## 2026-12-07 补译增量（韩/越/印）
+
+### 한국어（初译待校）
+
+복습 메모 두 가지입니다. 첫째, 구인두기도(OPA)는 구역반사가 없는 무의식 환자에게만 쓰며, 구역반사가 남아 있는 환자에게 넣으면 구토와 흡인을 부를 수 있습니다. 둘째, 비인두기도(NPA)는 구역반사가 있어도 쓸 수 있지만, 두개저 골절이 의심되거나 안면 중앙부의 중증 외상이 있으면 금기입니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Hai điểm ôn lại. Thứ nhất, ống thông miệng-hầu (OPA) chỉ dùng cho bệnh nhân vô thức đã mất phản xạ nôn; đặt vào người còn phản xạ nôn có thể gây nôn và hít sặc. Thứ hai, ống thông mũi-hầu (NPA) có thể dùng khi còn phản xạ nôn, nhưng chống chỉ định khi nghi ngờ vỡ nền sọ hoặc có chấn thương nặng vùng giữa mặt. (初译待校)
+
+### हिन्दी（初译待校）
+
+दो पुनरावृत्ति बिंदु। पहला, ओरल एयरवे (OPA) केवल उस अचेत रोगी के लिए है जिसमें गैग रिफ़्लेक्स न हो; रिफ़्लेक्स बचे हुए रोगी में इसे डालने से उल्टी और एस्पिरेशन हो सकता है। दूसरा, नेज़ल एयरवे (NPA) गैग रिफ़्लेक्स होने पर भी उपयोग हो सकता है, परंतु संदिग्ध खोपड़ी-आधार फ्रैक्चर या गंभीर मध्य-मुख आघात में यह निषिद्ध है। (初译待校)

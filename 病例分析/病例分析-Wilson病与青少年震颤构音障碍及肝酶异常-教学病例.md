@@ -50,3 +50,17 @@ Puntos docentes: la ceruloplasmina baja por sí sola no confirma — la respuest
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not legal, tax, or medical advice.
+
+## 2026-12-07 补译增量（韩/越/印）
+
+### 한국어（初译待校）
+
+복습 메모 두 가지입니다. 첫째, 혈청 세룰로플라스민이 낮다는 것만으로는 Wilson병을 확진할 수 없으며, 진단은 요중 구리·각막 환·간 구리 정량 또는 ATP7B 유전자 검사를 합친 종합 판단에 기대야 합니다. 둘째, 이 병은 상염색체 열성으로 유전되므로 확진 뒤에는 형제자매 선별검사가 필요하고, Coombs 음성 용혈성 빈혈을 동반한 전격성 형태는 간이식 센터에서 다뤄야 할 응급입니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Hai điểm ôn lại. Thứ nhất, ceruloplasmin huyết thanh thấp đơn độc không đủ để khẳng định bệnh Wilson; chẩn đoán phải dựa trên tổng hợp gồm đồng niệu, vòng giác mạc, định lượng đồng ở gan hoặc xét nghiệm gen ATP7B. Thứ hai, bệnh di truyền lặn trên nhiễm sắc thể thường nên sau khi khẳng định cần sàng lọc anh chị em ruột, và thể tối cấp kèm thiếu máu tan huyết Coombs âm tính là cấp cứu phải xử trí tại trung tâm ghép gan. (初译待校)
+
+### हिन्दी（初译待校）
+
+दो पुनरावृत्ति बिंदु। पहला, केवल कम सीरम सेरुलोप्लास्मिन से Wilson रोग की पुष्टि नहीं होती; निदान मूत्र ताँबा, कॉर्नियल वलय, यकृत ताँबा मापन या ATP7B जीन परीक्षण को मिलाकर बने संयुक्त निर्णय पर टिकता है। दूसरा, यह रोग autosomal recessive है, इसलिए पुष्टि के बाद भाई-बहनों की जाँच आवश्यक है, और Coombs-ऋणात्मक हीमोलिटिक एनीमिया वाली fulminant अवस्था यकृत-प्रत्यारोपण केंद्र की आपात स्थिति है। (初译待校)
