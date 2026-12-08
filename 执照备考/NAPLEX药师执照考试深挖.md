@@ -362,3 +362,18 @@ Chi tiết bổ sung 1 (phân công hai kỳ thi): NAPLEX là kỳ thi quốc gi
 ### हिन्दी (初译待校)
 
 पूरक विवरण 1 (दो परीक्षाओं का विभाजन): NAPLEX औषधि-चिकित्सा, मिश्रण व वितरण, दवा सुरक्षा और फार्मेसी गणना पर आधारित राष्ट्रीय एकीकृत नैदानिक व व्यवहार परीक्षा है, जबकि फार्मेसी कानून की परीक्षा अलग होती है। अधिकांश राज्य NABP की MPJE का उपयोग करते हैं, परंतु कैलिफोर्निया MPJE नहीं लेता और अपनी CPJE माँगता है। केवल NAPLEX उत्तीर्ण करने से किसी राज्य में लाइसेंस नहीं मिलता। पूरक विवरण 2 (विदेशी स्नातकों का अग्र द्वार): विदेशी फार्मेसी स्नातकों को पहले विदेशी फार्मेसी स्नातक परीक्षा समिति (FPGEC) का प्रमाणन लेना होता है, जिसमें FPGEE परीक्षा और अंग्रेज़ी आवश्यकताएँ शामिल हैं; उसके बाद ही वे NAPLEX के लिए आवेदन कर सकते हैं, और कैलिफोर्निया से जुड़ी प्रक्रिया भी इसी क्रम का पालन करती है।
+
+
+## 补译增量（2026-12-08 14:55轮）
+
+中文核心摘要：NAPLEX 由 NABP 主办，是美国药师执照的全国统一能力考试：机考、量表分报告，通过线以 NABP 当年考生手册为准；报考经州药房局确认资格后取得 ATT，加州考生另须通过 CPJE 州法考试。备考按内容蓝图五领域分配时间，计算题与患者安全题为失分高发区。本摘要数字以当年手册复核为准。
+
+English core summary: The NAPLEX, administered by NABP, is the national competency examination for pharmacist licensure: computer-based with scaled-score reporting and a passing standard set in the current candidate handbook; eligibility runs through the state board (ATT), and California candidates must also pass the CPJE law examination. Study time follows the five blueprint areas, with calculations and patient safety as classic loss zones. Verify all figures against the current handbook. （初译待校）
+
+Español resumen: El NAPLEX, administrado por NABP, es el examen nacional de competencia para la licencia de farmacéutico; California exige además el CPJE. Verifique las cifras en el manual vigente. (初译待校)
+
+한국어 핵심 요약: NAPLEX는 NABP가 주관하는 약사 면허 전국 통일 시험이며, 캘리포니아 응시자는 CPJE 주법 시험도 통과해야 합니다. 수치는 당해 연도 수험생 안내서로 확인하십시오. (初译待校)
+
+Tiếng Việt tóm tắt: NAPLEX do NABP tổ chức là kỳ thi năng lực quốc gia cho giấy phép dược sĩ; thí sinh California còn phải đậu CPJE. Kiểm chứng số liệu theo sổ tay năm hiện hành. (初译待校)
+
+हिन्दी सार: NAPLEX, NABP द्वारा आयोजित, फार्मासिस्ट लाइसेंस की राष्ट्रीय योग्यता परीक्षा है; कैलिफ़ोर्निया अभ्यर्थियों को CPJE भी पास करना होता है। आँकड़े वर्तमान पुस्तिका से सत्यापित करें। (初译待校)
