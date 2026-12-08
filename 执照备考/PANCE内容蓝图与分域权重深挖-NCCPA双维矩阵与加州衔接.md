@@ -136,3 +136,19 @@ Cách dùng bảng điểm cũng được bản chính tiếng Trung ghi riêng.
 2025 और 2019 संस्करणों के बीच बचे हुए विस्तृत परिवर्तन भी चीनी मूल पाठ में दिए हैं। फुफ्फुसीय 10% से घटकर 9%, जठरांत्र 9% से घटकर 8% हुआ, और संक्रामक रोग व मनश्चिकित्सा-व्यवहार विज्ञान प्रत्येक लगभग 1 प्रतिशत-बिंदु बढ़े। कार्य पक्ष में औषधीय उपचार 14% से बढ़कर 15% हुआ, नैदानिक व प्रयोगशाला अध्ययनों का उपयोग 12% से घटकर 10%, और बुनियादी वैज्ञानिक अवधारणाएँ 10% से घटकर 8% हुईं। जिसके पास 2019 संस्करण की तैयारी सामग्री अभी भी है, वह सामग्री का उपयोग जारी रख सकता है, पर अध्ययन योजना बनाने से पहले भार-तालिका 2025 संस्करण से बदलना अनिवार्य है।
 
 अंक-पत्र का उपयोग भी चीनी मूल पाठ में अलग से दिया है। अंक-पत्र परीक्षा-रूपरेखा के दोनों आयामों, सामग्री और कार्य, में खंडवार प्रदर्शन देता है, इसलिए अनुत्तीर्ण अभ्यर्थी उसी के आधार पर कमज़ोर भाग तय करता है और पुनः परीक्षा का समय तय करता है, और उत्तीर्ण अभ्यर्थी भी यह जान सकता है कि नौकरी शुरू करने पर उसका कमज़ोर तंत्र कौन-सा है। गलत प्रश्नों की समीक्षा करते समय उन्हें कार्य श्रेणी के अनुसार रखना, केवल तंत्र के अनुसार रखने की तुलना में, यह दिखाने में अधिक सहायक होता है कि तर्क-शृंखला किस चरण पर टूटी।
+
+---
+
+## 补译增量（2026-12-08 09:55轮）
+
+**中文核心摘要**：PANCE 由 NCCPA 按双维蓝图命题：一维器官系统（心肺权重居前）、一维任务领域（病史体查、诊断、处置、健康维护等）；备考按蓝图权重分配时间、以任务维度串联同一疾病的完整决策链；加州 PA 执业另受加州《商业与职业法典》第 3500 条以下与医师助理局监管，考试通过只是州照申请一环。
+
+**English core summary**: The NCCPA builds the PANCE on a two-dimensional blueprint — organ systems (cardiopulmonary weighted heaviest) crossed with task areas from history-taking to management and health maintenance; California practice is separately governed by Business and Professions Code § 3500 et seq. and the Physician Assistant Board.
+
+**Resumen en español**: El PANCE de la NCCPA sigue un plan bidimensional: sistemas orgánicos (cardiopulmonar con mayor peso) por áreas de tarea; en California rigen además el Código de Negocios y Profesiones § 3500 y ss. (Traducción inicial, pendiente de revisión · 初译待校)
+
+**한국어 핵심 요약**: NCCPA PANCE는 장기계(심폐 비중 최대)와 과제 영역의 이차원 블루프린트; 캘리포니아 진료는 사업·직업법전 §3500 이하와 PA 위원회가 별도 규율. (초역, 교정 대기 중 · 初译待校)
+
+**Tóm tắt tiếng Việt**: PANCE của NCCPA theo khung hai chiều — hệ cơ quan (tim-phổi nặng nhất) giao với lĩnh vực nhiệm vụ; hành nghề tại California còn chịu Bộ luật Kinh doanh và Nghề nghiệp § 3500 trở đi. (Bản dịch sơ bộ, chờ hiệu đính · 初译待校)
+
+**हिन्दी核心 सारांश**: NCCPA का PANCE द्वि-आयामी ब्लूप्रिंट पर है — अंग प्रणालियाँ (हृदय-फुफ्फुसीय सबसे भारी) × कार्य क्षेत्र; कैलिफ़ोर्निया में अभ्यास व्यवसाय एवं पेशा संहिता § 3500 व आगे से भी नियंत्रित है। (प्रारंभिक अनुवाद, समीक्षा लंबित · 初译待校)
