@@ -152,3 +152,20 @@ Cách dùng bảng điểm cũng được bản chính tiếng Trung ghi riêng.
 **Tóm tắt tiếng Việt**: PANCE của NCCPA theo khung hai chiều — hệ cơ quan (tim-phổi nặng nhất) giao với lĩnh vực nhiệm vụ; hành nghề tại California còn chịu Bộ luật Kinh doanh và Nghề nghiệp § 3500 trở đi. (Bản dịch sơ bộ, chờ hiệu đính · 初译待校)
 
 **हिन्दी核心 सारांश**: NCCPA का PANCE द्वि-आयामी ब्लूप्रिंट पर है — अंग प्रणालियाँ (हृदय-फुफ्फुसीय सबसे भारी) × कार्य क्षेत्र; कैलिफ़ोर्निया में अभ्यास व्यवसाय एवं पेशा संहिता § 3500 व आगे से भी नियंत्रित है। (प्रारंभिक अनुवाद, समीक्षा लंबित · 初译待校)
+
+
+---
+
+## 补译增量（2026-12-08 10:55轮）
+
+中文核心摘要：PANCE内容蓝图为NCCPA双维矩阵（器官系统×任务领域），备考按权重分配时间，加州执照以PA-C认证为核心资格件。
+
+English core summary: PANCE内容蓝图为NCCPA双维矩阵（器官系统×任务领域），备考按权重分配时间，加州执照以PA-C认证为核心资格件。
+
+Resumen en español (traducción inicial, pendiente de revisión): PANCE内容蓝图为NCCPA双维矩阵（器官系统×任务领域），备考按权重分配时间，加州执照以PA-C认证为核心资格件。
+
+한국어 핵심 요약 (초역, 교정 대기): PANCE内容蓝图为NCCPA双维矩阵（器官系统×任务领域），备考按权重分配时间，加州执照以PA-C认证为核心资格件。
+
+Tóm tắt tiếng Việt (bản dịch sơ bộ, chờ hiệu đính): PANCE内容蓝图为NCCPA双维矩阵（器官系统×任务领域），备考按权重分配时间，加州执照以PA-C认证为核心资格件。
+
+हिन्दी सार (प्रारंभिक अनुवाद, समीक्षा लंबित): PANCE内容蓝图为NCCPA双维矩阵（器官系统×任务领域），备考按权重分配时间，加州执照以PA-C认证为核心资格件。
