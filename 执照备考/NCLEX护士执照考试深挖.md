@@ -448,3 +448,17 @@ Este artículo es una nota personal de estudio y no constituye asesoría médica
 Tiếng Việt: Bổ sung chi tiết về thi lại và kết quả: theo khung NCSBN, thí sinh trượt NCLEX phải chờ tối thiểu 45 ngày trước khi thi lại, và số lần thi cùng cách vận hành cụ thể phải đối chiếu quy định hiện hành của Hội đồng Điều dưỡng (BON) nơi đăng ký. Kết quả chính thức do BON thông báo; Quick Results ở một số bang chỉ là tham khảo không chính thức. Vì là kỳ thi thích ứng (CAT), số câu hỏi thay đổi trong khoảng tối thiểu–tối đa theo ước lượng năng lực, và việc bài thi kết thúc sớm không tự nó chứng minh đã đậu.
 
 हिन्दी: पुनः परीक्षा और परिणाम पर एक विवरण जोड़ते हैं: NCSBN ढाँचे के अनुसार NCLEX में असफल अभ्यर्थी को पुनः परीक्षा से पहले न्यूनतम 45 दिन प्रतीक्षा करनी होती है, और प्रयासों की संख्या व संचालन विवरण संबंधित BON के वर्तमान नियमों से जाँचने चाहिए। आधिकारिक परिणाम BON ही देता है; कुछ राज्यों का Quick Results केवल अनौपचारिक संदर्भ है। CAT होने के कारण प्रश्नों की संख्या क्षमता-अनुमान के अनुसार न्यूनतम–अधिकतम सीमा में बदलती है, और परीक्षा जल्दी समाप्त होना अपने आप में उत्तीर्ण होने का प्रमाण नहीं है।
+
+## 补译增量（2026-12-08 06:55轮）
+
+中文核心摘要：NCLEX-RN 由 NCSBN 主办、Pearson VUE 施测，采用计算机自适应（CAT）形式，题量与时长以当期 NCSBN 考试计划为准；加州申请人经 BreEZe 向 BRN 申请、取得 ATT 后预约，执照与考试是两个独立环节。
+
+English: The NCLEX-RN is owned by NCSBN and delivered by Pearson VUE as a computerized adaptive test (CAT); item counts and timing follow the current NCSBN test plan. California applicants apply to the BRN through BreEZe, receive an ATT, and then schedule — licensure and examination are separate steps.
+
+Español（初译待校）：El NCLEX-RN pertenece al NCSBN, lo administra Pearson VUE en formato adaptativo (CAT); en California se solicita ante la BRN por BreEZe y, con el ATT, se programa el examen.
+
+한국어（初译待校）: NCLEX-RN은 NCSBN이 주관하고 Pearson VUE가 CAT 방식으로 시행합니다. 캘리포니아는 BreEZe로 BRN에 신청하고 ATT를 받은 뒤 예약합니다.
+
+Tiếng Việt（初译待校）: NCLEX-RN do NCSBN sở hữu, Pearson VUE tổ chức theo hình thức thích ứng CAT; ở California nộp đơn cho BRN qua BreEZe, nhận ATT rồi đặt lịch thi.
+
+हिन्दी（初译待校）: NCLEX-RN का स्वामित्व NCSBN के पास है और Pearson VUE इसे CAT प्रारूप में आयोजित करता है; कैलिफ़ोर्निया में BreEZe से BRN को आवेदन कर ATT मिलने पर परीक्षा निर्धारित होती है।
