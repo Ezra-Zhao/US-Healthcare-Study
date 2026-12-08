@@ -64,3 +64,30 @@ Hai điểm ôn lại. Thứ nhất, ceruloplasmin huyết thanh thấp đơn đ
 ### हिन्दी（初译待校）
 
 दो पुनरावृत्ति बिंदु। पहला, केवल कम सीरम सेरुलोप्लास्मिन से Wilson रोग की पुष्टि नहीं होती; निदान मूत्र ताँबा, कॉर्नियल वलय, यकृत ताँबा मापन या ATP7B जीन परीक्षण को मिलाकर बने संयुक्त निर्णय पर टिकता है। दूसरा, यह रोग autosomal recessive है, इसलिए पुष्टि के बाद भाई-बहनों की जाँच आवश्यक है, और Coombs-ऋणात्मक हीमोलिटिक एनीमिया वाली fulminant अवस्था यकृत-प्रत्यारोपण केंद्र की आपात स्थिति है। (初译待校)
+
+
+## 补译增量（2026-12-08 05:55轮）
+
+**中文（核心摘要）**
+
+核心摘要（虚构教学病例）：16 岁学生成绩与书写下滑、姿势性震颤与构音障碍，裂隙灯见 Kayser-Fleischer 环，血清铜蓝蛋白降低、24 小时尿铜升高、转氨酶升高——青少年＋进行性神经精神症状＋肝病线索应首先想到 Wilson 病：ATP7B 基因（13 号染色体）常染色体隐性遗传的铜代谢障碍，铜沉积于肝、基底节与角膜。
+
+**English (core summary)**
+
+Core summary (fictional teaching case): a 16-year-old with declining grades and handwriting, postural tremor and dysarthria, a Kayser–Fleischer ring on slit lamp, low serum ceruloplasmin, elevated 24-hour urine copper, and raised transaminases — an adolescent with progressive neuropsychiatric signs plus liver clues should first suggest Wilson disease, an autosomal recessive disorder of copper metabolism caused by ATP7B (chromosome 13), with copper depositing in liver, basal ganglia, and cornea.
+
+**Español（初译待校）**
+
+Resumen (caso docente ficticio): adolescente de 16 años con caída del rendimiento, temblor postural y disartria, anillo de Kayser-Fleischer, ceruloplasmina baja y cobre urinario elevado: debe pensarse primero en la enfermedad de Wilson, trastorno autosómico recesivo del cobre por ATP7B (cromosoma 13).
+
+**한국어（初译待校）**
+
+핵심 요약(허구 교육 사례): 16세 학생의 성적·필기 저하, 자세성 진전과 구음장애, Kayser-Fleischer 환, 혈청 세룰로플라스민 저하와 24시간 요중 구리 상승은 ATP7B(13번 염색체) 상염색체 열성 구리 대사 장애인 Wilson병을 먼저 떠올리게 합니다.
+
+**Tiếng Việt（初译待校）**
+
+Tóm tắt cốt lõi (trường hợp giảng dạy hư cấu): học sinh 16 tuổi giảm thành tích và chữ viết, run tư thế và khó nói, vòng Kayser-Fleischer, ceruloplasmin huyết thanh thấp và đồng niệu 24 giờ cao — cần nghĩ trước tiên đến bệnh Wilson, rối loạn chuyển hóa đồng di truyền lặn do ATP7B (nhiễm sắc thể 13).
+
+**हिन्दी（初译待校）**
+
+मुख्य सारांश (काल्पनिक शिक्षण मामला): 16 वर्षीय छात्र में गिरते अंक व लिखावट, आसन-संबंधी कंपन और dysarthria, Kayser–Fleischer वलय, कम सीरम सेरुलोप्लास्मिन और बढ़ा हुआ 24-घंटे मूत्र तांबा — सबसे पहले Wilson रोग का संदेह करें, जो ATP7B (गुणसूत्र 13) से होने वाला तांबा-चयापचय का ऑटोसोमल रिसेसिव विकार है।

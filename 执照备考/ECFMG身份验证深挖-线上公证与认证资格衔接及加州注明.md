@@ -71,3 +71,30 @@ Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn p
 संपर्क बिंदु पर सबसे आम गलतफहमी ECFMG प्रमाणन को चिकित्सा लाइसेंस मानना है: प्रमाणन केवल यह स्थापित करता है कि आवेदक रेज़िडेंसी और बाद के लाइसेंस आवेदनों के लिए शिक्षा व परीक्षा सीमाएँ पूरी करता है, जबकि लाइसेंस राज्य-दर-राज्य मेडिकल बोर्ड देते हैं। दूसरा संपर्क बिंदु समय है: पहचान और डिप्लोमा सत्यापन मेडिकल स्कूल के जवाब की गति पर निर्भर है, और नाम बदले, विलय हुए या विदेश में अभिलेख रखने वाले स्कूल धीमे होते हैं — आवेदन सीज़न से पहले शुरू करें। कैलिफ़ोर्निया टिप्पणी: Medical Board of California में आवेदन करने वाले अंतरराष्ट्रीय स्नातक भी शिक्षा पक्ष के लिए ECFMG प्रमाणन पर निर्भर करते हैं और राज्य की स्नातकोत्तर प्रशिक्षण आवश्यकताएँ (जैसे Postgraduate Training License) अलग से पूरी करनी होती हैं; सटीक वर्षों व दस्तावेज़ों के लिए बोर्ड की वर्तमान मार्गदर्शिका ही मान्य है। पासपोर्ट नवीनीकृत हो तो ECFMG फ़ाइल में पहचान जानकारी भी अद्यतन करें। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं और कानूनी, कर या चिकित्सा सलाह नहीं हैं। (初译待校)
+
+
+## 补译增量（2026-12-08 05:55轮）
+
+**中文（核心摘要）**
+
+核心摘要：ECFMG 认证链的第一环是身份而非考试：申请人经在线系统提交申请、与公证员视频连线出示护照并签署身份确认表完成线上公证；身份过关后，USMLE 考试线与 ECFMG 直接向医学院一手核验文凭与成绩单的学历线才并行推进，证件、文凭与成绩单三处姓名拼写须先对齐（来源：ECFMG 官方认证要求）。
+
+**English (core summary)**
+
+Core summary: the first link in ECFMG Certification is identity, not examinations: the applicant applies online and completes online notarization by meeting a notary over video, presenting a passport, and signing the Certification of Identification Form; only then do the USMLE examination track and ECFMG's primary-source verification of the medical diploma and transcript with the medical school proceed in parallel, and the name spelling on the ID, diploma, and transcript must match first (source: ECFMG certification requirements).
+
+**Español（初译待校）**
+
+Resumen: el primer eslabón de la certificación ECFMG es la identidad: solicitud en línea y notarización por vídeo con pasaporte y firma del formulario de identificación; después avanzan en paralelo los exámenes USMLE y la verificación de fuente primaria del título ante la facultad de medicina.
+
+**한국어（初译待校）**
+
+핵심 요약: ECFMG 인증의 첫 고리는 시험이 아니라 신원입니다. 온라인 신청 후 공증인과 화상으로 여권을 제시하고 신원확인서에 서명해 온라인 공증을 마쳐야, USMLE 시험 트랙과 의과대학에 대한 학위·성적 일차 출처 검증이 병행 진행됩니다.
+
+**Tiếng Việt（初译待校）**
+
+Tóm tắt cốt lõi: mắt xích đầu tiên của chứng nhận ECFMG là danh tính, không phải kỳ thi: nộp hồ sơ trực tuyến và công chứng trực tuyến qua video với hộ chiếu và ký mẫu xác nhận danh tính; sau đó tuyến thi USMLE và tuyến xác minh nguồn gốc văn bằng trực tiếp với trường y mới tiến hành song song.
+
+**हिन्दी（初译待校）**
+
+मुख्य सारांश: ECFMG प्रमाणन की पहली कड़ी परीक्षा नहीं, पहचान है: ऑनलाइन आवेदन के बाद नोटरी से वीडियो पर पासपोर्ट दिखाकर पहचान प्रमाणन फ़ॉर्म पर हस्ताक्षर करके ऑनलाइन नोटरीकरण पूरा होता है; तभी USMLE परीक्षा मार्ग और मेडिकल स्कूल से डिप्लोमा व ट्रांसक्रिप्ट का प्राथमिक-स्रोत सत्यापन समानांतर चलता है।
