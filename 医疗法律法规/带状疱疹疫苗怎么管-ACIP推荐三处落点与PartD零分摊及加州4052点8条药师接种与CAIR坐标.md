@@ -42,3 +42,26 @@ Bộ luật Kinh doanh và Nghề nghiệp California § 4052.8 cho phép dượ
 
 
 > 本文为个人学习笔记，不构成医疗建议。
+
+
+## 补译增量（2026-12-08 03:55轮：五语补齐核心摘要，正文原有段落未改动）
+
+**English**
+
+Core restatement: ACIP's shingles vaccination recommendation lands in three places — PHSA § 2713(a)(2) for private-plan preventive coverage, § 11401 of the Inflation Reduction Act for zero cost sharing under Medicare Part D since 2023, and state pharmacy law for who may vaccinate; in California, pharmacist administration rests on Business and Professions Code § 4052.8 and reporting runs through CAIR under Health and Safety Code § 120440. No dosages are stated.
+
+**Español（初译待校）**
+
+Reformulación central: la recomendación de ACIP sobre la vacuna contra el herpes zóster aterriza en tres lugares: PHSA § 2713(a)(2) para la cobertura preventiva en planes privados, el § 11401 de la Ley de Reducción de la Inflación para costo cero en Medicare Part D desde 2023, y la ley estatal de farmacia sobre quién puede vacunar; en California, la administración por farmacéuticos se apoya en el Código de Negocios y Profesiones § 4052.8 y el reporte va por CAIR según el Código de Salud y Seguridad § 120440. Sin dosis.
+
+**한국어（初译待校）**
+
+핵심 재진술: ACIP의 대상포진 백신 권고는 세 곳에 착지합니다. 민간 플랜 예방 보장인 PHSA § 2713(a)(2), 2023년부터 Medicare Part D 본인부담 0을 만든 인플레이션 감축법 § 11401, 그리고 누가 접종할 수 있는지를 정하는 주 약사법입니다. 캘리포니아에서 약사 접종은 사업·직업법전 § 4052.8에 근거하고 보고는 보건안전법전 § 120440에 따라 CAIR로 이뤄집니다. 용량은 기재하지 않습니다.
+
+**Tiếng Việt（初译待校）**
+
+Tóm lược cốt lõi: khuyến nghị tiêm vắc-xin zona của ACIP rơi vào ba điểm — PHSA § 2713(a)(2) về bao phủ phòng ngừa trong các gói tư nhân, § 11401 của Đạo luật Giảm Lạm phát về mức chia sẻ chi phí bằng 0 trong Medicare Part D kể từ 2023, và luật dược cấp bang về người được tiêm chủng; tại California, việc dược sĩ tiêm dựa trên Bộ luật Kinh doanh và Nghề nghiệp § 4052.8 và báo cáo qua CAIR theo Bộ luật Sức khỏe và An toàn § 120440. Không nêu liều lượng.
+
+**हिन्दी（初译待校）**
+
+मूल पुनर्कथन: ACIP की दाद (शिंगल्स) टीकाकरण सिफ़ारिश तीन स्थानों पर उतरती है — निजी योजनाओं में निवारक कवरेज हेतु PHSA § 2713(a)(2), 2023 से Medicare Part D में शून्य लागत-साझाकरण हेतु मुद्रास्फीति न्यूनीकरण अधिनियम का § 11401, और राज्य फ़ार्मेसी कानून कि कौन टीका लगा सकता है; कैलिफ़ोर्निया में फार्मासिस्ट द्वारा टीकाकरण व्यवसाय व व्यवसाय संहिता § 4052.8 पर आधारित है और रिपोर्टिंग स्वास्थ्य व सुरक्षा संहिता § 120440 के तहत CAIR से होती है। कोई खुराक नहीं दी गई है।
