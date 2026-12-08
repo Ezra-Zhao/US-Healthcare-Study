@@ -41,3 +41,13 @@ Prioridades de estudio, ordenadas por dónde se pierden puntos. Primero, morfolo
 
 ### हिन्दी（初译待校）
 अध्ययन प्राथमिकताएँ उस क्रम में जहाँ अंक खोते हैं। पहला, morphology: परिधीय smear और marrow aspirate पर कोशिका-पहचान विशेषज्ञ स्तर की विभाजक रेखा बनी हुई है — अलग-थलग शब्दों के बजाय atlas cases की शृंखला से दोहराएँ। दूसरा, hemostasis रेखा: PT/APTT दीर्घीकरण के पैटर्न, mixing study सुधारता है या नहीं, और platelet function व von Willebrand factor परीक्षण का व्याख्या-क्रम वह उन्नत क्षेत्र है जो इस परीक्षा को सामान्य MLS प्रश्नपत्र से अलग करता है। तीसरा, परिणाम-प्रबंधन: critical-value सत्यापन, hemolysis या clotted specimen जैसी pre-analytic त्रुटियों की पहचान सही पुनः-संग्रह क्रम सहित, और morphology व counts में टकराव पर repeat-testing मार्ग — SH प्रश्नपत्र "इसे क्या कहते हैं" से ऊपर "आगे क्या करेंगे" को महत्व देता है। कैलिफ़ोर्निया समन्वय दो अलग tracks पर चलता है: ASCP SH एक राष्ट्रीय स्वैच्छिक प्रमाणन है (भर्ती और आंतरिक उन्नति में सामान्य) और स्वयं कैलिफ़ोर्निया लाइसेंस नहीं है; कैलिफ़ोर्निया नैदानिक प्रयोगशाला में कार्य हेतु California Department of Public Health, Laboratory Field Services (CDPH LFS) की Clinical Laboratory Scientist (CLS) लाइसेंस-रेखा आवश्यक है — generalist CLS लाइसेंस hematology पदों को समेटता है, और कोई limited specialist CLS श्रेणियाँ CDPH LFS की तत्कालीन सूची के अनुसार होंगी। SH हेतु पंजीकरण से पहले अपनी CLS श्रेणी और कार्य-क्षेत्र की पुष्टि करें, फिर विशेषज्ञ निवेश का क्रम तय करें।
+
+
+## 补译增量（2026-12-08 01:55轮：五语补齐核心摘要，正文原有段落未改动）
+
+- 中文：ASCP BOC 的血液学专科（SH）属专科认证层级，须先有基础认证与相应血液学工作经验；加州衔接落在临床实验室科学家（CLS）执照框架内。
+- English: ASCP BOC's Specialist in Hematology (SH) is a specialist-level credential requiring base certification plus qualifying hematology experience; in California it sits alongside the Clinical Laboratory Scientist (CLS) license framework.
+- Español（初译待校）：El Specialist in Hematology (SH) de ASCP BOC es una credencial de nivel especialista que exige certificación base y experiencia calificada en hematología; en California convive con el marco de licencia CLS.
+- 한국어（初译待校）：ASCP BOC의 혈액학 전문가(SH)는 기본 인증과 자격 있는 혈액학 경력을 요구하는 전문가 등급 자격이며, 캘리포니아에서는 CLS 면허 체계와 나란히 놓입니다.
+- Tiếng Việt（初译待校）：Chứng chỉ Specialist in Hematology (SH) của ASCP BOC là cấp chuyên gia, đòi hỏi chứng chỉ cơ bản cộng kinh nghiệm huyết học đạt chuẩn; tại California nó song hành với khung giấy phép CLS.
+- हिन्दी（初译待校）：ASCP BOC का Specialist in Hematology (SH) विशेषज्ञ-स्तरीय प्रमाणपत्र है जिसमें आधार प्रमाणन व योग्य रक्तविज्ञान अनुभव चाहिए; कैलिफ़ोर्निया में यह CLS लाइसेंस ढाँचे के साथ रहता है।
