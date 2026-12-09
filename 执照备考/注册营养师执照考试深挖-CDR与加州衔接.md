@@ -80,3 +80,20 @@ Bổ sung chi tiết về lộ trình Chuyên gia Dinh dưỡng đã Đăng ký 
 
 ### हिन्दी (प्रारंभिक अनुवाद)
 CDR पंजीकृत आहार विशेषज्ञ (RDN) पथ के विवरण जोड़े जाते हैं: 1 जनवरी 2024 से पात्रता के लिए स्नातकोत्तर डिग्री (CDR मानक), ACEND-मान्यता प्राप्त शिक्षा कार्यक्रम और कम से कम 1,000 घंटे का पर्यवेक्षित अभ्यास (supervised practice) चाहिए; परीक्षा CDR की ओर से Pearson VUE कंप्यूटर पर लेता है। कैलिफ़ोर्निया में राज्य-स्तरीय RD लाइसेंस व्यवस्था नहीं है; उपाधि संरक्षण B&P Code § 2585 से शुरू पंजीकृत आहार विशेषज्ञ नाम-नियमों से होता है, और नियोक्ता व मरीज़ स्थिति CDR रजिस्ट्री से जाँचते हैं।
+
+
+---
+
+## 补译增量（2026-12-09 03:55轮）
+
+中文核心摘要：注册营养师（RD/RDN）的全国 credential 由营养与饮食学会旗下的 Commission on Dietetic Registration（CDR）管理：完成认可的学历与监督实践（supervised practice）后参加 CDR 注册考试，通过后维持注册并完成持续教育。加州坐标：加州对营养师实行的是执业范围与头衔层面的规范（《商业与职业法典》第 2585 条以下），医疗营养治疗须在相应执业框架内进行；报考资格与州级要求以 CDR 与加州现行规则为准，本文为个人学习笔记，不构成医疗建议。
+
+English core summary: The national RD/RDN credential is administered by the Commission on Dietetic Registration (CDR): candidates complete accredited education and supervised practice, pass the CDR registration examination, and maintain the credential with continuing education. California coordinate: California regulates dietetics at the scope-and-title level (Business and Professions Code section 2585 et seq.), and medical nutrition therapy must sit inside the applicable practice framework; eligibility follows current CDR and California rules. Personal study notes, not medical advice.
+
+Resumen en español: la credencial nacional RD/RDN la administra la Commission on Dietetic Registration (CDR): se completa educación acreditada y práctica supervisada, se aprueba el examen de registro del CDR y se mantiene la credencial con educación continua. Coordenada de California: el estado regula la dietética a nivel de alcance y título (Código de Negocios y Profesiones, artículos 2585 y siguientes) y la terapia nutricional médica debe ubicarse en el marco de práctica aplicable; la elegibilidad sigue las reglas vigentes del CDR y de California. (初译待校)
+
+한국어 핵심 요약: 등록영양사(RD/RDN) 전국 자격은 Commission on Dietetic Registration(CDR)이 관리합니다: 공인 학위와 감독 실습(supervised practice)을 마치고 CDR 등록시험에 합격한 뒤 지속 교육으로 자격을 유지합니다. 캘리포니아 좌표: 주는 사업·직업법전 제2585조 이하에서 업무 범위와 명칭 수준으로 영양사를 규율하고, 의료 영양 치료는 해당 실무 틀 안에서 이뤄져야 하며, 응시 자격은 현행 CDR와 캘리포니아 규칙을 따릅니다. (初译待校)
+
+Tóm tắt cốt lõi tiếng Việt: chứng chỉ RD/RDN toàn quốc do Commission on Dietetic Registration (CDR) quản lý: ứng viên hoàn thành đào tạo được công nhận và thực hành có giám sát, thi đỗ kỳ thi đăng ký của CDR và duy trì chứng chỉ bằng giáo dục liên tục. Tọa độ California: bang quản lý dinh dưỡng ở mức phạm vi hành nghề và danh xưng (Bộ luật Kinh doanh và Nghề nghiệp điều 2585 trở đi), và liệu pháp dinh dưỡng y tế phải nằm trong khung hành nghề áp dụng; tư cách dự thi theo quy định hiện hành của CDR và California. (初译待校)
+
+हिन्दी मूल सारांश: राष्ट्रीय RD/RDN प्रमाण-पत्र का प्रबंधन Commission on Dietetic Registration (CDR) करता है: अभ्यर्थी मान्यता-प्राप्त शिक्षा व पर्यवेक्षित अभ्यास पूरा करते हैं, CDR पंजीकरण परीक्षा उत्तीर्ण करते हैं और सतत शिक्षा से प्रमाण बनाए रखते हैं। कैलिफ़ोर्निया निर्देशांक: राज्य आहार-विज्ञान को कार्य-क्षेत्र व उपाधि स्तर पर विनियमित करता है (व्यवसाय व पेशा संहिता धारा 2585 व आगे), और चिकित्सा पोषण चिकित्सा लागू अभ्यास-ढाँचे के भीतर होनी चाहिए; पात्रता वर्तमान CDR व कैलिफ़ोर्निया नियमों के अनुसार है। (初译待校)
