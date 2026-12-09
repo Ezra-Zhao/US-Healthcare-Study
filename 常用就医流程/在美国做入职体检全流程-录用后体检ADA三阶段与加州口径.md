@@ -67,3 +67,10 @@ Một, cách trả lời bảng câu hỏi: trả lời trung thực theo đúng
 ### हिन्दी (प्रारंभिक अनुवाद · 初译待校)
 
 पहला, प्रश्नावली का उत्तर देने का तरीका: पूछे गए प्रश्नों का उत्तर ईमानदारी से देना चाहिए, किंतु कार्य-उपयुक्तता से असंबंधित पारिवारिक चिकित्सा इतिहास पूछने वाले प्रश्नों पर वहीं उसका आधार पूछा जा सकता है। दूसरा, भावुकता में त्याग-पत्र जैसे दस्तावेज़ पर हस्ताक्षर न करना: निष्कर्ष से असहमति हो तो पहले सुधार और उचित सुविधा की प्रक्रिया अपनानी चाहिए, फिर बाहरी राहत का रास्ता, और भावनाओं के उफान में अधिकार छोड़ने वाले दस्तावेज़ों पर हस्ताक्षर नहीं करना चाहिए। (प्रारंभिक अनुवाद · 初译待校)
+
+
+---
+
+## 补译增量（2026-12-09 12:55轮）
+
+中文摘要：ADA 三阶段：录用前不得做体检或问残疾相关问题；发出有条件录用后、入职前可以要求体检，但须对同类岗位所有人一视同仁且结果保密分存；入职后体检须与工作相关且符合业务必需。加州 FEHA 口径更严，从严适用。／ English: The ADA's three stages: no medical exams or disability-related inquiries before an offer; after a conditional offer, exams are allowed if required of all entering employees in the job category and kept in separate confidential files; after employment begins, exams must be job-related and consistent with business necessity. California's FEHA is stricter. ／ Español（初译待校）: la ADA prohíbe exámenes antes de la oferta; tras la oferta condicional son válidos si son uniformes y confidenciales; ya empleado deben ser pertinentes al puesto. ／ 한국어（初译待校）: ADA 3단계: 채용 제안 전 건강검진 금지, 조건부 제안 후에는 전원 동일·비밀 분리 보관 조건으로 가능, 재직 후에는 직무 관련성과 업무상 필요가 필요하다. ／ Tiếng Việt（初译待校）: ADA ba giai đoạn: cấm khám sức khỏe trước thư mời; sau thư mời có điều kiện được khám nếu áp dụng đồng đều và lưu hồ sơ mật riêng; sau khi làm việc phải liên quan công việc và cần thiết cho kinh doanh. ／ हिन्दी（初译待校）: ADA के तीन चरण: प्रस्ताव-पूर्व जाँच वर्जित; सशर्त प्रस्ताव के बाद समान व गोपनीय शर्तों पर संभव; नियोजन के बाद कार्य-संबंधी व व्यावसायिक आवश्यकता आवश्यक।
