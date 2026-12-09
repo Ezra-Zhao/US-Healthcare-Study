@@ -59,3 +59,19 @@ CAR-T नियमन का दूसरा भाग बाज़ार के
 来源：《公共卫生服务法》第 351、361 条；21 C.F.R. Part 1271；FDA 基因治疗长期随访指引与 CAR-T 批准口径；CMS 的 CAR-T 国家覆盖框架；加州 DHCS 公开口径。
 
 声明：个人学习笔记，不构成医疗建议；具体治疗与覆盖以接诊中心、FDA 标签与计划当期文本为准。
+
+## 补译增量（2026-12-09 02:55轮）
+
+中文核心摘要：CAR-T 细胞治疗作为 FDA 许可的生物制品上市，标签载明细胞因子释放综合征（CRS）与神经毒性等黑框风险，部分产品附 REMS 风险管理要求；给药限于经认证的治疗中心，覆盖上多走 Medicare/Medicaid 与商业保险的个案评审路径，加州以 Medi-Cal 与州保险规则衔接。
+
+English summary: CAR-T cell therapies are marketed as FDA-licensed biologics whose labeling carries boxed warnings for cytokine release syndrome (CRS) and neurologic toxicities, with REMS requirements for some products; administration is limited to certified treatment centers, and coverage typically runs through Medicare, Medicaid, and commercial case-by-case review, with California coordinating through Medi-Cal and state insurance rules. (初译待校)
+
+Resumen en español: Las terapias CAR-T se comercializan como biológicos con licencia de la FDA cuyo etiquetado lleva advertencias en recuadro por síndrome de liberación de citocinas (CRS) y toxicidades neurológicas, con requisitos REMS en algunos productos; su administración se limita a centros certificados y la cobertura suele pasar por Medicare, Medicaid y revisión caso por caso de aseguradoras comerciales, con California articulando vía Medi-Cal y sus reglas estatales. (初译待校)
+
+한국어 요약: CAR-T 세포치료제는 FDA 허가 생물학적 제제로 판매되며, 라벨에는 사이토카인 방출 증후군(CRS)과 신경독성에 대한 박스 경고가 있고 일부 제품에는 REMS 요구가 붙습니다. 투여는 인증 치료센터로 제한되고, 보장은 대체로 Medicare·Medicaid와 상업보험의 건별 심사를 거치며, 캘리포니아는 Medi-Cal과 주 보험 규칙으로 연결합니다. (初译待校)
+
+Tóm tắt tiếng Việt: Các liệu pháp tế bào CAR-T được bán dưới dạng sinh phẩm có giấy phép FDA, nhãn mang cảnh báo hộp về hội chứng giải phóng cytokine (CRS) và độc tính thần kinh, một số sản phẩm kèm yêu cầu REMS; việc truyền chỉ giới hạn ở trung tâm điều trị được chứng nhận, và chi trả thường qua Medicare, Medicaid và xét duyệt từng ca của bảo hiểm thương mại, California phối hợp qua Medi-Cal và quy tắc bảo hiểm bang. (初译待校)
+
+हिन्दी सारांश: CAR-T कोशिका उपचार FDA-अनुज्ञप्त जैविक उत्पादों के रूप में बेचे जाते हैं जिनके लेबल पर साइटोकाइन रिलीज़ सिंड्रोम (CRS) व तंत्रिका-विषाक्तता की बॉक्स चेतावनियाँ होती हैं, कुछ उत्पादों पर REMS आवश्यकताएँ भी; प्रशासन प्रमाणित उपचार केंद्रों तक सीमित है, और कवरेज सामान्यतः Medicare, Medicaid व वाणिज्यिक मामले-दर-मामले समीक्षा से जाता है, कैलिफ़ोर्निया Medi-Cal व राज्य बीमा नियमों से जुड़ता है। (初译待校)
+
+声明：本文为个人学习笔记，不构成医疗建议。
