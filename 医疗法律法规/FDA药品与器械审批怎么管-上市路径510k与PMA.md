@@ -191,3 +191,18 @@ Chi tiết bổ sung 2 — ghi chú đính chính số mục của California: b
 
 पूरक विवरण 2 — California धारा संख्या के सुधार की टिप्पणी: चीनी मूल पाठ स्पष्ट करता है कि रूपरेखा में लिखा §§ 109600 आगे का आरंभ-संख्या जाँच पर वर्तमान संहिताकरण से मेल नहीं खाता, इसलिए मुख्य पाठ सुधारित संख्या Health & Safety Code §§ 109875 आगे के अनुसार लिखा गया है। Sherman Law पर निर्भर पाठक को रूपरेखा की संख्या नहीं, यही सुधारित संख्या अपनानी चाहिए, और यह विवरण केवल चीनी मूल पाठ और संदर्भ-आधार खंड में है। (अध्ययन हेतु प्रारंभिक अनुवाद, मूलभाषी समीक्षा लंबित है।)
 
+## 补译增量（2026-12-09 09:55轮）
+
+核心摘要：FDA 上市路径按风险分轨：药品走 NDA（新药）与 ANDA（仿制药，靠生物等效性桥接）；器械按 I/II/III 类分级，II 类多走 510(k) 上市前通知（证明与已上市谓述器械实质等同），III 类高风险器械走 PMA 上市前批准（要临床证据证明安全有效），低风险 I 类多为豁免登记。
+
+Core summary: FDA market pathways split by risk: drugs proceed by NDA (new drugs) or ANDA (generics bridged by bioequivalence); devices are classed I/II/III, with most Class II devices using the 510(k) premarket notification (substantial equivalence to a predicate), high-risk Class III devices requiring PMA premarket approval with clinical evidence of safety and effectiveness, and most low-risk Class I devices exempt beyond registration and listing. (English core summary)
+
+Resumen: las vías de la FDA se dividen por riesgo: los medicamentos van por NDA (nuevos) o ANDA (genéricos, puenteados por bioequivalencia); los dispositivos se clasifican I/II/III, la mayoría de clase II usa la notificación previa 510(k) (equivalencia sustancial con un predicado), los de clase III de alto riesgo exigen aprobación previa PMA con evidencia clínica de seguridad y eficacia, y la mayoría de clase I de bajo riesgo queda exenta más allá del registro. (初译待校)
+
+핵심 요약: FDA 시장 경로는 위험에 따라 갈린다. 의약품은 NDA(신약)와 ANDA(생물학적 동등성으로 다리를 놓는 제네릭)로 가고, 의료기기는 I/II/III등급으로 나뉘어 II등급 다수는 510(k) 시판 전 신고(기존 기기와의 실질적 동등성), III등급 고위험 기기는 안전성·유효성 임상 근거가 필요한 PMA 시판 전 승인을 거치며, 저위험 I등급 다수는 등록·등재 외에 면제된다. (初译待校)
+
+Tóm tắt cốt lõi: các con đường của FDA chia theo rủi ro: thuốc đi theo NDA (thuốc mới) hoặc ANDA (generic, bắc cầu bằng tương đương sinh học); thiết bị được phân loại I/II/III, phần lớn loại II dùng thông báo tiền thị trường 510(k) (tương đương đáng kể với thiết bị tiền lệ), thiết bị loại III rủi ro cao cần phê duyệt tiền thị trường PMA với bằng chứng lâm sàng về an toàn và hiệu quả, và phần lớn loại I rủi ro thấp được miễn ngoài việc đăng ký và liệt kê. (初译待校)
+
+मुख्य सार: FDA के बाज़ार मार्ग जोखिम के अनुसार बँटते हैं: दवाएँ NDA (नई दवाएँ) या ANDA (जैव-समतुल्यता से जुड़े जेनेरिक) से जाती हैं; उपकरण I/II/III वर्गों में बँटते हैं, अधिकांश वर्ग II उपकरण 510(k) पूर्व-बाज़ार अधिसूचना (पूर्ववर्ती उपकरण से पर्याप्त समतुल्यता) का उपयोग करते हैं, उच्च-जोखिम वर्ग III उपकरणों को सुरक्षा व प्रभावशीलता के नैदानिक साक्ष्य सहित PMA पूर्व-बाज़ार अनुमोदन चाहिए, और अधिकांश कम-जोखिम वर्ग I उपकरण पंजीकरण व सूचीकरण से आगे छूट प्राप्त हैं। (初译待校)
+
+声明：本文为个人学习笔记，不构成专业建议。

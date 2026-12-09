@@ -253,3 +253,19 @@ Hai chi tiết bổ sung. Thứ nhất, phạm vi kích hoạt: nghĩa vụ đ�
 ### हिन्दी (प्रारंभिक अनुवाद, मूल-भाषी समीक्षा लंबित)
 
 दो पूरक विवरण। पहला, प्रवर्तन-क्षेत्र: दायित्व चिकित्सक व्यक्ति पर नहीं, अस्पताल पर है, और यह उन अस्पतालों पर लागू होता है जो Medicare में भाग लेते हैं और जिनके पास समर्पित आपात विभाग (dedicated emergency department) है, इसलिए रोगी के पास Medicare है या नहीं, बीमा है या नहीं, भुगतान क्षमता है या नहीं — इनसे कोई संबंध नहीं। «आपात विभाग में आया» की परिभाषा 42 C.F.R. धारा 489.24(b) के अनुसार शब्दशः विभाग से व्यापक है: इसमें अस्पताल परिसर और मुख्य भवन के चारों ओर 250 गज (yards) के भीतर की अस्पताल संपत्ति आती है; यह कानून उस प्रथा को निशाना बनाकर बना था जिसे patient dumping कहा जाता है — भुगतान न कर सकने वाले आपात रोगियों को ठुकराना या हटा देना। दूसरा, तीनों दायित्वों के विधायी स्थान: medical screening examination का आधार 42 U.S.C. धारा 1395dd(a) है और यह योग्य चिकित्सा व्यक्ति द्वारा किया जाना चाहिए, अग्र-पंक्ति triage से भिन्न है; स्थिर करना (stabilizing) (b) के अंतर्गत है, जिसके अनुसार प्रसव-पीड़ा वाली गर्भवती तब स्थिर मानी जाती है जब भ्रूण और अपरा दोनों बाहर आ जाएँ; स्थानांतरण-सीमा (c) में है, और विशेष क्षमता वाले अस्पताल का उपयुक्त स्थानांतरण स्वीकार करने का विपरीत दायित्व (g) में है।
+
+## 补译增量（2026-12-09 09:55轮）
+
+核心摘要：EMTALA（42 U.S.C. § 1395dd）要求参加 Medicare 的医院急诊科对任何到诊者提供适当的医学筛查检查（MSE），不得因支付能力延误；确有急症病情的，先稳定再谈转院，转院须满足受益大于风险、接收方同意与记录齐全等适当转院要件，孕妇产程另有专门规则。
+
+Core summary: EMTALA (42 U.S.C. § 1395dd) requires Medicare-participating hospital emergency departments to provide an appropriate medical screening examination to anyone who comes to the department, without delay for payment inquiry; a person with an emergency medical condition must be stabilized before transfer, and any transfer must meet the appropriate-transfer requirements (benefits outweighing risks, receiving facility agreement, complete records), with special rules for women in labor. (English core summary)
+
+Resumen: EMTALA (42 U.S.C. § 1395dd) exige que los departamentos de emergencia de hospitales participantes en Medicare ofrezcan un examen de detección médica adecuado a toda persona que acuda, sin demora por motivos de pago; quien tenga una condición médica de emergencia debe ser estabilizado antes del traslado, y todo traslado debe cumplir los requisitos de traslado apropiado (beneficios superiores a los riesgos, acuerdo del centro receptor y registros completos), con reglas especiales para mujeres en trabajo de parto. (初译待校)
+
+핵심 요약: EMTALA(42 U.S.C. § 1395dd)는 Medicare 참여 병원 응급실에 내원한 모든 사람에게 지불 능력 확인을 이유로 지체하지 말고 적절한 의학적 선별검사(MSE)를 제공하도록 요구한다. 응급 질환이 있으면 먼저 안정화한 뒤 전원해야 하고, 전원은 이익이 위험을 상회하고 받는 시설의 동의와 기록 완비를 갖춘 적정 전원 요건을 충족해야 하며, 진통 중인 임산부에는 별도 규칙이 있다. (初译待校)
+
+Tóm tắt cốt lõi: EMTALA (42 U.S.C. § 1395dd) yêu cầu khoa cấp cứu của bệnh viện tham gia Medicare cung cấp khám sàng lọc y tế phù hợp cho bất kỳ ai đến khoa, không được trì hoãn vì tra hỏi khả năng chi trả; người có tình trạng y tế khẩn cấp phải được ổn định trước khi chuyển viện, và việc chuyển viện phải đáp ứng yêu cầu chuyển viện phù hợp (lợi ích lớn hơn rủi ro, cơ sở tiếp nhận đồng ý, hồ sơ đầy đủ), với quy tắc riêng cho phụ nữ đang chuyển dạ. (初译待校)
+
+मुख्य सार: EMTALA (42 U.S.C. § 1395dd) Medicare-भागीदार अस्पतालों के आपात विभागों से कहता है कि वे आने वाले प्रत्येक व्यक्ति को भुगतान पूछताछ के कारण देरी किए बिना उपयुक्त चिकित्सकीय स्क्रीनिंग परीक्षा दें; आपात चिकित्सकीय स्थिति वाले व्यक्ति को स्थानांतरण से पहले स्थिर किया जाए, और हर स्थानांतरण उपयुक्त-स्थानांतरण शर्तें (जोखिम से अधिक लाभ, प्राप्तकर्ता सुविधा की सहमति, पूर्ण अभिलेख) पूरी करे, प्रसव-पीड़ा वाली महिलाओं के लिए विशेष नियम हैं। (初译待校)
+
+声明：本文为个人学习笔记，不构成专业建议。
