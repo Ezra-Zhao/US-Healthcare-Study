@@ -45,3 +45,18 @@ Chẩn đoán là một bức tranh ghép: điện giải và toan-kiềm (hạ 
 ---
 
 *声明：个人学习笔记，不构成医疗建议。本病例为虚构教学病例，真实诊疗请以专科评估与现行指南为准。*
+
+
+## 补译增量（2026-12-09 01:55轮）
+
+**中文：** 教学病例核心：Bartter 综合征为亨利袢盐重吸收缺陷所致盐浪费、低钾性代谢性碱中毒与正常/偏低血压，尿钙多升高，与 Gitelman（尿钙低、伴低镁）对照记忆；处理只定性、不写剂量。
+
+**English:** Teaching core: Bartter syndrome is a loop salt-wasting defect causing hypokalemic metabolic alkalosis with normal/low blood pressure and usually high urinary calcium — contrast Gitelman (low urinary calcium, hypomagnesemia). Categories only, no dosages.
+
+**Español（初译待校）:** Núcleo docente: el síndrome de Bartter es un defecto de reabsorción de sal en el asa, con alcalosis metabólica hipopotasémica, presión normal/baja y calciuria alta; contraste con Gitelman (calciuria baja, hipomagnesemia).
+
+**한국어（初译待校）:** 교육 핵심: Bartter 증후군은 헨레고리 염 재흡수 결함으로 저칼륨 대사성 알칼리증, 정상/저혈압, 높은 요칼슘을 보이며 Gitelman(낮은 요칼슘·저마그네슘)과 대조된다.
+
+**Tiếng Việt（初译待校）:** Cốt lõi giảng dạy: hội chứng Bartter là khiếm khuyết tái hấp thu muối ở quai Henle, gây kiềm chuyển hóa hạ kali, huyết áp bình thường/thấp, canxi niệu cao — đối chiếu Gitelman (canxi niệu thấp, hạ magnesi).
+
+**हिन्दी（初译待校）:** शिक्षण सार: Bartter सिंड्रोम लूप में नमक पुनःअवशोषण दोष है — हाइपोकैलेमिक चयापचय क्षारमयता, सामान्य/निम्न रक्तचाप, उच्च मूत्र कैल्शियम; Gitelman (निम्न मूत्र कैल्शियम, हाइपोमैग्नीसीमिया) से विपरीत।
