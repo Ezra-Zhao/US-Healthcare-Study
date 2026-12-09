@@ -88,3 +88,13 @@ Tóm tắt cốt lõi: chủ đề kháng sinh có ba sợi chỉ — thứ nh�
 
 मुख्य सार: रोगाणुरोधी विषय की तीन धाराएँ हैं — प्रथम, दवा चुनने से पहले स्पेक्ट्रम पढ़ें: संदिग्ध रोगाणुओं के कवरेज-अंतराल से उल्टा तर्क करें; द्वितीय, बीटा-लैक्टम क्रॉस-एलर्जी की वर्तमान व्याख्या वलय पर नहीं, पार्श्व-शृंखलाओं पर केंद्रित है: पेनिसिलिन–सेफ़ालोस्पोरिन क्रॉस-प्रतिक्रिया मुख्यतः समान R1 पार्श्व-शृंखलाओं से चलती है, और 'पेनिसिलिन एलर्जी अर्थात सभी सेफ़ालोस्पोरिन वर्जित' वाला सामान्य नियम वर्तमान साक्ष्य से हट चुका है; तृतीय, चिकित्सीय औषधि-निगरानी तर्क परखती है: वैनकोमाइसिन 2020 सर्वसम्मति दिशानिर्देश के AUC-निर्देशित निगरानी का पालन करता है, और एमिनोग्लाइकोसाइड शिखर/गर्त व गुर्दा-कार्य तर्क से परखे जाते हैं। रोगाणुरोधी प्रबंधन कल्चर परिणामों के बाद डी-एस्केलेशन व अवधि-समीक्षा पर टिकता है। (初译待校)
 
+---
+
+## 补译增量（2026-12-09 13:55轮）·六语核心摘要
+
+- 中文核心：抗菌题先读谱再选药：按革兰阳性/阴性、铜绿覆盖与 ESBL/AmpC/CRE 机制分层，非典型病原无细胞壁、β-内酰胺天然无效。交叉过敏现行口径看 R1 侧链而非 β-内酰胺环本身，碳青霉烯交叉率很低、氨曲南与青霉素基本不交叉但与头孢他啶同侧链。全篇不写剂量。
+- English core: Read the spectrum before choosing the drug: layer by Gram stain, Pseudomonas coverage, and ESBL/AmpC/CRE mechanisms; atypical pathogens lack a cell wall, so beta-lactams are intrinsically ineffective. Current cross-allergy doctrine turns on the R1 side chain, not the beta-lactam ring itself; carbapenem cross-reactivity is very low, and aztreonam barely cross-reacts with penicillins but shares a side chain with ceftazidime. No doses are stated.
+- Español (初译待校): Lea primero el espectro: por Gram, cobertura de Pseudomonas y mecanismos ESBL/AmpC/CRE; los patógenos atípicos carecen de pared celular y los betalactámicos son ineficaces. La alergia cruzada actual depende de la cadena lateral R1, no del anillo betalactámico.
+- 한국어 (초역, 교정 대기): 먼저 항균 스펙트럼을 읽으십시오. 그람 구분, 녹농균 커버, ESBL/AmpC/CRE 기전으로 층을 나누고, 비정형 병원체는 세포벽이 없어 베타락탐이 본질적으로 무효입니다. 교차 알레르기의 현행 기준은 베타락탐 고리가 아니라 R1 측쇄입니다.
+- Tiếng Việt (bản dịch sơ bộ): Đọc phổ kháng khuẩn trước khi chọn thuốc: phân tầng theo Gram, độ bao phủ Pseudomonas và cơ chế ESBL/AmpC/CRE; mầm bệnh không điển hình không có thành tế bào nên beta-lactam vô hiệu. Dị ứng chéo hiện nay xét chuỗi bên R1, không phải vòng beta-lactam.
+- हिन्दी (प्रारंभिक अनुवाद): पहले spectrum पढ़ें: Gram, Pseudomonas coverage और ESBL/AmpC/CRE तंत्र से स्तर बनाएँ; atypical रोगजनकों में कोशिका भित्ति नहीं होती, इसलिए beta-lactam अप्रभावी हैं। वर्तमान cross-allergy सिद्धांत beta-lactam वलय नहीं, R1 side chain पर आधारित है।
