@@ -79,3 +79,34 @@ Cần phân biệt chống chỉ định tuyệt đối và tương đối, neo 
 ---
 
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+
+---
+
+## 补译增量（2026-12-09 14:55轮）
+
+> 本节为六语核心摘要补译，原文段落未改动。原稿各语译文较简、个别小节语种标注与正文语种不完全一致，本节按中文主文要点重新对齐六语摘要，供对照复习。
+
+### 中文
+
+核心摘要：NPTE 由 FSBPT 组织，心肺考点以当期蓝图为准，不背编造的题量比例。判读顺序先安全后干预：静息与运动中的生命体征（心率、血压、呼吸、血氧）要会读，运动中收缩压下降、胸痛、呼吸困难加重等红旗一出现，先停测试、再升级处理。运动处方一节要分清绝对与相对禁忌，强度锚点用心率储备、RPE 量表与谈话测试，肺康复中的氧疗边界以题干与现行指南为准。病例型题干常把心肺与糖尿病、术后状态叠加，先定位主要限制系统再选干预。加州衔接：通过 NPTE 只是发照一环，仍须满足加州物理治疗委员会（PTBC）的其余要求。
+
+### English
+
+Core summary: The NPTE is administered by the FSBPT, and cardiopulmonary content follows the current blueprint — do not memorize invented item percentages. The reading order is safety first, intervention second: interpret vital signs (heart rate, blood pressure, respiration, oxygen saturation) at rest and during exercise, and when red flags appear — a falling systolic pressure during exercise, chest pain, worsening dyspnea — stop the test first and escalate care. For exercise prescription, separate absolute from relative contraindications, anchor intensity with heart-rate reserve, the RPE scale, and the talk test, and respect oxygen-therapy boundaries in pulmonary rehabilitation as given by the stem and current guidelines. Case stems often layer cardiopulmonary content over diabetes or post-surgical status; identify the main limiting system before choosing an intervention. California: passing the NPTE is only one licensure step; PTBC requirements must also be met.
+
+### Español（初译待校）
+
+Resumen central: el NPTE lo administra la FSBPT y el contenido cardiopulmonar sigue el esquema vigente, sin porcentajes de preguntas inventados. El orden de lectura es seguridad primero, intervención después: interpretar los signos vitales en reposo y durante el ejercicio, y ante señales de alarma —caída de la presión sistólica durante el ejercicio, dolor torácico, disnea en aumento— detener la prueba y escalar la atención. En la prescripción de ejercicio hay que distinguir contraindicaciones absolutas y relativas, anclar la intensidad con la reserva de frecuencia cardíaca, la escala RPE y la prueba de conversación, y respetar los límites de la oxigenoterapia en rehabilitación pulmonar según el enunciado y las guías vigentes. En California, aprobar el NPTE es solo un paso; también deben cumplirse los requisitos de la PTBC. (初译待校)
+
+### 한국어（初译待校）
+
+핵심 요약: NPTE는 FSBPT가 시행하며 심폐 영역은 현행 블루프린트를 따르고, 지어낸 문항 비율은 외우지 않습니다. 판독 순서는 안전이 먼저, 중재가 그다음입니다. 안정 시와 운동 중 활력징후를 해석하고, 운동 중 수축기 혈압 하락, 흉통, 호흡곤란 악화 같은 위험 신호가 나타나면 검사를 먼저 중단하고 상급 조치를 취합니다. 운동 처방에서는 절대적 금기와 상대적 금기를 구분하고, 심박수 예비력, RPE 척도, 대화 검사로 강도를 고정하며, 폐 재활의 산소치료 경계는 문제 지문과 현행 지침을 따릅니다. 캘리포니아에서는 NPTE 합격이 면허의 한 단계일 뿐이며 PTBC의 나머지 요건도 충족해야 합니다. (초역 · 初译待校)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: NPTE do FSBPT tổ chức, nội dung tim phổi theo khung chương trình hiện hành, không học thuộc tỉ lệ câu hỏi bịa đặt. Thứ tự đọc là an toàn trước, can thiệp sau: diễn giải dấu hiệu sinh tồn lúc nghỉ và khi gắng sức, và khi xuất hiện cờ đỏ — huyết áp tâm thu tụt khi gắng sức, đau ngực, khó thở tăng — thì dừng nghiệm pháp trước rồi nâng mức xử trí. Về kê đơn vận động, phân biệt chống chỉ định tuyệt đối và tương đối, neo cường độ bằng dự trữ nhịp tim, thang RPE và nghiệm pháp nói chuyện, tôn trọng ranh giới liệu pháp oxy trong phục hồi chức năng phổi theo đề bài và hướng dẫn hiện hành. Ở California, đậu NPTE chỉ là một bước cấp phép; vẫn phải đáp ứng các yêu cầu còn lại của PTBC. (Bản dịch sơ bộ · 初译待校)
+
+### हिन्दी（初译待校）
+
+मूल सार: NPTE का आयोजन FSBPT करता है और हृदय-फुफ्फुसीय सामग्री वर्तमान ब्लूप्रिंट के अनुसार होती है — गढ़े हुए प्रश्न-प्रतिशत न रटें। पठन-क्रम है: सुरक्षा पहले, हस्तक्षेप बाद में। विश्राम और व्यायाम के दौरान जीवन-चिह्नों की व्याख्या करें, और लाल-झंडे दिखें — व्यायाम में सिस्टोलिक दाब गिरना, छाती में दर्द, बढ़ती साँस-फूलना — तो पहले परीक्षण रोकें और देखभाल का स्तर बढ़ाएँ। व्यायाम-निर्धारण में पूर्ण और सापेक्ष निषेध अलग करें, तीव्रता को हृदय-गति आरक्षित, RPE पैमाने और वार्तालाप परीक्षण से बाँधें, और फुफ्फुसीय पुनर्वास में ऑक्सीजन-चिकित्सा की सीमाएँ प्रश्न-पाठ व वर्तमान दिशानिर्देशों के अनुसार रखें। कैलिफ़ोर्निया में NPTE उत्तीर्ण करना लाइसेंस का केवल एक चरण है; PTBC की शेष आवश्यकताएँ भी पूरी करनी होती हैं। (प्रारंभिक अनुवाद · 初译待校)
