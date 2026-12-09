@@ -50,3 +50,30 @@ El tratamiento de referencia es la terapia descongestiva completa (CDT) en cuatr
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not legal, tax, or medical advice.
+
+
+## 补译增量（2026-12-08 22:55轮）：NPTE 淋巴水肿管理（CDT 与 Stemmer 征）——六语核心摘要
+
+### 中文核心摘要
+
+NPTE 淋巴系统考点的骨架是完全减充血治疗（Complete Decongestive Therapy, CDT）四件套：手法淋巴引流（MLD）、压迫治疗（短拉伸绷带多层包扎与后续压力衣）、减充血运动、皮肤护理；分两期——强化减容期与维持期，次序与目标不可互换。床旁判读锚点是 Stemmer 征：捏不起趾/指根部背侧皮肤为阳性，支持淋巴水肿而非单纯静脉性水肿；再以凹陷性（pitting）分级、肢体围度/体积测量与感染史（蜂窝织炎反复发作）拼完整图。鉴别边界：脂肪水肿（lipedema）多双侧对称、足部豁免、Stemmer 阴性；急性深静脉血栓是红线鉴别，突发单侧肿痛先排除 DVT 再谈压迫。加州衔接：物理治疗师执业与淋巴专科认证（如 CLT）属行业认证层，州执照层看 PT Board 的执业范围与监督规则，考试答题先分清「执照考点」与「专科认证」两层。本摘要不写压力数值与剂量。
+
+### English core summary
+
+The NPTE lymphatics skeleton is Complete Decongestive Therapy (CDT) in four parts: manual lymph drainage (MLD), compression (multi-layer short-stretch bandaging, then compression garments), decongestive exercise, and skin care — delivered in two phases, an intensive volume-reduction phase and a maintenance phase, whose goals are not interchangeable. The bedside anchor is the Stemmer sign: inability to pinch and lift the skin at the base of the toe or finger supports lymphedema over purely venous edema; complete the picture with pitting grade, limb circumference/volume measurement, and a history of recurrent cellulitis. Boundary differentials: lipedema is usually bilateral and symmetric, spares the feet, and is Stemmer-negative; acute DVT is the red-flag exclusion — sudden unilateral swelling and pain must rule out DVT before compression is discussed. California coordinate: PT licensure and specialty credentials such as CLT sit on different layers — the state layer is the PT Board's scope and supervision rules, the specialty layer is industry certification; keep the two separate on the exam. No pressure values or doses are given.
+
+### Resumen central en español (初译待校)
+
+El esqueleto del tema linfático en el NPTE es la terapia descongestiva completa (CDT) en cuatro piezas: drenaje linfático manual (MLD), compresión (vendaje multicapa de baja elasticidad y luego prendas de compresión), ejercicio descongestivo y cuidado de la piel; en dos fases, intensiva de reducción de volumen y de mantenimiento, con objetivos no intercambiables. El ancla clínica es el signo de Stemmer: no poder pellizcar ni levantar la piel de la base del dedo del pie o de la mano apoya linfedema frente a edema puramente venoso; complete el cuadro con el grado de fóvea (pitting), la medición de circunferencia/volumen y antecedentes de celulitis recurrente. Diferenciales frontera: el lipedema suele ser bilateral y simétrico, respeta los pies y es Stemmer negativo; la trombosis venosa profunda aguda es la exclusión de alarma: ante hinchazón unilateral súbita con dolor, descarte TVP antes de hablar de compresión. Coordenada de California: la licencia de PT y las credenciales de especialidad como CLT están en capas distintas — la estatal es el alcance y la supervisión según la Junta de PT; la de especialidad es certificación del sector. No se dan valores de presión ni dosis.
+
+### 한국어 핵심 요약 (初译待校)
+
+NPTE 림프계 출제의 뼈대는 완전감압치료(Complete Decongestive Therapy, CDT) 네 요소입니다. 도수 림프 배출(MLD), 압박(다층 단신축 붕대 후 압박 의류), 감압 운동, 피부 관리이며, 집중 감용기와 유지기의 두 단계로 목표가 서로 다릅니다. 침상 판독의 닻은 Stemmer 징후로, 발가락·손가락 기저부 등쪽 피부를 집어 올릴 수 없으면 정맥성 부종보다 림프부종을 지지합니다. 함요(pitting) 등급, 둘레·부피 측정, 반복되는 봉와직염 병력으로 그림을 완성합니다. 경계 감별로, 지방부종(lipedema)은 대개 양측 대칭이고 발을 침범하지 않으며 Stemmer 음성이고, 급성 심부정맥혈전증은 적신호 감별이라 갑작스러운 편측 부종·통증에서는 압박을 논하기 전에 DVT를 먼저 배제해야 합니다. 캘리포니아 좌표에서 PT 면허와 CLT 같은 전문 인증은 층이 다릅니다. 주 층은 PT 위원회의 업무 범위와 감독 규칙, 전문 층은 업계 인증입니다. 압박 수치와 용량은 쓰지 않습니다.
+
+### Tóm tắt cốt lõi tiếng Việt (初译待校)
+
+Khung chủ đề bạch huyết trong NPTE là liệu pháp giảm sung huyết toàn diện (Complete Decongestive Therapy, CDT) bốn thành phần: dẫn lưu bạch huyết bằng tay (MLD), băng ép (băng nhiều lớp co giãn ngắn rồi vớ/găng ép), bài tập giảm sung huyết và chăm sóc da; thực hiện hai giai đoạn — giai đoạn giảm thể tích tích cực và giai đoạn duy trì, mục tiêu không hoán đổi. Mỏ neo lâm sàng là dấu Stemmer: không véo nhấc được da ở gốc ngón chân hay ngón tay ủng hộ phù bạch huyết hơn phù tĩnh mạch đơn thuần; hoàn thiện bức tranh bằng mức độ phù ấn lõm (pitting), đo chu vi/thể tích chi và tiền sử viêm mô tế bào tái diễn. Phân biệt biên: phù mỡ (lipedema) thường hai bên đối xứng, chừa bàn chân và Stemmer âm tính; huyết khối tĩnh mạch sâu cấp là loại trừ báo động đỏ — sưng đau một bên đột ngột phải loại trừ DVT trước khi bàn băng ép. Tọa độ California: giấy phép PT và chứng chỉ chuyên khoa như CLT ở hai tầng khác nhau — tầng bang là phạm vi và quy tắc giám sát của Hội đồng PT, tầng chuyên khoa là chứng nhận ngành. Bài không ghi giá trị áp lực hay liều lượng.
+
+### हिन्दी मूल सारांश (初译待校)
+
+NPTE लसीका-तंत्र का ढाँचा Complete Decongestive Therapy (CDT) के चार अंग हैं: manual lymph drainage (MLD), compression (बहु-परत short-stretch bandaging, फिर compression garments), decongestive exercise, और त्वचा देखभाल; दो चरणों में — गहन volume-reduction चरण और maintenance चरण, जिनके लक्ष्य परस्पर बदले नहीं जा सकते। शय्या-परीक्षण का आधार Stemmer sign है: पैर या हाथ की उंगली के आधार पर त्वचा को चुटकी से न उठा पाना शुद्ध venous edema की अपेक्षा lymphedema का समर्थन करता है; pitting grade, अंग की परिधि/आयतन माप और बार-बार cellulitis के इतिहास से चित्र पूरा करें। सीमा-विभेद: lipedema प्रायः द्विपक्षीय व सममित होता है, पैरों को छोड़ता है और Stemmer-negative होता है; acute DVT लाल-झंडा अपवर्जन है — अचानक एकतरफा सूजन व दर्द में compression की चर्चा से पहले DVT बाहर करें। California निर्देशांक: PT लाइसेंस और CLT जैसी विशेषज्ञता साख अलग परतों पर हैं — राज्य परत PT Board का दायरा व पर्यवेक्षण नियम है, विशेषज्ञता परत उद्योग प्रमाणन। कोई pressure मान या खुराक नहीं दी गई है।
