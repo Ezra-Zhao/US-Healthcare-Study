@@ -73,3 +73,18 @@ Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn y
 इलेक्ट्रोलाइट्स में NCLEX को हाइपरकैलेमिया सबसे प्रिय है क्योंकि यह बिना लक्षणों के जान ले सकता है। ECG क्रम याद रखें: नुकीली T तरंगें (सबसे पहले) → PR लंबा और P तरंगें चपटी → QRS चौड़ा → साइन तरंग → वेंट्रिकुलर फिब्रिलेशन या एसिस्टोल। उपचार को तीन परतों में समझें — स्थिर करें, स्थानांतरित करें, हटाएँ (परीक्षा खुराक नहीं, क्रम और संकेत पूछती है): कैल्शियम हृदय झिल्ली को स्थिर करता है (यह पोटैशियम घटाए बिना हृदय की रक्षा करता है), इंसुलिन के साथ ग्लूकोज़ जैसे एजेंट पोटैशियम को कोशिकाओं में धकेलते हैं (अस्थायी उपाय), और मूत्रवर्धक, पोटैशियम बाइंडर या डायलिसिस उसे वास्तव में शरीर से हटाते हैं; साथ ही पोटैशियम बढ़ाने वाली दवाएँ जैसे पोटैशियम-बचत मूत्रवर्धक और ACE अवरोधक बंद करें, और स्तर फिर जाँचें (हीमोलाइज़्ड नमूना नकली हाइपरकैलेमिया दिखा सकता है — पहले उसे खारिज करें)। डायलिसिस संकेत AEIOU से याद होते हैं: दुर्दम्य एसिडोसिस, दुर्दम्य इलेक्ट्रोलाइट गड़बड़ी (सबसे ऊपर हाइपरकैलेमिया), डायलिसिस से निकलने वाले विषों का सेवन, मूत्रवर्धकों से न घटने वाला अतिभार, और पेरिकार्डाइटिस या एन्सेफैलोपैथी जैसे यूरेमिक लक्षण। हाइपोकैलेमिया और हाइपोनेट्रेमिया दर्पण-बिंदु लाते हैं: हाइपोकैलेमिया में U तरंगें और इलियस-जैसे लक्षण तथा डिजॉक्सिन विषाक्तता का बढ़ा जोखिम दिखता है, और तीव्र हाइपोनेट्रेमिया को बहुत तेज़ सुधारने से ऑस्मोटिक डिमाइलिनेशन का जोखिम होता है, इसलिए सुधार की गति स्वयं परीक्षायोग्य है। कैलिफ़ोर्निया कड़ी: RN का आकलन और नर्सिंग विवेक व्यवसाय व पेशा संहिता धारा 2725 और BRN नियमों के भीतर है, और डायलिसिस-संबंधी कार्य व प्रत्यायोजन लागू लाइसेंस और संस्था नीति के भीतर रहना चाहिए — "पहले आकलन, फिर चिकित्सक को सूचना, फिर आदेशों के भीतर कार्य" का परीक्षा क्रम राष्ट्रीय ढांचे से मेल खाता है। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं और चिकित्सा सलाह नहीं हैं। (初译待校)
+
+
+## 补译增量（2026-12-08 19:55轮，六语核心摘要）
+
+中文核心摘要：NCLEX 肾脏考点骨架：急性肾损伤（AKI）按病因分肾前性、肾性、肾后性三段；KDIGO 分期看肌酐升幅与尿量；高钾血症的心电图改变（高尖 T 波等）是必考红旗；透析指征常以难治性高钾、酸中毒、容量超负荷等情形设题。本摘要只复述本篇标题与原文已述框架，数值标准以原文与 KDIGO 现行指南为准。
+
+English core summary: NCLEX renal skeleton: acute kidney injury is classified by cause as prerenal, intrinsic renal, and postrenal; KDIGO staging turns on creatinine rise and urine output; the ECG changes of hyperkalemia (such as peaked T waves) are a must-know red flag; dialysis indications are tested through refractory hyperkalemia, acidosis, and volume overload. Figures follow the article and the current KDIGO guideline. (初译待校)
+
+Español resumen: Esqueleto renal para el NCLEX: la lesión renal aguda se clasifica en prerrenal, renal intrínseca y posrenal; la estadificación KDIGO se basa en la creatinina y la diuresis; los cambios electrocardiográficos de la hiperpotasemia son una señal de alarma obligada; las indicaciones de diálisis se examinan con hiperpotasemia refractaria, acidosis y sobrecarga de volumen. (初译待校)
+
+한국어 핵심 요약: NCLEX 신장 영역 골격: 급성 신손상(AKI)은 원인에 따라 신전성·신성·신후성으로 나뉘고, KDIGO 병기는 크레아티닌 상승과 소변량을 봅니다. 고칼륨혈증의 심전도 변화는 필수 레드플래그이며, 투석 적응증은 난치성 고칼륨혈증·산증·용량 과부하로 출제됩니다. (初译待校)
+
+Tiếng Việt tóm tắt: Khung thận học NCLEX: tổn thương thận cấp (AKI) chia theo nguyên nhân thành trước thận, tại thận và sau thận; phân giai đoạn KDIGO dựa trên creatinine và lượng nước tiểu; thay đổi ECG của tăng kali máu là cờ đỏ bắt buộc; chỉ định lọc máu thường được hỏi qua tăng kali kháng trị, nhiễm toan và quá tải thể tích. (初译待校)
+
+हिन्दी सार: NCLEX गुर्दा ढाँचा: तीव्र गुर्दा क्षति (AKI) कारण के अनुसार प्रीरीनल, रीनल और पोस्टरीनल में बँटती है; KDIGO चरण क्रिएटिनिन वृद्धि और मूत्र मात्रा पर आधारित है; हाइपरकलेमिया के ECG परिवर्तन अनिवार्य लाल-झंडा हैं; डायलिसिस संकेत दुर्दम्य हाइपरकलेमिया, अम्लरक्तता और आयतन अधिभार से पूछे जाते हैं। (初译待校)
