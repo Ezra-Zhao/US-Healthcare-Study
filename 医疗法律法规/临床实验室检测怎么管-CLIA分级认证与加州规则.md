@@ -98,3 +98,17 @@ CLIA chia xét nghiệm theo độ phức tạp thành waived, độ phức tạ
 ### हिन्दी（初译待校）
 
 CLIA परीक्षणों को जटिलता के अनुसार waived, मध्यम जटिलता और उच्च जटिलता में बांटता है, और प्रयोगशाला के पास अपने द्वारा किए जाने वाले स्तर के अनुरूप प्रमाणपत्र होना चाहिए। उच्च जटिलता परीक्षणों के लिए कर्मियों की योग्यता और proficiency testing की शर्तें सबसे कठोर हैं।
+
+## 补译增量（2026-12-09 11:55轮）
+
+核心摘要：在美国对人做化验、以结果诊断预防或治疗的场所，基本都落进 CLIA '88 框架（42 U.S.C. § 263a，实施条例 42 C.F.R. Part 493）：CMS 管发证、巡查与执法，FDA 管体外诊断检测的复杂度分类，CDC 提供科学支持；加州再叠一层州执照，由 CDPH 实验室现场服务处监管，整体严于联邦底线。
+
+Core summary: in the United States, essentially every site that tests human specimens to diagnose, prevent, or treat disease falls under CLIA '88 (42 U.S.C. § 263a, implemented at 42 C.F.R. Part 493): CMS issues certificates and handles inspection and enforcement, FDA classifies in-vitro tests by complexity, and CDC provides scientific support; California adds a state licensure layer overseen by CDPH Laboratory Field Services, stricter overall than the federal floor.
+
+Resumen central: en Estados Unidos, prácticamente todo lugar que analiza muestras humanas para diagnosticar, prevenir o tratar enfermedades cae bajo el marco CLIA '88 (42 U.S.C. § 263a, reglamento 42 C.F.R. Part 493): CMS emite certificados y se encarga de inspección y ejecución, la FDA clasifica las pruebas in vitro por complejidad y los CDC brindan apoyo científico; California suma una capa de licencia estatal supervisada por los Laboratory Field Services de CDPH, en conjunto más estricta que el piso federal. (初译待校)
+
+핵심 요약: 미국에서 질병의 진단·예방·치료를 위해 인체 검체를 검사하는 장소는 사실상 모두 CLIA '88 틀(42 U.S.C. § 263a, 시행규칙 42 C.F.R. Part 493) 안에 들어간다. CMS가 인증 발급과 점검·집행을 맡고, FDA가 체외진단 검사의 복잡도를 분류하며, CDC가 과학적 지원을 제공한다. 캘리포니아는 여기에 CDPH 실험실현장서비스가 감독하는 주 면허 층을 더하며, 전체적으로 연방 하한보다 엄격하다. (初译待校)
+
+Tóm tắt cốt lõi: tại Hoa Kỳ, hầu như mọi nơi xét nghiệm mẫu bệnh phẩm người để chẩn đoán, phòng ngừa hoặc điều trị bệnh đều nằm trong khung CLIA '88 (42 U.S.C. § 263a, quy định thực thi 42 C.F.R. Part 493): CMS cấp chứng chỉ và phụ trách thanh tra, thực thi; FDA phân loại độ phức tạp của xét nghiệm in vitro; CDC hỗ trợ khoa học; California cộng thêm một lớp giấy phép bang do Laboratory Field Services của CDPH giám sát, nhìn chung nghiêm hơn sàn liên bang. (初译待校)
+
+मुख्य सारांश: संयुक्त राज्य में, रोग के निदान, रोकथाम या उपचार हेतु मानव नमूनों की जाँच करने वाला लगभग हर स्थल CLIA '88 ढाँचे (42 U.S.C. § 263a, कार्यान्वयन नियम 42 C.F.R. Part 493) में आता है: CMS प्रमाणपत्र जारी करता है और निरीक्षण व प्रवर्तन संभालता है, FDA इन-विट्रो जाँचों को जटिलता अनुसार वर्गीकृत करता है, और CDC वैज्ञानिक सहायता देता है; कैलिफ़ोर्निया CDPH Laboratory Field Services की निगरानी में राज्य-लाइसेंस की एक और परत जोड़ता है, जो कुल मिलाकर संघीय न्यूनतम से सख्त है। (初译待校)
