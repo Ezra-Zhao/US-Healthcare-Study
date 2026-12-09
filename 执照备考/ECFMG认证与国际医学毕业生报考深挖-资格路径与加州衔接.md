@@ -105,3 +105,19 @@ Bổ sung: cổng danh bạ trường phải được kiểm tra trước khi đ
 西班牙语为学习译稿，待母语校对。韩语、越南语、印地语为初译待校。El texto en español es una traducción de estudio, pendiente de revisión por un hablante nativo. 한국어·베트남어·힌디어 본문은 초역으로, 원어민 감수를 기다리고 있습니다. Bản tiếng Hàn, tiếng Việt và tiếng Hindi là bản dịch sơ khởi, đang chờ người bản ngữ hiệu đính. कोरियाई, वियतनामी और हिंदी पाठ प्रारंभिक अनुवाद हैं; मूल-भाषी समीक्षा लंबित है।
 
 声明：本篇为个人学习笔记，不构成医疗建议，也不构成报考或执照申请的专业意见。This article is a personal study note only and does not constitute medical advice. Este artículo es una nota personal de estudio y no constituye asesoría médica. 본 글은 개인 학습 노트이며 의학적 조언이 아닙니다. Bài viết này là ghi chép học tập cá nhân và không cấu thành tư vấn y tế. यह लेख व्यक्तिगत अध्ययन नोट है और चिकित्सा सलाह नहीं है।
+
+## 补译增量（2026-12-09 10:55轮）
+
+中文核心摘要：国际医学毕业生（IMG）进入美国住院医培训的门票是 ECFMG 认证：申请人须来自列入《世界医学院名录》且符合 ECFMG 要求的医学院，通过 USMLE Step 1 与 Step 2 CK，并完成 ECFMG 临床与沟通技能路径（Pathways）及英语能力要求（如 OET Medicine）。认证是参加 NRMP 匹配与各州住院医项目的前提，但不等于州行医执照——完成住院医培训后仍须向所在州医学局单独申请。加州坐标：向 Medical Board of California 申请，IMG 的毕业后培训年限要求以该局当期规定为准。
+
+English core summary: For international medical graduates, ECFMG Certification is the gateway to U.S. residency: the applicant's school must be listed in the World Directory of Medical Schools and meet ECFMG requirements; the graduate must pass USMLE Step 1 and Step 2 CK and complete an ECFMG Pathway for clinical and communication skills, including an English proficiency component such as OET Medicine. Certification is a prerequisite for the NRMP Match and residency entry, but it is not a state medical license — licensure is a separate application to the state board after training. In California that board is the Medical Board of California, whose postgraduate training requirements for IMGs control. (初译待校)
+
+Resumen en español: Para los graduados médicos internacionales, la Certificación ECFMG es la puerta a la residencia en EE. UU.: la escuela debe figurar en el Directorio Mundial de Escuelas de Medicina y cumplir los requisitos de ECFMG; el graduado debe aprobar USMLE Step 1 y Step 2 CK y completar una Pathway de ECFMG de habilidades clínicas y de comunicación, incluido un componente de inglés como el OET Medicine. La certificación es requisito para el Match del NRMP, pero no es una licencia estatal: la licencia se solicita por separado a la junta estatal tras la formación. En California es el Medical Board of California. (初译待校)
+
+한국어 핵심 요약: 국제 의과대학 졸업생에게 ECFMG 인증은 미국 레지던시 진입의 관문이다. 학교가 세계 의과대학 명부에 등재되고 ECFMG 요건을 충족해야 하며, 졸업생은 USMLE Step 1과 Step 2 CK에 합격하고 임상·의사소통 기술을 위한 ECFMG Pathway와 OET Medicine 같은 영어 능력 요건을 마쳐야 한다. 인증은 NRMP 매치의 전제이지만 주 의사면허는 아니며, 수련 후 주 위원회에 별도로 신청한다. 캘리포니아에서는 Medical Board of California가 관할한다. (初译待校)
+
+Tóm tắt tiếng Việt: Đối với sinh viên y khoa quốc tế, Chứng nhận ECFMG là cửa ngõ vào nội trú tại Hoa Kỳ: trường phải nằm trong Danh bạ Thế giới các Trường Y và đáp ứng yêu cầu của ECFMG; người tốt nghiệp phải đậu USMLE Step 1 và Step 2 CK, đồng thời hoàn thành Pathway của ECFMG về kỹ năng lâm sàng và giao tiếp, gồm thành phần năng lực tiếng Anh như OET Medicine. Chứng nhận là điều kiện tiên quyết cho NRMP Match nhưng không phải giấy phép hành nghề của bang — giấy phép phải xin riêng tại hội đồng bang sau đào tạo. Ở California, đó là Medical Board of California. (初译待校)
+
+हिन्दी核心 सारांश: अंतरराष्ट्रीय चिकित्सा स्नातकों के लिए ECFMG प्रमाणन अमेरिकी रेज़िडेंसी का प्रवेश द्वार है: विद्यालय विश्व चिकित्सा विद्यालय निर्देशिका में सूचीबद्ध हो और ECFMG आवश्यकताओं को पूरा करता हो; स्नातक को USMLE Step 1 और Step 2 CK उत्तीर्ण करना होगा और नैदानिक व संचार कौशल के लिए ECFMG Pathway, जिसमें OET Medicine जैसा अंग्रेज़ी दक्षता घटक शामिल है, पूरा करना होगा। प्रमाणन NRMP Match की पूर्व-शर्त है, परंतु यह राज्य चिकित्सा लाइसेंस नहीं है — लाइसेंस प्रशिक्षण के बाद राज्य बोर्ड से अलग से लिया जाता है। कैलिफ़ोर्निया में वह बोर्ड Medical Board of California है। (初译待校)
+
+声明：本文为个人学习笔记，不构成医疗建议。

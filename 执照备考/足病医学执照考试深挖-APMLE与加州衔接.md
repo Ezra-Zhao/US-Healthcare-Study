@@ -217,3 +217,19 @@ PMBC की प्रकाशित रूपरेखा के अनुस�
 - हिन्दी (初译待校)：व्यक्तिगत अध्ययन नोट्स हैं; यह चिकित्सा सलाह नहीं है।
 
 *六语对照：中文主文，English 次之，Español 为学习译稿，한국어·Tiếng Việt·हिन्दी 为初译待校。*
+
+## 补译增量（2026-12-09 10:55轮）
+
+中文核心摘要：足病医学（podiatry）的全国统一考试是 APMLE（American Podiatric Medical Licensing Examinations），由 NBPME 主办，分三部分：Part I 在足病医学院校就读期间考基础科学，Part II 在毕业学年考临床科学（另有临床技能相关考核安排），Part III 在住院医培训期间或之后考、偏临床判断与执业能力。通过 APMLE 只是全国层门槛，行医执照由各州足病医学局发放。加州坐标：执照由 California Podiatric Medical Board 发放，申请人还须完成规定的住院医培训（通常为三年 PMSR 体系），具体年限与材料以该局当期规定为准。
+
+English core summary: The national licensing examination for podiatric medicine is the APMLE, administered by the NBPME in three parts: Part I covers basic science during podiatric medical school, Part II covers clinical science in the final year, and Part III, taken during or after residency, emphasizes clinical judgment and practice readiness. Passing the APMLE is only the national threshold; the license itself is issued by each state's podiatric medical board. In California the issuer is the Podiatric Medical Board of California, and applicants must also complete the required residency training (typically a three-year PMSR program) as the Board currently specifies. (初译待校)
+
+Resumen en español: El examen nacional de licencia en medicina podiátrica es el APMLE, administrado por el NBPME en tres partes: la Parte I cubre ciencias básicas durante la escuela de podiatría, la Parte II cubre ciencias clínicas en el último año, y la Parte III, rendida durante o después de la residencia, enfatiza el juicio clínico. Aprobar el APMLE es solo el umbral nacional; la licencia la emite la junta podiátrica de cada estado. En California la emite el Podiatric Medical Board of California, y el solicitante debe además completar la residencia requerida, típicamente un programa PMSR de tres años. (初译待校)
+
+한국어 핵심 요약: 족부의학의 전국 통일 면허시험은 NBPME가 주관하는 APMLE로 세 부분으로 나뉜다. Part I은 족부의대 재학 중 기초과학, Part II는 졸업 학년의 임상과학, Part III는 레지던시 중 또는 이후에 치르며 임상 판단을 중시한다. APMLE 합격은 전국 수준의 문턱일 뿐이고, 면허 자체는 각 주의 족부의학 위원회가 발급한다. 캘리포니아에서는 Podiatric Medical Board of California가 발급하며, 통상 3년 PMSR 체계의 레지던시 수련 완료가 추가로 요구된다. (初译待校)
+
+Tóm tắt tiếng Việt: Kỳ thi cấp phép quốc gia của y học bàn chân là APMLE, do NBPME tổ chức thành ba phần: Phần I kiểm tra khoa học cơ bản trong thời gian học trường y bàn chân, Phần II kiểm tra khoa học lâm sàng vào năm cuối, và Phần III, thi trong hoặc sau nội trú, nhấn mạnh phán đoán lâm sàng. Đậu APMLE chỉ là ngưỡng quốc gia; giấy phép do hội đồng y học bàn chân của từng bang cấp. Ở California, cơ quan cấp là Podiatric Medical Board of California, và ứng viên còn phải hoàn thành nội trú theo yêu cầu, thường là chương trình PMSR ba năm. (初译待校)
+
+हिन्दी核心 सारांश: पोडियाट्रिक चिकित्सा की राष्ट्रीय लाइसेंस परीक्षा APMLE है, जिसे NBPME तीन भागों में आयोजित करता है: भाग I पोडियाट्रिक मेडिकल स्कूल के दौरान बुनियादी विज्ञान, भाग II अंतिम वर्ष में नैदानिक विज्ञान, और भाग III रेज़िडेंसी के दौरान या बाद में नैदानिक निर्णय पर बल देता है। APMLE उत्तीर्ण करना केवल राष्ट्रीय दहलीज़ है; लाइसेंस प्रत्येक राज्य का पोडियाट्रिक मेडिकल बोर्ड जारी करता है। कैलिफ़ोर्निया में जारीकर्ता Podiatric Medical Board of California है, और आवेदक को आवश्यक रेज़िडेंसी प्रशिक्षण, आमतौर पर तीन वर्षीय PMSR कार्यक्रम, भी पूरा करना होता है। (初译待校)
+
+声明：本文为个人学习笔记，不构成医疗建议。
