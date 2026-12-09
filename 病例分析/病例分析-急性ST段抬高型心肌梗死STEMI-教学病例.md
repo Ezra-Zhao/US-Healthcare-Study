@@ -125,3 +125,20 @@ Mở được mạch không có nghĩa là xong chuyện; những ngày đầu c
 ### हिन्दी (प्रारंभिक अनुवाद · 初译待校)
 - रिपरफ़्यूज़न की घड़ी पहले चिकित्सा संपर्क से चलती है। प्रत्यक्ष PCI का लक्ष्य पहले संपर्क से उपकरण द्वारा धमनी खोलने तक 90 मिनट के भीतर है; यदि PCI सुविधा न रखने वाले अस्पताल से स्थानांतरण करना पड़े तो सीमा 120 मिनट है। यदि उन सीमाओं में PCI संभव न हो, बीमारी 12 घंटों के भीतर हो और कोई प्रतिषेध न हो, तो थ्रोम्बोलिसिस चुना जाता है, जिसका लक्ष्य आगमन से सुई तक (door-to-needle) 30 मिनट के भीतर है। थ्रोम्बोलिसिस अंत नहीं है: उसके बाद 2 से 24 घंटों के भीतर PCI केंद्र में स्थानांतरित करके एंजियोग्राफ़ी से खुलने की स्थिति देखी जाती है।
 - हृदय पुनर्वास का रेफ़रल केवल मुँह से कहकर नहीं, वास्तव में जारी होना चाहिए; और इजेक्शन फ़्रैक्शन (EF) कम बना रहने पर भी प्रत्यारोपण योग्य डिफ़िब्रिलेटर (ICD) का मूल्यांकन कम से कम 40 दिन प्रतीक्षा करके और मानक दवा उपचार की पृष्ठभूमि पर ही तय होता है, क्योंकि इस बीच हृदय-पेशी के ठीक होने के साथ EF सुधर सकता है — जल्दबाज़ी में निष्कर्ष निकालने से अनावश्यक उपकरण लगाया जा सकता है।
+
+
+---
+
+## 补译增量（2026-12-08 20:55轮）六语核心摘要
+
+中文核心摘要：STEMI 的核心是尽早再灌注：确诊后首选直接 PCI，指南以首次医疗接触至球囊扩张约 90 分钟为系统目标；无法及时 PCI 时评估溶栓。双联抗血小板与抗凝按方案执行（本文不写剂量），并同步处理心律失常与心源性休克等并发症、启动二级预防。（初译待校）
+
+English core summary: STEMI care centers on the earliest possible reperfusion: primary PCI is preferred after diagnosis, with systems targeting roughly 90 minutes from first medical contact to balloon inflation; when timely PCI is unavailable, fibrinolysis is assessed. Dual antiplatelet and anticoagulant therapy follow protocol (no doses given here), alongside management of arrhythmias and cardiogenic shock and initiation of secondary prevention. (初译待校)
+
+Español resumen: La atención del STEMI se centra en la reperfusión lo antes posible: la PCI primaria es la opción preferida tras el diagnóstico, con sistemas que apuntan a unos 90 minutos desde el primer contacto médico hasta la inflación del balón; si la PCI oportuna no está disponible, se evalúa la fibrinólisis. La doble antiagregación y la anticoagulación siguen el protocolo (sin dosis aquí), junto con el manejo de arritmias y shock cardiogénico y el inicio de la prevención secundaria. (初译待校)
+
+한국어 핵심 요약: STEMI 치료의 핵심은 가능한 한 이른 재관류입니다. 진단 후 일차 PCI가 우선이며, 체계는 첫 의료 접촉부터 풍선 확장까지 약 90분을 목표로 합니다. 적시 PCI가 불가능하면 혈전용해를 평가합니다. 이중 항혈소판과 항응고는 프로토콜대로 시행하고(여기서는 용량을 쓰지 않음), 부정맥과 심인성 쇼크를 함께 다루며 이차 예방을 시작합니다. (初译待校)
+
+Tiếng Việt tóm tắt: Chăm sóc STEMI xoay quanh tái tưới máu càng sớm càng tốt: PCI nguyên phát được ưu tiên sau chẩn đoán, hệ thống nhắm khoảng 90 phút từ tiếp xúc y tế đầu tiên đến bơm bóng; khi PCI kịp thời không khả dụng, cần đánh giá tiêu sợi huyết. Kháng tiểu cầu kép và chống đông theo phác đồ (không ghi liều tại đây), đồng thời xử trí loạn nhịp và sốc tim, khởi động dự phòng thứ phát. (初译待校)
+
+हिन्दी सार: STEMI देखभाल का केंद्र यथाशीघ्र reperfusion है: निदान के बाद primary PCI पसंदीदा है, प्रणालियाँ प्रथम चिकित्सा संपर्क से बैलून तक लगभग 90 मिनट का लक्ष्य रखती हैं; समय पर PCI उपलब्ध न हो तो fibrinolysis का मूल्यांकन होता है। दोहरी antiplatelet और anticoagulant चिकित्सा प्रोटोकॉल अनुसार (यहाँ खुराक नहीं), साथ में अतालता और cardiogenic shock का प्रबंधन तथा द्वितीयक रोकथाम की शुरुआत। (初译待校)
