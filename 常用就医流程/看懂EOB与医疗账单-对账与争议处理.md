@@ -281,3 +281,11 @@ No Surprises Act, जो Consolidated Appropriations Act, 2021 के भाग 
 Tiếng Việt（初译待校）：Thứ nhất, EOB (bản giải thích quyền lợi) không phải hóa đơn: số tiền người bệnh phải trả ghi trên đó chỉ là cơ sở quyết toán sơ bộ của chương trình, nên khi nhận hóa đơn bệnh viện hãy đối chiếu ba chứng từ — hóa đơn, EOB và biên lai — theo ngày dịch vụ, mã hạng mục và số tiền từng dòng; khi ba chứng từ không khớp, hãy yêu cầu cả chương trình lẫn bệnh viện kiểm tra bằng văn bản trước, đừng trả tiền rồi mới đi đòi lại. Thứ hai, tranh chấp có thời hạn: với chương trình nhóm chịu ERISA quản lý, khiếu nại nội bộ thường phải nộp trong 180 ngày kể từ khi nhận thông báo quyết định quyền lợi bất lợi (29 CFR mục 2560.503-1), còn chương trình ngoài ERISA và chương trình do bang quản lý theo thời hạn in trên thông báo của mình cùng kênh rà soát bên ngoài của bang; thời hạn lấy theo ngày in trên thông báo quyết định.
 
 हिन्दी（初译待校）：पहला, EOB (लाभ विवरण) बिल नहीं है: उस पर लिखा रोगी-देय अंक केवल योजना का प्रारंभिक निपटान आधार है, इसलिए अस्पताल का बिल मिलने पर बिल, EOB व रसीद — तीनों को सेवा तिथि, मद कोड व राशि के अनुसार पंक्ति-दर-पंक्ति मिलाएँ; तीनों में अंतर हो तो पहले योजना व अस्पताल दोनों से लिखित जाँच माँगें, पहले भुगतान करके बाद में पीछे न पड़ें। दूसरा, विवाद की समय-सीमा होती है: ERISA के अधीन समूह योजनाओं में प्रतिकूल लाभ निर्णय की सूचना मिलने के बाद आंतरिक अपील सामान्यतः 180 दिनों के भीतर करनी होती है (29 CFR धारा 2560.503-1), गैर-ERISA व राज्य-नियंत्रित योजनाएँ अपनी सूचना पर छपी सीमा व राज्य बाह्य समीक्षा मार्ग से चलती हैं; सीमा निर्णय सूचना पर छपी तिथि से ही गिनी जाएगी।
+
+## 补译增量（2026-12-09 05:55轮）
+- 中文核心摘要：EOB 是保险说明、不是账单：先对账单明细与 EOB 的允许金额、保险已付与患者应付三栏，差异先向保险申诉再向医院账务争议。声明：个人学习笔记，不构成医疗建议。
+- English core summary: An EOB is an explanation, not a bill: reconcile the itemized bill against the EOB's allowed amount, plan-paid, and patient-responsibility columns; appeal to the plan first, then dispute with hospital billing. Personal study notes, not medical advice.
+- Español resumen: La EOB es una explicación, no una factura: concilie la factura detallada con los montos de la EOB. (初译待校)
+- 한국어 요약: EOB는 청구서가 아닌 설명서입니다. 명세 청구서와 EOB 금액을 대조하십시오. (初译待校)
+- Tiếng Việt tóm tắt: EOB là bản giải thích, không phải hóa đơn: đối chiếu hóa đơn chi tiết với các cột của EOB. (初译待校)
+- हिन्दी सार: EOB बिल नहीं, स्पष्टीकरण है: विस्तृत बिल का EOB राशियों से मिलान करें। (初译待校)
