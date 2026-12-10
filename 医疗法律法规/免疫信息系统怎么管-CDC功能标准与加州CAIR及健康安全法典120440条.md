@@ -41,3 +41,23 @@ Hệ thống thông tin tiêm chủng (IIS) là cơ sở dữ liệu bảo mật
 ## 免责声明（六语）
 
 中文：个人学习笔记，不构成法律或医疗建议。 / English: Study notes only; not legal or medical advice. / Español: Notas de estudio; no es consejo legal ni médico. (初译待校) / 한국어: 학습 노트이며 법률 또는 의료 조언이 아닙니다. (初译待校) / Tiếng Việt: Ghi chú học tập, không phải tư vấn pháp lý hay y tế. (初译待校) / हिन्दी: यह अध्ययन-टिप्पणी है, कानूनी या चिकित्सीय सलाह नहीं। (初译待校)
+
+## 补译增量（2026-12-09 19:55轮）
+
+### 中文
+核心摘要（只复述原文已有事实）：其一，美国没有全国统一的免疫登记，免疫信息系统（IIS）按州与地方层面运行，CDC 的角色是出功能标准与提供资助，资金主线是《公共卫生服务法》第 317 条（42 U.S.C. 第 247b 条）。其二，接种记录由接种机构报告进入所在州的系统，加州的系统是 CAIR，框架为《健康与安全法典》第 120440 条一带。
+
+### English
+Core summary (restating only facts already in the original): First, the United States has no single national immunization registry; Immunization Information Systems (IIS) operate at the state and local level, while CDC sets functional standards and provides funding, chiefly through § 317 of the Public Health Service Act (42 U.S.C. § 247b). Second, vaccination records are reported by the administering provider into the state system; California's system is CAIR, under the framework of Health and Safety Code § 120440 and nearby provisions.
+
+### Español (初译待校)
+Resumen central (solo hechos ya presentes en el original): primero, Estados Unidos no tiene un registro nacional único de inmunización; los sistemas IIS operan a nivel estatal y local, y los CDC fijan estándares funcionales y aportan financiación, principalmente mediante la sección 317 de la Ley de Servicios de Salud Pública (42 U.S.C. § 247b). Segundo, los registros de vacunación los reporta la institución que vacuna al sistema estatal; el sistema de California es CAIR, bajo el marco de la sección 120440 del Código de Salud y Seguridad.
+
+### 한국어 (初译待校)
+핵심 요약(원문에 이미 있는 사실만 재진술): 첫째, 미국에는 전국 통일 면역 등록이 없고 면역 정보 시스템(IIS)은 주·지방 단위로 운영되며, CDC는 기능 표준을 정하고 자금을 지원하는데 그 주된 근거는 공중보건서비스법 § 317(42 U.S.C. § 247b)입니다. 둘째, 접종 기록은 접종 기관이 보고해 주 시스템에 들어가며, 캘리포니아의 시스템은 보건안전법전 § 120440 일대 체계를 따르는 CAIR입니다.
+
+### Tiếng Việt (初译待校)
+Tóm tắt cốt lõi (chỉ nhắc lại sự kiện đã có trong nguyên văn): thứ nhất, Hoa Kỳ không có một đăng ký tiêm chủng quốc gia thống nhất; các hệ thống thông tin tiêm chủng (IIS) vận hành ở cấp bang và địa phương, còn CDC đặt ra tiêu chuẩn chức năng và cấp kinh phí, chủ yếu qua § 317 của Đạo luật Dịch vụ Y tế Công cộng (42 U.S.C. § 247b). Thứ hai, hồ sơ tiêm chủng do cơ sở tiêm báo cáo vào hệ thống của bang; hệ thống của California là CAIR, theo khung của Bộ luật Sức khỏe và An toàn § 120440 và các điều lân cận.
+
+### हिन्दी (प्रारंभिक अनुवाद, संशोधन लंबित)
+मूल सारांश (केवल मूल पाठ में पहले से मौजूद तथ्यों की पुनरावृत्ति): पहला, अमेरिका में कोई एकल राष्ट्रीय टीकाकरण रजिस्ट्री नहीं है; टीकाकरण सूचना प्रणालियाँ (IIS) राज्य व स्थानीय स्तर पर चलती हैं, जबकि CDC कार्यात्मक मानक तय करता है और मुख्यतः लोक स्वास्थ्य सेवा अधिनियम की धारा 317 (42 U.S.C. § 247b) से वित्त देता है। दूसरा, टीकाकरण रिकॉर्ड टीका लगाने वाली संस्था राज्य प्रणाली में रिपोर्ट करती है; कैलिफ़ोर्निया की प्रणाली CAIR है, जो स्वास्थ्य व सुरक्षा संहिता § 120440 व आसपास के प्रावधानों के ढाँचे में है।

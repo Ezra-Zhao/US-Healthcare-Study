@@ -1,0 +1,47 @@
+# RSV 预防怎么管
+
+RSV（呼吸道合胞病毒）预防在美国是分工制：FDA 管产品能不能上市、ACIP/CDC 管推荐谁来用，本文讲清这条分工线与加州落点，不写任何个体剂量。
+
+> 声明：个人学习笔记，不构成法律、税务或医疗建议。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+## 一、许可与推荐分工：FDA 批产品，ACIP/CDC 定人群与季节窗口
+
+### 中文
+第一层是许可。FDA 负责审评与许可 RSV 疫苗产品，现行格局里有三款：Arexvy、Abrysvo 与 mResvia，分别对应成人及孕期等许可定位——产品获批只说明它可以在许可范围内使用，不等于人人都该接种。第二层是推荐。免疫实践咨询委员会（ACIP）向 CDC 提出推荐，CDC 采纳后形成现行推荐口径：成人端为 75 岁以上全部建议、50 至 74 岁仅限重症 RSV 风险增高者建议；孕期端为妊娠 32 周 0 天至 36 周 6 天且处于 RSV 季（多为 9 月至次年 1 月）时接种 Abrysvo。推荐决定人群与季节窗口，也成为支付端引用推荐的依据。第三层是定性分轨：给婴幼儿的 nirsevimab 是单克隆抗体，属于被动免疫，不是疫苗——它不走疫苗的许可与推荐表述，定位是给婴儿提供现成抗体的预防用单抗。把三层分开，个案判断才不会错位：先看产品许可定位，再看自己是否落在 ACIP 推荐人群与窗口内，最后才谈预约与付费。本文不写任何个体剂量。
+
+### English
+Licensure comes first. FDA reviews and licenses RSV vaccine products — currently Arexvy, Abrysvo, and mResvia, each with its own licensed positioning across adult and pregnancy use — and licensure only means a product may be used within its licensed scope, not that everyone should receive it. Recommendation comes second: the Advisory Committee on Immunization Practices (ACIP) recommends, and CDC adopts, the operative recommendation — for adults, all aged 75 and older, plus ages 50 to 74 only at increased risk of severe RSV; in pregnancy, Abrysvo at 32 weeks 0 days through 36 weeks 6 days of gestation during RSV season (mostly September through January). The recommendation fixes the population and the seasonal window, and payers in turn cite it. Third, classification: nirsevimab for infants is a monoclonal antibody — passive immunization, not a vaccine — and does not sit in the vaccine licensure-and-recommendation frame; it is a preventive antibody product for infants. Keep the layers separate: check licensed positioning, then whether you fall inside the ACIP-recommended population and window, then booking and payment. No individual dosages are stated.
+
+### Español (初译待校)
+Primero va la licencia. La FDA revisa y autoriza las vacunas contra el VRS — actualmente Arexvy, Abrysvo y mResvia, cada una con su posicionamiento autorizado entre uso en adultos y en el embarazo — y la autorización solo significa que el producto puede usarse dentro de su ámbito, no que todos deban recibirlo. Segundo, la recomendación: el ACIP recomienda y los CDC adoptan la recomendación vigente — adultos de 75 años o más todos, y de 50 a 74 solo con mayor riesgo de VRS grave; en el embarazo, Abrysvo entre las 32 semanas 0 días y las 36 semanas 6 días durante la temporada de VRS (mayormente de septiembre a enero). La recomendación fija la población y la ventana estacional, y los pagadores la citan. Tercero, la clasificación: nirsevimab para lactantes es un anticuerpo monoclonal, inmunización pasiva, no una vacuna. Sin dosis individuales.
+
+### 한국어 (初译待校)
+첫 번째 층은 허가입니다. FDA가 RSV 백신을 심사·허가하는데 현재 Arexvy, Abrysvo, mResvia 세 제품이 각각 성인·임신 등 허가 범위를 갖고 있으며, 허가는 그 범위 안에서 쓸 수 있다는 뜻일 뿐 모두 접종해야 한다는 뜻은 아닙니다. 두 번째 층은 권고입니다. ACIP가 권고하고 CDC가 채택한 현행 권고는 성인 75세 이상 전부, 50~74세는 중증 RSV 위험이 높아진 경우만, 임신은 RSV 시즌(대개 9월~이듬해 1월) 중 32주 0일~36주 6일 사이 Abrysvo 접종입니다. 권고가 대상 인구와 계절 창을 정하고 지급 측도 이를 인용합니다. 세 번째는 정성 분리입니다. 영유아용 nirsevimab는 단클론항체로 수동면역이며 백신이 아닙니다. 개별 용량은 기재하지 않습니다.
+
+### Tiếng Việt (初译待校)
+Tầng thứ nhất là cấp phép. FDA thẩm định và cấp phép các vắc-xin RSV — hiện có Arexvy, Abrysvo và mResvia, mỗi loại có định vị được cấp phép riêng cho người lớn và thai kỳ — và cấp phép chỉ có nghĩa sản phẩm được dùng trong phạm vi đó, không có nghĩa ai cũng nên tiêm. Tầng thứ hai là khuyến nghị: ACIP khuyến nghị và CDC thông qua khuyến nghị hiện hành — người lớn từ 75 tuổi trở lên tất cả, và 50–74 tuổi chỉ khi nguy cơ RSV nặng tăng cao; thai kỳ tiêm Abrysvo ở 32 tuần 0 ngày đến 36 tuần 6 ngày trong mùa RSV (đa số từ tháng 9 đến tháng 1 năm sau). Khuyến nghị ấn định nhóm người và cửa sổ mùa, và bên chi trả cũng viện dẫn nó. Tầng thứ ba là định tính tách riêng: nirsevimab cho trẻ sơ sinh là kháng thể đơn dòng, miễn dịch thụ động, không phải vắc-xin. Không nêu liều cá nhân.
+
+### हिन्दी (初译待校)
+पहली परत लाइसेंस है। FDA RSV टीकों की समीक्षा व लाइसेंस देता है — वर्तमान में Arexvy, Abrysvo और mResvia, जिनमें से प्रत्येक की वयस्क व गर्भावस्था उपयोग में अपनी लाइसेंस-स्थिति है — और लाइसेंस का अर्थ केवल इतना है कि उत्पाद उस दायरे में उपयोग हो सकता है, यह नहीं कि सभी को लगना चाहिए। दूसरी परत अनुशंसा है: ACIP अनुशंसा करता है और CDC उसे अपनाता है — वयस्कों में 75+ सभी, और 50–74 केवल बढ़े हुए गंभीर RSV जोखिम पर; गर्भावस्था में RSV मौसम (अधिकतर सितंबर से जनवरी) में 32 सप्ताह 0 दिन से 36 सप्ताह 6 दिन के बीच Abrysvo। अनुशंसा जनसंख्या व मौसमी खिड़की तय करती है और भुगतान पक्ष भी उसी का हवाला देता है। तीसरी परत वर्गीकरण है: शिशुओं हेतु nirsevimab एक मोनोक्लोनल एंटीबॉडी है, निष्क्रिय प्रतिरक्षा है, टीका नहीं है। कोई व्यक्तिगत खुराक नहीं दी गई है।
+
+## 二、支付端与加州坐标：Part D 零自付、药师接种与 CAIR 登记
+
+### 中文
+支付端跟着推荐走：成人 RSV 疫苗经 Medicare Part D 给付时，《通胀削减法》后 ACIP 推荐的成人疫苗在 Part D 下无受益人自付，即零分摊——这也是「推荐」不只是临床意见、还直接决定钱包的原因。加州坐标有两处法条：一是接种权限，加州《商业与职业法典》第 4052.8 条授权符合条件的药师按 CDC 推荐接种疫苗，成人 RSV 接种因此大量落在社区药房；二是记录归属，接种记录依法进入加州免疫登记系统 CAIR，其框架是《健康与安全法典》第 120440 条，日后核对产品与日期以 CAIR 记录与个人接种凭证为准。异常反应报告走联邦 VAERS。监管分工一句话收尾：FDA 许可定「能不能用」，ACIP/CDC 推荐定「谁该用、何时用」，Part D 零自付定「成人经 Part D 时谁出钱」，加州第 4052.8 条与第 120440 条定「谁能打、记录去哪」。
+
+### English
+Payment follows the recommendation: when an adult RSV vaccine is covered under Medicare Part D, ACIP-recommended adult vaccines carry zero beneficiary cost sharing under Part D after the Inflation Reduction Act — which is why a recommendation is not merely clinical advice but also decides the wallet. California has two statutory coordinates: administration authority — Business and Professions Code § 4052.8 authorizes qualified pharmacists to administer vaccines consistent with CDC recommendations, so many adult RSV doses are given at community pharmacies; and recordkeeping — doses are recorded in the California Immunization Registry (CAIR) under the Health and Safety Code § 120440 framework, the authoritative source, with your own vaccination record, for verifying product and date. Unusual reactions are reported to the federal VAERS system. In one line: FDA licensure decides whether a product may be used, ACIP/CDC recommendations decide who should receive it and when, Part D zero cost sharing decides who pays for adults under Part D, and California §§ 4052.8 and 120440 decide who may vaccinate and where the record goes.
+
+### Español (初译待校)
+El pago sigue a la recomendación: cuando la vacuna de VRS para adultos se cubre por la Parte D de Medicare, las vacunas de adultos recomendadas por el ACIP tienen costo compartido cero en la Parte D tras la Ley de Reducción de la Inflación. California tiene dos coordenadas legales: la autoridad de administración — el Código de Negocios y Profesiones § 4052.8 autoriza a farmacéuticos calificados a administrar vacunas conforme a las recomendaciones de los CDC — y el registro — las dosis se asientan en CAIR bajo el marco del Código de Salud y Seguridad § 120440. Las reacciones inusuales se reportan al VAERS federal. En una frase: la FDA decide si un producto puede usarse, el ACIP/CDC quién debe recibirlo y cuándo, la Parte D quién paga en adultos, y California §§ 4052.8 y 120440 quién puede vacunar y dónde va el registro.
+
+### 한국어 (初译待校)
+지급은 권고를 따릅니다. 성인 RSV 백신이 Medicare Part D로 보장될 때 인플레이션 감축법 이후 ACIP 권고 성인 백신은 Part D에서 본인 부담이 없습니다. 권고가 임상 의견을 넘어 지갑까지 정하는 이유입니다. 캘리포니아 좌표는 두 법조항입니다. 접종 권한은 사업·직업법전 § 4052.8로, 요건을 갖춘 약사가 CDC 권고에 따라 접종할 수 있어 성인 접종이 지역 약국에 많이 몰립니다. 기록은 보건안전법전 § 120440 체계에 따라 CAIR에 들어가 제품과 날짜를 확인하는 권위 있는 출처가 됩니다. 이상 반응은 연방 VAERS로 보고합니다. 한 줄로 정리하면 FDA 허가는 쓸 수 있는지를, ACIP/CDC 권고는 누가 언제 맞아야 하는지를, Part D 본인부담 0은 성인 비용 부담자를, 캘리포니아 § 4052.8과 § 120440은 누가 접종하고 기록이 어디로 가는지를 정합니다.
+
+### Tiếng Việt (初译待校)
+Chi trả đi theo khuyến nghị: khi vắc-xin RSV cho người lớn được Part D của Medicare bao phủ, vắc-xin người lớn do ACIP khuyến nghị có mức chia sẻ chi phí bằng 0 trong Part D sau Đạo luật Giảm Lạm phát. California có hai tọa độ pháp lý: thẩm quyền tiêm — Bộ luật Kinh doanh và Nghề nghiệp § 4052.8 cho phép dược sĩ đủ điều kiện tiêm vắc-xin phù hợp khuyến nghị CDC, nên nhiều liều cho người lớn được tiêm tại nhà thuốc cộng đồng; và ghi chép — các liều được ghi vào CAIR theo khung Bộ luật Sức khỏe và An toàn § 120440. Phản ứng bất thường được báo cáo lên VAERS liên bang. Một câu chốt: giấy phép FDA quyết định sản phẩm có được dùng hay không, khuyến nghị ACIP/CDC quyết định ai nên tiêm và khi nào, Part D không chia sẻ chi phí quyết định ai trả tiền cho người lớn, và §§ 4052.8 và 120440 của California quyết định ai được tiêm và hồ sơ đi đâu.
+
+### हिन्दी (初译待校)
+भुगतान अनुशंसा के पीछे चलता है: जब वयस्क RSV टीका Medicare Part D के तहत कवर हो, तो मुद्रास्फीति न्यूनीकरण अधिनियम के बाद ACIP-अनुशंसित वयस्क टीकों पर Part D में लाभार्थी लागत-साझाकरण शून्य है — इसलिए अनुशंसा केवल नैदानिक राय नहीं, जेब भी तय करती है। कैलिफ़ोर्निया के दो कानूनी निर्देशांक हैं: प्रशासन अधिकार — व्यवसाय व पेशा संहिता § 4052.8 योग्य फ़ार्मासिस्टों को CDC अनुशंसाओं के अनुरूप टीके लगाने का अधिकार देती है, इसलिए कई वयस्क खुराकें सामुदायिक फ़ार्मेसियों में लगती हैं; और अभिलेख — खुराकें स्वास्थ्य व सुरक्षा संहिता § 120440 ढाँचे में CAIR में दर्ज होती हैं। असामान्य प्रतिक्रियाएँ संघीय VAERS को रिपोर्ट होती हैं। एक पंक्ति में: FDA लाइसेंस तय करता है उत्पाद उपयोग हो सकता है या नहीं, ACIP/CDC अनुशंसा तय करती है किसे व कब लगे, Part D शून्य लागत तय करती है वयस्कों हेतु कौन भुगतान करे, और कैलिफ़ोर्निया §§ 4052.8 व 120440 तय करते हैं कौन लगाए व रिकॉर्ड कहाँ जाए।
+
+> 声明：个人学习笔记，不构成法律、税务或医疗建议。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
