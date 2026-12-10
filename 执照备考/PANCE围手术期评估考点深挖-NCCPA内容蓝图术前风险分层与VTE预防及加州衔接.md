@@ -56,3 +56,25 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 면책: 개인 학습 노트이며 법률·세무·의료 조언이 아닙니다. (초역, 교정 대기)
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (Bản dịch sơ bộ, chờ hiệu đính)
 अस्वीकरण: यह व्यक्तिगत अध्ययन नोट है; कानूनी, कर या चिकित्सा सलाह नहीं है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+---
+
+## 补译增量（2026-12-09 17:55轮）六语核心摘要
+
+### 中文
+PANCE 围手术期评估锚点：术前先分层——手术风险与患者心脏风险双轴（如修订心脏风险指数的框架思路）、功能容量与急诊/择期定性，再落到检查的克制（只做改变管理的检查）；术后静脉血栓栓塞（VTE）预防按风险分层选机械与药物路径，围手术期抗凝桥接与暂停时点由外科与开药方团队共同定，本篇不写个体剂量。报考与执照：PANCE 由 NCCPA 主办，加州 PA 由 Physician Assistant Board 发照。个人学习笔记，不构成医疗建议。
+
+### English
+PANCE perioperative anchors: stratify first — surgical risk and patient cardiac risk on two axes (in the spirit of the Revised Cardiac Risk Index), functional capacity, and urgent-versus-elective status — then order only tests that change management; postoperative VTE prophylaxis follows risk strata across mechanical and pharmacologic options, and perioperative anticoagulation holds and bridges are set jointly by the surgical and prescribing teams (no individual dosing here). Licensing: PANCE is administered by NCCPA and California PAs are licensed by the Physician Assistant Board. Personal study notes; not medical advice.
+
+### Español（初译待校）
+Anclas perioperatorias del PANCE: primero estratifique —riesgo quirúrgico y riesgo cardíaco del paciente en dos ejes (en el espíritu del índice cardíaco revisado), capacidad funcional y carácter urgente o electivo— y pida solo pruebas que cambien el manejo; la profilaxis de TEV posoperatoria sigue estratos de riesgo entre opciones mecánicas y farmacológicas, y las pausas y puentes de anticoagulación los fijan juntos cirugía y quien prescribe (sin dosis individuales). El PANCE lo administra NCCPA y la licencia de PA en California la emite el Physician Assistant Board. Notas personales de estudio; no constituye consejo médico.
+
+### 한국어（初译待校）
+PANCE 수술 전후 평가 앵커: 먼저 층화한다. 수술 위험과 환자의 심장 위험 두 축(개정 심장 위험 지수의 틀), 기능 용량, 응급 대 예정 구분이며, 관리를 바꾸는 검사만 주문한다. 수술 후 정맥혈전색전증(VTE) 예방은 위험 층에 따라 기계적·약물적 경로를 고르고, 수술 전후 항응고 중단과 가교는 수술팀과 처방팀이 함께 정한다(개별 용량은 쓰지 않음). PANCE는 NCCPA가 주관하고 캘리포니아 PA 면허는 Physician Assistant Board가 낸다. 개인 학습 노트이며 의료 자문이 아닙니다.
+
+### Tiếng Việt（初译待校）
+Điểm neo chu phẫu của PANCE: trước hết phân tầng — nguy cơ phẫu thuật và nguy cơ tim của bệnh nhân trên hai trục (theo tinh thần chỉ số nguy cơ tim sửa đổi), khả năng chức năng, và tính khẩn cấp hay theo kế hoạch — rồi chỉ đặt các xét nghiệm làm thay đổi xử trí; dự phòng huyết khối tĩnh mạch (VTE) sau mổ theo tầng nguy cơ giữa biện pháp cơ học và thuốc, và việc tạm ngưng hay bắc cầu chống đông do đội phẫu thuật cùng đội kê đơn cùng quyết định (không ghi liều cá nhân). PANCE do NCCPA tổ chức và PA California do Physician Assistant Board cấp phép. Ghi chú học tập cá nhân; không phải tư vấn y tế.
+
+### हिन्दी（初译待校）
+PANCE परिशल्य एंकर: पहले स्तरीकरण करें — शल्य जोखिम और रोगी हृदय जोखिम दो अक्षों पर (संशोधित हृदय जोखिम सूचकांक की भावना में), कार्यात्मक क्षमता, और आपात बनाम नियोजित स्थिति — फिर केवल वही जाँचें माँगें जो प्रबंधन बदलें; शल्य-पश्चात VTE रोकथाम जोखिम स्तरों अनुसार यांत्रिक व औषधीय विकल्पों से होती है, और परिशल्य एंटीकोआगुलेशन रोक व ब्रिज शल्य व निर्धारित करने वाली टीम मिलकर तय करती है (यहाँ व्यक्तिगत खुराक नहीं)। PANCE का आयोजन NCCPA करता है और कैलिफ़ोर्निया PA लाइसेंस Physician Assistant Board देता है। व्यक्तिगत अध्ययन नोट; चिकित्सा सलाह नहीं।

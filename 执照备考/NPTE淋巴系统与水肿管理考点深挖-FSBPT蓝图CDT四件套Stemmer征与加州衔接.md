@@ -77,3 +77,25 @@ Khung chủ đề bạch huyết trong NPTE là liệu pháp giảm sung huyết
 ### हिन्दी मूल सारांश (初译待校)
 
 NPTE लसीका-तंत्र का ढाँचा Complete Decongestive Therapy (CDT) के चार अंग हैं: manual lymph drainage (MLD), compression (बहु-परत short-stretch bandaging, फिर compression garments), decongestive exercise, और त्वचा देखभाल; दो चरणों में — गहन volume-reduction चरण और maintenance चरण, जिनके लक्ष्य परस्पर बदले नहीं जा सकते। शय्या-परीक्षण का आधार Stemmer sign है: पैर या हाथ की उंगली के आधार पर त्वचा को चुटकी से न उठा पाना शुद्ध venous edema की अपेक्षा lymphedema का समर्थन करता है; pitting grade, अंग की परिधि/आयतन माप और बार-बार cellulitis के इतिहास से चित्र पूरा करें। सीमा-विभेद: lipedema प्रायः द्विपक्षीय व सममित होता है, पैरों को छोड़ता है और Stemmer-negative होता है; acute DVT लाल-झंडा अपवर्जन है — अचानक एकतरफा सूजन व दर्द में compression की चर्चा से पहले DVT बाहर करें। California निर्देशांक: PT लाइसेंस और CLT जैसी विशेषज्ञता साख अलग परतों पर हैं — राज्य परत PT Board का दायरा व पर्यवेक्षण नियम है, विशेषज्ञता परत उद्योग प्रमाणन। कोई pressure मान या खुराक नहीं दी गई है।
+
+---
+
+## 补译增量（2026-12-09 17:55轮）六语核心摘要（Tiếng Việt 补齐）
+
+### 中文
+NPTE 淋巴系统考点锚点：完全减充血治疗（CDT）四件套——手法淋巴引流、压缩包扎/衣物、运动与皮肤护理；Stemmer 征阳性支持淋巴水肿定性，与静脉性水肿、脂肪水肿分流；单侧突发肿胀伴疼痛先排除深静脉血栓再谈引流。报考与执照：NPTE 由 FSBPT 主办，加州由 Physical Therapy Board of California 发照。个人学习笔记，不构成医疗建议。
+
+### English
+NPTE lymphatics anchors: complete decongestive therapy (CDT) has four parts — manual lymphatic drainage, compression bandaging/garments, exercise and skin care; a positive Stemmer sign supports lymphedema against venous edema and lipedema; sudden unilateral swelling with pain means ruling out deep-vein thrombosis before drainage. Licensing: the NPTE is administered by FSBPT and California licensure runs through the Physical Therapy Board of California. Personal study notes; not medical advice.
+
+### Español（初译待校）
+Anclas de linfáticos en el NPTE: la terapia descongestiva completa (CDT) tiene cuatro partes —drenaje linfático manual, compresión, ejercicio y cuidado de la piel—; el signo de Stemmer positivo apoya el linfedema frente al edema venoso y el lipedema; la hinchazón unilateral brusca con dolor exige descartar trombosis venosa profunda antes del drenaje. El NPTE lo administra FSBPT y la licencia de California la emite el Physical Therapy Board of California. Notas personales de estudio; no constituye consejo médico.
+
+### 한국어（初译待校）
+NPTE 림프계 앵커: 완전 울혈 제거 치료(CDT)는 도수 림프 배출, 압박 붕대·의류, 운동, 피부 관리의 네 조각이다. Stemmer 징후 양성은 정맥성 부종·지방부종과 갈라 림프부종을 지지한다. 통증 동반한 한쪽 다리의 갑작스러운 부종은 배출 전에 심부정맥혈전증부터 배제한다. NPTE는 FSBPT가 주관하고 캘리포니아 면허는 Physical Therapy Board of California가 낸다. 개인 학습 노트이며 의료 자문이 아닙니다.
+
+### Tiếng Việt（初译待校）
+Điểm neo hệ bạch huyết trong NPTE: liệu pháp giảm sung huyết toàn diện (CDT) gồm bốn phần — dẫn lưu bạch huyết bằng tay, băng/quần áo nén, vận động và chăm sóc da; dấu Stemmer dương tính ủng hộ phù bạch huyết, phân biệt với phù tĩnh mạch và phù mỡ; sưng một bên đột ngột kèm đau phải loại trừ huyết khối tĩnh mạch sâu trước khi dẫn lưu. NPTE do FSBPT tổ chức và giấy phép California do Physical Therapy Board of California cấp. Ghi chú học tập cá nhân; không phải tư vấn y tế.
+
+### हिन्दी（初译待校）
+NPTE लसीका एंकर: पूर्ण विसंकुलन चिकित्सा (CDT) के चार भाग हैं — हस्त लसीका निकासी, कंप्रेशन पट्टी/वस्त्र, व्यायाम और त्वचा देखभाल; सकारात्मक Stemmer चिह्न शिरा शोफ व लिपेडिमा से अलग लिम्फ़ेडिमा का समर्थन करता है; दर्द सहित एकतरफ़ा अचानक सूजन में निकासी से पहले गहरी शिरा घनास्त्रता को बाहर करें। NPTE का आयोजन FSBPT करता है और कैलिफ़ोर्निया लाइसेंस Physical Therapy Board of California देता है। व्यक्तिगत अध्ययन नोट; चिकित्सा सलाह नहीं।
