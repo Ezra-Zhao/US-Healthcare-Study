@@ -30,3 +30,20 @@
 
 ---
 > 个人学习笔记，不构成法律/税务/医疗建议。Personal study notes only; not legal, tax, or medical advice.
+
+
+---
+
+## 补译增量（2026-12-09 15:55轮）
+
+**中文核心摘要：** PANCE 蓝图单列专业实践维度：法律与监管、患者安全与质量改进、职业行为与伦理（知情同意、保密、利益冲突、受损同事）、跨专业协作；答题先定决定权归属，再定哪项义务（强制报告、安全）压过保密。加州 PA 受《商业与职业法典》第 3500 条以下规范、PA 委员会发照，现行以与医师的执业协议（practice agreement）为授权框架（SB 697 转轨）。
+
+**English core summary:** The NCCPA PANCE blueprint carries a standalone Professional Practice dimension: legal/regulatory issues, patient safety and quality improvement, professional conduct and ethics (informed consent, confidentiality, conflicts of interest, impaired colleagues), and interprofessional collaboration; answer by first locating decision authority, then deciding which duty — mandatory reporting, safety — overrides confidentiality. California PAs are licensed by the Physician Assistant Board under Business & Professions Code § 3500 et seq., practicing under a practice agreement with a physician (the SB 697 framework).
+
+**Español（初译待校）：** El blueprint del PANCE incluye la dimensión de Práctica Profesional: temas legales, seguridad y calidad, ética (consentimiento, confidencialidad, conflictos, colegas afectados) y colaboración interprofesional; primero se ubica quién decide y luego qué deber (reporte obligatorio, seguridad) prevalece sobre la confidencialidad. En California, los PA se rigen por el Bus. & Prof. Code § 3500 y ss., con licencia del Physician Assistant Board y práctica bajo acuerdo con un médico (marco SB 697).
+
+**한국어（初译待校）：** PANCE 블루프린트의 전문실무 차원: 법규, 환자안전·질향상, 직업윤리(고지동의·비밀유지·이해충돌·손상된 동료), 직종 간 협력. 먼저 결정권자를 정하고, 다음으로 강제보고·안전 의무가 비밀유지에 우선하는지 판단합니다. 캘리포니아 PA는 상업·직업법 § 3500 이하에 따라 PA 위원회가 면허를 내고, 의사와의 실행협약(SB 697 체계) 아래 진료합니다.
+
+**Tiếng Việt（初译待校）：** Blueprint PANCE có chiều Thực hành Chuyên nghiệp riêng: pháp lý/quy định, an toàn bệnh nhân và cải tiến chất lượng, đạo đức nghề (đồng ý sau giải thích, bảo mật, xung đột lợi ích, đồng nghiệp suy giảm), hợp tác liên ngành; trả lời bằng cách xác định trước ai có quyền quyết định, rồi nghĩa vụ nào (báo cáo bắt buộc, an toàn) vượt trên bảo mật. PA California chịu Bộ luật Kinh doanh & Nghề nghiệp § 3500 trở đi, do Hội đồng PA cấp phép, hành nghề theo thỏa thuận thực hành với bác sĩ (khung SB 697).
+
+**हिन्दी（初译待校）：** PANCE ब्लूप्रिंट में व्यावसायिक अभ्यास आयाम अलग है: कानूनी/नियामक, रोगी सुरक्षा व गुणवत्ता, आचरण व नैतिकता (सूचित सहमति, गोपनीयता, हित-टकराव, क्षतिग्रस्त सहकर्मी), अंतर-व्यावसायिक सहयोग; पहले निर्णय-अधिकार तय करें, फिर कौन-सा कर्तव्य (अनिवार्य रिपोर्टिंग, सुरक्षा) गोपनीयता पर भारी है। कैलिफ़ोर्निया PA Bus. & Prof. Code § 3500 आदि के तहत PA बोर्ड से लाइसेंस पाते हैं और चिकित्सक के साथ अभ्यास-समझौते (SB 697 ढाँचा) के तहत कार्य करते हैं।

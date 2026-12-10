@@ -40,3 +40,20 @@
 
 ---
 *声明：个人学习笔记，不构成医疗建议；病例为虚构教学病例。 / Disclaimer: Personal study notes only; not medical advice. The case is fictional and for teaching only.*
+
+
+---
+
+## 补译增量（2026-12-09 15:55轮）
+
+**中文核心摘要：** 贫血判读先看 MCV 三分：小细胞查缺铁（铁蛋白低、RDW 高）与地中海贫血（红细胞计数相对高、电泳定型）；大细胞巨幼分界在 B12 与叶酸——B12 缺乏另有神经症状与甲基丙二酸升高，叶酸缺乏甲基丙二酸正常。溶血四联：LDH 升高、间接胆红素升高、网织红升高、结合珠蛋白降低；凝血以 PT 看外源路径、aPTT 看内源路径。USMLE 由 FSMB 与 NBME 共同主办，加州执照由加州医学委员会核发。
+
+**English core summary:** Start anemia workup with MCV: microcytic points to iron deficiency (low ferritin, high RDW) versus thalassemia (relatively high RBC count, electrophoresis); in megaloblastic anemia, B12 deficiency adds neurologic symptoms and elevated methylmalonic acid while folate deficiency does not. The hemolysis quartet: raised LDH, raised indirect bilirubin, raised reticulocytes, and low haptoglobin; PT tracks the extrinsic pathway and aPTT the intrinsic. The USMLE is sponsored by FSMB and NBME; California licensure sits with the Medical Board of California.
+
+**Español（初译待校）：** La anemia se lee desde el MCV: microcítica sugiere ferropenia (ferritina baja, RDW alto) frente a talasemia; en la megaloblástica, la deficiencia de B12 suma síntomas neurológicos y ácido metilmalónico elevado, el folato no. Cuarteto de hemólisis: LDH e bilirrubina indirecta y reticulocitos altos, haptoglobina baja. PT vía extrínseca, aPTT vía intrínseca. USMLE: FSMB y NBME; licencia de California: Medical Board.
+
+**한국어（初译待校）：** 빈혈 판독은 MCV부터: 소구성은 철결핍(페리틴 저하·RDW 상승)과 지중해빈혈을 가르고, 거대적혈모구성에서는 B12 결핍이 신경 증상과 메틸말론산 상승을 동반하고 엽산 결핍은 그렇지 않습니다. 용혈 4종: LDH·간접 빌리루빈·망상적혈구 상승, 합토글로빈 저하. PT는 외인성, aPTT는 내인성 경로. USMLE는 FSMB·NBME 공동 주관, 캘리포니아 면허는 주 의료위원회 소관입니다.
+
+**Tiếng Việt（初译待校）：** Đọc thiếu máu từ MCV: hồng cầu nhỏ hướng thiếu sắt (ferritin thấp, RDW cao) so với thalassemia; trong thiếu máu nguyên bào khổng lồ, thiếu B12 có thêm triệu chứng thần kinh và axit methylmalonic tăng, thiếu folate thì không. Bộ bốn tan máu: LDH, bilirubin gián tiếp và hồng cầu lưới tăng, haptoglobin giảm. PT theo đường ngoại sinh, aPTT theo đường nội sinh. USMLE do FSMB và NBME đồng tổ chức; giấy phép California thuộc Hội đồng Y khoa bang.
+
+**हिन्दी（初译待校）：** एनीमिया की शुरुआत MCV से: सूक्ष्म-कोशिकीय में लौह-कमी (फेरिटिन कम, RDW अधिक) बनाम थैलेसीमिया; मेगालोब्लास्टिक में B12 की कमी में तंत्रिका लक्षण और मेथिलमैलोनिक अम्ल बढ़ा होता है, फोलेट में नहीं। हीमोलिसिस चतुष्टय: LDH, अप्रत्यक्ष बिलीरुबिन व रेटिकुलोसाइट बढ़े, हैप्टोग्लोबिन घटा। PT बाह्य मार्ग, aPTT आंतरिक मार्ग। USMLE FSMB व NBME द्वारा; कैलिफ़ोर्निया लाइसेंस मेडिकल बोर्ड के पास।
