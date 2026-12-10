@@ -82,3 +82,14 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 면책: 개인 학습 노트이며 법률·세무·의료 조언이 아닙니다. (초역, 교정 대기)
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (Bản dịch sơ bộ, chờ hiệu đính)
 अस्वीकरण: यह व्यक्तिगत अध्ययन नोट है; कानूनी, कर या चिकित्सा सलाह नहीं है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+---
+
+## 补译增量（2026-12-09 21:55轮）
+
+- 中文核心摘要：完全虚构教学病例：婴儿 6 个月后发育倒退、夸张惊跳（听觉过敏）与黄斑樱桃红斑指向 Tay-Sachs 病——HEXA 基因变异致己糖胺酶 A 缺乏、GM2 神经节苷脂贮积；无肝脾肿大与 Niemann-Pick A 型分轨，确诊靠酶学与基因检测，目前以支持治疗为主，不写剂量。
+- English: Fictional teaching case: developmental regression after six months, an exaggerated startle response, and a macular cherry-red spot point to Tay-Sachs disease — HEXA variants causing hexosaminidase A deficiency and GM2 ganglioside storage; absent hepatosplenomegaly helps separate it from Niemann-Pick type A, diagnosis rests on enzyme and genetic testing, and care is mainly supportive; no doses given.
+- Español (初译待校): Caso ficticio: regresión del desarrollo tras los seis meses, sobresalto exagerado y mancha rojo cereza macular orientan a la enfermedad de Tay-Sachs: variantes de HEXA que causan deficiencia de hexosaminidasa A y acumulación de gangliósido GM2; la ausencia de hepatoesplenomegalia ayuda a distinguirla de Niemann-Pick A, el diagnóstico se apoya en pruebas enzimáticas y genéticas y el cuidado es sobre todo de apoyo; sin dosis.
+- 한국어 (初译待校): 가상 교육 사례: 생후 6개월 이후 발달 퇴행, 과장된 놀람 반응, 황반의 체리레드 반점은 Tay-Sachs병을 시사합니다. HEXA 변이로 헥소사미니다제 A가 결핍되어 GM2 강글리오사이드가 축적됩니다. 간비종대가 없다는 점이 Niemann-Pick A형과의 감별에 도움이 되고, 진단은 효소·유전자 검사에 근거하며 치료는 주로 지지 요법입니다. 용량은 쓰지 않습니다.
+- Tiếng Việt (初译待校): Ca hư cấu: thoái triển phát triển sau sáu tháng, phản ứng giật mình quá mức và đốm đỏ anh đào ở hoàng điểm gợi ý bệnh Tay-Sachs — biến thể HEXA gây thiếu hexosaminidase A và tích lũy ganglioside GM2; không có gan lách to giúp phân biệt với Niemann-Pick type A, chẩn đoán dựa trên xét nghiệm enzyme và di truyền, chăm sóc chủ yếu là hỗ trợ; không ghi liều.
+- हिन्दी (初译待校): काल्पनिक शिक्षण मामला: छह माह बाद विकासात्मक प्रतिगमन, अतिरंजित चौंक प्रतिक्रिया और मैकुलर चेरी-रेड धब्बा Tay-Sachs रोग की ओर इशारा करते हैं — HEXA प्रकारों से हेक्सोसामिनिडेज़ A की कमी और GM2 गैंग्लियोसाइड संचय; यकृत-प्लीहा वृद्धि का अभाव Niemann-Pick A से भेद में मदद करता है, निदान एंज़ाइम और आनुवंशिक परीक्षण पर आधारित है और देखभाल मुख्यतः सहायक है; ख़ुराक नहीं दी गई।
