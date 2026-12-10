@@ -45,3 +45,24 @@ Ba mẫu diễn giải hay gặp: hen thường có giới hạn luồng khí h�
 **出处**：NCCPA PANCE Content Blueprint；ARC-PA 认证要求；Cal. Bus. & Prof. Code § 3500 et seq.。
 
 > 声明：本文为个人学习笔记，不构成医疗建议；病例均为虚构教学病例，不涉及真实患者，具体诊疗请遵医嘱。
+
+
+## 补译增量（2026-12-09 20:55轮）
+
+### 中文（核心摘要）
+PANCE 由 NCCPA 主办，共 300 道单选题、五个各 60 题的组块，报考前提是毕业于 ARC-PA 认证的 PA 项目；肺部系统是内容蓝图的独立内容域。判读要点：哮喘为可逆性气流受限，COPD 以持续性气流受限定性且多见于长期吸烟史；突发气促、胸膜性胸痛、低氧而肺部听诊相对干净是肺栓塞红旗。加州 PA 由 Physician Assistant Board 发照，法源为《商业与职业法典》第 3500 条起。
+
+### English (core summary)
+The PANCE is administered by NCCPA: 300 multiple-choice questions in five blocks of 60, with graduation from an ARC-PA-accredited PA program as the eligibility prerequisite; the pulmonary system is a distinct content-blueprint domain. Interpretation anchors: asthma is reversible airflow limitation, COPD is persistent airflow limitation usually with a long smoking history, and sudden dyspnea with pleuritic chest pain, hypoxia, and relatively clear lung auscultation is a pulmonary-embolism red flag. California PAs are licensed by the Physician Assistant Board under the Physician Assistant Practice Act, Business and Professions Code section 3500 et seq.
+
+### Español（初译待校）
+El PANCE lo administra la NCCPA: 300 preguntas en cinco bloques de 60, con graduación de un programa acreditado por ARC-PA como requisito; el sistema pulmonar es un dominio propio del plan de contenido. El asma es limitación reversible al flujo y la EPOC limitación persistente, a menudo con larga historia de tabaquismo; disnea súbita con dolor pleurítico, hipoxia y auscultación relativamente limpia es señal de alarma de embolia pulmonar. En California licencia la Physician Assistant Board, desde la sección 3500 del código profesional.
+
+### 한국어（初译待校）
+PANCE는 NCCPA가 주관하며 객관식 300문항, 60문항씩 다섯 블록으로 구성되고 응시 전제는 ARC-PA 인증 PA 프로그램 졸업이다. 폐 시스템은 내용 청사진의 독립 영역이다. 판독 요점: 천식은 가역성 기류 제한, COPD는 지속성 기류 제한으로 장기 흡연력과 함께 나타나는 경우가 많다. 돌발 호흡곤란, 흉막성 흉통, 저산소증에 청진이 비교적 깨끗하면 폐색전증 위험 신호다. 캘리포니아 PA 면허는 Physician Assistant Board가 발급하며 근거는 직업법전 제3500조 이하다.
+
+### Tiếng Việt（初译待校）
+PANCE do NCCPA tổ chức: 300 câu trắc nghiệm trong năm khối, mỗi khối 60 câu, điều kiện dự thi là tốt nghiệp chương trình PA được ARC-PA công nhận; hệ hô hấp là một miền riêng trong khung nội dung. Điểm phán đoán: hen là hạn chế luồng khí có hồi phục, COPD là hạn chế luồng khí dai dẳng, thường kèm tiền sử hút thuốc lâu năm; khó thở đột ngột kèm đau ngực kiểu màng phổi, giảm oxy máu mà nghe phổi tương đối sạch là cờ đỏ thuyên tắc phổi. Tại California, Hội đồng Physician Assistant cấp phép theo đạo luật từ điều 3500 của Bộ luật Kinh doanh và Nghề nghiệp.
+
+### हिन्दी（初译待校）
+PANCE का आयोजन NCCPA करता है: 300 बहुविकल्पीय प्रश्न, 60-60 के पाँच खंड, पात्रता हेतु ARC-PA-मान्यता प्राप्त PA कार्यक्रम से स्नातक आवश्यक; फुफ्फुसीय तंत्र सामग्री-रूपरेखा का स्वतंत्र क्षेत्र है। व्याख्या बिंदु: दमा प्रतिवर्ती वायुप्रवाह-सीमा है, COPD स्थायी वायुप्रवाह-सीमा है जो प्रायः लंबे धूम्रपान-इतिहास के साथ होती है; अचानक साँस फूलना, फुफ्फुसावरणीय सीने का दर्द, हाइपोक्सिया और अपेक्षाकृत साफ फेफड़ा-श्रवण फुफ्फुसीय एम्बोलिज़्म का लाल झंडा है। कैलिफ़ोर्निया में Physician Assistant Board लाइसेंस देता है, आधार व्यवसाय व पेशा संहिता की धारा 3500 से आगे है।

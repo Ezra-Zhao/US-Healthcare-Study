@@ -55,3 +55,24 @@ Thang xử trí (không liều): loại trừ chèn ép tủy trước; xung cor
 ---
 
 > 个人学习笔记，不构成医疗建议；病例均为虚构教学病例。/ Personal study notes; not medical advice. All cases are fictional teaching cases.
+
+
+## 补译增量（2026-12-09 20:55轮）
+
+### 中文（核心摘要）
+原文要点复述：NMOSD 的脊髓病变以纵向广泛横贯性脊髓炎（LETM）为主，连续 ≥3 个椎体节段，与 MS 的短节段病变分界；血清 AQP4-IgG（细胞法检测更敏感）是确诊支点，诊断框架为 2015 年国际 NMOSD 诊断共识标准；顽固呃逆与呕吐的极后区综合征是标志性核心临床特征之一。处置顺序：先排除压迫性脊髓病，急性期一线大剂量糖皮质激素冲击、反应不佳尽早血浆置换；部分 MS 疾病修正药可能加重 NMOSD，属安全红线。
+
+### English (core summary)
+Restating the original points: the spinal lesion of NMOSD is typically longitudinally extensive transverse myelitis (LETM) spanning at least three vertebral segments, in contrast to the short lesions of MS; serum AQP4-IgG (cell-based assay more sensitive) is the diagnostic anchor under the 2015 International Panel for NMO Diagnosis criteria; area postrema syndrome with intractable hiccups and vomiting is one of the hallmark core clinical characteristics. Management order: exclude compressive myelopathy first, use high-dose glucocorticoid pulses acutely, escalate early to plasma exchange if response is poor, and note that some MS disease-modifying drugs can worsen NMOSD—a safety red line.
+
+### Español（初译待校）
+La lesión medular típica de la NMOSD es la mielitis transversa longitudinalmente extensa (LETM), de al menos tres segmentos vertebrales, frente a las lesiones cortas de la esclerosis múltiple; el AQP4-IgG sérico (ensayo celular, más sensible) es el apoyo diagnóstico según los criterios internacionales de 2015, y el síndrome del área postrema con hipo y vómitos intratables es un rasgo clínico central característico. Orden de manejo: excluir primero la mielopatía compresiva, pulsos de glucocorticoides en fase aguda y recambio plasmático precoz si la respuesta es pobre; algunos fármacos de la esclerosis múltiple pueden empeorar la NMOSD.
+
+### 한국어（初译待校）
+원문 요점 복술: NMOSD의 척수 병변은 연속 3개 이상의 척추 분절에 걸친 종축 광범위 횡단성 척수염(LETM)이 전형이며 MS의 짧은 병변과 구분된다. 혈청 AQP4-IgG(세포 기반 검사가 더 민감)가 확진 지점이고 진단 틀은 2015년 국제 NMOSD 진단 합의 기준이며, 난치성 딸꾹질·구토의 최후구역 증후군은 대표적인 핵심 임상 특징 중 하나다. 처치 순서: 압박성 척수병을 먼저 배제하고, 급성기에는 고용량 당질코르티코이드 충격, 반응이 나쁘면 조기에 혈장교환으로 올린다. 일부 MS 질병완화제는 NMOSD를 악화시킬 수 있어 안전 적선이다.
+
+### Tiếng Việt（初译待校）
+Tóm lại các điểm gốc: tổn thương tủy của NMOSD điển hình là viêm tủy ngang lan rộng theo chiều dọc (LETM) liên tục ít nhất ba đoạn đốt sống, đối lập với tổn thương ngắn của đa xơ cứng; AQP4-IgG huyết thanh (xét nghiệm trên tế bào nhạy hơn) là điểm tựa chẩn đoán theo tiêu chuẩn đồng thuận quốc tế 2015, và hội chứng vùng postrema với nấc cụt và nôn dai dẳng là một đặc điểm lâm sàng cốt lõi tiêu biểu. Thứ tự xử trí: loại trừ bệnh tủy do chèn ép trước, cấp tính dùng glucocorticoid liều cao dạng xung, đáp ứng kém thì sớm thay huyết tương; một số thuốc điều biến bệnh của đa xơ cứng có thể làm NMOSD nặng hơn—đó là lằn ranh an toàn.
+
+### हिन्दी（初译待校）
+मूल बिंदुओं की पुनरावृत्ति: NMOSD का मेरु-घाव सामान्यतः अनुदैर्ध्य विस्तृत अनुप्रस्थ मायलाइटिस (LETM) होता है जो लगातार कम-से-कम तीन कशेरुका खंडों तक फैला होता है, मल्टिपल स्क्लेरोसिस के छोटे घावों के विपरीत; सीरम AQP4-IgG (कोशिका-आधारित परीक्षण अधिक संवेदनशील) 2015 अंतरराष्ट्रीय NMOSD निदान सहमति मानदंडों के तहत निदान का आधार है, और असाध्य हिचकी व उल्टी वाला एरिया पोस्ट्रेमा सिंड्रोम इसकी प्रमुख मूल नैदानिक विशेषताओं में से एक है। प्रबंधन क्रम: पहले संपीड़न मायलोपैथी को बाहर करो, तीव्र चरण में उच्च-खुराक ग्लूकोकॉर्टिकॉइड पल्स, खराब प्रतिक्रिया पर जल्दी प्लाज़्मा विनिमय; कुछ MS रोग-परिवर्तक दवाएँ NMOSD को बिगाड़ सकती हैं—यह सुरक्षा लाल-रेखा है।
