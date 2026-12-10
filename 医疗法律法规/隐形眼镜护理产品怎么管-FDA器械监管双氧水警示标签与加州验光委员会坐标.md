@@ -73,3 +73,31 @@ Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn y
 देखभाल उत्पाद नियमन की सबसे विशिष्ट बात यह है कि नियम लेबल पर रहते हैं। पेरोक्साइड सिस्टमों पर लाल ढक्कन व टिप, न्यूट्रलाइज़ेशन समय और विशेष केस की आवश्यकता ब्रांडिंग के विकल्प नहीं, जोखिम नियंत्रण का हिस्सा हैं: जब दुरुपयोग का पैटर्न स्पष्ट और रोकथाम योग्य हो (अनन्यूट्रलाइज़्ड घोल आँख में, पेरोक्साइड साधारण केस में), तो नियमन रक्षा रेखा को एकीकृत पैकेजिंग-व-उपकरण डिज़ाइन में आगे ले जाता है — विशेष केस में न्यूट्रलाइज़र होता है, और केस बदलना शृंखला तोड़ देता है। ख़रीद और उपयोग की ग़लतियों के उपचार भी दो पटरियों पर चलते हैं: दोषपूर्ण उत्पाद, अनुपालनहीन लेबलिंग या रिकॉल FDA प्रतिकूल घटना रिपोर्टिंग और विक्रेता/निर्माता वापसी मार्गों से जाता है; फ़िटिंग या पर्चे की समस्याएँ (ग़लत पावर, बेस कर्व या देखभाल सिस्टम) फ़िटिंग संस्थान और उसके लाइसेंसधारियों के पास लौटती हैं, ज़रूरत पड़ने पर कैलिफ़ोर्निया ऑप्टोमेट्री बोर्ड में शिकायत के साथ। आत्म-सुरक्षा: पैकेजिंग और लॉट नंबर रखें, ख़रीद का प्रमाण रखें, और आँख के लक्षण दिखें तो ज़िम्मेदारी पर बहस से पहले देखभाल लें — आँख का हिसाब हमेशा पैसे के हिसाब से ऊपर रहता है। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं और चिकित्सीय सलाह नहीं हैं। (初译待校)
+
+## 补译增量（2026-12-10 06:55轮）
+
+> 说明：本篇正文已有六语段落，但各语标题未用标准语言标记；本增量以标准标记重述核心事实，不改原文。
+
+### 中文核心摘要
+
+隐形眼镜护理产品（护理液、双氧水系统等）由 FDA 按医疗器械监管，产品分类与上市路径决定其标签义务；双氧水系统的红盖红尖、专用中和镜盒与中和时间都是风险控制设计，未中和的双氧水溶液绝不能直接入眼或当普通护理液冲洗镜片。买错用错分两条线追责：产品缺陷与标签不合规走 FDA 不良事件报告与销售方、厂家退换通道；验配与处方问题回验配机构，必要时向加州验光委员会投诉。
+
+### English Core Summary
+
+Contact lens care products — solutions and hydrogen peroxide systems — are regulated by the FDA as medical devices, and their classification and marketing pathway drive their labeling duties. On peroxide systems, the red cap and tip, the special neutralizing case, and the neutralization time are risk-control design, not branding: unneutralized peroxide solution must never go directly into the eye or be used like ordinary solution to rinse lenses. Errors split into two tracks: product defects and noncompliant labeling go through FDA adverse-event reporting and seller or manufacturer return channels, while fitting and prescription problems return to the fitting practice, with complaint to the California Board of Optometry if needed.
+
+### Español Resumen central (初译待校)
+
+Los productos de cuidado de lentes de contacto — soluciones y sistemas de peróxido de hidrógeno — los regula la FDA como dispositivos médicos, y su clasificación y vía de comercialización determinan sus obligaciones de etiquetado. En los sistemas de peróxido, el tapón y la punta rojos, el estuche neutralizante especial y el tiempo de neutralización son diseño de control de riesgos, no marca: la solución de peróxido sin neutralizar nunca debe entrar directamente en el ojo ni usarse como solución común para enjuagar lentes. Los errores siguen dos vías: los defectos del producto y el etiquetado no conforme van por los informes de eventos adversos de la FDA y los canales de devolución del vendedor o fabricante; los problemas de adaptación y prescripción vuelven al centro adaptador, con queja ante la Junta de Optometría de California si hace falta.
+
+### 한국어 핵심 요약 (초역, 원어민 감수 대기 · 初译待校)
+
+콘택트렌즈 관리 제품(관리액, 과산화수소 시스템 등)은 FDA가 의료기기로 규제하며, 제품 분류와 시판 경로가 라벨 의무를 결정합니다. 과산화수소 시스템의 빨간 캡과 팁, 전용 중화 케이스, 중화 시간은 브랜드 장식이 아니라 위험 통제 설계입니다. 중화되지 않은 과산화수소 용액을 절대 눈에 직접 넣거나 일반 관리액처럼 렌즈 헹굼에 쓰면 안 됩니다. 잘못 산·잘못 쓴 경우 책임 경로는 둘로 갈립니다. 제품 결함과 라벨 부적합은 FDA 이상 사례 보고와 판매자·제조사 반품 경로로, 피팅과 처방 문제는 피팅 기관으로 돌아가며 필요하면 캘리포니아 검안위원회에 민원을 제기합니다.
+
+### Tiếng Việt Tóm tắt cốt lõi (bản dịch sơ bộ, chờ hiệu đính · 初译待校)
+
+Sản phẩm chăm sóc kính áp tròng — dung dịch và hệ thống hydrogen peroxide — do FDA quản lý như thiết bị y tế, và phân loại cùng đường ra thị trường của chúng quyết định nghĩa vụ ghi nhãn. Trên hệ thống peroxide, nắp và đầu chai màu đỏ, hộp trung hòa chuyên dụng và thời gian trung hòa là thiết kế kiểm soát rủi ro, không phải trang trí thương hiệu: dung dịch peroxide chưa trung hòa tuyệt đối không được đưa trực tiếp vào mắt hay dùng như dung dịch thường để rửa kính. Lỗi mua và lỗi dùng đi theo hai đường: khuyết tật sản phẩm và nhãn không đạt chuẩn đi qua báo cáo biến cố bất lợi của FDA và kênh đổi trả của người bán hoặc nhà sản xuất; vấn đề thử kính và đơn kính quay về cơ sở thử kính, khiếu nại lên Ủy ban Nhãn khoa California nếu cần.
+
+### हिन्दी मुख्य सारांश (प्रारंभिक अनुवाद, समीक्षा लंबित · 初译待校)
+
+कॉन्टैक्ट लेंस देखभाल उत्पाद — घोल व हाइड्रोजन पेरोक्साइड सिस्टम — FDA द्वारा चिकित्सा उपकरणों के रूप में नियंत्रित होते हैं, और उनका वर्गीकरण व विपणन मार्ग उनके लेबलिंग दायित्व तय करता है। पेरोक्साइड सिस्टमों पर लाल ढक्कन व टिप, विशेष न्यूट्रलाइज़िंग केस और न्यूट्रलाइज़ेशन समय जोखिम-नियंत्रण डिज़ाइन है, ब्रांडिंग नहीं: अनन्यूट्रलाइज़्ड पेरोक्साइड घोल कभी सीधे आँख में न डालें और न साधारण घोल की तरह लेंस धोने में उपयोग करें। ग़लतियाँ दो मार्गों पर जाती हैं: उत्पाद-दोष व अनुपालनहीन लेबलिंग FDA प्रतिकूल घटना रिपोर्टिंग और विक्रेता/निर्माता वापसी मार्गों से; फ़िटिंग व पर्चे की समस्याएँ फ़िटिंग संस्थान के पास लौटती हैं, ज़रूरत पड़ने पर कैलिफ़ोर्निया ऑप्टोमेट्री बोर्ड में शिकायत सहित।

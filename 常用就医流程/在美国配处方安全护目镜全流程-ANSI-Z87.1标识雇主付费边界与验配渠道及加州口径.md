@@ -95,3 +95,31 @@ Tuyên bố: Ghi chú học tập cá nhân; không phải tư vấn pháp lý, 
 भुगतान सीमा ठीक-ठीक कहें, बढ़ा-चढ़ाकर नहीं: § 1910.132(h)(1) का सिद्धांत है कि अनुपालन हेतु आवश्यक PPE नियोक्ता बिना लागत दे; परंतु (h)(2) अपवाद कहता है — ग़ैर-विशेष (non-specialty) नुस्खा सुरक्षा चश्मे के लिए, यदि नियोक्ता उसे कार्यस्थल के बाहर पहनने दे तो भुगतान आवश्यक नहीं; और (h)(6) के अनुसार कर्मचारी स्वेच्छा से अपना पर्याप्त PPE उपयोग करे तो प्रतिपूर्ति अनिवार्य नहीं, किंतु नियोक्ता कर्मचारी को वह PPE स्वयं लाने पर मजबूर नहीं कर सकता जिसका भुगतान उसे करना चाहिए। साधारण नुस्खा चश्मा स्वयं PPE नहीं है, और नियमित जाँच व साधारण चश्मे का खर्च सामान्यतः व्यक्ति या vision plan उठाता है; vision plan के फ़्रेम व लेंस भत्ते प्रायः साधारण चश्मों के लिए होते हैं, नुस्खा सुरक्षा चश्मा शामिल है या नहीं यह योजना शर्तों पर निर्भर है — मानकर न चलें। कैलिफ़ोर्निया में समकक्ष Cal/OSHA, Title 8, § 3382 है: अनुच्छेद (c) दृष्टि सुधार चाहने वालों को तीन विकल्प देता है — सुधारित लेंस वाला सुरक्षा चश्मा, चश्मे के ऊपर फ़िट होने हेतु डिज़ाइन सुरक्षा गॉगल, या सुरक्षात्मक लेंस के पीछे सुधारात्मक लेंस लगे गॉगल; अनुच्छेद (d)(1) डिज़ाइन व परीक्षण हेतु ANSI Z87.1-1989 को शामिल करता है (कैलिफ़ोर्निया पाठ द्वारा उद्धृत संस्करण वर्तमान संघीय सूची से भिन्न है, इसलिए वास्तविक Z87 चिह्नों और नियोक्ता कार्यक्रम की आवश्यकताओं के आधार पर खरीदें)।
 
 अस्वीकरण: व्यक्तिगत अध्ययन नोट; यह कानूनी, कर या चिकित्सा सलाह नहीं है। (प्रारंभिक अनुवाद)
+
+## 补译增量（2026-12-10 06:55轮）
+
+> 说明：本篇正文已有六语段落，但各语标题未用标准语言标记；本增量以标准标记重述核心事实，不改原文。
+
+### 中文核心摘要
+
+处方安全护目镜先看标识：镜架与镜片须带 ANSI/ISEA Z87.1 标识，抗冲击款另带「+」标记，处方款镜架标 Z87-2。联邦 OSHA 要求雇主做危害评估并提供合适的眼面防护（29 C.F.R. § 1910.133），所需 PPE 原则上由雇主无偿提供（§ 1910.132(h)），但非专用型处方安全眼镜在允许带出工作场所时有付费例外。加州口径走 Cal/OSHA 第 8 篇第 3382 条，给需要视力矫正者三条合规路径。
+
+### English Core Summary
+
+Prescription safety eyewear starts with markings: frame and lenses should carry ANSI/ISEA Z87.1 markings, impact-rated lenses add a "+" mark, and prescription frames are marked Z87-2. Federal OSHA requires a hazard assessment and suitable eye and face protection (29 C.F.R. § 1910.133), and required PPE is generally provided at no cost by the employer (§ 1910.132(h)), with a payment exception for non-specialty prescription safety eyewear allowed to be worn off the job. California follows Cal/OSHA Title 8 § 3382, which gives workers who need vision correction three compliant routes.
+
+### Español Resumen central (初译待校)
+
+Las gafas de seguridad graduadas empiezan por las marcas: montura y lentes deben llevar la marca ANSI/ISEA Z87.1, los lentes resistentes a impactos añaden el signo «+» y las monturas graduadas se marcan Z87-2. La OSHA federal exige evaluación de riesgos y protección ocular adecuada (29 C.F.R. § 1910.133), y el EPP necesario lo proporciona en general el empleador sin costo (§ 1910.132(h)), con una excepción de pago para gafas de seguridad graduadas no especializadas que puedan usarse fuera del trabajo. California aplica Cal/OSHA, Título 8, § 3382, con tres rutas conformes para quien necesita corrección visual.
+
+### 한국어 핵심 요약 (초역, 원어민 감수 대기 · 初译待校)
+
+처방 안전안경은 표시부터 봅니다. 프레임과 렌즈에 ANSI/ISEA Z87.1 표시가 있어야 하고, 내충격 렌즈에는 「+」 표시가 더해지며, 처방용 프레임은 Z87-2로 표시됩니다. 연방 OSHA는 위험 평가와 적절한 눈·얼굴 보호구를 요구하고(29 C.F.R. § 1910.133), 필요한 PPE는 원칙적으로 고용주가 무상 제공하지만(§ 1910.132(h)), 작업장 밖 착용이 허용되는 비전용 처방 안전안경에는 지급 예외가 있습니다. 캘리포니아는 Cal/OSHA 제8편 § 3382를 따르며, 시력 교정이 필요한 사람에게 세 가지 적합 경로를 제공합니다.
+
+### Tiếng Việt Tóm tắt cốt lõi (bản dịch sơ bộ, chờ hiệu đính · 初译待校)
+
+Kính an toàn có toa bắt đầu từ ký hiệu: gọng và tròng phải mang ký hiệu ANSI/ISEA Z87.1, tròng chịu va đập có thêm dấu «+», và gọng có toa được ký hiệu Z87-2. OSHA liên bang yêu cầu đánh giá nguy cơ và bảo vệ mắt, mặt phù hợp (29 C.F.R. § 1910.133), và PPE cần thiết về nguyên tắc do người sử dụng lao động cung cấp miễn phí (§ 1910.132(h)), với ngoại lệ thanh toán cho kính an toàn có toa không chuyên biệt được phép đeo ngoài nơi làm việc. California theo Cal/OSHA Title 8 § 3382, cho người cần điều chỉnh thị lực ba con đường tuân thủ.
+
+### हिन्दी मुख्य सारांश (प्रारंभिक अनुवाद, समीक्षा लंबित · 初译待校)
+
+नुस्खा सुरक्षा चश्मा चिह्नों से शुरू होता है: फ़्रेम व लेंस पर ANSI/ISEA Z87.1 चिह्न होना चाहिए, आघात-प्रतिरोधी लेंस पर «+» चिह्न अतिरिक्त होता है, और नुस्खा फ़्रेम Z87-2 अंकित होते हैं। संघीय OSHA ख़तरा-आकलन व उपयुक्त नेत्र-मुख सुरक्षा माँगता है (29 C.F.R. § 1910.133), और आवश्यक PPE सामान्यतः नियोक्ता बिना लागत देता है (§ 1910.132(h)), किंतु कार्यस्थल के बाहर पहनने योग्य ग़ैर-विशेष नुस्खा सुरक्षा चश्मे हेतु भुगतान-अपवाद है। कैलिफ़ोर्निया Cal/OSHA Title 8 § 3382 अपनाता है, जो दृष्टि-सुधार चाहने वालों को तीन अनुरूप मार्ग देता है।
