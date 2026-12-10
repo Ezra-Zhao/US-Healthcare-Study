@@ -56,3 +56,31 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 면책: 개인 학습 노트이며 법률·세무·의료 조언이 아닙니다. (초역, 교정 대기)
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (Bản dịch sơ bộ, chờ hiệu đính)
 अस्वीकरण: यह व्यक्तिगत अध्ययन नोट है; कानूनी, कर या चिकित्सा सलाह नहीं है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+---
+
+## 补译增量（2026-12-09 16:55轮）六语核心摘要
+
+### 中文
+
+口腔解剖备考三件套：牙齿形态（牙冠、牙根、牙尖与窝沟的命名坐标）、萌出次序（乳牙与恒牙的时间表与替换顺序）、咬合框架（安氏分类与 Spee 曲线等基础概念）。报考由 JCNDE 主办 INBDE，加州牙科执照另由加州牙科委员会（Dental Board of California）核发。个人学习笔记，不构成医疗建议。
+
+### English
+
+Oral anatomy review rests on three blocks: tooth morphology (naming coordinates for crowns, roots, cusps, and fossae), eruption sequences (timing and replacement order for primary and permanent dentition), and the occlusion framework (Angle classification and foundational concepts such as the curve of Spee). The INBDE is administered by the JCNDE, while California dental licensure is issued separately by the Dental Board of California. Personal study notes only; not medical advice.
+
+### Español（初译待校）
+
+El repaso de anatomía oral se apoya en tres bloques: morfología dental (coordenadas de nombre para coronas, raíces, cúspides y fosas), secuencias de erupción (cronología y orden de reemplazo de la dentición temporal y permanente) y el marco de oclusión (clasificación de Angle y conceptos base como la curva de Spee). El INBDE lo administra la JCNDE, y la licencia dental de California la emite por separado la Dental Board of California. Notas personales de estudio; no es consejo médico.（初译待校）
+
+### 한국어（初译待校）
+
+구강 해부 복습은 세 덩어리로 섭니다. 치아 형태(치관·치근·교두·와의 명명 좌표), 맹출 순서(유치와 영구치의 시기와 교체 순서), 교합 틀(앵글 분류와 Spee 곡선 같은 기초 개념)입니다. INBDE는 JCNDE가 주관하고, 캘리포니아 치과 면허는 캘리포니아 치과위원회(Dental Board of California)가 별도로 발급합니다. 개인 학습 노트이며 의학 자문이 아닙니다.（初译待校）
+
+### Tiếng Việt（初译待校）
+
+Ôn tập giải phẫu miệng dựa trên ba khối: hình thái răng (tọa độ gọi tên thân răng, chân răng, múi và hố), trình tự mọc răng (thời điểm và thứ tự thay thế của bộ răng sữa và răng vĩnh viễn), và khung khớp cắn (phân loại Angle cùng các khái niệm nền như đường cong Spee). INBDE do JCNDE tổ chức, còn giấy phép nha khoa California do Dental Board of California cấp riêng. Ghi chú học tập cá nhân, không phải tư vấn y khoa.（初译待校）
+
+### हिन्दी（初译待校）
+
+मुख-शरीररचना की समीक्षा तीन खंडों पर टिकी है: दंत आकारिकी (मुकुट, जड़, कस्प और गड्ढों के नाम-निर्देशांक), उद्भेदन क्रम (प्राथमिक और स्थायी दंतावली का समय व प्रतिस्थापन क्रम), और अवरोध ढाँचा (Angle वर्गीकरण और curve of Spee जैसी आधारभूत अवधारणाएँ)। INBDE का आयोजन JCNDE करता है, जबकि California दंत लाइसेंस Dental Board of California अलग से जारी करता है। व्यक्तिगत अध्ययन नोट; चिकित्सा सलाह नहीं।（初译待校）

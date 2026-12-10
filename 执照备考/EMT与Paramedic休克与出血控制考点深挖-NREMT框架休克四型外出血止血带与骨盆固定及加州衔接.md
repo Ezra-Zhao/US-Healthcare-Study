@@ -88,3 +88,31 @@ Tóm tắt cốt lõi: sốc được phân theo cơ chế thành bốn loại �
 
 मुख्य सार: आघात (शॉक) तंत्र के अनुसार चार प्रकार का है — अल्पआयतनिक (रक्तस्राव व द्रव-हानि), हृदयजन्य (पंप-विफलता), अवरोधी (तनाव न्यूमोथोरैक्स, हृदय-टैम्पोनेड, फुफ्फुसीय एम्बोलिज़्म) और वितरणात्मक (सेप्टिक, एनाफ़िलैक्टिक, न्यूरोजेनिक) — और अस्पताल-पूर्व देखभाल का साझा अक्ष है: पहले अपर्याप्त परफ्यूज़न पहचानें (त्वचा, नाड़ी, मानसिक स्थिति व रक्तचाप का संयुक्त पठन), फिर प्रकार अनुसार प्रतिवर्ती कारण खोजें। बाह्य रक्तस्राव नियंत्रण सीढ़ी चढ़ता है: प्रत्यक्ष दबाव → दबाव से न रुकने वाले अंग-रक्तस्राव के लिए टूर्निकेट (शीघ्र लगाया, रक्तस्राव रुकने तक कसा, समय दर्ज) → घाव-भरण व रक्तरोधी ड्रेसिंग। रक्तस्राव सहित अस्थिर श्रोणि-अस्थिभंग में ग्रेटर ट्रोकैंटर के स्तर पर पेल्विक बाइंडर से श्रोणि-आयतन घटाया जाता है। कैलिफ़ोर्निया कड़ी: EMT व पैरामेडिक का कार्यक्षेत्र राज्य EMS प्राधिकरण व स्थानीय EMS एजेंसी (LEMSA) प्रोटोकॉल तय करते हैं। (初译待校)
 
+
+---
+
+## 补译增量（2026-12-09 16:55轮）六语核心摘要
+
+### 中文
+
+休克四型先分轨：低血容量性、心源性、梗阻性、分布性，现场处置共用链是先控外出血（直接压迫→止血带→填塞）、保体温、快速转运；骨盆骨折疑似时用骨盆固定带稳骨盆减出血。判读以灌注体征（意识、脉搏、皮肤）为准，不等血压掉下来。个人学习笔记，不构成医疗建议。
+
+### English
+
+Shock splits into four types — hypovolemic, cardiogenic, obstructive, and distributive — while the field chain is shared: control external bleeding first (direct pressure, then tourniquet, then packing), preserve body heat, and transport rapidly; a suspected pelvic fracture calls for a pelvic binder to stabilize the pelvis and limit bleeding. Judge perfusion by mentation, pulse, and skin signs rather than waiting for blood pressure to fall. Personal study notes only; not medical advice.
+
+### Español（初译待校）
+
+El shock se divide en cuatro tipos: hipovolémico, cardiogénico, obstructivo y distributivo; la cadena de campo es común: controlar primero la hemorragia externa (presión directa, luego torniquete, luego empaquetamiento), conservar el calor corporal y transportar con rapidez; ante sospecha de fractura pélvica, faja pélvica para estabilizar y limitar el sangrado. La perfusión se juzga por conciencia, pulso y piel, sin esperar a que caiga la presión arterial. Notas personales de estudio; no es consejo médico.（初译待校）
+
+### 한국어（初译待校）
+
+쇼크는 저혈량성·심인성·폐쇄성·분포성 네 유형으로 나뉘고, 현장 처치 사슬은 공통입니다. 외출혈을 먼저 잡고(직접 압박→지혈대→충전), 체온을 유지하며, 신속히 이송합니다. 골반 골절이 의심되면 골반 고정대로 골반을 안정시켜 출혈을 줄입니다. 판독은 혈압이 떨어리길 기다리지 말고 의식·맥박·피부의 관류 징후로 합니다. 개인 학습 노트이며 의학 자문이 아닙니다.（初译待校）
+
+### Tiếng Việt（初译待校）
+
+Sốc chia bốn loại: giảm thể tích, do tim, tắc nghẽn và phân bố; chuỗi xử trí tại hiện trường là chung: cầm máu ngoài trước (ép trực tiếp, rồi garô, rồi nhét gạc), giữ ấm cơ thể và vận chuyển nhanh; nghi gãy khung chậu thì dùng đai cố định khung chậu để ổn định và hạn chế chảy máu. Đánh giá tưới máu bằng tri giác, mạch và dấu hiệu da, không chờ huyết áp tụt. Ghi chú học tập cá nhân, không phải tư vấn y khoa.（初译待校）
+
+### हिन्दी（初译待校）
+
+सदमा (शॉक) चार प्रकारों में बँटता है: अल्पआयतनिक, हृदयजन्य, अवरोधी और वितरणात्मक; क्षेत्र-शृंखला साझा है: पहले बाहरी रक्तस्राव रोकें (सीधा दबाव, फिर टूर्निकेट, फिर पैकिंग), शरीर की गर्मी बनाए रखें और शीघ्र परिवहन करें; श्रोणि अस्थिभंग का संदेह हो तो श्रोणि बाइंडर से श्रोणि स्थिर कर रक्तस्राव सीमित करें। परफ़्यूज़न का आकलन चेतना, नाड़ी और त्वचा के संकेतों से करें, रक्तचाप गिरने की प्रतीक्षा न करें। व्यक्तिगत अध्ययन नोट; चिकित्सा सलाह नहीं।（初译待校）
