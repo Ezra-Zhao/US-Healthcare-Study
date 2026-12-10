@@ -93,3 +93,32 @@ Sau khi tuần hoàn tự phát trở lại (ROSC), chuyển sang chăm sóc sau
 स्वतः परिसंचरण वापसी (ROSC) के बाद देखभाल बदल जाती है: अति-वेंटिलेशन बिना ऑक्सीजन व वेंटिलेशन बनाए रखें, रक्तचाप व वेवफ़ॉर्म कैपनोग्राफ़ी की निगरानी करें, प्रोटोकॉल अनुसार 12-लीड प्राप्त कर भेजें, रोगी को गर्म रखें और PCI-सक्षम अस्पताल ले जाएँ। पुनर्जीवन समाप्त करना EMT का व्यक्तिगत निर्णय कभी नहीं; यह स्थानीय प्रोटोकॉल व चिकित्सा नियंत्रण (medical control) से होता है। कैलिफ़ोर्निया में EMS राज्य EMS Authority व स्थानीय एजेंसियों द्वारा स्वास्थ्य व सुरक्षा संहिता धारा 1797 व आगे तथा Title 22 के तहत चलता है।
 
 *व्यक्तिगत अध्ययन नोट; चिकित्सा सलाह नहीं। दवा की खुराक नहीं दी गई है।*
+
+
+---
+
+## 补译增量（2026-12-09 18:55轮）
+
+### 中文核心摘要
+
+NREMT 框架下心脏骤停处置主线：尽早识别与启动急救链、高质量 CPR（按压深度与频率达标、完全回弹、尽量减少中断）、尽早 AED/除颤（可电击心律优先电击）、ROSC 后监测与转运。加州衔接：EMT 由县 EMS 机构认证、Paramedic 由加州 EMS Authority 发照。本增量为六语核心摘要补译，原文段落未改动，不写个体参数。
+
+### English
+
+Under the NREMT framework, cardiac-arrest care runs on early recognition and activation of the chain of survival, high-quality CPR (adequate compression depth and rate, full recoil, minimal interruptions), early AED/defibrillation with shockable rhythms shocked first, and post-ROSC monitoring and transport. California coordinate: EMTs are certified by local EMS agencies and paramedics are licensed by the California EMS Authority. This increment is a six-language core-summary backfill; the original text is unchanged and no individual parameters are given.
+
+### Español
+
+En el marco NREMT, la atención del paro cardíaco se apoya en el reconocimiento temprano y la activación de la cadena de supervivencia, RCP de alta calidad (profundidad y frecuencia adecuadas, retroceso completo, interrupciones mínimas), DEA/desfibrilación temprana priorizando los ritmos desfibrilables, y vigilancia y traslado tras el retorno de circulación espontánea. Coordenada de California: los EMT se certifican en las agencias locales de EMS y los paramédicos reciben licencia de la California EMS Authority. Este incremento es una retraducción resumida en seis idiomas; el texto original no se modifica y no se dan parámetros individuales.
+
+### 한국어（初译待校）
+
+NREMT 틀에서 심정지 처치는 조기 인지와 생존 사슬 가동, 고품질 CPR(적절한 압박 깊이·속도, 완전한 이완, 중단 최소화), 조기 AED/제세동(제세동 가능 리듬 우선), 자발순환회복 후 모니터링과 이송으로 이어진다. 캘리포니아 좌표: EMT는 지역 EMS 기관이 인증하고 Paramedic은 캘리포니아 EMS Authority가 면허를 발급한다. 본 증량은 6개 언어 핵심 요약 보역이며 원문은 변경하지 않았고 개별 수치는 기재하지 않는다.
+
+### Tiếng Việt（初译待校）
+
+Trong khung NREMT, xử trí ngừng tim dựa trên nhận biết sớm và kích hoạt chuỗi sống còn, CPR chất lượng cao (độ sâu và tần số ép đủ, hồi ngực hoàn toàn, gián đoạn tối thiểu), AED/khử rung sớm với ưu tiên sốc điện cho nhịp có thể sốc, và theo dõi cùng vận chuyển sau ROSC. Tọa độ California: EMT được các cơ quan EMS địa phương chứng nhận và Paramedic được California EMS Authority cấp phép. Phần bổ sung này là bản dịch tóm tắt cốt lõi sáu ngôn ngữ; văn bản gốc không thay đổi và không ghi thông số cá nhân.
+
+### हिन्दी（初译待校）
+
+NREMT ढाँचे में हृदय-गति रुकने की देखभाल शीघ्र पहचान और उत्तरजीविता-शृंखला सक्रियण, उच्च-गुणवत्ता CPR (पर्याप्त दबाव गहराई व दर, पूर्ण पुनःविस्तार, न्यूनतम व्यवधान), शीघ्र AED/डिफ़िब्रिलेशन (झटका-योग्य लय को पहले झटका), और ROSC के बाद निगरानी व परिवहन पर चलती है। कैलिफ़ोर्निया निर्देशांक: EMT को स्थानीय EMS एजेंसियाँ प्रमाणित करती हैं और Paramedic को California EMS Authority लाइसेंस देता है। यह वृद्धि छह-भाषा मूल-सारांश पुनःअनुवाद है; मूल पाठ अपरिवर्तित है और कोई व्यक्तिगत मापदंड नहीं दिया गया।
