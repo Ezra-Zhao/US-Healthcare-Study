@@ -120,3 +120,23 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 면책: 개인 학습 노트이며 법률·세무·의료 조언이 아닙니다. (초역, 교정 대기)
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (Bản dịch sơ bộ, chờ hiệu đính)
 अस्वीकरण: यह व्यक्तिगत अध्ययन नोट है; कानूनी, कर या चिकित्सा सलाह नहीं है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+## 补译增量（2026-12-09 23:55轮）
+
+### 中文
+核心摘要：正常波形二氧化碳图近似方形波，EtCO2 正常 35–45 mmHg，判读先看有无波形、基线是否回零、再看平台与数值；鲨鱼鳍提示呼气阻力增大，波形突然消失按 DOPE 排查，CPR 中 EtCO2 骤升常是 ROSC 早期信号、持续低于 10 mmHg 提示按压质量差或预后不良。持续波形二氧化碳监测是气管插管位置确认标准；加州具体技能与协议以 EMS Authority 及所在 LEMSA 为准。
+
+### English
+Core summary: a normal capnogram is a near-square wave with EtCO2 normally 35–45 mmHg; check waveform presence, return of the baseline to zero, then plateau and number. A shark-fin shape signals increased expiratory resistance, sudden loss calls for DOPE, and during CPR an abrupt EtCO2 rise often signals ROSC while a persistent value below 10 mmHg suggests poor compressions or prognosis. Continuous waveform capnography is the tube-confirmation standard; California skills and protocols follow the EMS Authority and local LEMSA.
+
+### Español (初译待校)
+Resumen: el capnograma normal es casi cuadrado, con EtCO2 de 35–45 mmHg; revise presencia de onda, retorno a cero, meseta y número. La aleta de tiburón indica mayor resistencia espiratoria, la pérdida súbita exige DOPE y en RCP una subida brusca suele señalar ROSC, mientras menos de 10 mmHg persistente sugiere compresiones deficientes o mal pronóstico. La capnografía continua confirma el tubo; en California rigen EMS Authority y la LEMSA local.
+
+### 한국어 (初译待校)
+핵심 요약: 정상 캡노그램은 거의 사각파이고 EtCO2는 보통 35–45 mmHg입니다. 파형 유무, 기저선의 0 복귀, 평탄기와 수치를 보십시오. 상어지느러미는 호기 저항 증가, 갑작스러운 소실은 DOPE 점검을 뜻하며, CPR 중 EtCO2 급상승은 흔히 ROSC 신호이고 10 mmHg 미만 지속은 압박 질 저하나 나쁜 예후를 시사합니다. 지속 파형 캡노그래피가 삽관 확인 표준이며 캘리포니아는 EMS Authority와 지역 LEMSA를 따릅니다.
+
+### Tiếng Việt (初译待校)
+Tóm tắt: capnogram bình thường gần như sóng vuông, EtCO2 thường 35–45 mmHg; kiểm tra có sóng, đường nền về không, rồi cao nguyên và con số. Vây cá mập báo tăng kháng lực thở ra, mất sóng đột ngột cần DOPE, và trong CPR EtCO2 tăng vọt thường báo ROSC trong khi dưới 10 mmHg kéo dài gợi ý ép tim kém hoặc tiên lượng xấu. Capnography sóng liên tục là tiêu chuẩn xác nhận ống; California theo EMS Authority và LEMSA địa phương.
+
+### हिन्दी (初译待校)
+मुख्य सार: सामान्य कैपनोग्राम लगभग वर्ग तरंग है और EtCO2 सामान्यतः 35–45 mmHg होता है; तरंग की उपस्थिति, आधाररेखा का शून्य पर लौटना, फिर पठार व संख्या देखें। शार्क-फ़िन बढ़े निःश्वसन प्रतिरोध, अचानक लोप DOPE, और CPR में EtCO2 की अचानक वृद्धि अक्सर ROSC दर्शाती है, जबकि 10 mmHg से नीचे लगातार मान खराब दबाव या पूर्वानुमान का संकेत है। निरंतर तरंग कैपनोग्राफी नली-पुष्टि का मानक है; कैलिफ़ोर्निया में EMS Authority व स्थानीय LEMSA लागू हैं।

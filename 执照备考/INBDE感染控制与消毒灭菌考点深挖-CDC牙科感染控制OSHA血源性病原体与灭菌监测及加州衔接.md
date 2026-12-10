@@ -73,3 +73,23 @@ Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn. (初译待
 कैलिफ़ोर्निया निर्देशांक: कैलिफ़ोर्निया दंत बोर्ड का संक्रमण-नियंत्रण विनियम, 16 C.C.R. § 1005, राज्य के न्यूनतम मानक तय करता है, और लाइसेंस नवीनीकरण में संक्रमण-नियंत्रण सहित सतत शिक्षा आवश्यक है (वर्तमान घंटे बोर्ड के नवीनतम नियमों अनुसार)। पात्रता व राज्य लाइसेंस, अलग से अंकित: INBDE का संचालन JCNDE DENTPIN के माध्यम से करता है, पात्रता उसके शिक्षा-नियमों से चलती है (CODA-मान्यता प्राप्त कार्यक्रमों के छात्र/स्नातक, या अंतरराष्ट्रीय प्रशिक्षित दंतचिकित्सकों का मान्यता-प्राप्त मार्ग); INBDE पास करना कैलिफ़ोर्निया लाइसेंस का केवल एक अंग है — नैदानिक परीक्षा, कैलिफ़ोर्निया विधि व नैतिकता परीक्षा और फ़िंगरप्रिंटिंग भी चाहिए (इस भंडार का समर्पित लेख देखें)। यह लेख कोई नैदानिक खुराक नहीं देता; प्रबंधन वर्तमान CDC मार्गदर्शन व राज्य विनियम-पाठ अनुसार है। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, सलाह नहीं हैं। (初译待校)
+
+## 补译增量（2026-12-09 23:55轮）
+
+### 中文
+核心摘要：CDC 牙科感染控制以标准预防打底，器械按 Spaulding 分类：关键器械灭菌、半关键至少高水平消毒、非关键屏障或中低水平消毒。灭菌监测三件套为机械参数、每包化学指示剂、生物指示剂孢子试验（至少每周，植入物批次每次）。OSHA 29 C.F.R. § 1910.1030 管暴露控制计划等；加州 16 C.C.R. § 1005 设州最低感染控制标准，INBDE 由 JCNDE 主管且只是加州执照一环。
+
+### English
+Core summary: CDC dental infection control rests on standard precautions, with Spaulding triage—sterilize critical items, at least high-level disinfect semicritical items, and use barriers or intermediate/low-level disinfection for noncritical surfaces. Sterilization monitoring combines mechanical parameters, chemical indicators in every package, and biological spore testing at least weekly and for every implant load. OSHA 29 C.F.R. § 1910.1030 covers exposure control; California 16 C.C.R. § 1005 sets the state floor, and the JCNDE-run INBDE is only one part of California licensure.
+
+### Español (初译待校)
+Resumen: el control de infecciones dentales de los CDC se basa en precauciones estándar y la clasificación de Spaulding: esterilizar artículos críticos, desinfección al menos de alto nivel para semicríticos y barreras o desinfección intermedia/baja para no críticos. El monitoreo combina parámetros mecánicos, indicadores químicos en cada paquete y prueba biológica de esporas al menos semanal y en cada carga de implantes. OSHA 29 C.F.R. § 1910.1030 rige el control de exposición; 16 C.C.R. § 1005 fija el piso de California y el INBDE de JCNDE es solo una parte de la licencia.
+
+### 한국어 (初译待校)
+핵심 요약: CDC 치과 감염관리는 표준주의를 바탕으로 Spaulding 분류를 적용합니다. 중요 기구는 멸균, 준중요 기구는 최소 고수준 소독, 비중요 표면은 차단막이나 중·저수준 소독입니다. 멸균 모니터링은 기계 파라미터, 모든 포장의 화학 지표, 최소 주 1회 및 임플란트 배치마다 생물학적 포자 시험을 결합합니다. OSHA 29 C.F.R. § 1910.1030은 노출 관리를, 캘리포니아 16 C.C.R. § 1005는 주 최저 기준을 정하며 JCNDE의 INBDE는 주 면허의 일부일 뿐입니다.
+
+### Tiếng Việt (初译待校)
+Tóm tắt: kiểm soát nhiễm khuẩn nha khoa của CDC dựa trên phòng ngừa chuẩn và phân loại Spaulding: tiệt khuẩn dụng cụ thiết yếu, khử khuẩn mức cao trở lên cho dụng cụ bán thiết yếu, rào chắn hoặc khử khuẩn trung/thấp cho bề mặt không thiết yếu. Giám sát tiệt khuẩn gồm thông số cơ học, chỉ thị hóa học mỗi gói và thử bào tử sinh học ít nhất hằng tuần cùng mỗi mẻ cấy ghép. OSHA 29 C.F.R. § 1910.1030 quản lý kiểm soát phơi nhiễm; 16 C.C.R. § 1005 đặt sàn California, còn INBDE của JCNDE chỉ là một phần của giấy phép bang.
+
+### हिन्दी (初译待校)
+मुख्य सार: CDC दंत संक्रमण नियंत्रण मानक सावधानियों और Spaulding वर्गीकरण पर आधारित है: महत्वपूर्ण उपकरण विसंक्रमित, अर्ध-महत्वपूर्ण कम से कम उच्च-स्तरीय कीटाणुशोधित, और गैर-महत्वपूर्ण सतहों पर अवरोध या मध्यम/निम्न कीटाणुशोधन। निगरानी में यांत्रिक पैरामीटर, हर पैकेज में रासायनिक संकेतक, और कम से कम साप्ताहिक तथा हर इम्प्लांट लोड पर जैविक स्पोर परीक्षण शामिल हैं। OSHA 29 C.F.R. § 1910.1030 एक्सपोज़र नियंत्रण और कैलिफ़ोर्निया 16 C.C.R. § 1005 राज्य न्यूनतम स्तर तय करता है; JCNDE का INBDE लाइसेंस का केवल एक भाग है।
