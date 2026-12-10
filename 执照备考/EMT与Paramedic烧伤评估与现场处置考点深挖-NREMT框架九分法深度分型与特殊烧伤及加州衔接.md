@@ -53,3 +53,23 @@ Trình tự gồm bốn bước hay được hỏi: dừng quá trình bỏng (d
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-10 01:55轮）
+
+### 中文
+核心摘要：烧伤先判深度与面积——浅表无水疱、部分厚度有水疱且痛、全层可皮革样且伤区痛感缺失；成人九分法头颈与每上肢各 9%、躯干前后与每下肢各 18%、会阴 1%，儿童须修正；面手足等特殊部位、全层、电化学与吸入性损伤考虑烧伤中心。
+
+### English
+Core summary: grade depth and size first—superficial burns have no blisters, partial-thickness burns blister and hurt, full-thickness burns may be leathery and painless in the wound. In the adult rule of nines, head/neck and each arm are 9%, front trunk, back trunk, and each leg 18%, perineum 1%; children need modification. Special sites, full-thickness, electrical, chemical, and inhalation injury point to a burn center.
+
+### Español (初译待校)
+Resumen: primero profundidad y extensión; la superficial no tiene ampollas, la parcial sí y duele, la total puede ser coriácea e indolora en la zona. Regla de los nueves adulta: cabeza/cuello y cada brazo 9 %, tronco anterior, posterior y cada pierna 18 %, perineo 1 %; los niños requieren ajuste. Sitios especiales, espesor total, electricidad, químicos e inhalación sugieren centro de quemados.
+
+### 한국어 (初译待校)
+핵심 요약: 깊이와 면적을 먼저 판단합니다. 표재성은 물집이 없고, 부분층은 물집과 통증이 있으며, 전층은 가죽 같고 상처 부위 통증이 없을 수 있습니다. 성인 9의 법칙은 머리와 목, 각 팔 9%, 몸통 앞·뒤와 각 다리 18%, 회음 1%이며 어린이는 수정이 필요합니다. 특수 부위, 전층, 전기·화학·흡입 손상은 화상센터를 고려합니다.
+
+### Tiếng Việt (初译待校)
+Tóm tắt: đánh giá độ sâu và diện tích trước; bỏng nông không phồng rộp, bỏng một phần có phồng rộp và đau, bỏng toàn bộ có thể như da thuộc và mất đau tại vết. Quy tắc số 9 người lớn: đầu/cổ và mỗi tay 9%, thân trước, thân sau và mỗi chân 18%, tầng sinh môn 1%; trẻ em cần điều chỉnh. Vị trí đặc biệt, toàn bộ, điện, hóa chất, hít phải cân nhắc trung tâm bỏng.
+
+### हिन्दी (初译待校)
+मुख्य सार: पहले गहराई व क्षेत्र आँकें—सतही में छाले नहीं, आंशिक-मोटाई में छाले व दर्द, पूर्ण-मोटाई चमड़े जैसी व घाव में दर्दरहित हो सकती है। वयस्क नौ के नियम में सिर/गर्दन व प्रत्येक बाँह 9%, धड़ आगे-पीछे व प्रत्येक पैर 18%, मूलाधार 1%; बच्चों में संशोधन चाहिए। विशेष स्थान, पूर्ण-मोटाई, बिजली, रसायन व श्वसन चोट में बर्न सेंटर सोचें।

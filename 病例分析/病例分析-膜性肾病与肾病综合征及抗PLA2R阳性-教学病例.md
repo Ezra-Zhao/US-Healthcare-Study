@@ -55,3 +55,23 @@ Bước hai là loại trừ nguyên nhân thứ phát trước khi gọi là ng
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-10 01:55轮）
+
+### 中文
+核心摘要：虚构 52 岁病例以水肿、大量蛋白尿（成人经典肾病范围约每日大于 3.5 克）、低白蛋白与高脂血症呈肾病综合征面貌；抗 PLA2R 阳性支持原发性膜性肾病，活检基底膜增厚、IgG/C3 颗粒样沉积与上皮下电子致密物三件套定格，不写剂量。
+
+### English
+Core summary: the fictional 52-year-old shows a nephrotic picture—edema, heavy proteinuria (classic adult nephrotic range above about 3.5 g/day), low albumin, and hyperlipidemia. Anti-PLA2R positivity supports primary membranous nephropathy, and the biopsy triad of thickened basement membrane, granular IgG/C3, and subepithelial electron-dense deposits settles it; no doses are given.
+
+### Español (初译待校)
+Resumen: el paciente ficticio de 52 años muestra síndrome nefrótico: edema, proteinuria intensa (rango clásico adulto superior a unos 3,5 g/día), albúmina baja e hiperlipidemia. El anti-PLA2R apoya nefropatía membranosa primaria y la biopsia la confirma con membrana basal engrosada, IgG/C3 granular y depósitos subepiteliales; sin dosis.
+
+### 한국어 (初译待校)
+핵심 요약: 가상 52세 환자는 부종, 다량 단백뇨(성인 고전적 신증후군 범위 하루 약 3.5g 초과), 저알부민, 고지혈증의 신증후군 양상을 보입니다. 항PLA2R 양성은 원발성 막성신병증을 뒷받침하고, 기저막 비후·과립상 IgG/C3·상피하 전자밀도 침착의 생검 3종이 확정합니다. 용량은 쓰지 않습니다.
+
+### Tiếng Việt (初译待校)
+Tóm tắt: bệnh nhân hư cấu 52 tuổi có hội chứng thận hư: phù, protein niệu nhiều (ngưỡng kinh điển người lớn trên khoảng 3,5 g/ngày), albumin thấp, tăng lipid. Anti-PLA2R dương tính ủng hộ bệnh thận màng nguyên phát; sinh thiết với màng đáy dày, IgG/C3 dạng hạt và lắng đọng dưới biểu mô khẳng định; không ghi liều.
+
+### हिन्दी (初译待校)
+मुख्य सार: काल्पनिक 52-वर्षीय रोगी में नेफ़्रोटिक चित्र है—सूजन, भारी प्रोटीनमेह (वयस्क क्लासिक सीमा लगभग 3.5 ग्राम/दिन से अधिक), कम एल्बुमिन व अतिवसारक्तता। एंटी-PLA2R प्राथमिक झिल्लीदार नेफ़्रोपैथी का समर्थन करता है और मोटी बेसमेंट झिल्ली, दानेदार IgG/C3 व उपकला-अधो जमा की बायोप्सी त्रयी इसे तय करती है; खुराक नहीं दी गई।
