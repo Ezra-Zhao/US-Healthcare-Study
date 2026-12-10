@@ -73,3 +73,33 @@ Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn y
 पहले गलतफ़हमी दूर करें: कैलिफ़ोर्निया में नृत्य/गति चिकित्सकों के लिए कोई राज्य लाइसेंस नहीं है और कोई राज्य बोर्ड DMT को अलग से नियंत्रित नहीं करता; ADTA के R-DMT और BC-DMT कैलिफ़ोर्निया में पेशेवर प्रमाण-पत्र हैं, अभ्यास लाइसेंस नहीं। कार्यशील दोहरी राह इस प्रकार चलती है। कैलिफ़ोर्निया में मनोचिकित्सक के रूप में कानूनी रूप से अभ्यास करने, शुल्क लेने और बीमा नेटवर्क में शामिल होने के लिए आप व्यवहार विज्ञान बोर्ड (BBS) के लाइसेंस — LMFT, LPCC या LCSW, जिनमें से प्रत्येक की अपनी डिग्री, परीक्षा और पर्यवेक्षित नैदानिक घंटों की आवश्यकताएँ हैं — पर निर्भर करते हैं, जिसके ऊपर DMT प्रशिक्षण और ADTA प्रमाण-पत्र विशेषज्ञता के समर्थन के रूप में चढ़ते हैं। निदान या मनोचिकित्सा के बिना सामुदायिक कला, शिक्षा या मनोरंजन कार्यक्रमों में गति गतिविधियाँ चलाना रेखा के गैर-नैदानिक पक्ष पर रहता है: कोई संरक्षित चिकित्सक उपाधि नहीं, मनोचिकित्सा देने का कोई दावा नहीं। योजना का क्रम: यदि आप राज्य से बाहर या ऑनलाइन ADTA-अनुमोदित स्नातकोत्तर में पढ़ते हैं, तो पहले जाँचें कि क्या वह डिग्री लक्ष्य लाइसेंस (आमतौर पर LPCC या LMFT) के कैलिफ़ोर्निया पाठ्यक्रम को भी संतुष्ट करती है, ताकि स्नातक होने के बाद पूरक पाठ्यक्रमों में एक और वर्ष न लगे; और इंटर्नशिप घंटों को एक बार दर्ज करें किंतु ADTA और BBS दोनों मानकों के तहत अलग-अलग फ़ाइल करें। एक पंक्ति में: कैलिफ़ोर्निया में «क्या मैं अभ्यास कर सकता हूँ» का उत्तर BBS लाइसेंस देता है, और «क्या यह व्यक्ति इस पेशे का है» का उत्तर ADTA प्रमाण-पत्र — कोई उत्तर दूसरे का विकल्प नहीं है। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं और चिकित्सा या अभ्यास सलाह नहीं हैं। (初译待校)
+
+---
+
+## 补译增量（2026-12-10 11:55轮）
+
+本节为存量补译增量：原文六语段落小节标题未带标准语言标记（한국어／हिन्दी），本节以带明确语言标题的六语核心摘要补齐标记，原文段落未改动。
+
+### 中文摘要
+
+舞蹈/动作治疗的执业资历由美国舞蹈治疗协会（ADTA）全国发放、两级：入门级 R-DMT（ADTA 批准硕士课程，或相关硕士加补修核心课程、实习与督导的备选路），高级 BC-DMT（在 R-DMT 之上再完成规定的有偿临床小时与审查）。加州没有独立的舞蹈治疗师州执照——「能不能执业」看行为科学委员会（BBS）的 LMFT/LPCC/LCSW 执照，「是不是本行人」看 ADTA 资历，两本账不能互相替代。
+
+### English Summary
+
+Dance/movement therapy credentials are issued nationally by the ADTA in two tiers: the entry-level R-DMT (an ADTA-approved master's, or the Alternate Route for a related master's plus DMT core coursework, internship and supervision) and the advanced BC-DMT (further paid supervised clinical hours and review on top of the R-DMT). California has no standalone dance-therapy license: permission to practise comes from a BBS license (LMFT/LPCC/LCSW), while professional identity comes from the ADTA credential — two separate ledgers.
+
+### Español (初译待校)
+
+Las credenciales de terapia de danza/movimiento las emite a nivel nacional la ADTA en dos niveles: el R-DMT de entrada (máster aprobado por la ADTA, o la ruta alternativa con un máster afín más cursos básicos, prácticas y supervisión) y el BC-DMT avanzado (más horas clínicas remuneradas supervisadas y revisión). California no tiene una licencia estatal propia de terapeuta de danza: el permiso para ejercer lo da una licencia del BBS (LMFT/LPCC/LCSW) y la identidad profesional la da la credencial de la ADTA; son dos registros distintos. (Traducción preliminar)
+
+### 한국어 (初译待校)
+
+무용/동작 치료 자격은 ADTA가 전국 단위로 두 단계로 발급합니다. 입문 단계 R-DMT(ADTA 승인 석사 과정, 또는 관련 석사를 가진 사람이 핵심 과목·실습·감독을 보충하는 대체 경로)와, 그 위에 유급 임상 시간을 쌓고 심사를 거치는 고급 BC-DMT입니다. 캘리포니아에는 무용치료사 단독 주 면허가 없습니다. 진료할 수 있는지는 행동과학위원회(BBS)의 LMFT/LPCC/LCSW 면허가 정하고, 본 직업인인지는 ADTA 자격이 정합니다. 두 장부는 서로 대신할 수 없습니다. (초역, 감수 대기)
+
+### Tiếng Việt (初译待校)
+
+Chứng chỉ trị liệu múa/chuyển động do ADTA cấp trên toàn quốc theo hai bậc: R-DMT bậc đầu vào (thạc sĩ được ADTA phê duyệt, hoặc lộ trình thay thế với thạc sĩ ngành liên quan cộng thêm học phần cốt lõi, thực tập và giám sát) và BC-DMT bậc cao (thêm giờ lâm sàng có lương dưới giám sát và xét duyệt). California không có giấy phép hành nghề trị liệu múa riêng: quyền hành nghề do giấy phép của BBS (LMFT/LPCC/LCSW) quyết định, còn danh tính nghề nghiệp do chứng chỉ ADTA quyết định — hai sổ này không thay thế nhau. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी (初译待校)
+
+नृत्य/गति चिकित्सा के प्रमाण-पत्र ADTA राष्ट्रीय स्तर पर दो स्तरों में देता है: प्रवेश-स्तर R-DMT (ADTA-अनुमोदित स्नातकोत्तर, या संबंधित स्नातकोत्तर के साथ मुख्य पाठ्यक्रम, इंटर्नशिप और पर्यवेक्षण वाला वैकल्पिक मार्ग) और उन्नत BC-DMT (R-DMT के ऊपर अतिरिक्त भुगतान-युक्त पर्यवेक्षित नैदानिक घंटे और समीक्षा)। कैलिफ़ोर्निया में नृत्य-चिकित्सक का अलग राज्य लाइसेंस नहीं है: अभ्यास की अनुमति BBS लाइसेंस (LMFT/LPCC/LCSW) से मिलती है और पेशेवर पहचान ADTA प्रमाण-पत्र से — ये दो अलग खाते हैं। (प्रारंभिक अनुवाद, समीक्षा लंबित)
