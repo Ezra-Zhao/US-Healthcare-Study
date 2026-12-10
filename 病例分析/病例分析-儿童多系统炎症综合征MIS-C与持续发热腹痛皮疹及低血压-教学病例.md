@@ -55,3 +55,26 @@ Chuỗi hai là sổ phân biệt. Bệnh Kawasaki là bệnh giống nhất nh�
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not legal, tax, or medical advice.
+
+
+---
+
+## 补译增量（2026-12-10 02:55轮）
+
+### 中文核心摘要
+完全虚构教学病例：8 岁男孩持续发热 4 天，伴弥漫性腹痛、呕吐、双手足发红、双侧非化脓性结膜充血、口唇干红、躯干多形性皮疹，并出现精神差、血压偏低、心率快；约 4 周前有一次轻症呼吸道感染。判读要点：感染后数周的多系统炎症（发热＋胃肠＋皮肤黏膜＋心血管受累）先想 MIS-C，与川崎病（年龄更小、病程与冠状动脉关注点相近但休克与胃肠表现较少）和中毒性休克综合征分轨，评估含炎症指标、心功能与冠状动脉影像。本轮补译：原文段落未改动，本增量为六语核心摘要补齐，不写剂量。
+
+### English Core Summary
+Fully fictional teaching case: an 8-year-old boy with four days of persistent fever, diffuse abdominal pain, vomiting, red hands and feet, bilateral nonpurulent conjunctival injection, red cracked lips, a polymorphous trunk rash, and new lethargy with low blood pressure and tachycardia, about four weeks after a mild respiratory illness. Reasoning: multisystem inflammation weeks after infection—fever plus gastrointestinal, mucocutaneous, and cardiovascular involvement—points first to MIS-C, distinguished from Kawasaki disease (younger age, shared coronary concerns but less shock and gastrointestinal predominance) and toxic shock syndrome; evaluation includes inflammatory markers, cardiac function, and coronary imaging. No doses are given.
+
+### Español Resumen central【初译待校】
+Caso docente totalmente ficticio: un niño de 8 años con cuatro días de fiebre persistente, dolor abdominal difuso, vómitos, manos y pies rojos, inyección conjuntival bilateral no purulenta, labios rojos y agrietados, erupción polimorfa en el tronco, y letargo nuevo con presión arterial baja y taquicardia, unas cuatro semanas después de una infección respiratoria leve. Razonamiento: la inflamación multisistémica semanas después de la infección—fiebre más afectación gastrointestinal, mucocutánea y cardiovascular—apunta primero a MIS-C, distinto de la enfermedad de Kawasaki (edad menor, preocupación coronaria compartida pero menos choque y predominio gastrointestinal) y del síndrome de choque tóxico; la evaluación incluye marcadores inflamatorios, función cardíaca e imagen coronaria. Sin dosis.
+
+### 한국어 핵심 요약【初译待校】
+완전히 가상인 교육용 증례: 8세 남아가 4일간 지속되는 발열, 미만성 복통, 구토, 손발 발적, 양측 비화농성 결막 충혈, 건조하고 붉은 입술, 몸통의 다형성 발진과 함께 새로 생긴 기면, 저혈압, 빈맥을 보이며, 약 4주 전에 가벼운 호흡기 감염이 있었다. 판독: 감염 수 주 후의 다계통 염증—발열에 위장관, 피부점막, 심혈관 침범이 겹치면 먼저 MIS-C를 생각하고, 가와사키병(더 어린 연령, 관상동맥 우려는 공유하나 쇼크와 위장관 우세는 적음)과 독성쇼크증후군과 구분한다. 평가에는 염증 지표, 심기능, 관상동맥 영상이 포함된다. 용량은 쓰지 않는다.
+
+### Tiếng Việt Tóm tắt cốt lõi【初译待校】
+Ca giảng dạy hoàn toàn hư cấu: bé trai 8 tuổi sốt kéo dài bốn ngày, đau bụng lan tỏa, nôn, bàn tay và bàn chân đỏ, xung huyết kết mạc hai bên không mủ, môi đỏ khô nứt, phát ban đa dạng ở thân, kèm lừ đừ mới xuất hiện với huyết áp thấp và nhịp tim nhanh, khoảng bốn tuần sau một đợt nhiễm trùng hô hấp nhẹ. Lập luận: viêm đa hệ thống vài tuần sau nhiễm trùng—sốt cộng với tổn thương tiêu hóa, da-niêm mạc và tim mạch—hướng trước hết tới MIS-C, phân biệt với bệnh Kawasaki (tuổi nhỏ hơn, cùng lo ngại về mạch vành nhưng ít sốc và ít ưu thế tiêu hóa hơn) và hội chứng sốc nhiễm độc; đánh giá gồm các chỉ số viêm, chức năng tim và hình ảnh mạch vành. Không ghi liều.
+
+### हिन्दी मुख्य सारांश【初译待校】
+पूरी तरह काल्पनिक शिक्षण मामला: 8 वर्षीय लड़का चार दिनों से लगातार बुखार, फैला पेट दर्द, उल्टी, लाल हाथ-पैर, द्विपक्षीय गैर-मवादयुक्त कंजंक्टिवल इंजेक्शन, लाल फटे होंठ, धड़ पर बहुरूपी दाने, और नई सुस्ती के साथ निम्न रक्तचाप व तेज़ हृदय गति, हल्के श्वसन संक्रमण के लगभग चार सप्ताह बाद। तर्क: संक्रमण के सप्ताहों बाद बहु-प्रणाली सूजन—बुखार के साथ जठरांत्र, त्वचा-श्लेष्मा और हृदयवाहिका भागीदारी—पहले MIS-C की ओर इशारा करती है, जो कावासाकी रोग (कम आयु, साझा कोरोनरी चिंता लेकिन कम झटका और जठरांत्र प्रधानता) और विषाक्त झटका सिंड्रोम से भिन्न है; मूल्यांकन में सूजन चिह्नक, हृदय कार्य और कोरोनरी इमेजिंग शामिल हैं। कोई खुराक नहीं दी गई है।
