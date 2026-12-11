@@ -149,3 +149,23 @@ Español resumen: Dos puntos centrales del NPTE: (1) el NPTE-PT actual es un exa
 Tiếng Việt tóm tắt: Hai điểm cốt lõi về NPTE: (1) NPTE-PT hiện hành là bài thi trên máy tính gồm 225 câu (năm phần, mỗi phần 45 câu), trong đó 180 câu được chấm điểm và 45 câu thử nghiệm không chấm điểm; điểm thô được quy đổi sang thang 200–800 và chuẩn đậu thống nhất là 600; (2) NPTE chỉ là bước thi quốc gia — giấy phép tại California do Hội đồng Vật lý Trị liệu California (PTBC) cấp và còn yêu cầu kỳ thi luật California (trước đây là CLE, từ ngày 1 tháng 7 năm 2024 được thay bằng mô-đun trực tuyến CAL-JAM). Bản tóm tắt này chỉ nhắc lại các sự kiện đã có trong bài. (初译待校)
 
 हिन्दी सार: NPTE के दो मुख्य बिंदु: (1) वर्तमान NPTE-PT कंप्यूटर-आधारित 225 प्रश्नों की परीक्षा है (45-45 के पाँच खंड), जिनमें 180 अंकित और 45 अंक-रहित पूर्व-परीक्षण प्रश्न हैं; कच्चे अंक 200–800 के स्केल्ड स्कोर में बदलते हैं और समान उत्तीर्ण मानक 600 है; (2) NPTE केवल राष्ट्रीय परीक्षा का चरण है — कैलिफ़ोर्निया का लाइसेंस Physical Therapy Board of California (PTBC) जारी करता है और इसके लिए NPTE के अलावा कैलिफ़ोर्निया कानून परीक्षा (पूर्व CLE, 1 जुलाई 2024 से ऑनलाइन CAL-JAM मॉड्यूल द्वारा प्रतिस्थापित) भी आवश्यक है। यह सार लेख में पहले से मौजूद तथ्यों को ही दोहराता है। (初译待校)
+
+## 补译增量（2026-12-11 13:55轮）
+
+### 中文
+NPTE 总览坐标：药物学不是背剂量，而是按类别判读运动影响——β 受体阻滞改用 RPE、抗凝改手法边界、降糖药防运动后迟发低血糖。
+
+### English
+NPTE overview coordinates: pharmacology is not dose memorization but class-level judgment of exercise effects — beta blockers shift intensity to RPE, anticoagulants redraw manual-therapy boundaries, and glucose-lowering classes demand guarding against delayed post-exercise hypoglycemia.
+
+### Español（初译待校）
+Coordenadas generales del NPTE: la farmacología no es memorizar dosis sino juzgar por clases los efectos sobre el ejercicio: betabloqueantes llevan la intensidad al RPE, anticoagulantes redefinen los límites de la terapia manual y los hipoglucemiantes exigen vigilar la hipoglucemia tardía posejercicio.
+
+### 한국어（初译待校）
+NPTE 총람 좌표: 약리학은 용량 암기가 아니라 계열별 운동 영향 판단이다. 베타차단제는 강도 지표를 RPE로 바꾸고, 항응고제는 도수치료 경계를 다시 긋고, 혈당강하제는 운동 후 지연 저혈당에 대비하게 한다.
+
+### Tiếng Việt（初译待校）
+Tọa độ tổng quan NPTE: dược lý không phải học thuộc liều mà là phán đoán theo nhóm thuốc về ảnh hưởng vận động — chẹn beta chuyển cường độ sang RPE, chống đông vẽ lại ranh giới trị liệu tay, thuốc hạ đường huyết đòi hỏi phòng hạ đường huyết muộn sau tập.
+
+### हिन्दी（初译待校）
+NPTE अवलोकन निर्देशांक: pharmacology खुराक रटना नहीं, बल्कि श्रेणी-स्तर पर व्यायाम-प्रभाव का निर्णय है — beta blockers तीव्रता को RPE पर ले जाते हैं, anticoagulants manual-therapy सीमाएँ बदलते हैं, glucose-lowering classes देर से होने वाले post-exercise hypoglycemia से सतर्क करती हैं।
