@@ -1,0 +1,44 @@
+# 在美国拿阿片类处方药全流程
+
+## 第1节
+
+### 中文
+阿片类多属管制药第二类（Schedule II），拿药流程比普通处方多几道门：药房核对处方完整性与身份证明、按处方药监控计划核查用药史，处方者开方前一般也要查监控系统。本文只讲流程，不写任何剂量。第一次领药时先问清三件事：这张处方能不能续配（二类管制药不能续配，须新处方）、能不能部分填充、家里要不要备纳洛酮。
+
+### English
+Opioids are generally Schedule II controlled substances, so pickup has extra gates: the pharmacy verifies the prescription and photo ID and checks the prescription drug monitoring program; prescribers generally must check the monitoring system before prescribing. This article covers process only, with no doses. At a first fill, ask three things: whether the prescription can be refilled (Schedule II prescriptions cannot be refilled; a new prescription is required), whether partial filling is possible, and whether naloxone should be kept at home.
+
+### Español（初译待校）
+Los opioides suelen ser sustancias controladas de la Lista II: la farmacia verifica la receta y una identificación, y consulta el programa de monitoreo; quien prescribe también suele consultarlo. Este texto solo trata del proceso, sin dosis. En la primera dispensación pregunte: si puede resurtirse (la Lista II no admite resurtidos; se requiere receta nueva), si cabe dispensación parcial y si conviene tener naloxona en casa.
+
+### 한국어（初译待校）
+아편류는 대개 Schedule II 통제물질이라 수령 절차에 관문이 더 있습니다. 약국은 처방과 신분증을 확인하고 처방약 모니터링을 조회하며, 처방자도 보통 처방 전에 조회합니다. 이 글은 절차만 다루고 용량은 쓰지 않습니다. 첫 조제 때 세 가지를 확인하세요. 리필 가능 여부(Schedule II는 리필 불가, 새 처방 필요), 부분 조제 가능 여부, 집에 날록손을 둘지 여부입니다.
+
+### Tiếng Việt（初译待校）
+Thuốc opioid thường là chất được kiểm soát Schedule II nên việc nhận thuốc có thêm bước: nhà thuốc kiểm tra đơn thuốc và giấy tờ tùy thân, tra cứu chương trình giám sát thuốc kê đơn; người kê đơn cũng thường phải tra cứu trước khi kê. Bài này chỉ nói quy trình, không ghi liều. Khi nhận lần đầu, hãy hỏi ba điều: đơn có được tái cấp không (Schedule II không tái cấp, cần đơn mới), có cấp một phần được không, và có nên để naloxone ở nhà không.
+
+### हिन्दी（初译待校）
+ओपिओइड सामान्यतः Schedule II नियंत्रित पदार्थ हैं, इसलिए दवा लेने में अतिरिक्त चरण हैं: फार्मेसी पर्चा और फोटो पहचान जांचती है और प्रिस्क्रिप्शन निगरानी कार्यक्रम देखती है; prescriber भी सामान्यतः पहले जांच करता है। यह लेख केवल प्रक्रिया बताता है, खुराक नहीं। पहली बार पूछें: क्या रीफिल संभव है (Schedule II में रीफिल नहीं, नया पर्चा चाहिए), क्या आंशिक भराई संभव है, और घर में नालोक्सोन रखना चाहिए या नहीं।
+
+## 第2节
+
+### 中文
+部分填充与安全存放是两个实用点：在患者或药师请求下，第二类管制药可按 21 C.F.R. § 1306.13(b) 部分填充，余量在原处方开立后 30 天内补齐（具体以药房与州规为准）；药要锁存、不要与他人分享（分享处方药本身违法），过期或多余药走 DEA 回收点处置。加州坐标：处方者查 CURES 的义务在《健康与安全法典》第 11165.4 条，药师配药与咨询受加州药房法约束，出现呼吸变慢等过量迹象先打 911 并使用已备的纳洛酮。
+
+### English
+Two practical points: at the request of the patient or pharmacist, a Schedule II prescription may be partially filled under 21 C.F.R. § 1306.13(b), with the remainder filled within 30 days after the prescription was written (pharmacy and state rules control the details); and store the medicine locked, never share it—sharing prescription medicine is unlawful—and take leftovers to a DEA take-back site. California coordinate: the prescriber's CURES check duty is in Health and Safety Code § 11165.4; if overdose signs such as slowed breathing appear, call 911 and use naloxone if available.
+
+### Español（初译待校）
+Dos puntos prácticos: a petición del paciente o del farmacéutico, una receta de Lista II puede dispensarse parcialmente según 21 C.F.R. § 1306.13(b), completando el resto dentro de 30 días desde su emisión; guarde el medicamento bajo llave, nunca lo comparta y lleve los sobrantes a un punto DEA de devolución. En California, el deber de consultar CURES está en el Código de Salud y Seguridad § 11165.4; ante signos de sobredosis, llame al 911 y use naloxona si la tiene.
+
+### 한국어（初译待校）
+실용 포인트 두 가지: 환자나 약사의 요청이 있으면 Schedule II 처방은 21 C.F.R. § 1306.13(b)에 따라 부분 조제가 가능하고 나머지는 처방일로부터 30일 안에 채울 수 있습니다(약국·주 규칙 확인). 약은 잠가 보관하고 절대 나누지 말며, 남은 약은 DEA 회수 지점에 가져가세요. 캘리포니아에서는 처방자의 CURES 조회 의무가 건강안전법 § 11165.4에 있습니다. 과다복용 징후가 있으면 911에 전화하고 날록손이 있으면 사용하세요.
+
+### Tiếng Việt（初译待校）
+Hai điểm thực tế: theo yêu cầu của bệnh nhân hoặc dược sĩ, đơn Schedule II có thể cấp một phần theo 21 C.F.R. § 1306.13(b), phần còn lại cấp trong 30 ngày kể từ ngày kê đơn (chi tiết theo nhà thuốc và bang); hãy cất thuốc có khóa, không bao giờ chia sẻ, và mang thuốc thừa đến điểm thu hồi DEA. Ở California, nghĩa vụ tra cứu CURES của người kê đơn nằm tại Bộ luật Sức khỏe và An toàn § 11165.4; nếu có dấu hiệu quá liều, gọi 911 và dùng naloxone nếu có.
+
+### हिन्दी（初译待校）
+दो व्यावहारिक बिंदु: रोगी या फार्मासिस्ट के अनुरोध पर Schedule II पर्चा 21 C.F.R. § 1306.13(b) के तहत आंशिक भरा जा सकता है, शेष मात्रा पर्चा लिखे जाने के 30 दिनों के भीतर मिल सकती है (विवरण फार्मेसी और राज्य नियमों से); दवा ताले में रखें, कभी साझा न करें, बची दवा DEA टेक-बैक स्थल पर दें। कैलिफ़ोर्निया में prescriber का CURES जांच दायित्व स्वास्थ्य और सुरक्षा संहिता § 11165.4 में है; ओवरडोज़ के लक्षण दिखें तो 911 पर कॉल करें और उपलब्ध हो तो नालोक्सोन दें।
+
+
+> 声明：本文为个人学习笔记，不构成法律、税务或医疗建议。具体事项请咨询持牌专业人士。
