@@ -377,3 +377,17 @@ Español resumen: El NAPLEX, administrado por NABP, es el examen nacional de com
 Tiếng Việt tóm tắt: NAPLEX do NABP tổ chức là kỳ thi năng lực quốc gia cho giấy phép dược sĩ; thí sinh California còn phải đậu CPJE. Kiểm chứng số liệu theo sổ tay năm hiện hành. (初译待校)
 
 हिन्दी सार: NAPLEX, NABP द्वारा आयोजित, फार्मासिस्ट लाइसेंस की राष्ट्रीय योग्यता परीक्षा है; कैलिफ़ोर्निया अभ्यर्थियों को CPJE भी पास करना होता है। आँकड़े वर्तमान पुस्तिका से सत्यापित करें। (初译待校)
+
+## 补译增量（2026-12-11 11:55轮）
+
+中文核心摘要：NAPLEX 是 NABP 主办的全国统一药师能力考试，机考、单向作答、量表分报告，通过标准以当期考生手册为准；加州考生须 NAPLEX 与 CPJE 双考并行，州委员会先定资格、取得 ATT 后方可预约。本增量与本轮 NAPLEX 帕金森病药物治疗专篇衔接：类别定位优先于剂量记忆，多巴胺能药物不可骤停、多巴胺阻断药冲突须在咨询时主动核查。
+
+English core summary: The NAPLEX, administered by NABP, is the national competency examination for pharmacist licensure — computer-based, one-way answering, scaled-score reporting, with the passing standard set in the current candidate handbook; California candidates must pass both the NAPLEX and the CPJE, with board eligibility and an ATT before scheduling. This increment links to this round's NAPLEX Parkinson pharmacotherapy article: category positioning outranks dose recall, dopaminergic drugs must never be stopped abruptly, and dopamine-blocker conflicts must be checked proactively at counseling.
+
+Español resumen: El NAPLEX, administrado por NABP, es el examen nacional de competencia para la licencia de farmacéutico; California exige además el CPJE. Este incremento enlaza con el artículo de esta ronda sobre farmacoterapia del Parkinson: prima la posición por categorías sobre la memorización de dosis, los fármacos dopaminérgicos nunca se suspenden de golpe y los conflictos con bloqueantes dopaminérgicos deben revisarse al aconsejar. (初译待校)
+
+한국어 핵심 요약: NAPLEX는 NABP가 주관하는 전국 통일 약사 능력 시험이며, 캘리포니아 응시자는 CPJE도 함께 통과해야 합니다. 본 증량은 이번 회차 NAPLEX 파킨슨병 약물치료 편과 연결됩니다. 용량 암기보다 범주 위치가 우선이고, 도파민성 약물은 갑자기 중단하지 않으며, 도파민 차단제 충돌은 상담 시 먼저 확인해야 합니다. (初译待校)
+
+Tiếng Việt tóm tắt: NAPLEX do NABP tổ chức là kỳ thi năng lực quốc gia cho giấy phép dược sĩ; thí sinh California còn phải đậu CPJE. Phần bổ sung này nối với bài NAPLEX về dược trị Parkinson của vòng này: vị trí theo nhóm thuốc quan trọng hơn học thuộc liều, thuốc dopaminergic không bao giờ ngừng đột ngột, và xung đột với thuốc chẹn dopamine phải được kiểm tra chủ động khi tư vấn. (初译待校)
+
+हिन्दी सार: NAPLEX, NABP द्वारा आयोजित, फार्मासिस्ट लाइसेंस की राष्ट्रीय योग्यता परीक्षा है; कैलिफ़ोर्निया अभ्यर्थियों को CPJE भी पास करना होता है। यह पूरक इस चक्र के NAPLEX पार्किंसन औषधि-चिकित्सा लेख से जुड़ता है: खुराक याद करने से श्रेणी-स्थिति ऊपर है, डोपामिनर्जिक दवाएँ कभी अचानक बंद न करें, और डोपामिन-अवरोधक टकराव परामर्श के समय सक्रिय रूप से जाँचें। (初译待校)
