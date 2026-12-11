@@ -59,3 +59,11 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (初译待校 / Bản dịch sơ bộ, chờ hiệu đính)
 
 अस्वीकरण: व्यक्तिगत अध्ययन नोट्स; यह कानूनी, कर या चिकित्सा सलाह नहीं है। (初译待校 / प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+## 补译增量（2026-12-11 05:55轮）
+- 中文核心摘要：G6PD 缺乏症由氧化性药物等触发急性溶血，时间线＋咬痕细胞/海因茨小体涂片＋溶血指标（网织红、间接胆红素、LDH 升，结合珠蛋白降）三者互证；发作期酶活性可假性正常，必要时恢复期约 2–3 个月后复测或基因检测补足，处置先停触发药再就医。声明：个人学习笔记，不构成医疗建议。
+- English core summary: G6PD deficiency causes acute haemolysis triggered by oxidant drugs; the drug timeline, bite cells and Heinz bodies on smear, and the haemolysis panel (reticulocytes, indirect bilirubin and LDH up, haptoglobin down) corroborate one another. Enzyme activity can be falsely normal during an episode, so retest in convalescence at roughly 2–3 months or add genetic testing; stop the trigger drug first, then seek care. Personal study notes, not medical advice.
+- Español resumen: La deficiencia de G6PD causa hemólisis aguda por fármacos oxidantes; la cronología, las células en mordida y cuerpos de Heinz, y el panel de hemólisis se corroboran. La actividad enzimática puede ser falsamente normal durante la crisis: repetir en convalecencia a los 2–3 meses o añadir estudio genético. (初译待校)
+- 한국어 요약: G6PD 결핍은 산화성 약물로 급성 용혈이 촉발되며, 약물 시간선·bite cells와 Heinz bodies 도말·용혈 지표가 서로를 뒷받침합니다. 발작기 효소 활성은 거짓 정상일 수 있어 회복기 약 2–3개월 후 재검이나 유전자 검사가 필요합니다. (初译待校)
+- Tiếng Việt tóm tắt: Thiếu G6PD gây tan máu cấp do thuốc oxy hóa; đường thời gian thuốc, tế bào cắn và thể Heinz trên phết máu, cùng bộ chỉ số tan máu cùng xác chứng lẫn nhau. Hoạt độ men có thể bình thường giả trong đợt cấp: đo lại khi hồi phục sau khoảng 2–3 tháng hoặc bổ sung xét nghiệm gen. (初译待校)
+- हिन्दी सार: G6PD की कमी ऑक्सीडेंट दवाओं से तीव्र हीमोलिसिस करती है; दवा समयरेखा, bite cells व Heinz bodies, और हीमोलिसिस पैनल एक-दूसरे की पुष्टि करते हैं। प्रकरण के दौरान एंज़ाइम सक्रियता झूठी सामान्य हो सकती है: लगभग 2–3 माह बाद पुनः परीक्षण या आनुवंशिक परीक्षण जोड़ें। (初译待校)

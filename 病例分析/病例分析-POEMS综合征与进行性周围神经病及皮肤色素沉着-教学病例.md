@@ -65,3 +65,11 @@ POEMS का प्रचलित निदान ढाँचा (Dispenzieri 
 
 *声明：本文为个人学习笔记，病例为虚构教学病例，不构成医疗建议。*
 *Disclaimer: Personal study notes only; the case is a fictional teaching case; not medical advice.*
+
+## 补译增量（2026-12-11 05:55轮）
+- 中文核心摘要：POEMS 诊断靠 Dispenzieri 标准组合而非五字凑齐：两条强制标准（多发性神经病＋单克隆浆细胞病，λ 限制近乎签名）、主要标准至少一条（硬化性骨病变、Castleman 病、VEGF 升高）、次要标准多条（器官肿大、水肿、内分泌病、皮肤改变、血小板增多等）；最常见误诊方向是 CIDP，治疗针对浆细胞克隆、由血液科主导。声明：个人学习笔记，不构成医疗建议。
+- English core summary: POEMS is diagnosed by the Dispenzieri criteria combination, not by collecting all five letters: both mandatory criteria (polyneuropathy plus a monoclonal plasma-cell disorder, lambda restriction being almost a signature), at least one major criterion (sclerotic bone lesions, Castleman disease, or raised VEGF), and several minor criteria (organomegaly, oedema, endocrinopathy, skin changes, thrombocytosis). CIDP is the commonest misdiagnosis; treatment targets the plasma-cell clone under haematology leadership. Personal study notes, not medical advice.
+- Español resumen: El POEMS se diagnostica por la combinación de criterios de Dispenzieri, no por reunir las cinco letras: ambos criterios obligatorios (polineuropatía y trastorno monoclonal de células plasmáticas, con restricción lambda casi como firma), al menos un criterio mayor (lesiones óseas escleróticas, enfermedad de Castleman o VEGF elevado) y varios menores. La CIDP es el error diagnóstico más frecuente. (初译待校)
+- 한국어 요약: POEMS는 다섯 글자를 다 모으는 것이 아니라 Dispenzieri 기준의 조합으로 진단합니다. 두 가지 필수 기준(다발신경병증과 단클론 형질세포 질환, λ 제한은 거의 서명 수준), 주요 기준 최소 하나(경화성 골병변, Castleman병, VEGF 상승), 여러 부수 기준이 필요합니다. 가장 흔한 오진 방향은 CIDP입니다. (初译待校)
+- Tiếng Việt tóm tắt: POEMS được chẩn đoán bằng tổ hợp tiêu chuẩn Dispenzieri, không phải gom đủ năm chữ cái: cả hai tiêu chuẩn bắt buộc (bệnh đa dây thần kinh và rối loạn tế bào plasma đơn dòng, hạn chế lambda gần như chữ ký), ít nhất một tiêu chuẩn chính (tổn thương xương xơ cứng, bệnh Castleman, hoặc VEGF tăng) và nhiều tiêu chuẩn phụ. Chẩn đoán nhầm thường gặp nhất là CIDP. (初译待校)
+- हिन्दी सार: POEMS का निदान पाँच अक्षर जुटाने से नहीं, Dispenzieri मानदंडों के संयोजन से होता है: दोनों अनिवार्य मानदंड (बहु-न्यूरोपैथी और मोनोक्लोनल प्लाज्मा-कोशिका विकार, लैम्ब्डा प्रतिबंध लगभग हस्ताक्षर), कम से कम एक मुख्य मानदंड (स्क्लेरोटिक अस्थि घाव, Castleman रोग, या बढ़ा VEGF) और कई गौण मानदंड। सबसे आम गलत निदान CIDP है। (初译待校)
