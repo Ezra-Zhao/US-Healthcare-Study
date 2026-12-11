@@ -79,3 +79,20 @@ Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn y
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not legal, tax, or medical advice.
+
+
+---
+
+## 补译增量（2026-12-11 02:55轮）
+
+**中文核心摘要**：ASATT 认证分两级——Cer.A.T.（基础级）与 Cer.A.T.T.（高级级）；持证人定位为麻醉照护团队的技术支持，在麻醉提供者指导监督下工作，不独立实施麻醉、不独立给麻醉药；报考主路径为完成经认可的麻醉技术教育项目后参加认证考试，维持须继续教育与再认证；加州无麻醉技术员/技师州执照与专门管辖委员会，入职凭证为 ASATT 认证加机构胜任评估。
+
+**English core summary**: ASATT certifies at two tiers — Cer.A.T. (entry) and Cer.A.T.T. (advanced). Holders provide technical support to the anesthesia care team under the direction and supervision of anesthesia providers; they never administer anesthesia or anesthetic drugs independently. The main pathway is graduating from an accredited anesthesia technology program and passing the certification examination, with continuing education and recertification to maintain the credential. California has no state license or dedicated board for anesthesia technologists/technicians; hiring rests on ASATT certification plus institutional competency assessment.
+
+**Resumen en español (traducción inicial · 初译待校)**: ASATT certifica en dos niveles: Cer.A.T. (básico) y Cer.A.T.T. (avanzado). Los titulares prestan apoyo técnico al equipo de anestesia bajo la dirección y supervisión de los proveedores de anestesia; nunca administran anestesia ni fármacos anestésicos por su cuenta. La vía principal es graduarse de un programa acreditado de tecnología de anestesia y aprobar el examen de certificación, manteniendo la credencial con educación continua y recertificación. California no tiene licencia estatal ni junta específica para estos puestos; la contratación se apoya en la certificación ASATT y en la evaluación de competencias de la institución.
+
+**한국어 핵심 요약 (초역 · 初译待校)**: ASATT 인증은 Cer.A.T.(기초급)와 Cer.A.T.T.(고급급) 두 등급입니다. 소지자는 마취 제공자의 지시와 감독 아래 마취 진료팀의 기술 지원을 맡으며, 독립적으로 마취를 시행하거나 마취약을 투여하지 않습니다. 주 경로는 인증된 마취 기술 교육 프로그램을 마치고 인증 시험에 합격하는 것이고, 유지에는 보수교육과 재인증이 필요합니다. 캘리포니아에는 이 직종의 주 면허나 전담 위원회가 없으며, 채용은 ASATT 인증과 기관의 역량 평가에 근거합니다.
+
+**Tóm tắt cốt lõi tiếng Việt (bản dịch sơ bộ · 初译待校)**: ASATT cấp chứng chỉ hai bậc — Cer.A.T. (cơ bản) và Cer.A.T.T. (nâng cao). Người có chứng chỉ hỗ trợ kỹ thuật cho nhóm gây mê dưới sự chỉ đạo và giám sát của người cung cấp gây mê; họ không tự gây mê hay tự dùng thuốc mê. Lộ trình chính là tốt nghiệp chương trình công nghệ gây mê được công nhận rồi thi chứng chỉ, và duy trì bằng đào tạo liên tục cùng tái chứng nhận. California không có giấy phép hành nghề cấp bang hay hội đồng riêng cho vị trí này; tuyển dụng dựa trên chứng chỉ ASATT cộng đánh giá năng lực của cơ sở.
+
+**हिन्दी मूल सारांश (प्रारंभिक अनुवाद · 初译待校)**: ASATT दो स्तरों पर प्रमाणित करता है — Cer.A.T. (प्रवेश स्तर) और Cer.A.T.T. (उन्नत स्तर)। धारक एनेस्थीसिया प्रदाताओं के निर्देशन और पर्यवेक्षण में एनेस्थीसिया देखभाल टीम को तकनीकी सहायता देते हैं; वे स्वतंत्र रूप से एनेस्थीसिया या एनेस्थेटिक दवाएँ नहीं देते। मुख्य मार्ग मान्यता-प्राप्त एनेस्थीसिया प्रौद्योगिकी कार्यक्रम से स्नातक होकर प्रमाणन परीक्षा उत्तीर्ण करना है, और बनाए रखने के लिए सतत शिक्षा व पुनः प्रमाणन चाहिए। कैलिफ़ोर्निया में इस पद के लिए कोई राज्य लाइसेंस या समर्पित बोर्ड नहीं है; नियुक्ति ASATT प्रमाणन और संस्थागत सक्षमता मूल्यांकन पर आधारित होती है।
