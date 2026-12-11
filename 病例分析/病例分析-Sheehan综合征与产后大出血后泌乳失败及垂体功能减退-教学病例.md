@@ -44,3 +44,32 @@ Chẩn đoán phân biệt ba lớp. Lớp tuyến yên: viêm tuyến yên lymp
 
 ---
 *声明：本文为完全虚构的教学病例，不构成医疗建议。*
+
+
+---
+
+## 补译增量（2026-12-11 06:55轮）
+
+### 中文
+
+核心摘要：完全虚构教学病例——产后大出血伴低血压后出现泌乳失败、产后闭经、乏力怕冷与体位性头晕，实验室呈多轴继发性模式（皮质醇低而 ACTH 不高、游离 T4 低而 TSH 不高、催乳素与性腺轴低下），MRI 示空蝶鞍样改变，指向 Sheehan 综合征（妊娠期增大垂体的缺血坏死致垂体功能减退）；处置只写激素替代的类别框架与随访，不写剂量。本篇原文已备，本增量补齐六语核心摘要，后四语标初译待校。
+
+### English
+
+Core summary: a wholly fictional teaching case—after postpartum hemorrhage with hypotension come failure to lactate, postpartum amenorrhea, fatigue, cold intolerance, and orthostatic dizziness; labs show a multi-axis secondary pattern (low cortisol without raised ACTH, low free T4 without raised TSH, low prolactin and a low gonadal axis), and MRI shows an empty-sella appearance, pointing to Sheehan syndrome (ischemic necrosis of the pregnancy-enlarged pituitary causing hypopituitarism). Management is framed only by hormone-replacement categories and follow-up; no doses are given. This increment adds the six-language core summary; the original text is unchanged.
+
+### Español（初译待校）
+
+Resumen: caso docente ficticio: tras hemorragia posparto con hipotensión, fracaso de lactancia, amenorrea posparto, fatiga e intolerancia al frío; laboratorios con patrón secundario multiaxial y RM con silla vacía, compatibles con síndrome de Sheehan (necrosis isquémica de la hipófisis agrandada por el embarazo). Manejo solo por categorías, sin dosis. (初译待校)
+
+### 한국어（初译待校）
+
+핵심 요약: 가상의 교육용 증례—산후 출혈과 저혈압 뒤 수유 실패, 산후 무월경, 피로와 추위 불내성, 기립성 어지럼이 나타나고 검사는 다축 이차성 패턴(ACTH 상승 없는 저코르티솔, TSH 상승 없는 저유리 T4, 저프로락틴과 성선축 저하)을, MRI는 빈 안장(empty sella) 소견을 보여 Sheehan 증후군(임신으로 커진 뇌하수체의 허혈성 괴사로 인한 뇌하수체 기능저하)을 시사한다. 처치는 호르몬 대체 범주와 추적만 제시하고 용량은 쓰지 않는다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: ca giảng dạy hư cấu—sau băng huyết sau sinh kèm hạ huyết áp xuất hiện mất sữa, vô kinh sau sinh, mệt mỏi, sợ lạnh và chóng mặt tư thế; xét nghiệm cho thấy mẫu thứ phát đa trục (cortisol thấp mà ACTH không tăng, T4 tự do thấp mà TSH không tăng, prolactin và trục sinh dục thấp), MRI cho hình ảnh hố yên rỗng, hướng tới hội chứng Sheehan (hoại tử thiếu máu của tuyến yên phì đại do thai kỳ gây suy tuyến yên). Xử trí chỉ nêu theo nhóm thay thế hormone và theo dõi, không ghi liều. (初译待校)
+
+### हिन्दी（初译待校）
+
+मुख्य सारांश: काल्पनिक शिक्षण मामला—प्रसवोत्तर रक्तस्राव और निम्न रक्तचाप के बाद दुग्धस्राव विफलता, प्रसवोत्तर amenorrhea, थकान, ठंड असहिष्णुता और orthostatic चक्कर; जाँचों में बहु-अक्षीय secondary पैटर्न (ACTH न बढ़े हुए low cortisol, TSH न बढ़े हुए low free T4, low prolactin और low gonadal axis) और MRI में empty sella, जो Sheehan syndrome (गर्भावस्था में बढ़ी pituitary की ischemic necrosis से hypopituitarism) की ओर इशारा करता है। प्रबंधन केवल hormone-replacement श्रेणियों और follow-up में है; कोई खुराक नहीं। (初译待校)
