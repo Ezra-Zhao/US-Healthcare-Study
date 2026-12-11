@@ -49,3 +49,33 @@ La enfermera es denunciante obligada del abuso infantil ante sospecha razonable,
 नर्स बाल-दुर्व्यवहार की अनिवार्य रिपोर्टर है; युक्तियुक्त संदेह ही पर्याप्त है, प्रमाण आवश्यक नहीं। कैलिफ़ोर्निया CANRA (दंड संहिता § 11164 आदि) में तुरंत फ़ोन रिपोर्ट और 36 घंटे में लिखित रिपोर्ट आवश्यक है। HIPAA गोपनीयता पर न्यायालय आदेश, वैधानिक रिपोर्ट और गंभीर हानि की चेतावनी का कर्तव्य (Tarasoff; सिविल संहिता § 43.92) भारी पड़ता है।
 
 > 本文为个人学习笔记，不构成法律、税务或医疗建议。/ This is a personal study note, not legal, tax, or medical advice.
+
+---
+
+## 补译增量（2026-12-10 16:55轮）
+
+本节为存量补译增量：原文后四语（Español／한국어／Tiếng Việt／हिन्दी）为缩略译文，本节以六语核心摘要补齐完整口径，原文未改动。
+
+### 中文核心摘要
+
+NCLEX 法律伦理四轴：知情同意的解释与签署责任在提供者，护士只见证签署、确认理解、存疑时暂停并通知提供者；预立指示依《患者自决法》（1990）入院时询问记录，DNR 必须是医师医嘱；强制报告以合理怀疑为触发线、不需确证，加州 CANRA（《刑法典》第 11164 条以下）要求电话立即报告、书面报告 36 小时内；保密让位于法令与安全——法定披露优先，Tarasoff 警告义务在加州成文化于《民法典》第 43.92 条。加州坐标：Advance Health Care Directive 在《遗嘱与医疗代理法》第 4600 条以下，POLST（第 4780 条以下）是医嘱单、效力高于意愿陈述。
+
+### English Core Summary
+
+Four NCLEX legal-ethics axes: explaining and obtaining informed consent is the provider's duty — the nurse only witnesses the signature, confirms understanding, and pauses to notify the provider when doubt remains; advance directives are asked about and documented on admission under the Patient Self-Determination Act of 1990, and a DNR must be a provider's order; mandated reporting is triggered by reasonable suspicion, not proof — California's CANRA (Penal Code § 11164 et seq.) requires an immediate phone report and a written report within 36 hours; confidentiality yields to law and safety, with statutory disclosures taking priority and the Tarasoff duty to warn codified in California at Civil Code § 43.92. California coordinates: the Advance Health Care Directive sits at Probate Code § 4600 et seq., and POLST (§ 4780 et seq.) is a medical order that outranks a statement of wishes.
+
+### Español (初译待校)
+
+Cuatro ejes jurídico-éticos del NCLEX: explicar y obtener el consentimiento informado es deber del proveedor — la enfermera solo atestigua la firma, confirma la comprensión y pausa para avisar si quedan dudas; las directivas anticipadas se preguntan y documentan al ingreso según la Patient Self-Determination Act de 1990, y una orden de no reanimar debe ser orden del proveedor; la denuncia obligatoria se activa con sospecha razonable, no con pruebas — la CANRA de California (Código Penal § 11164 y ss.) exige aviso telefónico inmediato e informe escrito en 36 horas; la confidencialidad cede ante la ley y la seguridad, con prioridad de las revelaciones legales y el deber de advertencia de Tarasoff codificado en el Código Civil § 43.92. Coordenadas californianas: la Advance Health Care Directive está en el Probate Code § 4600 y ss., y el POLST (§ 4780 y ss.) es una orden médica por encima de una declaración de deseos. (初译待校)
+
+### 한국어 (初译待校)
+
+NCLEX 법률·윤리 4축: 설명 동의의 설명과 획득은 제공자의 책임이고, 간호사는 서명을 입회하고 이해를 확인하며 의문이 남으면 절차를 멈추고 제공자에게 알릴 뿐입니다. 사전의료지시는 1990년 환자자기결정법에 따라 입원 시 확인·기록하고, DNR은 반드시 의사 지시여야 합니다. 의무 보고는 확증이 아닌 합리적 의심으로 발동되며, 캘리포니아 CANRA(형법 § 11164 이하)는 즉시 전화 보고와 36시간 이내 서면 보고를 요구합니다. 비밀유지는 법령과 안전에 양보합니다. 법정 공개가 우선하고, Tarasoff 경고 의무는 민법 § 43.92에 성문화되어 있습니다. 캘리포니아 좌표: Advance Health Care Directive는 유언검인법 § 4600 이하, POLST(§ 4780 이하)는 의사 지시서로서 의향 진술보다 효력이 높습니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Bốn trục pháp lý-đạo đức của NCLEX: giải thích và lấy đồng ý sau khi được thông tin là trách nhiệm của người cung cấp — điều dưỡng chỉ chứng kiến chữ ký, xác nhận bệnh nhân đã hiểu và dừng lại để báo người cung cấp khi còn thắc mắc; chỉ thị trước được hỏi và ghi lại khi nhập viện theo Đạo luật Tự quyết của Bệnh nhân 1990, và DNR phải là lệnh của bác sĩ; báo cáo bắt buộc được kích hoạt bởi nghi ngờ hợp lý, không cần bằng chứng — CANRA của California (Bộ luật Hình sự § 11164 trở đi) yêu cầu báo qua điện thoại ngay và báo cáo văn bản trong 36 giờ; bảo mật nhường chỗ cho pháp luật và an toàn, với việc tiết lộ theo luật được ưu tiên và nghĩa vụ cảnh báo Tarasoff được luật hóa tại Bộ luật Dân sự § 43.92. Tọa độ California: Advance Health Care Directive nằm ở Probate Code § 4600 trở đi, và POLST (§ 4780 trở đi) là lệnh y tế có hiệu lực cao hơn bản tuyên bố nguyện vọng. (初译待校)
+
+### हिन्दी (初译待校)
+
+NCLEX के चार विधि-नैतिक अक्ष: सूचित सहमति समझाना और लेना प्रदाता का कर्तव्य है — नर्स केवल हस्ताक्षर की साक्षी बनती है, समझ की पुष्टि करती है और संदेह रहने पर रुककर प्रदाता को सूचित करती है; अग्रिम निर्देश Patient Self-Determination Act 1990 के तहत भर्ती पर पूछे व दर्ज किए जाते हैं, और DNR चिकित्सक का आदेश होना चाहिए; अनिवार्य रिपोर्टिंग उचित संदेह से सक्रिय होती है, प्रमाण से नहीं — कैलिफ़ोर्निया का CANRA (दंड संहिता § 11164 आदि) तत्काल फ़ोन रिपोर्ट और 36 घंटों में लिखित रिपोर्ट माँगता है; गोपनीयता कानून और सुरक्षा के आगे झुकती है, वैधानिक प्रकटीकरण को प्राथमिकता मिलती है और Tarasoff चेतावनी-कर्तव्य नागरिक संहिता § 43.92 में संहिताबद्ध है। कैलिफ़ोर्निया निर्देशांक: Advance Health Care Directive Probate Code § 4600 आदि में है, और POLST (§ 4780 आदि) एक चिकित्सीय आदेश है जो इच्छा-कथन से ऊपर है। (初译待校)
