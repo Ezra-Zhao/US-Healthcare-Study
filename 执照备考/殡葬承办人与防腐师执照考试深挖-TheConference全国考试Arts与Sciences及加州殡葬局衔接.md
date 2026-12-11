@@ -82,3 +82,30 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 면책: 개인 학습 노트이며 법률·세무·의료 조언이 아닙니다. (초역, 교정 대기)
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (Bản dịch sơ bộ, chờ hiệu đính)
 अस्वीकरण: यह व्यक्तिगत अध्ययन नोट है; कानूनी, कर या चिकित्सा सलाह नहीं है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+
+## 补译增量（2026-12-11 00:55轮）
+
+### 中文核心摘要
+
+加州殡葬业有两张分工不同的个人执照：殡葬承办人管安排、合同与机构合规，防腐师管遗体的防腐、修复与卫生处理，两者不可互相替代。防腐师须先完成认可的殡仪科学教育并完成学徒实务期，承办人须满足年龄、学历与课程要求；全国考试由 The Conference 主办，分 Arts 与 Sciences 两部分，加州另考州法律法规。考试通过不等于可独立开业，机构另需机构执照；报考与发照以 California Cemetery and Funeral Bureau 当期公告为准，不推定外州互惠。
+
+### English Core Summary
+
+California has two distinct personal funeral-service licenses: the funeral director handles arrangements, contracts, and establishment compliance, while the embalmer handles embalming, restoration, and sanitary care of the deceased, and neither substitutes for the other. An embalmer must first complete an accredited mortuary science program and an apprentice period, and a director must meet age, education, and coursework requirements. The National Board Exam, administered by The Conference, has Arts and Sciences parts, and California adds its own law examination. Passing an exam does not by itself authorize opening an establishment, which needs a separate establishment license, and California eligibility follows the Cemetery and Funeral Bureau's current published requirements, with no assumed reciprocity from other states.
+
+### Español（初译待校）
+
+California tiene dos licencias personales distintas en el servicio funerario: el director funerario se ocupa de los arreglos, los contratos y el cumplimiento del establecimiento, mientras el embalsamador se ocupa del embalsamamiento, la restauración y el tratamiento sanitario del difunto, y ninguna sustituye a la otra. El embalsamador debe completar primero un programa acreditado de ciencias mortuorias y un período de aprendizaje, y el director debe cumplir requisitos de edad, educación y cursos. El National Board Exam, administrado por The Conference, tiene las partes Arts y Sciences, y California añade su propio examen de derecho estatal. Aprobar el examen no autoriza por sí solo a abrir un establecimiento, que necesita una licencia propia, y la elegibilidad en California sigue los requisitos vigentes publicados por la Cemetery and Funeral Bureau, sin reciprocidad presumida con otros estados. (初译待校)
+
+### 한국어（初译待校）
+
+캘리포니아 장례 서비스에는 서로 다른 두 개인 면허가 있습니다. 장례지도사는 장례 절차, 계약, 시설 준수를 담당하고, 방부사는 시신의 방부·복원·위생 처리를 담당하며, 서로 대체할 수 없습니다. 방부사는 먼저 공인 장례과학 프로그램과 견습 기간을 마쳐야 하고, 지도사는 연령·학력·과정 요건을 충족해야 합니다. The Conference가 주관하는 전국시험은 Arts와 Sciences 두 부분으로 나뉘고, 캘리포니아는 별도의 주법 시험을 추가합니다. 시험 합격만으로 시설을 개업할 수는 없으며 시설 면허가 따로 필요하고, 캘리포니아 자격은 Cemetery and Funeral Bureau의 현행 공고를 따르며 타주 상호인정을 추정하지 않습니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+California có hai giấy phép cá nhân khác nhau trong dịch vụ tang lễ: giám đốc tang lễ lo sắp xếp, hợp đồng và tuân thủ của cơ sở, còn người ướp xác lo ướp, phục hồi và xử lý vệ sinh thi thể, và hai giấy phép không thay thế nhau. Người ướp phải hoàn thành trước chương trình khoa học tang lễ được công nhận và một thời gian tập sự, còn giám đốc phải đáp ứng yêu cầu về tuổi, học vấn và khóa học. Kỳ thi quốc gia do The Conference tổ chức gồm hai phần Arts và Sciences, và California cộng thêm kỳ thi luật bang riêng. Đậu kỳ thi tự nó không cho phép mở cơ sở, vốn cần giấy phép cơ sở riêng, và điều kiện ở California theo yêu cầu hiện hành do Cemetery and Funeral Bureau công bố, không suy đoán công nhận lẫn nhau từ bang khác. (初译待校)
+
+### हिन्दी（初译待校）
+
+कैलिफ़ोर्निया में अंतिम-संस्कार सेवा के दो अलग व्यक्तिगत लाइसेंस हैं: funeral director व्यवस्था, अनुबंध और प्रतिष्ठान अनुपालन देखता है, जबकि embalmer मृतक का संरक्षण, पुनर्स्थापना और स्वच्छता-प्रबंधन करता है, और दोनों एक-दूसरे के विकल्प नहीं हैं। embalmer को पहले मान्यता-प्राप्त mortuary science कार्यक्रम और apprentice अवधि पूरी करनी होती है, और director को आयु, शिक्षा और पाठ्यक्रम आवश्यकताएँ पूरी करनी होती हैं। The Conference द्वारा आयोजित राष्ट्रीय परीक्षा के Arts और Sciences भाग हैं, और कैलिफ़ोर्निया अपनी राज्य-कानून परीक्षा जोड़ता है। केवल परीक्षा उत्तीर्ण करना प्रतिष्ठान खोलने का अधिकार नहीं देता, उसके लिए अलग प्रतिष्ठान लाइसेंस चाहिए, और कैलिफ़ोर्निया की पात्रता Cemetery and Funeral Bureau की वर्तमान प्रकाशित आवश्यकताओं के अनुसार है, अन्य राज्यों से पारस्परिकता मानी नहीं जाती। (初译待校)

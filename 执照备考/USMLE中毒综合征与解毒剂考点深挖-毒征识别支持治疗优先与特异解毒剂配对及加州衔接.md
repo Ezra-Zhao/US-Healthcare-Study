@@ -73,3 +73,30 @@ Tuyên bố: ghi chép học tập cá nhân, không phải tư vấn y tế.
 परीक्षा प्रश्नों में प्रबंधन क्रम स्थिर है: पहले वायुमार्ग, श्वसन, परिसंचरण और ग्लूकोज़/चेतना का मूल्यांकन; अधिकांश विषाक्तताएँ सहायक देखभाल से निकल जाती हैं, और विशिष्ट प्रतिविष अल्पसंख्यक विषों के लिए बोनस हैं। उच्च-उपज युग्म शृंखला के रूप में याद किए जाते हैं: ओपिओइड अतिमात्रा — नालोक्सोन; ऑर्गेनोफॉस्फेट — मस्कैरिनिक लक्षणों के लिए पहले एट्रोपिन, साथ में एंज़ाइम के "एजिंग" से पहले प्रालिडॉक्सिम जैसा ऑक्सिम; एसिटामिनोफेन — N-एसिटाइलसिस्टीन, सेवन के बाद के समय और सांद्रता नोमोग्राम से तय; ट्राइसाइक्लिक से QRS विस्तार — सोडियम बाइकार्बोनेट; बेंज़ोडायज़ेपिन — फ्लूमाज़ेनिल केवल निर्भरता और ट्राइसाइक्लिक सह-सेवन रहित कम-जोखिम स्थितियों में सावधानी से आता है, और प्रश्न प्रायः इसे हानिकारक जाल के रूप में रखते हैं; डिजॉक्सिन — डिजॉक्सिन इम्यून Fab; कार्बन मोनोऑक्साइड — उच्च-प्रवाह ऑक्सीजन, गर्भावस्था और गंभीर मामलों में हाइपरबैरिक ऑक्सीजन पर विचार; मेथेमोग्लोबिनेमिया — मेथिलीन ब्लू, जो G6PD कमी में वर्जित मार्ग है। California निर्देशांक अभ्यास-पक्ष पर है — California Poison Control System से परामर्श, नालोक्सोन के फार्मासिस्ट-प्रदान और भंडारण नियम, और Health and Safety Code ढाँचे में आपात विभाग से जुड़ाव; "ज़हर केंद्र को जल्दी कॉल करना" प्रक्रिया-उत्तर का भाग मानें। (प्रारंभिक अनुवाद)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, चिकित्सा सलाह नहीं।
+
+
+## 补译增量（2026-12-11 00:55轮）
+
+### 中文核心摘要
+
+USMLE 中毒题先按生命体征与查体归入毒征，再找毒物：抗胆碱能是干、红、瞳孔大，胆碱能是分泌亢进、瞳孔小，交感拟似是出汗加瞳孔大，阿片三联是呼吸抑制、针尖样瞳孔与意识下降。处置顺序固定为气道、呼吸、循环与支持治疗在前，特异解毒剂只对应少数毒物，例如阿片过量对应纳洛酮类别、有机磷对应阿托品加肟类类别、三环类 QRS 增宽对应碳酸氢钠类别。加州衔接落在中毒控制中心咨询与急诊衔接等执业端流程。
+
+### English Core Summary
+
+USMLE toxicology items sort a case into a toxidrome from vital signs and examination before naming a poison: anticholinergic means dry, flushed skin with large pupils; cholinergic means hypersecretion with small pupils; sympathomimetic means sweating with large pupils; and the opioid triad is respiratory depression, pinpoint pupils, and depressed consciousness. The management order is fixed — airway, breathing, circulation, and supportive care first — and specific antidotes apply to only a minority of toxins, such as the naloxone category for opioid overdose, atropine plus an oxime category for organophosphates, and the sodium bicarbonate category for tricyclic QRS widening. The California link sits at the practice end, in poison-control consultation and emergency-department linkage.
+
+### Español（初译待校）
+
+Las preguntas de toxicología del USMLE clasifican el caso en un toxíndrome según los signos vitales y la exploración antes de nombrar el tóxico: anticolinérgico significa piel seca y enrojecida con pupilas grandes; colinérgico, hipersecreción con pupilas pequeñas; simpaticomimético, sudoración con pupilas grandes; y la tríada opioide es depresión respiratoria, pupilas puntiformes y conciencia deprimida. El orden de manejo es fijo —vía aérea, respiración, circulación y tratamiento de soporte primero— y los antídotos específicos solo corresponden a una minoría de tóxicos, como la categoría de naloxona para la sobredosis de opioides, atropina más una oxima para los organofosforados y la categoría de bicarbonato sódico para el QRS ancho por tricíclicos. El vínculo con California está en el extremo práctico: la consulta al centro de toxicología y el enlace con urgencias. (初译待校)
+
+### 한국어（初译待校）
+
+USMLE 독성학 문제는 독물을 대기 전에 활력징후와 진찰로 증례를 독성증후군으로 분류합니다. 항콜린성은 건조하고 붉은 피부와 큰 동공, 콜린성은 분비 항진과 작은 동공, 교감신경유사는 발한과 큰 동공을 뜻하고, 아편유사 삼징은 호흡 억제·바늘끝 동공·의식 저하입니다. 처치 순서는 고정되어 있어 기도·호흡·순환과 지지 요법이 먼저이고, 특이 해독제는 소수 독물에만 대응합니다. 예를 들어 아편유사 과량은 날록손 범주, 유기인제는 아트로핀에 옥심 범주를 더한 것, 삼환계 QRS 연장은 중탄산나트륨 범주가 대응합니다. 캘리포니아 연계는 중독관리센터 상담과 응급실 연계 같은 실무 말단에 있습니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Câu hỏi độc chất học của USMLE xếp ca bệnh vào một hội chứng độc chất theo dấu hiệu sinh tồn và khám lâm sàng trước khi gọi tên chất độc: kháng cholinergic nghĩa là da khô, đỏ với đồng tử lớn; cholinergic nghĩa là tăng tiết với đồng tử nhỏ; giống giao cảm nghĩa là đổ mồ hôi với đồng tử lớn; và tam chứng opioid là ức chế hô hấp, đồng tử như đầu kim và giảm ý thức. Thứ tự xử trí cố định — đường thở, hô hấp, tuần hoàn và chăm sóc hỗ trợ trước — và thuốc giải độc đặc hiệu chỉ ứng với thiểu số độc chất, như nhóm naloxone cho quá liều opioid, atropine cộng một nhóm oxime cho phospho hữu cơ, và nhóm natri bicarbonate cho QRS giãn rộng do thuốc ba vòng. Mối liên hệ California nằm ở đầu hành nghề: tư vấn trung tâm chống độc và liên kết khoa cấp cứu. (初译待校)
+
+### हिन्दी（初译待校）
+
+USMLE विष-विज्ञान प्रश्न विष का नाम लेने से पहले जीवन-चिह्नों और परीक्षण से मामले को टॉक्सिड्रोम में रखते हैं: एंटीकोलिनर्जिक का अर्थ है शुष्क, लाल त्वचा और बड़ी पुतलियाँ; कोलिनर्जिक का अर्थ है अतिस्राव और छोटी पुतलियाँ; सिम्पैथोमिमेटिक का अर्थ है पसीना और बड़ी पुतलियाँ; और ओपिओइड त्रयी है श्वसन अवसाद, सुई-नोक पुतलियाँ और घटी चेतना। प्रबंधन क्रम निश्चित है — वायुमार्ग, श्वसन, परिसंचरण और सहायक देखभाल पहले — और विशिष्ट प्रतिविष केवल अल्पसंख्यक विषों पर लागू होते हैं, जैसे ओपिओइड अतिमात्रा के लिए naloxone श्रेणी, ऑर्गेनोफॉस्फेट के लिए atropine के साथ oxime श्रेणी, और ट्राइसाइक्लिक QRS विस्तार के लिए सोडियम बाइकार्बोनेट श्रेणी। कैलिफ़ोर्निया संबंध अभ्यास छोर पर है: विष-नियंत्रण परामर्श और आपात विभाग से जुड़ाव। (初译待校)
