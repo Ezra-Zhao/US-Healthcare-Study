@@ -167,3 +167,27 @@ Nguồn: Điều 524B của Luật Liên bang về Thực phẩm, Dược phẩm
 ### हिन्दी (प्रारंभिक अनुवाद, 初译待校)
 
 स्रोत: संघीय खाद्य, औषधि व प्रसाधन अधिनियम की धारा 524B (21 U.S.C. § 360n-2) अपने वर्तमान पाठ में, Consolidated Appropriations Act, 2023 (Pub. L. 117-328) की धारा 3305 द्वारा जोड़ी गई; FDA का अंतिम मार्गदर्शन चिकित्सा उपकरणों में साइबरसुरक्षा: गुणवत्ता-प्रणाली विचार और premarket प्रस्तुतियों की सामग्री (सितंबर 2023) और FDA का सार्वजनिक कथन कि धारा 524B जानकारी के लिए refuse-to-accept रुख 1 अक्टूबर 2023 से लागू है; 21 C.F.R. Part 803 (Medical Device Reporting) व Part 806 (corrections व removals की रिपोर्ट); कैलिफ़ोर्निया का Sherman Food, Drug, and Cosmetic Law (Health and Safety Code § 109875 से आगे), Confidentiality of Medical Information Act (Civil Code § 56 से आगे) और SB 327 (Civil Code § 1798.91.04 व परिवेश, 1 जनवरी 2020 से प्रभावी)। घोषणा: व्यक्तिगत अध्ययन नोट, कानूनी या चिकित्सा सलाह नहीं।
+
+---
+
+## 补译增量（2026-12-10 23:55轮）
+
+### 中文
+核心摘要：联网医疗器械的网络安全在上市前就被写进法条——FDCA 第 524B 条（21 U.S.C. § 360n-2）要求「网络器械」申请人提交漏洞监测与处置计划、上市后更新与补丁流程，并提供软件物料清单（SBOM）；FDA 自 2023 年 10 月 1 日起对缺件申请行使拒绝接收（RTA）口径。法条管硬义务、FDA 上市前网络安全指南管审查口径，两本账分开；加州 SB 327 管消费级联网设备的合理安全特征，与医疗器械联邦闸并行不替代。
+
+### English
+Core summary: Cybersecurity for connected medical devices is written into the statute before market entry — FDCA section 524B (21 U.S.C. § 360n-2) requires sponsors of a "cyber device" to submit a vulnerability monitoring and remediation plan, postmarket update and patch processes, and a software bill of materials (SBOM); FDA has applied its refuse-to-accept (RTA) posture to incomplete submissions since October 1, 2023. The statute carries the hard duties while FDA's premarket cybersecurity guidance carries the review expectations — two separate ledgers; California's SB 327 governs reasonable security features for consumer connected devices and runs parallel to, not instead of, the federal device gate.
+
+### Español（初译待校）
+Resumen central: la ciberseguridad de los dispositivos médicos conectados está escrita en la ley antes de su comercialización — el artículo 524B de la FDCA (21 U.S.C. § 360n-2) exige a los solicitantes de un «dispositivo cibernético» un plan de vigilancia y corrección de vulnerabilidades, procesos de actualización y parches poscomercialización y una lista de materiales de software (SBOM); la FDA aplica su criterio de rechazo de admisión (RTA) a las solicitudes incompletas desde el 1 de octubre de 2023. La ley contiene los deberes duros y la guía previa de la FDA las expectativas de revisión: dos libros separados; la SB 327 de California regula las funciones de seguridad razonables de los dispositivos conectados de consumo y corre en paralelo, sin sustituir, la puerta federal. （初译待校）
+
+### 한국어（初译待校）
+핵심 요약: 연결형 의료기기의 사이버보안은 시판 전에 이미 법조문에 들어와 있습니다. FDCA 제524B조(21 U.S.C. § 360n-2)는 「사이버 기기」 신청자에게 취약점 모니터링·조치 계획, 시판 후 업데이트·패치 절차, 소프트웨어 자재명세서(SBOM) 제출을 요구하고, FDA는 2023년 10월 1일부터 미비한 제출에 접수 거부(RTA) 기준을 적용해 왔습니다. 법은 단단한 의무를, FDA의 시판 전 사이버보안 지침은 심사 기대치를 담는 별개의 장부입니다. 캘리포니아 SB 327은 소비자용 연결 기기의 합리적 보안 기능을 다루며 연방 기기 문을 대체하지 않고 병행합니다. (초역·初译待校)
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: an ninh mạng của thiết bị y tế có kết nối được ghi vào luật ngay trước khi ra thị trường — Điều 524B FDCA (21 U.S.C. § 360n-2) yêu cầu bên nộp hồ sơ «thiết bị mạng» nộp kế hoạch theo dõi và xử lý lỗ hổng, quy trình cập nhật và vá sau thị trường, cùng danh mục vật liệu phần mềm (SBOM); FDA áp dụng lập trường từ chối tiếp nhận (RTA) với hồ sơ thiếu kể từ 1 tháng 10 năm 2023. Luật giữ nghĩa vụ cứng, hướng dẫn an ninh mạng tiền thị trường của FDA giữ kỳ vọng thẩm định — hai sổ riêng; SB 327 của California quản tính năng bảo mật hợp lý của thiết bị kết nối tiêu dùng và chạy song song, không thay thế, cổng thiết bị liên bang. (Bản dịch sơ bộ·初译待校)
+
+### हिन्दी（初译待校）
+मूल सारांश: जुड़े चिकित्सा उपकरणों की साइबर-सुरक्षा बाज़ार में आने से पहले ही कानून में लिखी है — FDCA धारा 524B (21 U.S.C. § 360n-2) «cyber device» के आवेदकों से भेद्यता-निगरानी व उपचार योजना, बाज़ार-पश्चात अद्यतन व पैच प्रक्रियाएँ और सॉफ़्टवेयर सामग्री-सूची (SBOM) माँगती है; FDA 1 अक्टूबर 2023 से अपूर्ण प्रस्तुतियों पर अस्वीकार-स्वीकृति (RTA) रुख़ अपना रहा है। कानून कठोर कर्तव्य रखता है और FDA का पूर्व-बाज़ार साइबर-सुरक्षा मार्गदर्शन समीक्षा-अपेक्षाएँ — दो अलग खाते; कैलिफ़ोर्निया का SB 327 उपभोक्ता जुड़े उपकरणों की युक्तिसंगत सुरक्षा-विशेषताएँ देखता है और संघीय उपकरण-द्वार के समानांतर चलता है, उसके स्थान पर नहीं। (प्रारंभिक अनुवाद·初译待校)
+
+> 声明：个人学习笔记，不构成医疗建议。 / Disclaimer: Personal study notes; not medical advice.
