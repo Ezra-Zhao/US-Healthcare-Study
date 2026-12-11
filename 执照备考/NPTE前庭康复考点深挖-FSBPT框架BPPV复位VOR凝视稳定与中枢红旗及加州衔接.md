@@ -53,3 +53,34 @@ Can thiệp được chấm theo mức khớp cơ chế. Sỏi ống sau ưu ti�
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not legal, tax, or medical advice.
+
+
+---
+
+## 补译增量（2026-12-10 18:55轮）
+
+> 补译说明：本篇正文各节已有西班牙语、韩语、越南语与印地语段落，但全篇缺印地语标准标记「हिन्दी」字样（实查 grep「हिन्दी」为 0），本节按六语核心摘要形式补齐标记与收口摘要，后四语标初译待校，原文不改。
+
+### 中文核心摘要
+
+本篇两条判读链：一是先分外周与中枢——单向且受注视抑制的眼震、旋转性眩晕伴耳部症状偏外周，方向多变或垂直眼震、眼偏斜、严重躯体不稳与脑干小脑体征是中枢红旗，先转诊排查卒中，急性前庭综合征里头脉冲试验正常反而警惕中枢（HINTS 口径）；二是 BPPV 按半规管对位——后半规管用 Dix-Hallpike 试验与 Epley 复位，水平半规管用仰卧滚转试验与翻滚类复位，Brandt-Daroff 只是家庭辅助。单侧前庭功能减退走前庭代偿：VOR 凝视稳定（×1、×2）、习惯化与平衡步态进阶训练。加州口径：PT 执照由 PTBC 依《商业与职业法典》第 2600 条起管理，第 2620.1 条直接访问限于 45 天或 12 次就诊框架，中枢红旗不受直接访问豁免、必须转诊。
+
+### English Core Summary
+
+Two reading chains organize this article. First, sort peripheral from central: unidirectional nystagmus suppressed by fixation, spinning vertigo, and ear symptoms point peripheral, while direction-changing or vertical nystagmus, skew deviation, severe truncal instability, and brainstem or cerebellar signs are central red flags — refer for stroke evaluation first; in acute vestibular syndrome, a normal head-impulse test is itself the worrying result under the HINTS framework. Second, match BPPV to its canal: the Dix-Hallpike test and Epley maneuver for the posterior canal, the supine roll test and roll-type maneuvers for the horizontal canal, with Brandt-Daroff exercises as a home adjunct only. Unilateral vestibular hypofunction follows vestibular compensation instead: VOR gaze stabilization (×1 and ×2 viewing), habituation, and graded balance and gait training. California coordinate: PT licensure sits with the PTBC under Business and Professions Code §2600 et seq., and direct access under §2620.1 is limited to the 45-day or 12-visit framework — central red flags are never exempted by direct access and always require referral.
+
+### Español（初译待校）Resumen central
+
+Dos cadenas de lectura organizan el artículo. Primero, separar lo periférico de lo central: el nistagmo unidireccional que se suprime con la fijación, el vértigo giratorio y los síntomas óticos apuntan a lo periférico, mientras el nistagmo cambiante o vertical, la desviación skew, la inestabilidad troncal grave y los signos de tronco o cerebelo son alertas centrales: derivar primero para descartar ictus; en el síndrome vestibular agudo, un impulso cefálico normal es en sí el hallazgo preocupante según el marco HINTS. Segundo, emparejar el VPPB con su canal: Dix-Hallpike y maniobra de Epley para el canal posterior, prueba de rotación en supino y maniobras de rodamiento para el horizontal, con Brandt-Daroff solo como complemento domiciliario. La hipofunción vestibular unilateral sigue en cambio la compensación vestibular: estabilización de la mirada VOR (×1 y ×2), habituación y entrenamiento progresivo del equilibrio y la marcha. Coordenada de California: la licencia de PT depende de la PTBC según el Código de Negocios y Profesiones §2600 y ss., y el acceso directo del §2620.1 se limita al marco de 45 días o 12 visitas; las alertas centrales nunca quedan exentas por el acceso directo y siempre exigen derivación.
+
+### 한국어（初译待校）핵심 요약
+
+이 글은 두 가지 판독 사슬로 정리됩니다. 첫째, 말초성과 중추성을 가릅니다. 주시로 억제되는 한 방향 안진, 회전성 현훈, 귀 증상은 말초성을 가리키고, 방향이 바뀌거나 수직인 안진, 사편위, 심한 몸통 불안정, 뇌간·소뇌 징후는 중추성 적신호이므로 먼저 뇌졸중 평가로 의뢰해야 합니다. 급성 전정증후군에서는 HINTS 틀에서 두부충동검사가 정상인 것 자체가 걱정스러운 결과입니다. 둘째, BPPV를 해당 반고리관에 맞춥니다. 후반고리관은 Dix-Hallpike 검사와 Epley 술기, 수평반고리관은 앙와위 회전 검사와 회전형 술기를 쓰고, Brandt-Daroff는 가정 보조법일 뿐입니다. 일측 전정기능저하는 대신 전정 보상을 따릅니다. VOR 주시 안정(×1, ×2), 습관화, 단계적 균형·보행 훈련입니다. 캘리포니아 좌표: PT 면허는 사업·직업법전 제2600조 이하로 PTBC가 관리하고, 제2620.1조의 직접 접근은 45일 또는 12회 방문 틀로 제한되며, 중추성 적신호는 직접 접근으로 면제되지 않고 언제나 의뢰가 필요합니다.
+
+### Tiếng Việt（初译待校）Tóm tắt cốt lõi
+
+Hai chuỗi đọc tổ chức bài viết. Thứ nhất, tách ngoại biên khỏi trung ương: rung giật nhãn cầu một chiều bị ức chế khi nhìn cố định, chóng mặt quay và triệu chứng tai hướng về ngoại biên, trong khi rung giật đổi chiều hoặc dọc, lệch skew, mất vững thân mình nặng và dấu hiệu thân não hoặc tiểu não là cờ đỏ trung ương — chuyển đi đánh giá đột quỵ trước; trong hội chứng tiền đình cấp, nghiệm pháp đẩy đầu bình thường tự nó là kết quả đáng lo theo khung HINTS. Thứ hai, ghép BPPV với đúng ống bán khuyên: nghiệm pháp Dix-Hallpike và thủ thuật Epley cho ống sau, nghiệm pháp lăn ngửa và các thủ thuật lăn cho ống ngang, còn Brandt-Daroff chỉ là hỗ trợ tại nhà. Giảm chức năng tiền đình một bên đi theo bù trừ tiền đình: ổn định ánh nhìn VOR (nhìn ×1 và ×2), quen dần, và tập thăng bằng cùng dáng đi theo cấp độ. Tọa độ California: giấy phép PT do PTBC quản theo Bộ luật Kinh doanh và Nghề nghiệp §2600 trở đi, và tiếp cận trực tiếp theo §2620.1 giới hạn trong khung 45 ngày hoặc 12 lần khám — cờ đỏ trung ương không bao giờ được miễn nhờ tiếp cận trực tiếp và luôn bắt buộc chuyển tuyến.
+
+### हिन्दी（初译待校）मुख्य सारांश
+
+इस लेख को दो पठन-शृंखलाएँ व्यवस्थित करती हैं। पहली, परिधीय को केंद्रीय से अलग करें: दृष्टि-स्थिरीकरण से दबने वाला एकदिशीय निस्टैग्मस, घूर्णी चक्कर और कान के लक्षण परिधीय की ओर इशारा करते हैं, जबकि दिशा बदलने वाला या ऊर्ध्वाधर निस्टैग्मस, skew deviation, धड़ की गंभीर अस्थिरता और मस्तिष्क-तना या अनुमस्तिष्क संकेत केंद्रीय चेतावनियाँ हैं — पहले स्ट्रोक-मूल्यांकन हेतु भेजें; तीव्र वेस्टिबुलर सिंड्रोम में HINTS ढाँचे के तहत सामान्य हेड-इम्पल्स परीक्षण स्वयं चिंताजनक परिणाम है। दूसरी, BPPV को उसकी नलिका से जोड़ें: पश्च नलिका के लिए Dix-Hallpike परीक्षण व Epley युक्ति, क्षैतिज नलिका के लिए supine roll test व रोल-प्रकार युक्तियाँ, और Brandt-Daroff केवल घरेलू सहायक है। एकपार्श्वीय वेस्टिबुलर अल्पक्रिया इसके बजाय वेस्टिबुलर क्षतिपूर्ति का पालन करती है: VOR दृष्टि-स्थिरीकरण (×1 व ×2 देखना), अभ्यस्तता, और क्रमिक संतुलन व चाल प्रशिक्षण। कैलिफ़ोर्निया निर्देशांक: PT लाइसेंस व्यवसाय व पेशा संहिता §2600 आगे के तहत PTBC के पास है, और §2620.1 का प्रत्यक्ष अभिगम 45 दिन या 12 विज़िट के ढाँचे तक सीमित है — केंद्रीय चेतावनियाँ प्रत्यक्ष अभिगम से कभी छूट नहीं पातीं और हमेशा रेफ़रल माँगती हैं।

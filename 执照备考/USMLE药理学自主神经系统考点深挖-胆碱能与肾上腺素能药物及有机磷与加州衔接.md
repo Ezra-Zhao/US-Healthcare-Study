@@ -52,3 +52,34 @@ Bảng thứ hai ghép ngộ độc với thuốc giải và xuất hiện gần
 
 > 声明：本文为个人学习笔记，不构成医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not medical advice.
+
+
+---
+
+## 补译增量（2026-12-10 18:55轮）
+
+> 补译说明：本篇正文各节已有西班牙语、韩语、越南语与印地语段落，但全篇缺印地语标准标记「हिन्दी」字样（实查 grep「हिन्दी」为 0），本节按六语核心摘要形式补齐标记与收口摘要，后四语标初译待校，原文不改。
+
+### 中文核心摘要
+
+本篇两条主线：一是受体地图——交感 α1（Gq，血管收缩、扩瞳）、α2（Gi，突触前抑制）、β1（Gs，心脏与肾素）、β2（Gs，支气管舒张等）、β3 与副交感 M1/M2/M3、N 型受体先行，拟胆碱、抗胆碱、拟交感与阻断药全部挂回这张表，经典陷阱是 β 阻断掩盖低血糖症状与突然停药反跳；二是中毒—解毒配对——有机磷抑制胆碱酯酶且会老化，阿托品只管毒蕈碱样表现、肟类在老化前复活酶体管烟碱样肌无力，抗胆碱中毒用能过血脑屏障的毒扁豆碱，β 阻断过量用胰高血糖素。加州差异在执照路径（Medical Board of California、国际毕业生 PTL）而不在药理考卷本身。
+
+### English Core Summary
+
+Two threads run through this article. First, the receptor map comes before any drug list: sympathetic α1 (Gq — vasoconstriction, mydriasis), α2 (Gi — presynaptic inhibition), β1 (Gs — heart and renin), β2 (Gs — bronchodilation and related effects), and β3, against parasympathetic M1/M2/M3 and nicotinic receptors; cholinomimetics, anticholinergics, sympathomimetics, and blockers all hang on that map, with β-blockade masking hypoglycemia and rebound after abrupt withdrawal as classic traps. Second, poisoning–antidote pairs: organophosphates inhibit cholinesterase and then age, atropine covers muscarinic signs only, oximes reactivate the enzyme before aging and address nicotinic weakness, physostigmine — which crosses the blood–brain barrier — reverses anticholinergic poisoning, and glucagon treats β-blocker overdose. The California difference lies in the licensing route (Medical Board of California; the PTL pathway for international graduates), not in a separate pharmacology paper.
+
+### Español（初译待校）Resumen central
+
+Dos hilos recorren el artículo. Primero, el mapa de receptores va antes que cualquier lista de fármacos: simpático α1 (Gq — vasoconstricción, midriasis), α2 (Gi — inhibición presináptica), β1 (Gs — corazón y renina), β2 (Gs — broncodilatación y efectos afines) y β3, frente a los receptores muscarínicos M1/M2/M3 y nicotínicos; colinomiméticos, anticolinérgicos, simpaticomiméticos y bloqueantes cuelgan todos de ese mapa, con dos trampas clásicas: el β-bloqueo enmascara los síntomas de hipoglucemia y el rebote al suspender de golpe. Segundo, las parejas tóxico–antídoto: los organofosforados inhiben la colinesterasa y luego envejecen, la atropina cubre solo lo muscarínico, las oximas reactivan la enzima antes del envejecimiento y tratan la debilidad nicotínica, la fisostigmina —que cruza la barrera hematoencefálica— revierte la intoxicación anticolinérgica y el glucagón trata la sobredosis de β-bloqueantes. La diferencia de California está en la ruta de licencia (Medical Board of California; vía PTL para graduados internacionales), no en un examen de farmacología propio.
+
+### 한국어（初译待校）핵심 요약
+
+이 글은 두 줄기로 구성됩니다. 첫째, 수용체 지도가 어떤 약물 목록보다 먼저입니다. 교감 α1(Gq — 혈관수축, 산동), α2(Gi — 시냅스 전 억제), β1(Gs — 심장과 레닌), β2(Gs — 기관지 확장 등), β3와, 부교감 M1/M2/M3 및 니코틴 수용체를 대조하면 콜린작용제, 항콜린제, 교감작용제, 차단제가 모두 이 지도에 걸리고, 고전적 함정은 β차단이 저혈당 증상을 가리는 것과 갑작스러운 중단 시 반동입니다. 둘째, 중독-해독제 짝입니다. 유기인은 콜린에스테라제를 억제하고 이어 노화가 진행되며, 아트로핀은 무스카린성 소견만 다루고, 옥심은 노화 전에 효소를 재활성화해 니코틴성 근력 저하를 다루며, 혈액뇌장벽을 통과하는 피소스티그민이 항콜린 중독을 되돌리고, 글루카곤이 β차단제 과량을 치료합니다. 캘리포니아의 차이는 약리학 별도 시험이 아니라 면허 경로(Medical Board of California, 국제 졸업생의 PTL 경로)에 있습니다.
+
+### Tiếng Việt（初译待校）Tóm tắt cốt lõi
+
+Hai sợi chỉ chạy suốt bài. Thứ nhất, bản đồ thụ thể đi trước mọi danh sách thuốc: giao cảm α1 (Gq — co mạch, giãn đồng tử), α2 (Gi — ức chế tiền synap), β1 (Gs — tim và renin), β2 (Gs — giãn phế quản và các tác dụng liên quan) và β3, đối chiếu với các thụ thể muscarinic M1/M2/M3 và nicotinic; thuốc giống cholin, kháng cholin, giống giao cảm và thuốc chẹn đều treo trên bản đồ đó, với hai bẫy kinh điển là chẹn β che lấp triệu chứng hạ đường huyết và phản ứng dội khi ngừng đột ngột. Thứ hai, các cặp ngộ độc–thuốc giải: organophosphate ức chế cholinesterase rồi lão hóa, atropine chỉ xử lý phần muscarinic, oxime tái hoạt hóa enzym trước lão hóa và xử lý yếu cơ nicotinic, physostigmine — qua được hàng rào máu–não — đảo ngược ngộ độc kháng cholin, và glucagon trị quá liều chẹn β. Khác biệt của California nằm ở lộ trình cấp phép (Medical Board of California; lộ trình PTL cho sinh viên quốc tế), không nằm ở một bài thi dược lý riêng.
+
+### हिन्दी（初译待校）मुख्य सारांश
+
+इस लेख में दो सूत्र चलते हैं। पहला, रिसेप्टर मानचित्र किसी भी दवा-सूची से पहले आता है: सिम्पैथेटिक α1 (Gq — वाहिका-संकुचन, पुतली-विस्तार), α2 (Gi — प्रीसिनैप्टिक अवरोध), β1 (Gs — हृदय व रेनिन), β2 (Gs — श्वसनी-विस्तार आदि) और β3, के सामने पैरासिम्पैथेटिक M1/M2/M3 व निकोटिनिक रिसेप्टर; cholinomimetic, anticholinergic, sympathomimetic और अवरोधक सभी उसी मानचित्र पर टिकते हैं, और दो क्लासिक जाल हैं — β-अवरोध निम्न रक्त-शर्करा के लक्षण छिपाता है और अचानक बंद करने पर rebound होता है। दूसरा, विषाक्तता–प्रतिविष जोड़े: organophosphate cholinesterase को रोकते हैं और फिर aging होता है, atropine केवल muscarinic लक्षण संभालता है, oxime aging से पहले एंज़ाइम को पुनः सक्रिय कर nicotinic दुर्बलता संभालते हैं, रक्त-मस्तिष्क बाधा पार करने वाला physostigmine anticholinergic विषाक्तता को उलटता है, और glucagon β-अवरोधक अधिक मात्रा का उपचार करता है। कैलिफ़ोर्निया का अंतर किसी अलग औषध-विज्ञान परीक्षा में नहीं, लाइसेंस-मार्ग (Medical Board of California; अंतरराष्ट्रीय स्नातकों का PTL मार्ग) में है।
