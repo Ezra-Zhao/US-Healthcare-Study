@@ -59,3 +59,25 @@ Quy trình đi bốn bước. Bước một, đánh giá và chốt trung tâm: 
 来源：FDA 已批准 CAR-T 产品公开说明与标签框架、FDA 基因治疗长期随访指引口径；CMS 的 CAR-T 国家覆盖框架。覆盖与中心名单以计划文件、CMS 与 DHCS 当期文本为准。
 
 声明：个人学习笔记，不构成医疗建议；具体治疗以接诊专科团队判断为准。
+
+---
+
+## 补译增量（2026-12-11 12:55轮）
+
+### 中文
+核心摘要：CAR-T 是把患者自身 T 细胞单采出来、经基因改造装上嵌合抗原受体、扩增后再回输的细胞治疗；流程四步为专科评估与资格确认、单采（leukapheresis）、等待制造期（桥接治疗按需）、清淋化疗后回输与住院监测。回输后重点监测细胞因子释放综合征（CRS）与神经毒性，须在有处理经验的授权治疗中心完成；长期随访按 FDA 基因治疗口径可长达 15 年量级。费用由产品、住院与并发症处理多段构成，事先授权与中心网络地位先行确认，加州患者另查 Medi-Cal 与 DHCS 当期覆盖文本。
+
+### English
+Core summary: CAR-T therapy collects the patient's own T cells by leukapheresis, genetically engineers them with a chimeric antigen receptor, expands them, and reinfuses them. The four steps are specialist evaluation and eligibility, collection, a manufacturing wait (with bridging therapy as needed), and lymphodepleting chemotherapy followed by infusion and inpatient monitoring. Post-infusion monitoring centers on cytokine release syndrome (CRS) and neurotoxicity at an authorized treatment center; long-term follow-up under FDA gene-therapy guidance can run to about 15 years. Costs span product, hospitalization, and complication care, so prior authorization and center network status come first; California patients should also check current Medi-Cal and DHCS coverage texts.
+
+### Español（初译待校）
+Resumen central: la terapia CAR-T extrae los linfocitos T del propio paciente por leucaféresis, los modifica genéticamente con un receptor de antígeno quimérico, los expande y los reinfunde. Los cuatro pasos son evaluación especializada y elegibilidad, extracción, espera de fabricación (con terapia puente según necesidad) y quimioterapia de linfodepleción seguida de infusión y monitoreo hospitalario. Tras la infusión se vigilan el síndrome de liberación de citocinas (CRS) y la neurotoxicidad en un centro autorizado; el seguimiento a largo plazo según la guía de terapia génica de la FDA puede llegar a unos 15 años. Los costos abarcan producto, hospitalización y complicaciones: primero la autorización previa y la red del centro; en California, revise también los textos vigentes de Medi-Cal y DHCS.
+
+### 한국어（初译待校）
+핵심 요약: CAR-T 치료는 환자 본인의 T세포를 백혈구분리(leukapheresis)로 채집해 키메라 항원 수용체로 유전자 조작하고 증식시킨 뒤 다시 주입하는 세포치료입니다. 네 단계는 전문 평가와 자격 확인, 채집, 제조 대기(필요 시 가교 치료), 림프구 감소 화학요법 후 주입과 입원 모니터링입니다. 주입 후에는 인가된 치료센터에서 사이토카인 방출 증후군(CRS)과 신경독성을 중점 관찰하고, FDA 유전자치료 지침상 장기 추적은 약 15년에 이를 수 있습니다. 비용은 제품·입원·합병증 처치로 구성되므로 사전 승인과 센터 네트워크 지위를 먼저 확인하고, 캘리포니아 환자는 Medi-Cal과 DHCS의 현행 급여 문안도 확인하십시오.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: liệu pháp CAR-T thu thập tế bào T của chính bệnh nhân bằng gạn tách bạch cầu, biến đổi gen gắn thụ thể kháng nguyên khảm, tăng sinh rồi truyền lại. Bốn bước gồm đánh giá chuyên khoa và xác nhận đủ điều kiện, thu thập, chờ sản xuất (có thể điều trị bắc cầu khi cần), và hóa trị giảm bạch cầu lympho rồi truyền tế bào kèm theo dõi nội trú. Sau truyền, theo dõi trọng tâm là hội chứng giải phóng cytokine (CRS) và độc tính thần kinh tại trung tâm điều trị được ủy quyền; theo dõi dài hạn theo hướng dẫn liệu pháp gen của FDA có thể tới khoảng 15 năm. Chi phí gồm sản phẩm, nằm viện và xử trí biến chứng, nên xác nhận ủy quyền trước và tình trạng mạng lưới của trung tâm trước; bệnh nhân California kiểm tra thêm văn bản bao phủ hiện hành của Medi-Cal và DHCS.
+
+### हिन्दी（初译待校）
+मुख्य सार: CAR-T चिकित्सा रोगी की अपनी T कोशिकाओं को leukapheresis से एकत्र कर, chimeric antigen receptor से आनुवंशिक रूप से बदलकर, बढ़ाकर पुनः प्रवेश कराती है। चार चरण हैं: विशेषज्ञ मूल्यांकन व पात्रता, संग्रह, निर्माण प्रतीक्षा (आवश्यकतानुसार bridging therapy), और lymphodepleting chemotherapy के बाद infusion व अस्पताल निगरानी। Infusion के बाद cytokine release syndrome (CRS) व neurotoxicity की निगरानी अधिकृत उपचार केंद्र पर होती है; FDA gene-therapy मार्गदर्शन के अनुसार दीर्घकालिक अनुवर्ती लगभग 15 वर्ष तक हो सकता है। लागत में उत्पाद, अस्पताल व जटिलता-देखभाल शामिल हैं, इसलिए prior authorization व केंद्र की network स्थिति पहले सुनिश्चित करें; California के रोगी Medi-Cal व DHCS के वर्तमान coverage पाठ भी देखें।
