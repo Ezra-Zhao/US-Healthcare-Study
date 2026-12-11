@@ -50,3 +50,20 @@ Hãy quyết theo nguy cơ. Nếu trẻ, không triệu chứng và mới khám 
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not legal, tax, or medical advice.
+
+
+## 补译增量（2026-12-10 20:55轮）六语核心摘要
+
+中文：配镜时被推荐的眼底照相（CPT 92250）与筛查 OCT 是可选筛查加项，不是配镜必经步骤：常规视力检查走 vision plan，屈光测定（CPT 92015）常单独计费，无医学指征的筛查成像一般不走视力计划、医疗险也多不覆盖，故以自付出现。筛查照片能留基线，但未散瞳成像看不到全部周边视网膜，不能替代散瞳眼底检查；出现视力变化、飞蚊闪光等症状时应走医疗险的医学眼科检查通道，而不是再买一张筛查照片。
+
+English: The fundus photography (CPT 92250) and screening OCT offered at a glasses fitting are optional screening add-ons, not required steps: the routine vision exam runs through the vision plan, refraction (CPT 92015) is often billed separately, and screening imaging without a medical indication is usually covered by neither the vision plan nor medical insurance, which is why it appears as a cash add-on. A screening image can set a baseline, but undilated imaging cannot see the full peripheral retina and does not replace a dilated fundus exam; with symptoms such as vision changes, floaters, or flashes, the right route is a medical eye exam under medical insurance, not another screening photo.
+
+Español (初译待校): La fotografía de fondo de ojo (CPT 92250) y el OCT de cribado que se ofrecen al graduarse la vista son complementos opcionales de cribado, no pasos obligatorios: el examen visual rutinario va por el plan de visión, la refracción (CPT 92015) suele facturarse aparte, y la imagen de cribado sin indicación médica no la cubre normalmente ni el plan de visión ni el seguro médico, por lo que aparece como pago en efectivo. Una imagen de cribado puede fijar una línea base, pero la imagen sin dilatar no ve toda la retina periférica y no sustituye el examen de fondo con dilatación; ante síntomas como cambios de visión, moscas volantes o destellos, la vía correcta es el examen oftalmológico médico con el seguro médico, no otra foto de cribado. (初译待校)
+
+한국어 (초역·검토 대기): 안경 맞춤 때 권유받는 안저 촬영(CPT 92250)과 선별 OCT는 선택적 선별 추가 항목이지 필수 단계가 아닙니다. 정기 시력 검사는 비전 플랜으로, 굴절 검사(CPT 92015)는 별도 청구되는 경우가 많고, 의학적 적응증 없는 선별 영상은 비전 플랜도 의료보험도 대개 보장하지 않아 자비 항목으로 등장합니다. 선별 사진은 기준선을 남길 수 있지만, 산동하지 않은 영상은 주변부 망막 전체를 볼 수 없어 산동 안저 검사를 대체하지 못합니다. 시력 변화, 비문, 번쩍임 같은 증상이 있으면 선별 사진을 또 사는 것이 아니라 의료보험의 의학적 안과 검사 경로로 가야 합니다. (초역·검토 대기)
+
+Tiếng Việt (bản dịch sơ bộ): Chụp đáy mắt (CPT 92250) và OCT sàng lọc được mời chào khi đo kính là hạng mục sàng lọc tùy chọn, không phải bước bắt buộc: khám thị lực thường quy đi qua kế hoạch thị lực, đo khúc xạ (CPT 92015) thường tính phí riêng, và hình ảnh sàng lọc không có chỉ định y tế thường không được kế hoạch thị lực hay bảo hiểm y tế chi trả, nên nó xuất hiện dưới dạng tự trả. Ảnh sàng lọc có thể lập đường nền, nhưng chụp không giãn đồng tử không thấy hết võng mạc ngoại vi và không thay thế khám đáy mắt có giãn đồng tử; khi có triệu chứng như thay đổi thị lực, ruồi bay hay chớp sáng, lối đi đúng là khám mắt y khoa theo bảo hiểm y tế, không phải mua thêm một ảnh sàng lọc nữa. (bản dịch sơ bộ)
+
+हिन्दी (प्रारंभिक अनुवाद): चश्मा बनवाते समय पेश की जाने वाली फ़ंडस फ़ोटोग्राफ़ी (CPT 92250) और स्क्रीनिंग OCT वैकल्पिक स्क्रीनिंग ऐड-ऑन हैं, अनिवार्य चरण नहीं: नियमित दृष्टि परीक्षण विज़न प्लान से चलता है, अपवर्तन (CPT 92015) प्रायः अलग से बिल होता है, और बिना चिकित्सकीय संकेत की स्क्रीनिंग इमेजिंग सामान्यतः न विज़न प्लान से और न चिकित्सा बीमा से कवर होती है, इसलिए वह नकद ऐड-ऑन के रूप में आती है। स्क्रीनिंग छवि आधार-रेखा बना सकती है, परंतु बिना फैलाए ली गई छवि पूरी परिधीय रेटिना नहीं देख सकती और फैलाए हुए फ़ंडस परीक्षण का विकल्प नहीं है; दृष्टि परिवर्तन, फ़्लोटर्स या चमक जैसे लक्षण हों तो सही मार्ग एक और स्क्रीनिंग फ़ोटो नहीं, बल्कि चिकित्सा बीमा के तहत चिकित्सकीय नेत्र परीक्षण है। (प्रारंभिक अनुवाद)
+
+声明：本文为个人学习笔记，不构成医疗建议。
