@@ -462,3 +462,28 @@ Español（初译待校）：El NCLEX-RN pertenece al NCSBN, lo administra Pears
 Tiếng Việt（初译待校）: NCLEX-RN do NCSBN sở hữu, Pearson VUE tổ chức theo hình thức thích ứng CAT; ở California nộp đơn cho BRN qua BreEZe, nhận ATT rồi đặt lịch thi.
 
 हिन्दी（初译待校）: NCLEX-RN का स्वामित्व NCSBN के पास है और Pearson VUE इसे CAT प्रारूप में आयोजित करता है; कैलिफ़ोर्निया में BreEZe से BRN को आवेदन कर ATT मिलने पर परीक्षा निर्धारित होती है।
+
+
+---
+
+## 补译增量（2026-12-11 08:55轮）
+
+> 主题：NCLEX 总览——六语核心摘要补齐（标准语言标记：中文／English／Español／한국어／Tiếng Việt／हिन्दी，后四语标初译待校），原文段落未改动。
+
+### 中文
+NCLEX 由 NCSBN 管理、Pearson VUE 施测，采用计算机自适应（CAT）与临床判断测量模型；加州考生须经 Board of Registered Nursing 审核资格后取得 ATT 方可预约。
+
+### English
+The NCLEX is administered by NCSBN through Pearson VUE using computerized adaptive testing (CAT) and a clinical judgment measurement model; California candidates must be cleared by the Board of Registered Nursing and receive an ATT before scheduling.
+
+### Español（初译待校）
+El NCLEX lo administra el NCSBN mediante Pearson VUE con examen adaptativo computarizado (CAT) y un modelo de medición del juicio clínico; los candidatos de California deben ser autorizados por el Board of Registered Nursing y recibir un ATT antes de programar.
+
+### 한국어（初译待校）
+NCLEX는 NCSBN이 Pearson VUE를 통해 컴퓨터 적응형 시험(CAT)과 임상판단 측정 모델로 시행하며, 캘리포니아 응시자는 Board of Registered Nursing의 자격 심사를 거쳐 ATT를 받아야 예약할 수 있다.
+
+### Tiếng Việt（初译待校）
+NCLEX do NCSBN quản lý qua Pearson VUE với hình thức thi thích ứng trên máy tính (CAT) và mô hình đo lường phán đoán lâm sàng; thí sinh California phải được Board of Registered Nursing xét đủ điều kiện và nhận ATT trước khi đặt lịch.
+
+### हिन्दी（初译待校）
+NCLEX का संचालन NCSBN, Pearson VUE के माध्यम से कंप्यूटर अनुकूली परीक्षण (CAT) व नैदानिक निर्णय मापन मॉडल से करता है; कैलिफ़ोर्निया अभ्यर्थियों को Board of Registered Nursing से पात्रता स्वीकृति के बाद ATT मिलने पर ही बुकिंग मिलती है।
