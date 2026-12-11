@@ -49,3 +49,19 @@ Tiếp theo là ranh giới điều trị và liên kết California. Với hạ
 > 고지: 개인 학습 노트이며 의료 자문이 아닙니다. 증례는 전적으로 가상의 교육용 증례입니다.
 > Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn y tế. Ca bệnh hoàn toàn hư cấu, phục vụ giảng dạy.
 > अस्वीकरण: व्यक्तिगत अध्ययन नोट्स, चिकित्सा सलाह नहीं है। मामला पूरी तरह काल्पनिक और शिक्षण हेतु है।
+
+---
+
+## 补译增量（2026-12-11 01:55轮）
+
+**中文核心摘要**：低血糖快、高血糖慢是第一分轨——低血糖意识改变、出汗湿冷、貌似醉酒，先测血糖再处置；能吞咽且能保护气道才给口服葡萄糖，不能吞咽者嘴里不塞任何东西、保气道防误吸并请求 ALS。DKA 看 Kussmaul 呼吸与烂苹果味、HHS 看重度脱水与意识障碍，两者在 EMT 层级都只有支持治疗与转运、没有现场降糖药。加州坐标：血糖测定与口服葡萄糖在 22 CCR 第 100063 条 EMT 基本范围内，具体条件服从 LEMSA 协议；NREMT 是考试门、本地认证才是执业门。
+
+**English summary**: Hypoglycemia is fast and hyperglycemia is slow — that is the first split: altered mentation, sweating and clammy skin that can look like intoxication call for a glucose check before action; oral glucose only for a patient who can swallow and protect the airway, nothing by mouth otherwise — protect the airway, guard against aspiration, and request ALS. DKA shows Kussmaul breathing and fruity breath; HHS shows severe dehydration and altered mentation; at EMT level both get supportive care and transport only, with no field sugar-lowering drug. California: glucose testing and oral glucose sit in the EMT basic scope under 22 CCR §100063, with conditions set by LEMSA protocol; NREMT is the exam gate, local certification the practice gate.
+
+**Español (初译待校)**: La hipoglucemia es rápida y la hiperglucemia lenta: alteración mental, sudor y piel húmeda que pueden parecer embriaguez exigen medir la glucemia antes de actuar; glucosa oral solo si el paciente puede tragar y proteger la vía aérea — si no, nada por boca, proteger la vía aérea y pedir ALS. La CAD muestra respiración de Kussmaul y aliento afrutado; el EHH, deshidratación grave y alteración mental; en el nivel EMT ambos reciben solo apoyo y traslado. California: la medición de glucemia y la glucosa oral están en el alcance básico del EMT según 22 CCR §100063, con condiciones del protocolo LEMSA; NREMT es la puerta del examen y la certificación local la de la práctica.
+
+**한국어 (초역·검토 대기)**: 저혈당은 빠르고 고혈당은 느립니다. 의식 변화, 발한과 축축한 피부가 나타나 취한 것처럼 보이면 처치 전에 혈당부터 측정하세요. 삼킬 수 있고 기도를 보호할 수 있는 환자에게만 경구 포도당을 주고, 그렇지 않으면 입에 아무것도 넣지 말고 기도를 보호하며 흡인을 막고 ALS를 요청합니다. DKA는 Kussmaul 호흡과 과일향 숨결, HHS는 심한 탈수와 의식 장애가 특징이며, EMT 단계에서는 둘 다 지지요법과 이송만 있고 현장 혈당강하약은 없습니다. 캘리포니아: 혈당 측정과 경구 포도당은 22 CCR §100063의 EMT 기본 범위에 있고 조건은 LEMSA 프로토콜을 따릅니다. NREMT는 시험의 문, 지역 인증이 실무의 문입니다.
+
+**Tiếng Việt (bản dịch sơ bộ)**: Hạ đường huyết đến nhanh, tăng đường huyết đến chậm: thay đổi tri giác, vã mồ hôi và da ẩm lạnh trông như say rượu thì phải đo đường huyết trước khi xử trí; chỉ cho glucose đường uống khi bệnh nhân nuốt được và bảo vệ được đường thở — nếu không, không đưa gì qua miệng, bảo vệ đường thở, phòng hít sặc và yêu cầu ALS. DKA có thở Kussmaul và hơi thở mùi trái cây; HHS có mất nước nặng và rối loạn tri giác; ở cấp EMT cả hai chỉ được chăm sóc hỗ trợ và vận chuyển, không có thuốc hạ đường huyết tại hiện trường. California: đo đường huyết và glucose đường uống nằm trong phạm vi cơ bản của EMT theo 22 CCR §100063, điều kiện theo giao thức LEMSA; NREMT là cửa thi, chứng nhận địa phương là cửa hành nghề.
+
+**हिन्दी (प्रारंभिक अनुवाद)**: हाइपोग्लाइसीमिया तेज़ आता है, हाइपरग्लाइसीमिया धीरे — बदली मानसिक स्थिति, पसीना और चिपचिपी त्वचा जो नशे जैसी लगे, तो कार्रवाई से पहले ग्लूकोज़ मापें; मुँह से ग्लूकोज़ केवल उसी रोगी को दें जो निगल सके और वायुमार्ग की रक्षा कर सके — वरना मुँह में कुछ न दें, वायुमार्ग सुरक्षित रखें, एस्पिरेशन से बचाएँ और ALS बुलाएँ। DKA में Kussmaul श्वास और फल-जैसी गंध, HHS में गंभीर निर्जलीकरण और बदली चेतना दिखती है; EMT स्तर पर दोनों में केवल सहायक देखभाल और परिवहन है, मैदान में शर्करा घटाने वाली दवा नहीं। कैलिफ़ोर्निया: ग्लूकोज़ मापन और मौखिक ग्लूकोज़ 22 CCR §100063 के तहत EMT के मूल दायरे में हैं, शर्तें LEMSA प्रोटोकॉल से तय होती हैं; NREMT परीक्षा का द्वार है, स्थानीय प्रमाणन अभ्यास का द्वार।
