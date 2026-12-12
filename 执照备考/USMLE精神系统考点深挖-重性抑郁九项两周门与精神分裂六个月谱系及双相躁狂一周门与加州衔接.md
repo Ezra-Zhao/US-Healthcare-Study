@@ -73,3 +73,19 @@ Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn. (初译待
 स्किज़ोफ्रेनिया दो-परत घड़ी पर चलता है: पूर्ववर्ती और अवशिष्ट चरणों सहित कुल कम से कम छह माह का Verlauf, जिसमें कम से कम एक माह सक्रिय-चरण लक्षण हों — भ्रम, मतिभ्रम, अव्यवस्थित वाणी, गंभीर रूप से अव्यवस्थित या कैटाटोनिक व्यवहार, और नकारात्मक लक्षणों में से दो या अधिक, जिनमें कम से कम एक भ्रम, मतिभ्रम या अव्यवस्थित वाणी हो। छोटी अवधि पर नाम बदल जाता है: एक माह से कम संक्षिप्त मनोविकृति विकार; एक से छह माह स्किज़ोफ्रेनिफ़ॉर्म विकार। द्विध्रुवी I उन्मादी प्रकरण पर टिका है: कम से कम एक सप्ताह (अस्पताल में भर्ती होने पर कोई भी अवधि) ऊँची या चिड़चिड़ी मनोदशा के साथ बढ़ी हुई गतिविधि या ऊर्जा, और DIGFAST-प्रकार की सात विशेषताओं में से कम से कम तीन (यदि मनोदशा केवल चिड़चिड़ी हो तो चार)। द्विध्रुवी II अल्प-उन्माद (कम से कम चार दिन, बिना स्पष्ट हानि के) और एक प्रमुख अवसाद प्रकरण का संयोजन है। कैलिफ़ोर्निया में USMLE के अतिरिक्त कोई राज्य परीक्षा नहीं है: तीनों Step के बाद Medical Board of California से लाइसेंस मिलता है, स्नातकोत्तर प्रशिक्षण आवश्यकताएँ बोर्ड के वर्तमान प्रकाशन अनुसार होती हैं। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, सलाह नहीं हैं। (初译待校)
+
+---
+
+## 补译增量（2026-12-11 20:55轮）
+
+中文核心摘要：时间门是精神科考点的骨架——重性抑郁发作须九项症状中至少五项（含抑郁心境或兴趣丧失其一）持续至少两周；躁狂发作至少一周（或需住院），轻躁狂至少四天且不伴显著功能损害；精神分裂症须活动期症状加功能下降、病程总计至少六个月（含前驱与残余期），不足六个月而似精神分裂者归精神分裂样障碍（一至六个月）、不足一个月归短暂精神病性障碍。自杀风险评估与安全计划在任何时间门之前先行，不写剂量。
+
+English core summary: Duration thresholds are the skeleton of psychiatry items — a major depressive episode needs at least five of nine symptoms, including depressed mood or anhedonia, for at least two weeks; mania lasts at least one week (or requires hospitalization), hypomania at least four days without marked impairment; schizophrenia requires active-phase symptoms with functional decline over a total course of at least six months including prodromal and residual phases, with schizophreniform disorder at one to six months and brief psychotic disorder under one month. Suicide risk assessment and safety planning come before any duration threshold; no dosages are given.
+
+Resumen en español (初译待校): Los umbrales temporales son el esqueleto: episodio depresivo mayor, al menos cinco de nueve síntomas —incluidos ánimo deprimido o anhedonia— durante dos semanas; manía, al menos una semana; hipomanía, al menos cuatro días sin deterioro marcado; esquizofrenia, curso total de al menos seis meses, con trastorno esquizofreniforme de uno a seis meses y trastorno psicótico breve bajo un mes. La evaluación del riesgo suicida va primero; sin dosis. (初译待校)
+
+한국어 핵심 요약 (초역, 교정 대기): 기간 문턱이 정신과 문항의 뼈대입니다—주요우울 삽화는 아홉 증상 중 다섯 이상(우울 기분이나 무쾌감 중 하나 포함)이 최소 2주, 조증은 최소 1주(또는 입원 필요), 경조증은 뚜렷한 손상 없이 최소 4일, 조현병은 전구·잔여기를 포함해 총 6개월 이상이며 1–6개월은 조현양상장애, 1개월 미만은 단기 정신병적 장애입니다. 자살 위험 평가가 어떤 기간 문턱보다 먼저입니다. 용량은 쓰지 않습니다. (초역, 교정 대기)
+
+Tóm tắt tiếng Việt (Bản dịch sơ bộ, chờ hiệu đính): Ngưỡng thời gian là khung xương của câu hỏi tâm thần: giai đoạn trầm cảm nặng cần ít nhất năm trong chín triệu chứng, gồm khí sắc trầm hoặc mất hứng thú, kéo dài ít nhất hai tuần; hưng cảm ít nhất một tuần, hưng cảm nhẹ ít nhất bốn ngày không suy giảm rõ rệt; tâm thần phân liệt cần tổng diễn tiến ít nhất sáu tháng kể cả giai đoạn tiền triệu và tồn dư, dạng phân liệt từ một đến sáu tháng và rối loạn loạn thần ngắn dưới một tháng. Đánh giá nguy cơ tự sát đi trước mọi ngưỡng; không ghi liều lượng. (Bản dịch sơ bộ)
+
+हिन्दी सारांश (प्रारंभिक अनुवाद, संशोधन लंबित): अवधि सीमाएँ मनोचिकित्सा प्रश्नों की रीढ़ हैं—प्रमुख अवसाद प्रकरण में नौ लक्षणों में से कम से कम पाँच, जिनमें उदास मनोदशा या रुचि-हानि शामिल हो, कम से कम दो सप्ताह; उन्माद कम से कम एक सप्ताह, अल्पोन्माद कम से कम चार दिन बिना स्पष्ट हानि के; सिज़ोफ्रेनिया में पूर्ववर्ती व अवशिष्ट चरणों सहित कुल कम से कम छह महीने, एक से छह महीने पर सिज़ोफ्रेनिफ़ॉर्म और एक महीने से कम पर संक्षिप्त मनोविकृति विकार। आत्महत्या जोखिम मूल्यांकन सबसे पहले; खुराक नहीं दी गई। (प्रारंभिक अनुवाद)
