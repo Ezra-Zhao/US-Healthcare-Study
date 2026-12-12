@@ -41,3 +41,25 @@ Chẩn đoán phân biệt ba ô: chỉ cư trú (sàng lọc dương tính, kh�
 
 ### हिन्दी（初译待校）
 तीन-खाना विभेदक: केवल उपनिवेशन (पॉज़िटिव स्क्रीन, शोथ-लक्षण नहीं) — सावधानियाँ व निगरानी, उपचार नहीं; सतही चीरा-संक्रमण (लाली व स्राव चीरे तक सीमित, हल्का तापमान) — इस मामले का स्थान: संपर्क सावधानियाँ, आदेशानुसार उपचार, घाव-स्राव व ड्रेसिंग मूल्यांकन; गहरा/अंग-स्थान संक्रमण या जीवाणुरक्तता (कंपकंपी सहित तेज़ बुखार, अचानक बढ़ा दर्द, घाव खुलना, रक्तगतिक अस्थिरता) — तुरंत बढ़ाएँ: रक्त-संवर्धन, तत्काल शल्य व संक्रामक-रोग परामर्श, सेप्सिस मार्ग। उपनिवेशन-मुक्ति (जैसे नाक-उपचार) केवल संक्रमण-रोकथाम व prescriber के निर्देश पर चलती है, वार्ड की अपनी दिनचर्या से नहीं। पुनः-जाँच सूची: संकेत व सामग्री स्थान पर, उपकरण सचमुच समर्पित, परिवार पहनना-उतारना व हाथ-स्वच्छता में सक्षम, परिवहन-सूचनाएँ दर्ज, संवर्धन व तापमान-वक्र की समीक्षा। छुट्टी-शिक्षा चक्र बंद करती है: घाव-निगरानी बिंदु, वापसी-संकेत (बुखार, स्राव का अचानक बढ़ना, फैलती लाली), घर पर तौलिए साझा न करना और घाव ढका रखना — अस्पताल के पृथक्करण तर्क का घर पर चलने योग्य रूप।
+
+---
+
+## 补译增量（2026-12-12 01:55轮）
+
+### 中文核心摘要
+本篇核心：MRSA 鼻筛阳性只是定植、不是感染，筛查阳性本身不构成用抗菌药的理由；感染的判定靠局部炎症征象（红、肿、热、痛、渗液）叠加全身反应与伤口培养。处置顺序是先立接触隔离（单间或同菌同室、手套加隔离衣、设备专用、门口标识），再按医嘱治疗与评估伤口，并通知感染预防团队登记与评估病区筛查。家属与转运环节同守隔离逻辑：手卫生与穿脱教学、接收科室预先通知、伤口全程覆盖。
+
+### English Core Summary
+Core of this case: a positive nasal MRSA screen means colonization, not infection, and a positive screen alone never justifies antimicrobials; infection is judged by local inflammatory signs (redness, swelling, warmth, pain, drainage) read together with the systemic response and wound culture. The action order is contact precautions first (single room or cohorting with the same organism, gloves plus gown, dedicated equipment, door signage), then treatment and wound evaluation as ordered, with notification to infection prevention for line-listing and unit screening assessment. Family visits and transport follow the same isolation logic: hand-hygiene and donning/doffing teaching, advance notice to receiving departments, and the wound kept covered throughout.
+
+### Español · Resumen central（初译待校）
+Núcleo del caso: un cribado nasal positivo para MRSA es colonización, no infección, y un cribado positivo por sí solo nunca justifica antimicrobianos; la infección se juzga por los signos inflamatorios locales (enrojecimiento, hinchazón, calor, dolor, drenaje) leídos junto con la respuesta sistémica y el cultivo de la herida. El orden de acción es primero las precauciones de contacto (habitación individual o cohorte con el mismo microorganismo, guantes más bata, equipo dedicado, señal en la puerta), después el tratamiento y la evaluación de la herida según prescripción, notificando a prevención de infecciones para el registro y la valoración del cribado de la unidad. Las visitas familiares y los traslados siguen la misma lógica de aislamiento: enseñanza de higiene de manos y de colocación y retirada del equipo, aviso previo a los servicios receptores y herida cubierta en todo momento.
+
+### 한국어 · 핵심 요약（初译待校）
+본 사례의 핵심: MRSA 코 선별 양성은 감염이 아니라 집락화이며, 선별 양성만으로는 항균제 사용 이유가 되지 않습니다. 감염 판단은 국소 염증 징후(발적·부종·열감·통증·배액)에 전신 반응과 상처 배양을 함께 읽어 내립니다. 행동 순서는 접촉주의가 먼저입니다(1인실 또는 동일 균 동실, 장갑＋가운, 전용 기구, 문 앞 표지). 그다음 지시에 따른 치료와 상처 평가를 하고, 감염예방팀에 알려 등록과 병동 선별 평가를 받습니다. 가족 면회와 이송도 같은 격리 논리를 따릅니다. 손위생과 착탈 교육, 받는 부서에 대한 사전 통지, 상처의 상시 덮개 유지입니다.
+
+### Tiếng Việt · Tóm tắt cốt lõi（初译待校）
+Cốt lõi của ca này: sàng lọc mũi MRSA dương tính là cư trú, không phải nhiễm khuẩn, và sàng lọc dương tính đơn thuần không bao giờ là lý do dùng kháng khuẩn; nhiễm khuẩn được phán đoán bằng dấu hiệu viêm tại chỗ (đỏ, sưng, nóng, đau, dịch) đọc cùng phản ứng toàn thân và nuôi cấy vết thương. Thứ tự hành động là phòng ngừa tiếp xúc trước (phòng đơn hoặc ở chung với cùng tác nhân, găng tay cộng áo choàng, dụng cụ riêng, biển báo ở cửa), rồi mới điều trị và đánh giá vết thương theo y lệnh, đồng thời thông báo đội phòng ngừa nhiễm khuẩn để lập danh sách và đánh giá sàng lọc trong khoa. Thăm nuôi và vận chuyển tuân theo cùng logic cách ly: hướng dẫn vệ sinh tay và cách mặc/cởi đồ bảo hộ, thông báo trước cho khoa tiếp nhận, và giữ vết thương được che phủ suốt quá trình.
+
+### हिन्दी · मुख्य सारांश（初译待校）
+इस मामले का सार: नाक-स्क्रीन MRSA पॉज़िटिव होना उपनिवेशन है, संक्रमण नहीं, और केवल पॉज़िटिव स्क्रीन कभी प्रतिसूक्ष्मजीवी दवाओं का कारण नहीं बनता; संक्रमण का निर्णय स्थानीय शोथ-लक्षणों (लाली, सूजन, गर्माहट, दर्द, स्राव) को दैहिक प्रतिक्रिया व घाव-संवर्धन के साथ पढ़कर होता है। क्रिया-क्रम में पहले संपर्क सावधानियाँ आती हैं (एकल कक्ष या उसी जीव के साथ समूहन, दस्ताने व गाउन, समर्पित उपकरण, द्वार-संकेत), फिर आदेशानुसार उपचार व घाव-मूल्यांकन, साथ ही संक्रमण-रोकथाम टीम को सूची व इकाई-स्क्रीनिंग मूल्यांकन हेतु सूचना। परिवार-मुलाक़ात व परिवहन भी उसी पृथक्करण-तर्क पर चलते हैं: हाथ-स्वच्छता व पहनने-उतारने की शिक्षा, प्राप्तकर्ता विभागों को अग्रिम सूचना, और घाव को हर समय ढका रखना।
