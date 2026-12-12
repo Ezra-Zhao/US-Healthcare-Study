@@ -81,3 +81,17 @@ Bổ sung 2 — Bệnh nhân có thể là người thấy kết quả trước:
 पूरक 1 — दो प्रचलित भ्रम सुधारें: "समुद्री भोजन या आयोडीन एलर्जी हो तो कंट्रास्ट नहीं लग सकता" — यह ACR कंट्रास्ट मैनुअल की स्थिति नहीं है; समुद्री भोजन एलर्जी स्वतंत्र जोखिम कारक नहीं मानी जाती, बताना ज़रूरी है पूर्व कंट्रास्ट प्रतिक्रिया का इतिहास। दूसरा: जाँच के लिए रोज़ की दवा स्वयं बंद न करें — बंद करना है या नहीं और कब फिर शुरू करना है, यह केवल prescriber या इमेजिंग केंद्र तय करेगा, और स्वयं बंद करना अक्सर जाँच से अधिक जोखिम भरा होता है।
 
 पूरक 2 — परिणाम पहले रोगी देख सकता है: सूचना-अवरोध निषेध नियम (45 C.F.R. Part 171) के कारण CT रिपोर्ट सामान्यतः रोगी पोर्टल पर पहले आती है, इसलिए रोगी का मूल पाठ prescriber से पहले पढ़ना आम है। "गांठ" या "द्रव्यमान" देखकर स्वयं निष्कर्ष न निकालें: अधिकांश आकस्मिक निष्कर्ष होते हैं, अनुवर्ती जाँच और अंतराल prescriber ही एसोसिएशन श्वेत-पत्रों व नैदानिक संदर्भ के साथ तय करता है। बिल का तकनीकी शुल्क और रिपोर्ट पढ़ने के व्यावसायिक शुल्क में दो भागों में आना सामान्य संरचना है, दोहरी वसूली नहीं।
+
+## 补译增量（2026-12-11 16:55轮）
+
+中文核心摘要：CT 检查全流程五步：医生开单与事先授权（检查必要性写入医嘱）→ 预约时报清过敏史（尤其造影剂）、肾功能与用药情况，增强 CT 的禁食与造影准备按影像科口径执行 → 到检登记、静脉造影与扫描，检查中不适立即示意技师 → 影像由放射科医师判读、报告回开单医生，急症结果走快速通道 → 账单分技术费与判读费两截，EOB 对账后再付。只写流程框架，不写辐射剂量与造影剂用量。
+
+English summary: A CT scan runs in five steps: the ordering clinician documents medical necessity for prior authorization; at scheduling, disclose contrast allergies, kidney function, and medications, following the imaging center's fasting and contrast preparation; at the visit, registration, IV contrast, and scanning, signaling the technologist about any discomfort; a radiologist interprets the images and reports to the ordering clinician, with urgent findings fast-tracked; and billing splits into technical and professional (interpretation) fees, reconciled against the EOB before payment. Framework only — no radiation or contrast doses.
+
+Español（初译待校）：La TC sigue cinco pasos: orden con necesidad médica para la autorización previa; al programar, declarar alergias al contraste, función renal y medicación, siguiendo la preparación del centro; registro, contraste intravenoso y adquisición; interpretación por el radiólogo con informe al médico solicitante; y facturación dividida en componente técnico y profesional, conciliada con el EOB.
+
+한국어（初译待校）: CT 검사는 다섯 단계다: 사전승인을 위한 의사의 필요성 기록, 예약 시 조영제 알레르기·신장 기능·복약 신고와 영상센터 준비 지침 준수, 접수·정맥 조영·촬영, 영상의학과 전문의 판독과 의뢰 의사 보고, 기술료와 판독료로 나뉘는 청구와 EOB 대조. 용량은 쓰지 않는다.
+
+Tiếng Việt（初译待校）: Chụp CT gồm năm bước: bác sĩ chỉ định ghi rõ tính cần thiết để xin phê duyệt trước; khi đặt lịch, khai tiền sử dị ứng thuốc cản quang, chức năng thận và thuốc đang dùng, chuẩn bị theo hướng dẫn của trung tâm; đăng ký, tiêm cản quang và chụp; bác sĩ chẩn đoán hình ảnh đọc kết quả và báo cho bác sĩ chỉ định; hóa đơn tách phí kỹ thuật và phí đọc phim, đối chiếu với EOB trước khi trả. Không ghi liều lượng.
+
+हिन्दी（初译待校）: CT scan के पाँच चरण: prior authorization हेतु चिकित्सक का order व आवश्यकता-अभिलेख; scheduling पर contrast allergy, kidney function व दवाओं की जानकारी और केंद्र की तैयारी-निर्देशों का पालन; पंजीकरण, IV contrast व scanning; radiologist द्वारा व्याख्या और order करने वाले चिकित्सक को report; और technical व professional शुल्क में बँटा bill, EOB से मिलान के बाद भुगतान। कोई dose नहीं दी गई है।
