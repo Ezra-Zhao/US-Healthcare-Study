@@ -50,3 +50,17 @@ Thẻ có hai loại: vĩnh viễn cho khuyết tật dài hạn, và tạm th�
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-11 15:55轮）六语核心摘要
+
+**中文核心摘要**：加州残疾人停车牌（DP placard）经 DMV 申请，核心表格为 REG 195，须由合格医疗提供者证明符合行动受限等法定情形；临时牌与永久牌期限与换发规则不同，牌随人走不随车走，误用他人牌或过期牌会被罚，资格复核与证人如实签署不可省。
+
+**English**: A California disabled-person parking placard is obtained through the DMV on Form REG 195, with certification by an authorized medical provider that the applicant meets the statutory mobility criteria. Temporary and permanent placards carry different terms and renewal rules; the placard follows the person, not the vehicle, and misuse is penalized.
+
+**Español（初译待校）**: La placa de estacionamiento para personas con discapacidad en California se tramita ante el DMV con el formulario REG 195 y certificación de un proveedor médico autorizado. Hay placas temporales y permanentes con plazos distintos; la placa sigue a la persona, no al vehículo, y su mal uso se sanciona.
+
+**한국어（初译待校）**: 캘리포니아 장애인 주차 표지는 DMV에서 REG 195 양식으로 신청하며, 자격 있는 의료 제공자가 법정 이동 제한 기준 충족을 증명해야 한다. 임시·영구 표지는 기간과 갱신 규칙이 다르고, 표지는 차량이 아닌 사람에게 귀속되며 오용 시 처벌된다.
+
+**Tiếng Việt（初译待校）**: Biển đỗ xe cho người khuyết tật ở California được xin qua DMV bằng mẫu REG 195, với chứng nhận của nhà cung cấp y tế có thẩm quyền về tiêu chí hạn chế vận động theo luật. Biển tạm thời và vĩnh viễn có thời hạn và quy tắc gia hạn khác nhau; biển đi theo người, không theo xe, và lạm dụng sẽ bị phạt.
+
+**हिन्दी（初译待校）**: California का disabled parking placard DMV से Form REG 195 पर मिलता है, जिसमें अधिकृत चिकित्सा प्रदाता को वैधानिक गतिशीलता-मानदंडों का प्रमाणन करना होता है। अस्थायी व स्थायी placard की अवधि व नवीनीकरण नियम भिन्न हैं; placard व्यक्ति के साथ चलता है, वाहन के साथ नहीं, और दुरुपयोग पर दंड है।
