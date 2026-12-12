@@ -109,3 +109,13 @@ Về cơ bản không có lối tắt quanh trình tự vào nghề: hầu hết
 - EMS प्रमाणन चार स्तरों में बँटा है: EMR (Emergency Medical Responder), EMT (Emergency Medical Technician), AEMT (Advanced EMT) और Paramedic; हर ऊँचा स्तर व्यापक तकनीकी दायरा देता है।
 - EMT मुख्यतः बुनियादी जीवन समर्थन (BLS) संभालता है, जबकि Paramedic उन्नत जीवन समर्थन (ALS) करता है, जिसमें श्वासनली में नली डालना, नस से दवा देना, हृदय की निगरानी और डिफ़िब्रिलेशन शामिल हैं।
 - राज्य परिवहन विभाग (DOT) के National EMS Scope of Practice Model को आधार बनाकर अपने कानून से लागू करते हैं, इसलिए एक ही प्रमाणन नाम का कार्य-दायरा राज्य के अनुसार भिन्न होता है।
+
+
+## 补译增量（2026-12-11 22:55轮）六语核心摘要：NREMT只是考试门、州执照才是执业门
+
+- 中文：NREMT 认证是考试与注册层面的凭证，能否在加州执业取决于州与地方 EMS 机构的执照与认证，跨州执业还要看目的地州的执照规则。
+- English: NREMT certification is an examination and registry credential; authority to practice in California comes from state and local EMS licensure and accreditation, and practicing in another state follows that state's license rules.
+- Español (初译待校): La certificación NREMT es una credencial de examen y registro; la autorización para ejercer en California viene de la licencia estatal y local de EMS.
+- 한국어 (초역, 교정 대기): NREMT 인증은 시험·등록 자격이며, 캘리포니아에서 실제执业할 권한은 주 및 지역 EMS 면허와 인증에서 나온다.
+- Tiếng Việt (bản dịch sơ bộ): Chứng chỉ NREMT là凭证 thi và đăng ký; quyền hành nghề tại California đến từ giấy phép và công nhận EMS của bang và địa phương.
+- हिन्दी (प्रारंभिक अनुवाद): NREMT प्रमाणन परीक्षा व registry का प्रमाण है; California में अभ्यास का अधिकार राज्य व स्थानीय EMS licensure से आता है।
