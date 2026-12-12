@@ -73,3 +73,25 @@ Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn. (初译待
 जाँच-पूर्व दवा-विराम विंडो — प्रोटॉन पंप अवरोधक लगभग 2 सप्ताह, एंटीबायोटिक व बिस्मथ लगभग 4 सप्ताह — और उपचार-पश्चात कम से कम 4 सप्ताह बाद पुनःजाँच नैदानिक दिशानिर्देश मानक हैं, वैधानिक पाठ नहीं: ये आदेश व व्याख्या को बाँधते हैं, प्रयोगशाला के प्रमाणन कर्तव्यों को नहीं। एंटीबॉडी जाँच से सक्रिय संक्रमण का निर्णय न करना भी दिशानिर्देश मानक ही है। कैलिफ़ोर्निया की परत प्रयोगशाला पक्ष पर है: व्यवसाय व पेशा संहिता धारा 1200 व आगे नैदानिक प्रयोगशालाओं के लिए राज्य लाइसेंस माँगती है, जिनकी निगरानी CDPH Laboratory Field Services करता है, संघीय CLIA के समानांतर; कैलिफ़ोर्निया में मरीज़-प्रत्यक्ष-पहुँच जाँच राज्य-सूची तक सीमित है, और H. pylori जैसी निदानात्मक जाँच आमतौर पर चिकित्सक-आदेश व परिणाम-फ़ॉलो-अप मार्ग से ही चलती है। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, सलाह नहीं हैं। (初译待校)
+
+---
+
+## 补译增量（2026-12-12 03:55轮）
+
+### 中文
+核心摘要：幽门螺杆菌检测的监管分工——检测本身走 CLIA 实验室框架与 FDA 体外诊断（IVD）规则：实验室须按检测复杂度取得相应 CLIA 证书、做质控与能力验证；检测前用药（质子泵抑制剂、抗生素、铋剂）可致假阴性，停药窗口按检测类型与现行指南口径把握，结果判读须结合临床表现而非单看一次阴性。
+
+### English
+Core summary: H. pylori testing sits inside the CLIA laboratory framework and FDA in-vitro diagnostic (IVD) rules: the laboratory must hold the CLIA certificate matching the test's complexity and run quality control and proficiency testing; pre-test medications (proton pump inhibitors, antibiotics, bismuth) can cause false negatives, so washout windows follow the test type and current guidance, and a single negative result should be read against the clinical picture rather than taken alone.
+
+### Español
+Resumen central: la detección de H. pylori se rige por el marco de laboratorios CLIA y las reglas de diagnóstico in vitro (IVD) de la FDA: el laboratorio debe tener el certificado CLIA acorde con la complejidad de la prueba y ejecutar control de calidad y ensayos de aptitud; los fármacos previos (inhibidores de la bomba de protones, antibióticos, bismuto) pueden dar falsos negativos, por lo que las ventanas de suspensión siguen el tipo de prueba y la guía vigente, y un único negativo debe leerse junto al cuadro clínico.
+
+### 한국어（初译待校）
+핵심 요약: 헬리코박터 파일로리 검사는 CLIA 실험실 틀과 FDA 체외진단(IVD) 규칙 안에 있습니다. 실험실은 검사 복잡도에 맞는 CLIA 인증을 갖추고 정도관리와 숙련도 시험을 수행해야 합니다. 검사 전 약물(양성자펌프억제제, 항생제, 비스무트)은 위음성을 일으킬 수 있어 중단 창은 검사 종류와 현행 지침을 따르고, 한 번의 음성은 임상 양상과 함께 읽어야 합니다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: xét nghiệm H. pylori nằm trong khung phòng xét nghiệm CLIA và quy tắc chẩn đoán in vitro (IVD) của FDA: phòng xét nghiệm phải có chứng chỉ CLIA phù hợp độ phức tạp của xét nghiệm, chạy kiểm soát chất lượng và thử nghiệm thành thạo; thuốc dùng trước xét nghiệm (ức chế bơm proton, kháng sinh, bismuth) có thể gây âm tính giả, nên cửa sổ ngừng thuốc theo loại xét nghiệm và hướng dẫn hiện hành, và một kết quả âm tính đơn lẻ phải đọc cùng bệnh cảnh lâm sàng.
+
+### हिन्दी（初译待校）
+मूल सारांश: H. pylori परीक्षण CLIA प्रयोगशाला ढाँचे और FDA इन-विट्रो निदान (IVD) नियमों के भीतर आता है: प्रयोगशाला के पास परीक्षण की जटिलता के अनुरूप CLIA प्रमाणपत्र होना चाहिए और गुणवत्ता नियंत्रण व प्रवीणता परीक्षण चलाना चाहिए; परीक्षण-पूर्व दवाएँ (प्रोटॉन पंप अवरोधक, प्रतिजैविक, बिस्मथ) मिथ्या ऋणात्मक दे सकती हैं, इसलिए विराम अवधि परीक्षण-प्रकार और वर्तमान मार्गदर्शन के अनुसार हो, और एकल ऋणात्मक परिणाम नैदानिक चित्र के साथ पढ़ा जाए।
