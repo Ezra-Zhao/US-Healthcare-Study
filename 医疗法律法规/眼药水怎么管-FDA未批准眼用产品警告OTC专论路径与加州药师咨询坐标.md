@@ -81,3 +81,29 @@ FDA ने अननुमोदित नेत्र-उत्पादों 
 Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính): FDA đã gửi thư cảnh báo về thuốc nhỏ mắt chưa được phê duyệt; con đường hợp pháp là thuốc đã phê duyệt hoặc tuân thủ chuyên khảo OTC, và tại California còn có nghĩa vụ tư vấn của dược sĩ.
 
 हिन्दी (प्रारंभिक अनुवाद, समीक्षा लंबित): FDA ने अस्वीकृत आई ड्रॉप्स पर चेतावनी पत्र जारी किए हैं; वैध मार्ग स्वीकृत दवा या OTC मोनोग्राफ़ अनुपालन है, और कैलिफ़ोर्निया में फार्मासिस्ट परामर्श दायित्व भी लागू होता है।
+
+## 补译增量（2026-12-12 13:55轮）
+
+### 中文核心摘要
+
+眼药水的合法路径只有两条：FDA 批准的药品，或符合 OTC 专论（monograph）条件的非处方药；两者都不沾的「未批准眼用产品」是 FDA 警告信与下架动作的对象，眼用剂型还因无菌要求被盯得更紧——污染风险直接对应感染与视力损害。消费者侧的判读法：包装上没有批准文号或专论依据、宣称能治青光眼或白内障等疾病的眼药水，先按未批准产品对待。加州坐标落在药师端：药房交付时的咨询义务与标签规则照常适用，药师发现可疑未批准眼用产品时有拦截与告知的位置。
+
+### English
+
+Eye drops have only two lawful routes: an FDA-approved drug, or an over-the-counter product that conforms to an OTC monograph. 'Unapproved ophthalmic products' that fit neither route are the target of FDA warning letters and market-removal actions, and ophthalmic dosage forms draw extra scrutiny because of sterility — contamination risk maps directly onto infection and vision loss. The consumer-side read: an eye drop with no approval basis or monograph footing on its labeling that claims to treat diseases such as glaucoma or cataracts should be treated as unapproved until shown otherwise. The California coordinate sits with the pharmacist: consultation duties and labeling rules at dispensing apply as usual, and the pharmacist is positioned to intercept and flag suspect unapproved ophthalmic products.
+
+### Español（初译待校）
+
+Los colirios solo tienen dos vías legales: un fármaco aprobado por la FDA o un producto OTC conforme a una monografía. Los «productos oftálmicos no aprobados» son objeto de cartas de advertencia y retiradas de la FDA, con escrutinio extra por la esterilidad. Lectura para el consumidor: un colirio sin base de aprobación ni monografía que afirme tratar glaucoma o cataratas se trata como no aprobado. En California, el farmacéutico conserva sus deberes de consulta y etiquetado y puede interceptar productos sospechosos.
+
+### 한국어（初译待校）
+
+점안액의 합법 경로는 두 가지뿐이다: FDA 승인 의약품이거나 OTC 모노그래프(monograph)에 부합하는 일반의약품. 어느 쪽도 아닌 '미승인 안과용 제품'은 FDA 경고장과 시장 퇴출 조치의 대상이며, 안과용 제형은 무균 요구 때문에 더 엄격히 본다 — 오염 위험이 감염과 시력 손상으로 직결된다. 소비자 판독법: 승인 근거도 모노그래프 근거도 없이 녹내장·백내장 치료를 표방하는 점안액은 미승인 제품으로 취급한다. 캘리포니아 좌표는 약사 쪽에 있어 조제 시 상담 의무와 라벨 규칙이 그대로 적용되고 약사가 의심 제품을 걸러낼 위치에 있다.
+
+### Tiếng Việt（初译待校）
+
+Thuốc nhỏ mắt chỉ có hai con đường hợp pháp: thuốc được FDA phê duyệt, hoặc sản phẩm OTC phù hợp với chuyên khảo (monograph) OTC. 'Sản phẩm nhãn khoa chưa được phê duyệt' không thuộc đường nào là đối tượng của thư cảnh báo và hành động rút khỏi thị trường của FDA, và dạng bào chế dùng cho mắt bị soi kỹ hơn vì yêu cầu vô trùng — nguy cơ nhiễm bẩn gắn trực tiếp với nhiễm trùng và tổn thương thị lực. Cách đọc phía người tiêu dùng: thuốc nhỏ mắt không có cơ sở phê duyệt hay chuyên khảo mà tuyên bố trị glaucoma hay đục thủy tinh thể thì coi là chưa được phê duyệt. Tại California, dược sĩ vẫn có nghĩa vụ tư vấn và ghi nhãn khi cấp phát, và ở vị trí chặn các sản phẩm đáng ngờ.
+
+### हिन्दी（初译待校）
+
+आई ड्रॉप्स के केवल दो वैध मार्ग हैं: FDA-अनुमोदित दवा, या OTC monograph के अनुरूप बिना-पर्ची उत्पाद। दोनों से बाहर के 'अस्वीकृत नेत्र उत्पाद' FDA चेतावनी पत्रों व बाज़ार-हटाने की कार्रवाई के लक्ष्य हैं, और नेत्र-रूपों पर sterility के कारण अतिरिक्त नज़र रहती है — संदूषण का जोखिम सीधे संक्रमण व दृष्टि-हानि से जुड़ता है। उपभोक्ता-पठन: जिस आई ड्रॉप के पास अनुमोदन या monograph आधार न हो और वह glaucoma या cataract जैसे रोगों के इलाज का दावा करे, उसे अस्वीकृत मानें। California में फार्मासिस्ट के परामर्श व लेबलिंग दायित्व यथावत हैं और वह संदिग्ध उत्पाद रोक सकता है।

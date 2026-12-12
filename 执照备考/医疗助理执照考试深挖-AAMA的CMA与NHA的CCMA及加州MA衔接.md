@@ -100,3 +100,29 @@ Trợ lý y tế (Medical Assistant, MA) ở đa số bang Hoa Kỳ không có g
 ### हिन्दी मूल सारांश (初译待校)
 
 Medical Assistant (MA) के पास अधिकांश अमेरिकी राज्यों में राज्य लाइसेंस नहीं होता; क्षेत्र दो प्रमुख स्वैच्छिक राष्ट्रीय प्रमाणपत्रों पर चलता है। AAMA का CMA (Certified Medical Assistant) CAAHEP या ABHES-मान्यता प्राप्त कार्यक्रम से स्नातक, परीक्षा उत्तीर्णता और हर 60 माह में पुनःप्रमाणन माँगता है। NHA का CCMA (Certified Clinical Medical Assistant) अधिक लचीला द्वार रखता है (हाई स्कूल + प्रशिक्षण या कार्य-अनुभव मार्ग) और clinic नियोक्ताओं में व्यापक स्वीकृति रखता है। California निर्देशांक 'बिना लाइसेंस किंतु विनियमित' है: MA लाइसेंसशुदा पेशा नहीं है, और उसके अनुमत नैदानिक कार्य Business and Professions Code § 2069 आदि व Medical Board of California के नियमों से तय होते हैं — चिकित्सक (या podiatrist, और परिभाषित परिवेश में NP, PA या CNM) के पर्यवेक्षण में कार्य, और दवा देना (intravenous व anesthesia अपवादों सहित), venipuncture व इंजेक्शन जैसी सूचीबद्ध कार्य केवल वैधानिक प्रशिक्षण पूरा कर दस्तावेज़ित होने पर; सीमा से बाहर जाना बिना-लाइसेंस अभ्यास का जोखिम है। तीन परतें अलग रखें: प्रमाणन उद्योग का है, लाइसेंस राज्य का, और दायरा नियोक्ता व पर्यवेक्षक चिकित्सक मिलकर तय करते हैं।
+
+## 补译增量（2026-12-12 13:55轮）
+
+### 中文核心摘要
+
+医疗助理（MA）在多数州没有州执照，行业靠两张自愿性全国证书运转：AAMA 的 CMA 要求认可项目毕业、考试通过，并每 60 个月再认证一次；NHA 的 CCMA 门槛更灵活（高中＋培训或工作经验路径）。加州口径是「无证但受规」：MA 不是持牌职业，其可做的临床任务由《商业与职业法典》第 2069 条一带与医务委员会规则定——在医生（及法定场景下的 NP、PA、CNM 等）监督下工作，给药、静脉穿刺与注射等列明任务须完成法定培训并留记录才可做，越界即有无证行医风险。三层要分清：证书是行业的、执照是州的、执业范围是雇主与监督者共同划的。
+
+### English
+
+Medical assistants hold no state license in most states; the field runs on two voluntary national credentials. AAMA's CMA requires graduation from an accredited program, passing the exam, and recertification every 60 months; NHA's CCMA offers a more flexible door (high school plus training or work-experience pathways). California is 'unlicensed but regulated': MAs are not a licensed profession, and their permitted clinical tasks are set by Business & Professions Code § 2069 et seq. and Medical Board rules — work under physician supervision (and, in defined settings, NP, PA, or CNM supervision), with listed tasks such as medication administration, venipuncture, and injections allowed only after statutory training is completed and documented. Keep three layers separate: certification belongs to the profession, licensure to the state, and scope to the employer and supervising clinician together.
+
+### Español（初译待校）
+
+El asistente médico no tiene licencia estatal en la mayoría de los estados; el campo funciona con dos credenciales nacionales voluntarias: el CMA de AAMA (programa acreditado, examen aprobado y recertificación cada 60 meses) y el CCMA de NHA (vía más flexible). California es «sin licencia pero regulado»: las tareas clínicas permitidas las fija el Bus. & Prof. Code § 2069 y ss. bajo supervisión médica, y tareas listadas como administrar medicamentos, venopunción e inyecciones exigen formación legal documentada. Certificación, licencia y alcance son tres capas distintas.
+
+### 한국어（初译待校）
+
+의료 보조원(MA)은 대부분 주에서 주 면허가 없고 업계는 두 가지 자발적 전국 자격으로 돌아간다: AAMA의 CMA는 인증 프로그램 졸업, 시험 합격, 60개월마다의 재인증을 요구하고, NHA의 CCMA는 문턱이 더 유연하다. 캘리포니아는 '무면허이나 규제 대상'이다: 허용 임상 업무는 Bus. & Prof. Code §2069 일대와 의료위원회 규칙이 정하며 의사 감독 아래 일하고, 투약·정맥천자·주사 같은 열거 업무는 법정 교육을 마치고 기록했을 때만 할 수 있다. 자격(업계), 면허(주), 업무 범위(고용주와 감독자)는 세 층으로 나눠 본다.
+
+### Tiếng Việt（初译待校）
+
+Trợ lý y tế không có giấy phép hành nghề cấp bang ở hầu hết các bang; ngành vận hành bằng hai chứng chỉ quốc gia tự nguyện: CMA của AAMA (tốt nghiệp chương trình được công nhận, thi đỗ, tái chứng nhận mỗi 60 tháng) và CCMA của NHA (cửa vào linh hoạt hơn). California là 'không giấy phép nhưng có quản lý': nhiệm vụ lâm sàng được phép do Bus. & Prof. Code § 2069 trở đi và quy định của Hội đồng Y khoa định, dưới giám sát của bác sĩ, và các việc được liệt kê như cho thuốc, lấy máu tĩnh mạch, tiêm chỉ được làm sau khi hoàn thành và ghi chép đào tạo theo luật. Chứng chỉ, giấy phép và phạm vi là ba lớp riêng.
+
+### हिन्दी（初译待校）
+
+Medical Assistant के पास अधिकांश राज्यों में राज्य लाइसेंस नहीं होता; क्षेत्र दो स्वैच्छिक राष्ट्रीय प्रमाणपत्रों पर चलता है: AAMA का CMA (मान्यता प्राप्त कार्यक्रम, परीक्षा उत्तीर्णता, हर 60 माह पुनःप्रमाणन) और NHA का CCMA (अधिक लचीला द्वार)। California 'बिना लाइसेंस किंतु विनियमित' है: अनुमत नैदानिक कार्य Bus. & Prof. Code § 2069 आदि व Medical Board नियमों से तय होते हैं — चिकित्सक पर्यवेक्षण में कार्य, और दवा देना, venipuncture व इंजेक्शन जैसे सूचीबद्ध कार्य केवल वैधानिक प्रशिक्षण पूरा कर दस्तावेज़ित होने पर। प्रमाणन, लाइसेंस व दायरा तीन अलग परतें हैं।
