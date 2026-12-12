@@ -61,3 +61,30 @@ Bước một: nhờ chuyên khoa A ghi lý do giới thiệu vào hồ sơ ngay
 声明：本文为个人学习笔记，不构成医疗建议；具体事项请咨询持牌专业人士。
 
 Disclaimer: personal study notes only; not medical advice.
+
+
+## 补译增量（2026-12-12 00:55轮）
+
+### 中文主文
+
+本节为核心摘要补译，原文不改：专科医生再转另一个专科（二级转诊）时，先看原转诊单的覆盖范围与计划类型——HMO 通常要回 PCP 重新开单或由首诊专科在授权范围内延伸，PPO 多可直接约但仍可能卡事先授权；转诊（referral）与事先授权（prior authorization）是两道门，别混为一谈。报告须双向回传 PCP 与首诊专科。加州坐标：非紧急专科就诊的及时可及标准为 15 个工作日内（28 C.C.R. § 1300.67.2.2），等太久可向计划与 DMHC 投诉。
+
+### English
+
+Core-summary backfill; original text unchanged. When a specialist refers you onward to another specialist (a second-level referral), start with the scope of the original referral and your plan type: HMOs usually require a new referral from the PCP or an in-authorization extension by the first specialist, while PPO patients can often book directly but may still face prior authorization. A referral and a prior authorization are two different gates. Reports should flow back to both the PCP and the first specialist. California coordinate: the timely-access standard for non-urgent specialist appointments is 15 business days (28 C.C.R. section 1300.67.2.2); excessive waits can be grieved to the plan and the DMHC.
+
+### Español（初译待校）
+
+Suplemento de resumen; el original no cambia. Cuando un especialista le deriva a otro (derivación de segundo nivel), empiece por el alcance de la derivación original y su tipo de plan: en un HMO suele hacer falta una nueva derivación del PCP o una extensión dentro de la autorización por el primer especialista; en un PPO a menudo puede reservar directamente, aunque puede subsistir la autorización previa. Derivación y autorización previa son dos puertas distintas. Los informes deben volver tanto al PCP como al primer especialista. Coordenada de California: el estándar de acceso oportuno para especialistas no urgentes es de 15 días laborables (28 C.C.R. § 1300.67.2.2); las esperas excesivas pueden reclamarse al plan y al DMHC.
+
+### 한국어（初译待校）
+
+핵심 요약 보역이며 원문은 그대로다. 전문의가 다른 전문의에게 다시 보내는 2차 의뢰에서는 원래 의뢰서의 범위와 플랜 유형부터 본다: HMO는 보통 PCP의 새 의뢰서나 첫 전문의의 승인 범위 내 연장이 필요하고, PPO는 직접 예약이 되는 경우가 많지만 사전 승인이 걸릴 수 있다. 의뢰(referral)와 사전 승인(prior authorization)은 서로 다른 두 개의 문이다. 보고서는 PCP와 첫 전문의 양쪽으로 돌아가야 한다. 캘리포니아 좌표: 비긴급 전문의 진료의 적시 접근 기준은 15영업일(28 C.C.R. § 1300.67.2.2)이며, 과도한 대기는 플랜과 DMHC에 이의를 제기할 수 있다.
+
+### Tiếng Việt（初译待校）
+
+Bổ sung tóm tắt cốt lõi; nguyên văn không đổi. Khi bác sĩ chuyên khoa chuyển bạn tiếp sang chuyên khoa khác (chuyển tuyến cấp hai), hãy bắt đầu từ phạm vi của giấy chuyển tuyến gốc và loại chương trình: HMO thường đòi giấy chuyển mới từ PCP hoặc gia hạn trong phạm vi ủy quyền bởi bác sĩ đầu tiên; PPO thường đặt lịch trực tiếp được nhưng vẫn có thể vướng phê duyệt trước. Giấy chuyển tuyến và phê duyệt trước là hai cổng khác nhau. Báo cáo phải quay về cả PCP lẫn bác sĩ chuyên khoa đầu tiên. Tọa độ California: chuẩn tiếp cận kịp thời cho hẹn chuyên khoa không khẩn là 15 ngày làm việc (28 C.C.R. § 1300.67.2.2); chờ quá lâu có thể khiếu nại lên chương trình và DMHC.
+
+### हिन्दी（初译待校）
+
+मूल पाठ अपरिवर्तित; यह मूल-सार पूरक है। जब कोई विशेषज्ञ आपको दूसरे विशेषज्ञ के पास भेजता है (द्वितीय-स्तरीय रेफ़रल), तो मूल रेफ़रल के दायरे और अपनी योजना के प्रकार से शुरू करें: HMO में आमतौर पर PCP से नया रेफ़रल या पहले विशेषज्ञ द्वारा प्राधिकरण-सीमा में विस्तार चाहिए; PPO में अक्सर सीधे बुकिंग हो जाती है, पर पूर्व-प्राधिकरण फिर भी लग सकता है। रेफ़रल और पूर्व-प्राधिकरण दो अलग द्वार हैं। रिपोर्ट PCP और पहले विशेषज्ञ दोनों को लौटनी चाहिए। कैलिफ़ोर्निया निर्देशांक: ग़ैर-तत्काल विशेषज्ञ अपॉइंटमेंट के लिए समयोचित पहुँच मानक 15 कार्यदिवस है (28 C.C.R. § 1300.67.2.2); अत्यधिक प्रतीक्षा की शिकायत योजना और DMHC से की जा सकती है।
