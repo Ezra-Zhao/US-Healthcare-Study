@@ -135,3 +135,29 @@ Thêm hai điểm. Một, khoảng cách kiểm tra lại thường tính theo n
 ### हिन्दी (प्रारंभिक अनुवाद · 初译待校)
 
 दो बातें और जोड़ें। एक, दोबारा जाँच का अंतराल आमतौर पर वर्षों में रखा जाता है। कुछ ही महीनों में फिर से मापने का अर्थ सीमित होता है, इसलिए दोबारा जाँच की ठोस लय order देने वाले चिकित्सक के निर्णय के अनुसार रखें; पढ़ने वाले चिकित्सक की report पिछले परिणामों से तुलना करके बदलाव की गति देखती है, वही तुलना इस अंतराल को तय करने के काम आती है। दो, यदि बीमा न हो और पूरा ख़र्च स्वयं उठाना हो, तो संस्थानों के बीच कुल कीमत में अच्छा-खासा अंतर होता है: booking के समय केवल शुरुआती कीमत न सुनें, कुल कीमत स्पष्ट पूछकर ही तुलना करें। (प्रारंभिक अनुवाद · 初译待校)
+
+## 补译增量（2026-12-11 21:55轮）
+
+### 中文主文
+
+核心摘要：骨密度检查（DXA）判读三件套——指征（65 岁以上女性常规筛查、绝经后高风险者、脆性骨折史或长期糖皮质激素等风险类别）、判读（T 值 ≤ −2.5 为骨质疏松，−1.0 至 −2.5 为骨量减少，骨折风险结合 FRAX 等临床因素）、覆盖（Medicare 按骨量测量福利核查风险类别与约每 23 个月的频次，商业保险按 USPSTF 建议衔接）。检查本身无创、辐射量低；报告出来后按类别衔接跌倒预防、钙与维生素 D 评估及药物类别讨论。本摘要只写类别与框架，不写剂量。
+
+### English
+
+Core summary: DXA in three parts — indications (routine screening for women 65+, postmenopausal patients at increased risk, fragility-fracture history, long-term glucocorticoids), interpretation (T-score ≤ −2.5 is osteoporosis; −1.0 to −2.5 is low bone mass; fracture risk read with FRAX and clinical factors), and coverage (Medicare's bone-mass benefit checks risk categories and roughly 23-month frequency; commercial plans track USPSTF recommendations). Categories and frameworks only; no doses.
+
+### Español（初译待校）
+
+Resumen: DXA en tres claves: indicaciones (mujeres de 65+, riesgo elevado, fractura por fragilidad), interpretación (T ≤ −2,5 osteoporosis; −1,0 a −2,5 masa ósea baja) y cobertura (Medicare por categorías de riesgo y frecuencia de unos 23 meses).
+
+### 한국어（初译待校）
+
+핵심 요약: DXA는 적응증(65세 이상 여성, 위험군, 취약성 골절력), 판독(T값 ≤ −2.5 골다공증, −1.0~−2.5 골감소), 보장(Medicare 위험 범주와 약 23개월 간격)의 세 축으로 읽는다. 용량은 쓰지 않는다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt: DXA đọc theo ba trục — chỉ định (phụ nữ từ 65 tuổi, nhóm nguy cơ, tiền sử gãy xương do yếu), diễn giải (T ≤ −2,5 là loãng xương; −1,0 đến −2,5 là thiếu xương), và bảo hiểm (Medicare theo nhóm nguy cơ, tần suất khoảng 23 tháng).
+
+### हिन्दी（初译待校）
+
+सार: DXA तीन अक्षों पर पढ़ें — संकेत (65+ महिलाएँ, जोखिम समूह, fragility fracture इतिहास), व्याख्या (T ≤ −2.5 osteoporosis; −1.0 से −2.5 low bone mass), और coverage (Medicare जोखिम-श्रेणियाँ व लगभग 23-माह आवृत्ति)। कोई खुराक नहीं।
