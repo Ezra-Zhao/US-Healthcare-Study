@@ -73,3 +73,33 @@ PCP को bypass करके विशेषज्ञ की नियुक�
 आम भ्रम रेफ़रल और पूर्व प्राधिकरण (prior authorization) को एक मानना है। रेफ़रल बताता है कि विशेषज्ञ के पास कौन भेज सकता है; पूर्व प्राधिकरण बताता है कि सेवा का भुगतान होगा या नहीं। PPO रेफ़रल हटाता है, प्राधिकरण नहीं: स्वयं बुक किया MRI, प्रक्रिया या कुछ इंजेक्शन फिर भी पूर्व प्राधिकरण माँग सकते हैं, और उसे छोड़ने पर दावा अस्वीकृत हो सकता है। कार्ड और पुराने रिकॉर्ड साथ लाएँ और हर नए आदेश पर पूछें कि क्या इसे पूर्व प्राधिकरण चाहिए। समय-सीमा का भी सहारा है: कैलिफ़ोर्निया का timely-access मानक (28 C.C.R. § 1300.67.2.2) गैर-तत्काल विशेषज्ञ नियुक्ति 15 कार्यदिवसों के भीतर और गैर-तत्काल प्राथमिक देखभाल नियुक्ति 10 कार्यदिवसों के भीतर रखता है; प्रतीक्षा लंबी हो तो पहले योजना से शिकायत दर्ज करें, रिकॉर्ड रखें, फिर DMHC से संपर्क करें। अंत में विशेषज्ञ की रिपोर्ट PCP को वापस भिजवाएँ।
 
 *व्यक्तिगत अध्ययन नोट, चिकित्सा सलाह नहीं। स्रोत: 42 U.S.C. § 300gg-19a; 45 C.F.R. § 147.138; कैलिफ़ोर्निया 28 C.C.R. § 1300.67.2.2। (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)*
+
+---
+
+## 补译增量（2026-12-11 23:55轮）
+
+补译说明：本篇正文六语已齐，本节不改原文，只把全篇核心结论压缩成六语对照摘要，便于快速回读与跨篇引用；事实均取自正文，不新增断言。
+
+### 中文（核心摘要）
+
+能不能不经 PCP 直接约专科，先看计划类型：PPO 通常可自约网络内专科、不设转诊门，HMO 通常须 PCP 先开转诊，EPO 只保网络内、转诊规则看条款，POS 经转诊走网络内费率、自去按网络外费率。两个要点别混：一是联邦直达例外——非祖父计划不得要求女性参保人看参与网络妇产科专业人员前先拿事先授权或转诊（PHSA 第 2719A 条、45 C.F.R. § 147.138）；二是转诊与事先授权是两道门，PPO 免转诊不免事先授权，核磁、手术等仍可能要先授权。加州及时可及标准：非紧急专科预约 15 个工作日、非紧急初级保健 10 个工作日（28 C.C.R. § 1300.67.2.2）；自转诊看完专科，记得让报告回传 PCP。
+
+### English (core summary)
+
+Whether you can book a specialist without your PCP turns first on plan type: a PPO usually allows self-booking in network with no referral gate; an HMO usually requires a PCP referral first; an EPO covers in-network care only, with referral rules set by the plan; a POS pays in-network rates with a referral and out-of-network rates without one. Do not merge two points: the federal direct-access exception — non-grandfathered plans may not require prior authorization or a referral before a female enrollee sees a participating obstetrics/gynecology provider (PHSA section 2719A; 45 C.F.R. section 147.138) — and the two-gate rule: a PPO waives the referral, not prior authorization, so an MRI or a procedure may still need authorization first. California timely access: nonurgent specialist appointments within 15 business days and nonurgent primary care within 10 business days (28 C.C.R. section 1300.67.2.2); after a self-referred visit, have the report sent back to your PCP.
+
+### Español（核心摘要 · 初译待校）
+
+Si puede reservar un especialista sin pasar por su PCP depende primero del tipo de plan: el PPO suele permitir la reserva directa dentro de la red sin remisión; el HMO suele exigir primero la remisión del PCP; el EPO solo cubre la red y sus reglas de remisión las fija el plan; el POS paga tarifas de red con remisión y tarifas fuera de red sin ella. No confunda dos puntos: la excepción federal de acceso directo —los planes no exentos no pueden exigir autorización previa ni remisión antes de que una afiliada vea a un proveedor participante de obstetricia y ginecología (sección 2719A de la PHSA; 45 C.F.R. § 147.138)— y la regla de las dos puertas: el PPO elimina la remisión, no la autorización previa, así que una resonancia o un procedimiento pueden seguir necesitándola. Acceso oportuno de California: citas no urgentes con especialistas dentro de 15 días hábiles y de atención primaria dentro de 10 días hábiles (28 C.C.R. § 1300.67.2.2); tras una visita por cuenta propia, pida que el informe vuelva a su PCP.
+
+### 한국어（核心摘要 · 초역 · 初译待校）
+
+PCP를 거치지 않고 전문의를 직접 예약할 수 있는지는 먼저 플랜 유형이 정한다. PPO는 보통 네트워크 내 전문의를 의뢰서 없이 직접 예약할 수 있고, HMO는 보통 PCP 의뢰서가 먼저 필요하며, EPO는 네트워크 내에서만 보장하고 의뢰 규칙은 약관을 따르고, POS는 의뢰를 거치면 네트워크 요율, 스스로 가면 네트워크 외 요율이 적용된다. 두 가지를 섞지 마라. 첫째, 연방 직행 예외로, 비면제 플랜은 여성 가입자가 참여 산부인과 전문 의료인을 보기 전에 사전 승인이나 의뢰서를 요구할 수 없다(PHSA 제2719A조, 45 C.F.R. § 147.138). 둘째, 의뢰서와 사전 승인은 두 개의 문이라서, PPO가 면제하는 것은 의뢰서뿐이며 MRI나 시술은 여전히 사전 승인이 필요할 수 있다. 캘리포니아 적시 접근 기준은 비긴급 전문의 15영업일, 비긴급 일차진료 10영업일이다(28 C.C.R. § 1300.67.2.2). 직접 다녀온 뒤에는 보고서가 PCP에게 돌아가게 하라.
+
+### Tiếng Việt（核心摘要 · bản dịch sơ bộ · 初译待校）
+
+Có tự đặt lịch chuyên khoa mà không qua PCP được không, trước hết do loại chương trình quyết định: PPO thường cho tự đặt trong mạng lưới, không cần giấy giới thiệu; HMO thường đòi giấy giới thiệu của PCP trước; EPO chỉ trả trong mạng lưới và quy tắc giới thiệu do chương trình định; POS có giới thiệu thì theo giá trong mạng lưới, tự đi thì theo giá ngoài mạng lưới. Đừng trộn hai điểm: ngoại lệ đi thẳng liên bang — chương trình không thuộc diện miễn trừ cũ không được đòi phê duyệt trước hay giấy giới thiệu trước khi người tham gia nữ gặp nhà cung cấp sản phụ khoa tham gia mạng lưới (Điều 2719A PHSA; 45 C.F.R. § 147.138) — và quy tắc hai cánh cửa: PPO bỏ giấy giới thiệu chứ không bỏ phê duyệt trước, nên MRI hay thủ thuật vẫn có thể cần phê duyệt. Chuẩn tiếp cận kịp thời của California: lịch chuyên khoa không khẩn trong 15 ngày làm việc, chăm sóc ban đầu không khẩn trong 10 ngày làm việc (28 C.C.R. § 1300.67.2.2); sau khi tự đi khám, hãy nhờ gửi báo cáo về cho PCP.
+
+### हिन्दी（核心摘要 · प्रारंभिक अनुवाद · 初译待校）
+
+PCP को bypass करके विशेषज्ञ बुक कर सकते हैं या नहीं, यह पहले योजना के प्रकार पर निर्भर है: PPO आमतौर पर नेटवर्क-भीतर स्वयं बुकिंग देता है, referral नहीं माँगता; HMO आमतौर पर पहले PCP का referral माँगता है; EPO केवल नेटवर्क-भीतर कवर करता है और referral नियम योजना तय करती है; POS में referral पर in-network दरें और स्वयं जाने पर out-of-network दरें लगती हैं। दो बातें न मिलाएँ: संघीय direct-access अपवाद — गैर-grandfathered योजनाएँ महिला सदस्य से भाग लेने वाले प्रसूति-स्त्रीरोग प्रदाता से मिलने से पहले prior authorization या referral नहीं माँग सकतीं (PHSA धारा 2719A; 45 C.F.R. § 147.138) — और दो-दरवाज़ों का नियम: PPO referral हटाता है, prior authorization नहीं, इसलिए MRI या प्रक्रिया के लिए फिर भी authorization लग सकता है। California timely access: गैर-तत्काल विशेषज्ञ नियुक्ति 15 कार्यदिवसों और गैर-तत्काल प्राथमिक देखभाल 10 कार्यदिवसों के भीतर (28 C.C.R. § 1300.67.2.2); स्वयं जाकर देखने के बाद रिपोर्ट PCP को वापस भिजवाएँ।
