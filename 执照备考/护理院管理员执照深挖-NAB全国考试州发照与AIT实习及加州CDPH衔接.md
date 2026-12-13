@@ -92,3 +92,23 @@ Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn y
 ### हिन्दी (初译待校)
 
 मुख्य बिंदु: संघीय पक्ष केवल संस्था की ओर न्यूनतम स्तर तय करता है। 42 C.F.R. धारा 483.70(d) और आसपास के अनुसार Medicare और Medicaid में भाग लेने वाली नर्सिंग सुविधा का संचालन लाइसेंसधारी प्रशासक द्वारा होना चाहिए, पर प्रशासक का लाइसेंस संघ नहीं, राज्य जारी करते हैं। मार्ग का सार यह है: पहले राज्य द्वारा तय शिक्षा जैसी शर्तें पूरी करें, फिर लाइसेंसधारी preceptor की निगरानी में Administrator-in-Training (AIT) प्रशिक्षण पूरा करें, और फिर National Association of Long Term Care Administrator Boards (NAB) की राष्ट्रीय परीक्षा उत्तीर्ण करें, जो सामान्यतः मूल-ज्ञान परीक्षा और नर्सिंग होम प्रशासक सेवा-श्रेणी परीक्षा का संयोजन होती है; राज्य इसके ऊपर अपना विधि-परीक्षण और पृष्ठभूमि जाँच जोड़ सकता है। California में Department of Public Health (CDPH) के अंतर्गत Nursing Home Administrator Program Health and Safety Code की धारा 1416 व आगे के अनुसार लाइसेंस का कार्य संभालता है, और skilled nursing facility का संस्था-लाइसेंस (धारा 1250 व आसपास) तथा प्रशासक का व्यक्तिगत लाइसेंस दो अलग पर परस्पर जुड़ी बहियाँ हैं। (初译待校)
+
+## 补译增量（2026-12-12 17:55轮）
+
+### 中文
+核心摘要：护理院管理员（nursing home administrator）走「州发照＋全国考试」双轨——NAB（National Association of Long Term Care Administrator Boards）的全国考试测通用管理胜任力，各州再叠加本州法规与实习要求，加州侧的执照与机构监管落在 CDPH 体系内衔接；AIT（Administrator-in-Training）实习是多数州的入场必经段，先核州 board 的小时数与导师资格再排考试。（个人学习笔记，不构成医疗建议。）
+
+### English
+Core summary: Nursing home administrators follow a dual track of state licensure plus a national examination—the NAB (National Association of Long Term Care Administrator Boards) exam tests general administrative competency, states layer on their own law and practicum requirements, and in California licensure connects into the CDPH framework; the Administrator-in-Training (AIT) practicum is a required entry stage in most states, so verify the state board's hours and preceptor rules before scheduling the exam. (Study notes only; not medical advice.)
+
+### Español（初译待校）
+Resumen central: los administradores de residencias de ancianos siguen una doble vía de licencia estatal más examen nacional: el examen de la NAB (National Association of Long Term Care Administrator Boards) mide la competencia administrativa general, los estados añaden su propia ley y requisitos de práctica, y en California la licencia se conecta con el marco del CDPH; la práctica AIT (Administrator-in-Training) es una etapa de entrada obligatoria en la mayoría de los estados, así que verifique las horas y las reglas de preceptores de la junta estatal antes de programar el examen. (Notas de estudio; no es consejo médico.)（初译待校）
+
+### 한국어（初译待校）
+핵심 요약: 요양원 관리자는 주 면허와 전국 시험의 이중 경로를 따릅니다. NAB(장기요양 관리자 위원회 전국협회) 시험은 일반 관리 역량을 측정하고, 각 주는 자체 법규와 실습 요건을 더하며, 캘리포니아에서는 면허가 CDPH 체계와 연결됩니다. AIT(수습 관리자) 실습은 대부분의 주에서 필수 입문 단계이므로, 시험 일정을 잡기 전에 주 위원회의 시간 수와 지도자 규정을 확인하십시오. (학습 노트이며 의료 자문이 아닙니다.)（초역, 교정 대기）
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: quản trị viên viện dưỡng lão đi theo đường đôi — giấy phép cấp bang cộng kỳ thi quốc gia: kỳ thi của NAB (Hiệp hội Quốc gia các Hội đồng Quản trị viên Chăm sóc Dài hạn) kiểm tra năng lực quản trị chung, các bang chồng thêm luật riêng và yêu cầu thực tập, và ở California giấy phép nối vào khung CDPH; kỳ thực tập AIT (quản trị viên tập sự) là giai đoạn vào nghề bắt buộc ở hầu hết các bang, nên hãy xác minh số giờ và quy tắc người hướng dẫn của hội đồng bang trước khi lên lịch thi. (Ghi chú học tập; không phải tư vấn y tế.)（Bản dịch sơ bộ）
+
+### हिन्दी（初译待校）
+मुख्य सारांश: नर्सिंग होम प्रशासक राज्य लाइसेंस और राष्ट्रीय परीक्षा के दोहरे मार्ग पर चलते हैं — NAB (National Association of Long Term Care Administrator Boards) परीक्षा सामान्य प्रशासनिक क्षमता परखती है, राज्य अपना कानून और अभ्यास आवश्यकताएँ जोड़ते हैं, और कैलिफ़ोर्निया में लाइसेंस CDPH ढाँचे से जुड़ता है; AIT (Administrator-in-Training) अभ्यास अधिकांश राज्यों में अनिवार्य प्रवेश चरण है, इसलिए परीक्षा तय करने से पहले राज्य बोर्ड के घंटे और प्रेसेप्टर नियम सत्यापित करें। (अध्ययन नोट्स; चिकित्सा सलाह नहीं।) (प्रारंभिक अनुवाद)
