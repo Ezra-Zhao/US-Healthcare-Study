@@ -185,3 +185,34 @@ FDA इन प्रक्रियाओं के जोखिमों को
 - 한국어 (초역): 개인 학습 노트이며 의료 자문이 아닙니다. 눈의 응급 상황(갑작스러운 시력 저하, 심한 눈 통증 등)에서는 911에 전화하거나 응급실로 가십시오. 출처: FDA의 라식/PRK 환자 정보 및 장비 승인 자료, 미국안과학회(AAO) 환자 교육 자료.
 - Tiếng Việt (bản dịch sơ bộ): Ghi chú học tập cá nhân, không phải tư vấn y tế. Khi có cấp cứu về mắt (mất thị lực đột ngột, đau mắt dữ dội), hãy gọi 911 hoặc đến khoa cấp cứu. Nguồn: thông tin cho bệnh nhân và phê duyệt thiết bị LASIK/PRK của FDA; tài liệu giáo dục bệnh nhân của AAO.
 - हिन्दी (प्रारंभिक अनुवाद): व्यक्तिगत अध्ययन नोट; चिकित्सा सलाह नहीं। नेत्र आपात स्थिति (अचानक दृष्टि हानि, तीव्र नेत्र पीड़ा) में 911 पर call करें या आपात विभाग जाएँ। स्रोत: LASIK/PRK पर FDA की रोगी-जानकारी व उपकरण स्वीकृतियाँ; AAO की रोगी-शिक्षा सामग्री।
+
+
+---
+
+## 补译增量（2026-12-12 19:55轮）
+
+本节为存量补译增量：把本篇核心结论补成六语核心摘要，便于跨语对照检索；只做摘要补译、不改原文段落、不新增原文没有的数字、不写药物剂量。核心摘要：LASIK 与 PRK 同为 FDA 监管框架下的自选（elective）角膜屈光手术，通常不由普通医疗保险覆盖、费用基本自付，HSA/FSA 可用；LASIK 做角膜瓣、恢复快，PRK 不做瓣、上皮再生、恢复慢；角膜偏薄或眼部撞击风险高者医生可能更倾向 PRK，最终以术前评估数据与医生判断为准。
+
+### 中文核心摘要
+
+LASIK 与 PRK 都是用准分子激光重塑角膜、矫正近视、远视与散光的自选手术，美国普通医疗保险多数不覆盖、基本自付，HSA/FSA 资金可用。两者差别在到达角膜基质层的方式：LASIK 先做薄瓣再打激光、视力恢复快；PRK 去除表面上皮后直接打激光、上皮自行再生、恢复较慢。选哪种不看哪个更高级，看角膜厚度、撞击风险与术前评估；候选与风险以 FDA 患者信息与手术医生当面评估为准。
+
+### English
+
+LASIK and PRK are both elective corneal refractive procedures under the FDA regulatory framework, using an excimer laser to reshape the cornea and correct nearsightedness, farsightedness, and astigmatism; ordinary US health insurance usually does not cover them, so patients generally pay out of pocket, with HSA/FSA funds usable. They differ in how the laser reaches the stroma: LASIK creates a thin flap first and recovers quickly, while PRK removes the surface epithelium, treats the surface directly, and recovers more slowly as the epithelium regrows. The choice is not about which is more advanced — corneal thickness, impact risk, and the preoperative measurements decide, and candidacy and risks rest on FDA patient information and the surgeon's in-person assessment.
+
+### Español（初译待校）
+
+LASIK y PRK son ambos procedimientos refractivos corneales electivos bajo el marco regulatorio de la FDA, que usan un láser excimer para remodelar la córnea y corregir la miopía, la hipermetropía y el astigmatismo; el seguro médico ordinario en EE. UU. por lo general no los cubre, por lo que el paciente suele pagar de su bolsillo, con fondos HSA/FSA utilizables. Difieren en cómo el láser llega al estroma: LASIK crea primero un colgajo fino y se recupera rápido, mientras que PRK retira el epitelio superficial, trata la superficie directamente y se recupera más despacio a medida que el epitelio vuelve a crecer. La elección no depende de cuál sea más avanzado: deciden el grosor corneal, el riesgo de impacto y las mediciones preoperatorias, y la candidatura y los riesgos se apoyan en la información para pacientes de la FDA y en la evaluación presencial del cirujano. (初译待校)
+
+### 한국어（初译待校）
+
+LASIK과 PRK는 모두 FDA 규제 틀 안의 선택적 각막 굴절 수술로, 엑시머 레이저로 각막 모양을 바꾸어 근시·원시·난시를 교정합니다. 미국의 일반 의료보험은 대개 이를 보장하지 않아 비용은 기본적으로 본인 부담이며 HSA/FSA 자금을 쓸 수 있습니다. 차이는 레이저가 실질층에 닿는 방식입니다: LASIK은 먼저 얇은 절편을 만들어 회복이 빠르고, PRK는 표면 상피를 제거하고 표면에 직접 조사하여 상피가 다시 자라면서 회복이 더 느립니다. 어느 쪽이 더 고급인지가 아니라 각막 두께, 충격 위험, 수술 전 평가 수치가 결정하며, 후보 여부와 위험은 FDA 환자 정보와 수술 의사의 대면 평가를 기준으로 합니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+LASIK và PRK đều là thủ thuật khúc xạ giác mạc tự chọn trong khung quản lý của FDA, dùng laser excimer để tái tạo hình giác mạc và điều chỉnh cận thị, viễn thị và loạn thị; bảo hiểm y tế thông thường ở Mỹ thường không chi trả, nên bệnh nhân thường tự trả, và có thể dùng quỹ HSA/FSA. Hai thủ thuật khác nhau ở cách laser tới lớp nhu mô: LASIK tạo một vạt mỏng trước và hồi phục nhanh, còn PRK loại bỏ biểu mô bề mặt, xử lý trực tiếp trên bề mặt và hồi phục chậm hơn khi biểu mô mọc lại. Việc lựa chọn không dựa trên thủ thuật nào cao cấp hơn — độ dày giác mạc, nguy cơ va chạm và số đo trước phẫu thuật mới quyết định, và tính phù hợp cùng rủi ro dựa trên thông tin cho bệnh nhân của FDA và đánh giá trực tiếp của bác sĩ phẫu thuật. (初译待校)
+
+### हिन्दी（初译待校）
+
+LASIK और PRK दोनों FDA नियामक ढाँचे के अंतर्गत elective corneal refractive प्रक्रियाएँ हैं, जो excimer laser से cornea का आकार बदलकर निकट-दृष्टि, दूर-दृष्टि और astigmatism ठीक करती हैं; अमेरिका का सामान्य स्वास्थ्य बीमा प्रायः इन्हें cover नहीं करता, इसलिए रोगी आमतौर पर स्वयं भुगतान करता है, और HSA/FSA धन उपयोग किया जा सकता है। अंतर इस बात में है कि laser stroma तक कैसे पहुँचता है: LASIK पहले एक पतला flap बनाता है और तेज़ी से ठीक होता है, जबकि PRK सतही epithelium हटाकर सीधे सतह पर उपचार करता है और epithelium के फिर उगने के साथ धीरे ठीक होता है। चुनाव इस पर नहीं होता कि कौन अधिक उन्नत है — corneal मोटाई, चोट का जोखिम और शल्य-पूर्व माप तय करते हैं, और उपयुक्तता व जोखिम FDA रोगी-जानकारी और सर्जन के प्रत्यक्ष मूल्यांकन पर आधारित होते हैं। (初译待校)
