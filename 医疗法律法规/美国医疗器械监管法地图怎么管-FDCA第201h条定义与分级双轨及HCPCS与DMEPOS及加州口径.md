@@ -79,3 +79,29 @@ Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn pháp lý h
 प्रवेश परत वर्ग अनुसार तीन मुख्य मार्गों में बँटती है। पहला है 510(k) पूर्व-बाज़ार अधिसूचना (21 C.F.R. भाग 807, उपभाग E): आवेदक वैध रूप से बिक रहे predicate उपकरण से पर्याप्त समानता (substantial equivalence) सिद्ध करता है और FDA का पत्र बिक्री की अनुमति देता है — शब्दावली पर ध्यान दें, 510(k) का परिणाम «cleared» है, «approved» नहीं, और प्रचार में दोनों को मिलाना स्वयं प्रवर्तन जोखिम है। दूसरा है De Novo वर्गीकरण अनुरोध (FDCA § 513(f)(2); 21 C.F.R. भाग 860, उपभाग D): बिना predicate वाला नया निम्न-से-मध्यम जोखिम उपकरण सीधे वर्ग I या II में वर्गीकृत हो सकता है और फिर स्वयं बाद के उपकरणों का predicate बन जाता है। तीसरा है PMA पूर्व-बाज़ार अनुमोदन (21 C.F.R. भाग 814): वर्ग III उपकरणों के लिए सुरक्षा व प्रभावकारिता के उचित आश्वासन का वैज्ञानिक प्रमाण, आमतौर पर नैदानिक डेटा सहित, चाहिए और FDA अनुमोदन आदेश से जारी होता है; मानवीय उपकरण छूट (HDE, FDCA § 520(m)) छोटी आबादी के लिए है और इस भंडार में उसका अलग लेख है। बाज़ार-पश्चात पक्ष — उपकरण रिपोर्टिंग MDR (भाग 803), विशिष्ट उपकरण पहचान UDI (भाग 801 व 830) और रिकॉल — के अलग लेख हैं, यहाँ दोहराए नहीं गए। सबसे अक्सर छूटने वाली परत भुगतान है: FDA केवल «क्या यह बिक सकता है» का उत्तर देता है, जबकि कवरेज अलग द्वारों से चलता है। द्वार एक है कोडिंग: DMEPOS वस्तुएँ HCPCS स्तर II कोड से चुकाई जाती हैं — CPAP ब्लोअर E0601 है, ऑर्थोसिस L कोड पर चलते हैं — और कोड की गलती भुगतान की गलती है। द्वार दो है आपूर्तिकर्ता मानक: Medicare को बिल करने के लिए आपूर्तिकर्ता को PECOS में नामांकन, आपूर्तिकर्ता नंबर और 42 C.F.R. § 424.57 के DMEPOS मानकों — भौतिक व्यावसायिक स्थान, घोषित घंटे व साइनेज, देयता बीमा, निरीक्षण हेतु खुलापन — का निरंतर पालन चाहिए; अधिकांश श्रेणियों में CMS-अनुमोदित संगठन से मान्यता (accreditation) और $50,000 की ज़मानत बॉन्ड (§ 424.57(d)) भी चाहिए। कुछ उच्च-जोखिम श्रेणियों पर प्रतिस्पर्धी बोली और पूर्व-अनुमति सूचियाँ और जुड़ती हैं। वाणिज्यिक योजनाएँ और Medicaid प्रबंधित देखभाल अधिकांशतः वही कोडिंग व आपूर्तिकर्ता-योग्यता तर्क दोहराते हैं — इसलिए उपकरण कंपनी का अनुपालन नक्शा भुगतान परत तक जाना चाहिए। कैलिफ़ोर्निया संबंध: शर्मन कानून (स्वास्थ्य व सुरक्षा संहिता § 109875 से आगे) राज्य स्तर पर विनिर्माण, मिलावट और गलत लेबल पर FDCA के समानांतर चलता है, और राज्य में उपकरण बनाना या बाँटना CDPH की खाद्य व औषधि शाखा के उपकरण-फ़र्म लाइसेंस व निरीक्षण से भी जुड़ता है; खुदरा व DME पक्ष पर संघीय DMEPOS मानक Medicare बिलिंग का फ़र्श बने रहते हैं। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, कानूनी या चिकित्सा सलाह नहीं हैं। (初译待校)
+
+## 补译增量（2026-12-12 21:55轮）
+
+### 中文核心摘要
+
+本篇核心：美国医疗器械监管以 FDCA 第 201(h) 条定义为起点，FDA 按风险分 I/II/III 类：I 类多豁免上市前审查、II 类走 510(k) 上市前通知、III 类走 PMA 上市前批准；支付端另有 HCPCS 编码与 DMEPOS 供应商标准，两条线不可混同——能卖不等于能报销。加州层有器械制造与分销的州许可衔接。本篇为学习笔记，不构成医疗建议。
+
+### English Core Summary
+
+Core: U.S. device regulation starts with the FDCA § 201(h) definition; FDA classes run I/II/III by risk—most Class I is exempt from premarket review, Class II typically uses 510(k) notification, and Class III requires PMA approval. Payment is a separate track (HCPCS coding and DMEPOS supplier standards): marketable does not mean reimbursable. California adds state licensing for device manufacturing and distribution. Study notes only, not medical advice.
+
+### Español（初译待校）
+
+La regulación de dispositivos en EE. UU. parte de la definición del § 201(h) de la FDCA: la FDA clasifica I/II/III según riesgo (II suele ir por 510(k), III exige PMA). El pago es otra vía (HCPCS y estándares DMEPOS): poder venderse no significa ser reembolsable. California añade licencias estatales. Solo notas de estudio.
+
+### 한국어（初译待校）
+
+미국 의료기기 규제는 FDCA §201(h) 정의에서 시작합니다: FDA는 위험도별 I/II/III류로 분류(II류는 대개 510(k), III류는 PMA). 지급은 별도 트랙(HCPCS, DMEPOS 기준)이라 판매 가능과 상환 가능은 다릅니다. 캘리포니아는 주 허가가 추가됩니다. 학습 노트일 뿐입니다.
+
+### Tiếng Việt（初译待校）
+
+Quy định thiết bị y tế Hoa Kỳ bắt đầu từ định nghĩa §201(h) FDCA: FDA phân loại I/II/III theo rủi ro (loại II thường qua 510(k), loại III cần PMA). Chi trả là đường riêng (HCPCS và tiêu chuẩn DMEPOS): bán được không có nghĩa được hoàn trả. California có thêm giấy phép bang. Chỉ là ghi chú học tập.
+
+### हिन्दी（初译待校）
+
+अमेरिकी उपकरण विनियमन FDCA §201(h) परिभाषा से शुरू होता है: FDA जोखिम अनुसार I/II/III वर्ग करता है (II सामान्यतः 510(k), III हेतु PMA)। भुगतान अलग मार्ग है (HCPCS व DMEPOS मानक): बिकने योग्य होना प्रतिपूर्ति योग्य होना नहीं है। कैलिफ़ोर्निया राज्य लाइसेंस जोड़ता है। केवल अध्ययन नोट।
