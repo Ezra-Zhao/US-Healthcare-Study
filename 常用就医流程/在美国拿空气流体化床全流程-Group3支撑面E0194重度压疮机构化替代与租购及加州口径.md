@@ -59,3 +59,23 @@ Sau khi được duyệt, quỹ đạo nhà cung cấp DME chi phối: E0194 th�
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 
 Disclaimer: personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-13 03:55轮）
+
+### 中文核心摘要
+空气流体化床（HCPCS E0194）是支撑面最高档 Group 3：覆盖门槛锁在 III 期或 IV 期压疮经规范治疗仍不见好转、且须证明没有这张床患者就须住进机构（机构化替代），评估材料是伤口分期量测、已试 Group 1/2 经过与完整伤口治疗计划；拿不到覆盖先问租赁与 ABN 后果，不要硬扛全价自费。
+
+### English (Core Summary)
+An air-fluidized bed (HCPCS E0194) is the top support-surface tier, Group 3: coverage is gated on a stage III or IV pressure ulcer failing standard care, plus proof that without the bed the patient would require institutional care. The packet is staging and measurement records, Group 1/2 surfaces already tried, and a complete wound-care plan; if coverage fails, ask about rental and ABN consequences before absorbing full price.
+
+### Español (初译待校)
+La cama de aire fluidizado (HCPCS E0194) es el nivel más alto de superficies de apoyo, el Grupo 3: la cobertura exige una úlcera por presión en estadio III o IV que no mejora con el cuidado estándar, más la prueba de que sin la cama la persona requeriría institucionalización. El expediente reúne estadificación y mediciones, las superficies de Grupo 1/2 ya probadas y un plan completo de cuidado de heridas; si la cobertura falla, pregunte por el alquiler y las consecuencias del ABN antes de asumir el precio completo. (初译待校)
+
+### 한국어 (初译待校)
+공기유동침대(HCPCS E0194)는 지지면의 최상위 등급인 Group 3입니다: 급여 문턱은 표준 치료에도 낫지 않는 III기 또는 IV기 욕창에 잠겨 있고, 이 침대가 없으면 시설 입소가 필요하다는 증명(기관화 대체)이 필요합니다. 평가 자료는 욕창 단계와 측정 기록, 이미 시도한 Group 1/2 지지면 경과, 완전한 상처 치료 계획입니다; 급여가 안 되면 전액을 떠안기 전에 임대와 ABN 후과부터 물으십시오. (初译待校)
+
+### Tiếng Việt (初译待校)
+Giường đệm khí hóa lỏng (HCPCS E0194) là tầng bề mặt đỡ cao nhất, Nhóm 3: cổng bao phủ khóa ở loét tì đè giai đoạn III hoặc IV không cải thiện dù chăm sóc chuẩn, cộng bằng chứng rằng không có giường này người bệnh sẽ phải vào cơ sở nội trú (thay thế thể chế hóa). Hồ sơ gồm ghi chép phân giai đoạn và đo lường, các bề mặt Nhóm 1/2 đã thử, và kế hoạch chăm sóc vết thương đầy đủ; nếu không được bao phủ, hãy hỏi về thuê và hậu quả ABN trước khi gánh toàn bộ giá. (初译待校)
+
+### हिन्दी (初译待校)
+वायु-द्रवीकृत बिस्तर (HCPCS E0194) सहायक सतहों का सर्वोच्च स्तर, समूह 3 है: कवरेज का द्वार चरण III या IV दबाव-व्रण पर बंद है जो मानक देखभाल के बावजूद न सुधरे, साथ यह प्रमाण कि इस बिस्तर के बिना रोगी को संस्थागत देखभाल चाहिए होगी। दस्तावेज़ों में चरण-निर्धारण व माप अभिलेख, आज़माई गई समूह 1/2 सतहें और पूर्ण घाव-देखभाल योजना शामिल हैं; कवरेज न मिले तो पूरी कीमत उठाने से पहले किराये और ABN परिणामों के बारे में पूछें। (初译待校)
