@@ -73,3 +73,24 @@ Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn y tế.
 इस मामले का सबसे महत्वपूर्ण बिंदु एक अन्य परिदृश्य है: यदि pre-excitation वाले रोगी को atrial fibrillation हो जाए, तो आवेग सहायक मार्ग से अत्यंत तेज़ गति से नीचे जा सकते हैं और ventricular fibrillation व आकस्मिक मृत्यु में बदल सकते हैं। Pre-excited AF में AV nodal blockers — adenosine, beta blockers, non-dihydropyridine calcium channel blockers, digoxin — से बचना चाहिए, क्योंकि AV node को रोकने से और अधिक आवेग मार्ग से जाने लगते हैं। अस्थिर रोगी को synchronized cardioversion दिया जाता है; स्थिर रोगी का उपचार दिशानिर्देश अनुसार मार्ग-चालन धीमा करने वाली दवाओं से होता है और electrophysiology परामर्श तुरंत लिया जाता है। Electrophysiologic अध्ययन निदान की पुष्टि और जोखिम स्तरीकरण करता है; लक्षणयुक्त रोगियों या उच्च-जोखिम मार्ग-विशेषताओं वालों के लिए catheter ablation निश्चित प्रथम-पंक्ति उपचार है, जिसकी सफलता दर ऊँची है। लक्षणहीन pre-excitation का प्रबंधन वर्तमान ACC/AHA/HRS मार्गदर्शन के अनुसार noninvasive जोखिम स्तरीकरण और व्यक्तिगत निर्णय से होता है। यह काल्पनिक शिक्षण मामला है; इसमें दवा की खुराक नहीं दी गई है।
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, चिकित्सा सलाह नहीं।
+
+
+## 补译增量（2026-12-12 22:55轮）
+
+### 中文核心摘要
+WPW 教学病例核心：静息心电图的预激图形（PR 缩短＋delta 波）本身不等于 WPW 综合征，出现与旁路相关的心律失常症状才称综合征；顺向型房室折返性心动过速为窄 QRS、处理框架与普通室上速相近，预激合并房颤是红线场景——禁用房室结阻滞剂，不稳定者同步电复律，导管消融是症状反复或高危者的根治性一线方案。本增量只补核心摘要，原文未改；本病例为虚构教学病例。
+
+### English
+Core of the WPW teaching case: a pre-excitation pattern on a resting ECG (short PR plus a delta wave) is not itself WPW syndrome — the syndrome requires symptoms of a bypass-tract arrhythmia. Orthodromic AVRT is a narrow-QRS tachycardia managed on a framework similar to ordinary SVT, while pre-excited atrial fibrillation is the red-line scenario: AV nodal blockers are withheld, unstable patients receive synchronised cardioversion, and catheter ablation is the definitive first-line option for recurrent symptoms or high-risk features. Summary increment only; original text unchanged. Fictional teaching case.
+
+### Español (初译待校)
+Núcleo del caso docente de WPW: un patrón de preexcitación en el ECG en reposo (PR corto más onda delta) no es por sí mismo el síndrome de WPW — el síndrome exige síntomas de una arritmia relacionada con la vía accesoria. La taquicardia por reentrada auriculoventricular ortodrómica es de QRS estrecho y se maneja con un marco similar al de la TSV ordinaria, mientras que la fibrilación auricular preexcitada es el escenario de línea roja: se evitan los bloqueadores del nodo AV, el paciente inestable recibe cardioversión sincronizada y la ablación con catéter es la opción definitiva de primera línea para síntomas recurrentes o rasgos de alto riesgo. (初译待校)
+
+### 한국어 (初译待校)
+WPW 교육 증례의 핵심: 안정 시 심전도의 조기흥분 소견(PR 단축+delta파) 자체는 WPW 증후군이 아니며 우회로 관련 부정맥 증상이 있어야 증후군이라 합니다. 정방향 방실회귀성 빈맥은 좁은 QRS 빈맥으로 일반 상심실성 빈맥과 비슷한 틀로 다루고, 조기흥분을 동반한 심방세동은 적신호 상황입니다 — 방실결절 차단제를 쓰지 않고 불안정하면 동기화 심율동전환을 하며, 증상 재발이나 고위험 소견에서는 카테터 절제가 근치적 1차 선택입니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Cốt lõi ca giảng dạy WPW: hình ảnh tiền kích thích trên điện tâm đồ lúc nghỉ (PR ngắn cộng sóng delta) tự nó không phải hội chứng WPW — hội chứng đòi hỏi triệu chứng của rối loạn nhịp liên quan đường phụ. Nhịp nhanh vào lại nhĩ thất thuận chiều là nhịp nhanh QRS hẹp, xử trí theo khung tương tự nhịp nhanh trên thất thông thường, còn rung nhĩ tiền kích thích là kịch bản cờ đỏ: tránh thuốc chẹn nút nhĩ thất, bệnh nhân không ổn định được sốc điện đồng bộ, và triệt đốt qua catheter là lựa chọn dứt điểm hàng đầu cho triệu chứng tái phát hoặc đặc điểm nguy cơ cao. (初译待校)
+
+### हिन्दी (初译待校)
+WPW शिक्षण मामले का सार: विश्राम ECG पर पूर्व-उत्तेजना पैटर्न (छोटा PR व delta तरंग) स्वयं WPW सिंड्रोम नहीं है — सिंड्रोम के लिए बाईपास-पथ अतालता के लक्षण चाहिए। Orthodromic AVRT संकीर्ण-QRS टैकीकार्डिया है जिसका प्रबंधन सामान्य SVT जैसे ढाँचे पर होता है, जबकि पूर्व-उत्तेजित अलिंद फ़िब्रिलेशन लाल-रेखा परिदृश्य है: AV नोड ब्लॉकर रोके जाते हैं, अस्थिर रोगी को सिंक्रनाइज़्ड कार्डियोवर्ज़न मिलता है, और बार-बार के लक्षणों या उच्च-जोखिम लक्षणों के लिए कैथेटर एब्लेशन निश्चित प्रथम-पंक्ति विकल्प है। (初译待校)
