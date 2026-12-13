@@ -42,3 +42,24 @@ Sau khi chuyển quyền sở hữu, việc bảo trì thường ngày và sửa
 स्वामित्व हस्तांतरण के बाद, दैनिक रखरखाव व गैर-वारंटी मरम्मत की ज़िम्मेदारी स्वामित्व के साथ लाभार्थी पर आ जाती है, परंतु Medicare लाभार्थी-स्वामित्व वाले उपकरण की उचित मरम्मत के लिए कवरेज ढांचा बनाए रखता है: मरम्मत योग्य आपूर्तिकर्ता से करानी चाहिए और चिकित्सीय आवश्यकता के रिकॉर्ड रखने चाहिए, और कवरेज वर्तमान DME MAC स्थानीय कवरेज नीतियों से जाँचा जाता है, पहले से वादा नहीं किया जाता। आपूर्तियाँ व सहायक उपकरण (जैसे गद्दे, बैटरी, कवर) मुख्य उपकरण के स्वामित्व के साथ स्वतः मुफ़्त नहीं होते; प्रत्येक को उसकी अपनी कवरेज श्रेणी व प्रतिस्थापन लय से परखा जाता है। कैलिफ़ोर्निया नोट: Medi-Cal के DME किराया व खरीद नियम अपने हैं (Title 22 विनियम व Medi-Cal प्रदाता मैनुअल का DME अनुभाग), और किराया-समाप्ति के परिणाम Medicare के 13-महीने कैप्ड नियम से भिन्न हैं; दोहरी पात्रता वाले मरीज़ों को पहले यह पहचानना चाहिए कि संबंधित वस्तु के लिए कौन सा कार्यक्रम भुगतान कर रहा है और फिर उसी के नियम लगाने चाहिए, Medicare के हस्तांतरण नियम को Medi-Cal ऑर्डर पर नहीं थोपना चाहिए।
 
 > 声明：个人学习笔记，不构成法律/税务/医疗建议。/ Disclaimer: Personal study notes; not legal, tax, or medical advice.
+
+
+## 补译增量（2026-12-12 23:55轮）
+
+### 中文
+核心摘要：封顶租赁类 DME 的归属规则：连续租用满 13 个月后，设备所有权转给受益人，此后维修责任的归属随之改变——所有权转移后的维修按 Medicare 规则与供应商安排另行处理，氧气设备是法定例外（36 个月租金封顶、所有权不转移、供应商续供义务延续）。办理要点：保存租赁起止与付款记录，期满时向供应商书面确认所有权转移与后续维修路径；Medi-Cal 等州计划的租购规则按各自目录核对。
+
+### English
+Core summary: Ownership rule for capped-rental DME: after 13 continuous months of rental, ownership of the equipment transfers to the beneficiary, and responsibility for repairs shifts accordingly — post-transfer repairs are handled under Medicare rules and supplier arrangements, while oxygen equipment is the statutory exception (36-month rental cap, no ownership transfer, and the supplier's continuing supply obligations). Practice points: keep rental start dates and payment records, and at the end of the period get written confirmation from the supplier of the ownership transfer and the repair path; state programs such as Medi-Cal apply their own rent-to-own rules from their catalogs.
+
+### Español (初译待校)
+Resumen central: Regla de propiedad del DME de alquiler con tope: tras 13 meses continuos de alquiler, la propiedad del equipo pasa al beneficiario y la responsabilidad de las reparaciones cambia en consecuencia; las reparaciones posteriores se tratan según las reglas de Medicare y los arreglos del proveedor, mientras el equipo de oxígeno es la excepción legal (tope de alquiler de 36 meses, sin transferencia de propiedad y con obligación continua de suministro del proveedor). Puntos prácticos: conserve fechas de inicio y registros de pago, y al final del período obtenga confirmación escrita del proveedor sobre la transferencia y la vía de reparación; programas estatales como Medi-Cal aplican sus propias reglas. (初译待校)
+
+### 한국어 (初译待校)
+핵심 요약: 상한 임대 DME의 소유 규칙: 연속 13개월 임대 후 장비 소유권이 수혜자에게 이전되고, 이후 수리 책임의 귀속도 함께 바뀝니다. 이전 후 수리는 Medicare 규칙과 공급자 약정에 따라 처리되며, 산소 장비는 법정 예외입니다(36개월 임대 상한, 소유권 이전 없음, 공급자의 계속 공급 의무). 실무 요점: 임대 시작일과 납부 기록을 보관하고, 기간 종료 시 공급자에게 소유권 이전과 이후 수리 경로를 서면으로 확인받으십시오. Medi-Cal 같은 주 프로그램은 자체 목록의 임대·구매 규칙을 적용합니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Tóm tắt cốt lõi: Quy tắc sở hữu với DME thuê theo trần: sau 13 tháng thuê liên tục, quyền sở hữu thiết bị chuyển cho người thụ hưởng và trách nhiệm sửa chữa cũng thay đổi theo; sửa chữa sau chuyển giao xử lý theo quy tắc Medicare và thỏa thuận với nhà cung cấp, trong khi thiết bị oxy là ngoại lệ theo luật (trần thuê 36 tháng, không chuyển quyền sở hữu, và nghĩa vụ cung cấp tiếp tục của nhà cung cấp). Điểm thực hành: giữ ngày bắt đầu thuê và hồ sơ thanh toán, và khi hết kỳ hãy xin nhà cung cấp xác nhận bằng văn bản về việc chuyển sở hữu và lộ trình sửa chữa; các chương trình bang như Medi-Cal áp dụng quy tắc thuê-mua riêng trong danh mục của họ. (初译待校)
+
+### हिन्दी (初译待校)
+मुख्य सार: कैप्ड-किराया DME का स्वामित्व नियम: लगातार 13 महीने किराये के बाद उपकरण का स्वामित्व लाभार्थी को हस्तांतरित हो जाता है और मरम्मत की ज़िम्मेदारी उसी अनुसार बदलती है — हस्तांतरण के बाद की मरम्मत Medicare नियमों और आपूर्तिकर्ता व्यवस्थाओं के तहत होती है, जबकि ऑक्सीजन उपकरण वैधानिक अपवाद है (36 महीने किराया सीमा, कोई स्वामित्व हस्तांतरण नहीं, और आपूर्तिकर्ता की निरंतर आपूर्ति बाध्यता)। व्यावहारिक बिंदु: किराये की शुरुआत की तारीखें और भुगतान अभिलेख रखें, और अवधि के अंत में आपूर्तिकर्ता से स्वामित्व हस्तांतरण व मरम्मत मार्ग की लिखित पुष्टि लें; Medi-Cal जैसे राज्य कार्यक्रम अपने कैटलॉग के किराया-खरीद नियम लागू करते हैं। (初译待校)

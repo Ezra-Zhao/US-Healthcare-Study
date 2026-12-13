@@ -43,3 +43,24 @@ Thiết kế thanh toán cho thấy ý đồ quản lý: nó mua không phải m
 भुगतान डिज़ाइन नियामक इरादा दिखाता है: यह मशीन नहीं, चिकित्सक-प्रबंधित निगरानी सेवा खरीदता है। G0248 शुरू करने से पहले आमने-सामने प्रदर्शन (उपयोग व देखभाल, कम-से-कम एक नमूना, रिपोर्ट निर्देश, क्षमता दस्तावेज़), G0249 चिकित्सक को रिपोर्ट सहित सामग्री व उपकरण, सामग्री चार परीक्षणों की इकाई में, और G0250 चिकित्सक समीक्षा, व्याख्या व प्रबंधन के लिए भुगतान करता है। तीन भागों का अर्थ है प्रशिक्षण रिकॉर्ड न हो, परिणाम रिपोर्ट न हों या सप्ताह में एक से अधिक परीक्षण हो तो कड़ी कागज़ पर टूट जाती है। उपकरण को इन विट्रो निदान पर लागू FDA विपणन व लेबल आवश्यकताएँ भी पूरी करनी होंगी; समाप्त स्ट्रिप या विफल गुणवत्ता नियंत्रण कवरेज निर्णय के पीछे नहीं छिप सकते। कैलिफ़ोर्निया आपूर्तिकर्ता लाइसेंस जोड़ता है: स्वास्थ्य व सुरक्षा संहिता § 111656 घरेलू चिकित्सा उपकरण खुदरा संस्थाओं के लिए स्थान-वार राज्य लाइसेंस व वार्षिक नवीनीकरण माँगती है, फ़ार्मेसी, फ़ार्मासिस्ट, अधिकृत निर्धारितकर्ता और रोगी को सीधे न बेचने वाले निर्माता-थोक विक्रेता जैसे अपवादों सहित। अतः दो कागज़ जाँचें: संघीय मानदंड और आपूर्तिकर्ता का राज्य लाइसेंस व नेटवर्क।
 
 > 声明：个人学习笔记，不构成医疗建议。/ Disclaimer: Personal study notes only; not medical advice.
+
+
+## 补译增量（2026-12-12 23:55轮）
+
+### 中文
+核心摘要：CMS 全国覆盖决定 NCD 190.11 覆盖长期口服抗凝（华法林）患者的家庭 PT/INR 监测，适应情形以机械心脏瓣膜、慢性心房颤动、静脉血栓栓塞等需长期抗凝者为核心，覆盖以完成培训、能正确自测并按要求报告结果为条件；代码分工：G0248 演示与培训、G0249 设备与用品及结果传送、G0250 医生复核与管理。加州坐标：家用医疗器械零售按 HMDR 许可框架核对供应商资格。
+
+### English
+Core summary: CMS National Coverage Determination 190.11 covers home PT/INR monitoring for patients on long-term oral anticoagulation with warfarin, centered on conditions requiring chronic anticoagulation such as mechanical heart valves, chronic atrial fibrillation and venous thromboembolism, with coverage conditioned on training, correct self-testing and reporting of results as required. The code split: G0248 for demonstration and training, G0249 for the device, supplies and transmission of results, and G0250 for physician review and management. California coordinate: home medical device retail is checked against the HMDR licensing framework for supplier qualification.
+
+### Español (初译待校)
+Resumen central: La Determinación Nacional de Cobertura 190.11 de CMS cubre el monitoreo domiciliario de PT/INR en pacientes con anticoagulación oral prolongada con warfarina, centrada en condiciones que exigen anticoagulación crónica como válvulas cardíacas mecánicas, fibrilación auricular crónica y tromboembolismo venoso, con cobertura condicionada a capacitación, autopueba correcta y reporte de resultados. División de códigos: G0248 demostración y capacitación, G0249 equipo, suministros y transmisión de resultados, y G0250 revisión y gestión médica. En California, la venta minorista de dispositivos médicos domiciliarios se revisa bajo el marco de licencias HMDR. (初译待校)
+
+### 한국어 (初译待校)
+핵심 요약: CMS 전국 적용 결정 NCD 190.11은 와파린 장기 경구 항응고 환자의 가정 PT/INR 모니터링을 적용하며, 기계식 심장판막, 만성 심방세동, 정맥혈전색전증 등 만성 항응고가 필요한 상태를 중심으로 하고, 교육 이수, 올바른 자가 측정, 요구되는 결과 보고를 조건으로 합니다. 코드 분담: G0248 시연·교육, G0249 기기·용품·결과 전송, G0250 의사 검토·관리. 캘리포니아 좌표: 가정용 의료기기 소매는 HMDR 인가 틀로 공급자 자격을 확인합니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Tóm tắt cốt lõi: Quyết định Bao phủ Quốc gia 190.11 của CMS bao phủ việc theo dõi PT/INR tại nhà cho bệnh nhân dùng thuốc chống đông đường uống dài hạn bằng warfarin, tập trung vào các tình trạng cần chống đông mạn tính như van tim cơ học, rung nhĩ mạn tính và thuyên tắc huyết khối tĩnh mạch, với điều kiện đã được đào tạo, tự đo đúng và báo cáo kết quả theo yêu cầu. Phân chia mã: G0248 hướng dẫn và đào tạo, G0249 thiết bị, vật tư và truyền kết quả, G0250 bác sĩ xem xét và quản lý. Tọa độ California: bán lẻ thiết bị y tế tại nhà đối chiếu theo khuôn khổ cấp phép HMDR về tư cách nhà cung cấp. (初译待校)
+
+### हिन्दी (初译待校)
+मुख्य सार: CMS राष्ट्रीय कवरेज निर्णय 190.11 वारफैरिन पर दीर्घकालिक मौखिक प्रतिस्कंदन वाले रोगियों के लिए घर पर PT/INR निगरानी को कवर करता है, जिसका केंद्र यांत्रिक हृदय वाल्व, दीर्घकालिक अलिंद विकंपन और शिरापरक थ्रॉम्बोएम्बोलिज़्म जैसी दीर्घकालिक प्रतिस्कंदन माँगने वाली स्थितियाँ हैं, और कवरेज प्रशिक्षण, सही स्व-परीक्षण तथा अपेक्षित परिणाम-रिपोर्टिंग की शर्त पर है। कोड विभाजन: G0248 प्रदर्शन व प्रशिक्षण, G0249 उपकरण, आपूर्ति व परिणाम प्रेषण, और G0250 चिकित्सक समीक्षा व प्रबंधन। कैलिफ़ोर्निया निर्देशांक: घरेलू चिकित्सा उपकरण खुदरा बिक्री आपूर्तिकर्ता योग्यता के लिए HMDR लाइसेंस ढाँचे से जाँची जाती है। (初译待校)
