@@ -41,3 +41,26 @@ Với câu hỏi cờ đỏ, hãy nhận ra rối loạn phản xạ tự chủ 
 
 ### हिन्दी（初译待校）
 लाल-झंडा प्रश्नों में पहले autonomic dysreflexia पहचानें: T6 और ऊपर की मेरु-रज्जु चोट में क्षति-स्तर से नीचे का हानिकारक उद्दीपन — सबसे सामान्यतः मूत्राशय का फूलना, फिर आंत का फूलना — रक्तचाप में अचानक वृद्धि, क्षति से ऊपर पसीना व लाली, और धड़कता सिरदर्द उत्पन्न कर सकता है। प्रबंधन क्रम है: पहले रोगी को बिठाएँ और कसे वस्त्र ढीले करें, फिर रक्तचाप देखते हुए मूत्राशय या आंत के कारक को खोजकर हटाएँ; क्रम उलटना (पहले लिटाना या पहले अन्य कारण खोजना) क्लासिक जाल है। इसके बाद ऊपरी व निचले मोटर न्यूरॉन लक्षण अलग करें: ऊपरी क्षति में स्पास्टिसिटी, अतिप्रतिवर्तता, Babinski धनात्मक, और स्पष्ट शोष नहीं; निचली क्षति में शिथिलता, अल्पप्रतिवर्तता, शोष और fasciculations — Guillain-Barré syndrome (तीव्र, सममित, आरोही शिथिल दुर्बलता व प्रतिवर्त-अभाव) और ALS (ऊपरी व निचले दोनों लक्षण साथ) मानक विपरीत जोड़ी हैं। Multiple sclerosis हेतु पुनरावर्ती-शमनीय प्रकार सबसे सामान्य, समय व स्थान में प्रसार, थकान और ताप-संवेदनशीलता (Uhthoff परिघटना) पकड़ें। कैलिफ़ोर्निया संबंध: अभ्यास-क्षेत्र, पर्यवेक्षण और रेफ़रल कर्तव्य Business and Professions Code § 2600 से आरंभ होने वाले Physical Therapy Practice Act और PTBC नियमों में हैं; प्रत्यक्ष पहुँच की भेंट व दिन सीमाएँ पृथक प्रावधान में हैं — वर्तमान पाठ का प्रयोग करें, पुराने अंक न रटें।
+
+
+---
+
+## 补译增量（2026-12-14 07:55轮）
+
+### 中文
+本篇核心摘要：NPTE 神经肌肉总论抓四组量表——ASIA 分级（A 完全性到 E 正常，判定先看骶段保留）、Brunnstrom 卒中恢复分期、Hoehn & Yahr 帕金森分期、Rancho Los Amigos 认知分级；痉挛用改良 Ashworth 量表描述速度依赖性阻力、不测肌力。红旗先认自主神经反射异常（T6 及以上、先坐起松衣物再查膀胱肠道诱因）；上下运动神经元体征对照、吉兰—巴雷与 ALS 对照、多发性硬化的时间与空间多发是常考组合。加州衔接看《商业与职业法典》第 2600 条起与 PTBC 规则。
+
+### English
+Core summary: the NPTE neuromuscular overview rests on four scales — the ASIA grade (A complete to E normal, decided by sacral sparing), Brunnstrom stages after stroke, Hoehn & Yahr stages in Parkinson's disease, and Rancho Los Amigos cognitive levels; spasticity is described with the Modified Ashworth Scale as velocity-dependent resistance, not strength. The lead red flag is autonomic dysreflexia (T6 and above — sit upright and loosen clothing before hunting bladder or bowel triggers); upper- versus lower-motor-neuron contrasts, the Guillain-Barré versus ALS pairing, and dissemination in time and space in multiple sclerosis are standard test combinations. California scope follows the Practice Act from Business and Professions Code § 2600 and PTBC rules.
+
+### Español（初译待校）
+Resumen central: el panorama neuromuscular del NPTE se apoya en cuatro escalas — el grado ASIA (A completa a E normal, decidido por la preservación sacra), las etapas de Brunnstrom tras el ictus, las etapas de Hoehn & Yahr en el Parkinson y los niveles cognitivos de Rancho Los Amigos; la espasticidad se describe con la Ashworth modificada como resistencia dependiente de la velocidad, no como fuerza. La bandera roja principal es la disreflexia autonómica (T6 o superior — sentar y aflojar la ropa antes de buscar el desencadenante vesical o intestinal); los contrastes de motoneurona superior e inferior, la pareja Guillain-Barré frente a ELA y la diseminación en tiempo y espacio de la esclerosis múltiple son combinaciones habituales. El ámbito de California sigue la ley desde el § 2600 y las normas de la PTBC. (初译待校)
+
+### 한국어（初译待校）
+핵심 요약: NPTE 신경근육 총론은 네 가지 척도에 기대어 있다 — ASIA 등급(A 완전부터 E 정상, 천수 보존으로 판정), 뇌졸중 후 Brunnstrom 단계, 파킨슨병 Hoehn & Yahr 단계, Rancho Los Amigos 인지 단계이다. 경직은 근력이 아니라 속도 의존성 저항으로 수정 Ashworth 척도로 기술한다. 대표 레드플래그는 자율신경 반사이상(T6 이상 — 방광·장 유발 요인을 찾기 전에 먼저 앉히고 옷을 푼다)이며, 상·하위 운동신경원 대조, 길랭-바레와 ALS 대조 쌍, 다발성 경화증의 시간·공간적 다발성이 단골 조합이다. 캘리포니아 범위는 사업·전문직법전 제2600조부터의 법률과 PTBC 규칙을 따른다. (初译待校)
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: tổng quan thần kinh–cơ của NPTE dựa trên bốn thang đo — mức ASIA (A hoàn toàn đến E bình thường, quyết định bởi bảo tồn cùng), các giai đoạn Brunnstrom sau đột quỵ, các giai đoạn Hoehn & Yahr trong bệnh Parkinson và các mức nhận thức Rancho Los Amigos; co cứng được mô tả bằng thang Ashworth sửa đổi như sức cản phụ thuộc tốc độ, không phải sức cơ. Cờ đỏ hàng đầu là rối loạn phản xạ tự chủ (T6 trở lên — cho ngồi dậy và nới lỏng quần áo trước khi tìm tác nhân bàng quang hoặc ruột); đối chiếu nơron vận động trên và dưới, cặp Guillain-Barré đối ALS, và lan tỏa theo thời gian và không gian trong đa xơ cứng là các tổ hợp thi chuẩn. Phạm vi California tuân theo luật từ Bộ luật Kinh doanh và Nghề nghiệp § 2600 và quy định PTBC. (初译待校)
+
+### हिन्दी（初译待校）
+मूल सारांश: NPTE तंत्रिका-पेशीय अवलोकन चार पैमानों पर टिका है — ASIA ग्रेड (A पूर्ण से E सामान्य तक, त्रिक संरक्षण से तय), स्ट्रोक के बाद Brunnstrom चरण, Parkinson रोग में Hoehn & Yahr चरण और Rancho Los Amigos संज्ञान स्तर; स्पास्टिसिटी Modified Ashworth Scale से वेग-निर्भर प्रतिरोध के रूप में वर्णित होती है, पेशी-बल के रूप में नहीं। प्रमुख लाल झंडा autonomic dysreflexia है (T6 व ऊपर — मूत्राशय या आंत कारक खोजने से पहले बिठाएँ व वस्त्र ढीले करें); ऊपरी बनाम निचले मोटर न्यूरॉन विरोधाभास, Guillain-Barré बनाम ALS जोड़ी और multiple sclerosis में समय व स्थान में प्रसार मानक परीक्षा संयोजन हैं। कैलिफ़ोर्निया क्षेत्र Business and Professions Code § 2600 से आरंभ अधिनियम व PTBC नियमों अनुसार है। (初译待校)
