@@ -150,3 +150,24 @@ Bổ sung (bản dịch sơ bộ, chờ hiệu đính): Thêm hai chi tiết. Th
 本仓库为个人学习笔记，不构成医疗建议（This repository contains personal study notes only and does not constitute medical advice）。具体执照申请、报考资格与执业范围请以 NBCOT、CDR、ASCP BOC、NBRC 以及加州 CBOT、CDPH-LFS、RCB 等机构的官方口径为准。
 
 *六语对照：中文主文，English 次之，Español 为学习译稿，한국어·Tiếng Việt·हिन्दी 为初译待校。*
+
+
+## 补译增量（2026-12-14 01:55轮）
+
+### 中文核心摘要
+本篇核心框架：OT、RD、临床实验室与呼吸治疗四条路线共用一个两层骨架——全国机构管考试与认证，州机构管发照或头衔保护，分不清这两层是报考最常见的误会。作业治疗：全国考试由 NBCOT 主办，加州执照由加州作业治疗委员会（CBOT）核发。注册营养师：考试由营养与饮食学会旗下的 CDR 主办，加州不发营养师执照、只保护头衔。临床实验室：全国认证常见路径是 ASCP 认证委员会，加州另有 CDPH 实验室现场服务部门的州执照层。呼吸治疗：全国考试走 NBRC，加州执照由加州呼吸治疗委员会核发。
+
+### English
+Core framework of this article: the OT, RD, clinical laboratory and respiratory therapy routes share one two-layer skeleton — a national body runs the examination and certification, while a state body issues the license or protects the title, and confusing the two layers is the most common application mistake. Occupational therapy: the national examination is run by NBCOT, and the California license is issued by the California Board of Occupational Therapy (CBOT). Registered dietitian: the examination is run by the CDR under the Academy of Nutrition and Dietetics, and California issues no dietitian license, protecting the title only. Clinical laboratory: the common national credential is the ASCP Board of Certification, with a separate California license layer through CDPH's Laboratory Field Services. Respiratory therapy: the national examinations run through the NBRC, and the California license is issued by the Respiratory Care Board of California.
+
+### Español (初译待校)
+Marco central de este artículo: las rutas de OT, RD, laboratorio clínico y terapia respiratoria comparten un esqueleto de dos capas — un organismo nacional lleva el examen y la certificación, mientras un organismo estatal emite la licencia o protege el título, y confundir las dos capas es el error de solicitud más común. Terapia ocupacional: el examen nacional lo lleva NBCOT y la licencia de California la emite la Junta de Terapia Ocupacional de California (CBOT). Dietista registrado: el examen lo lleva la CDR bajo la Academia de Nutrición y Dietética, y California no emite licencia de dietista, solo protege el título. Laboratorio clínico: la credencial nacional común es la Junta de Certificación de ASCP, con una capa separada de licencia californiana vía Laboratory Field Services del CDPH. Terapia respiratoria: los exámenes nacionales van por la NBRC y la licencia de California la emite la Junta de Cuidado Respiratorio de California.
+
+### 한국어 (初译待校)
+본 글의 핵심 골격: OT, RD, 임상검사실, 호흡치료 네 경로는 하나의 2층 구조를 공유합니다. 전국 기관이 시험과 인증을 맡고 주 기관이 면허 발급이나 명칭 보호를 맡으며, 이 두 층을 혼동하는 것이 지원 시 가장 흔한 오해입니다. 작업치료: 전국 시험은 NBCOT가 주관하고 캘리포니아 면허는 캘리포니아 작업치료위원회(CBOT)가 발급합니다. 등록영양사: 시험은 영양·식이학회 산하 CDR이 주관하고, 캘리포니아는 영양사 면허를 발급하지 않고 명칭만 보호합니다. 임상검사: 흔한 전국 인증은 ASCP 인증위원회이며, 캘리포니아에는 CDPH 실험실현장서비스를 통한 별도의 주 면허 층이 있습니다. 호흡치료: 전국 시험은 NBRC를 통하고 캘리포니아 면허는 캘리포니아 호흡치료위원회가 발급합니다.
+
+### Tiếng Việt (初译待校)
+Khung cốt lõi của bài này: bốn tuyến OT, RD, phòng xét nghiệm lâm sàng và trị liệu hô hấp dùng chung một bộ khung hai lớp — một cơ quan quốc gia lo kỳ thi và chứng nhận, trong khi một cơ quan bang cấp giấy phép hoặc bảo hộ danh xưng, và nhầm lẫn hai lớp này là sai sót nộp hồ sơ phổ biến nhất. Trị liệu nghề nghiệp: kỳ thi quốc gia do NBCOT tổ chức, và giấy phép California do Hội đồng Trị liệu Nghề nghiệp California (CBOT) cấp. Chuyên gia dinh dưỡng đăng ký: kỳ thi do CDR thuộc Học viện Dinh dưỡng và Ăn kiêng tổ chức, và California không cấp giấy phép chuyên gia dinh dưỡng, chỉ bảo hộ danh xưng. Phòng xét nghiệm lâm sàng: chứng chỉ quốc gia phổ biến là Hội đồng Chứng nhận ASCP, với một lớp giấy phép California riêng qua bộ phận Laboratory Field Services của CDPH. Trị liệu hô hấp: các kỳ thi quốc gia đi qua NBRC, và giấy phép California do Hội đồng Chăm sóc Hô hấp California cấp.
+
+### हिन्दी (初译待校)
+इस लेख का मूल ढाँचा: OT, RD, नैदानिक प्रयोगशाला और श्वसन चिकित्सा — चारों मार्ग एक ही दो-परत ढाँचा साझा करते हैं — राष्ट्रीय संस्था परीक्षा व प्रमाणन चलाती है, जबकि राज्य संस्था लाइसेंस जारी करती है या उपाधि की रक्षा करती है, और इन दो परतों को मिलाना आवेदन की सबसे आम गलती है। व्यावसायिक चिकित्सा: राष्ट्रीय परीक्षा NBCOT चलाता है और कैलिफ़ोर्निया लाइसेंस California Board of Occupational Therapy (CBOT) देता है। पंजीकृत आहार विशेषज्ञ: परीक्षा Academy of Nutrition and Dietetics के अधीन CDR चलाता है, और कैलिफ़ोर्निया आहार-विशेषज्ञ लाइसेंस जारी नहीं करता, केवल उपाधि की रक्षा करता है। नैदानिक प्रयोगशाला: सामान्य राष्ट्रीय प्रमाणपत्र ASCP Board of Certification है, जिसके साथ CDPH के Laboratory Field Services से अलग कैलिफ़ोर्निया लाइसेंस परत है। श्वसन चिकित्सा: राष्ट्रीय परीक्षाएँ NBRC से चलती हैं और कैलिफ़ोर्निया लाइसेंस Respiratory Care Board of California जारी करता है।
