@@ -64,3 +64,32 @@ Xử trí đi theo bốn bước — ngừng, kiểm tra, đảo ngược, dạy
 
 *声明：本文为个人学习笔记，不构成医疗建议。*
 *Disclaimer: Personal study notes only; not medical advice.*
+
+
+---
+
+## 补译增量（2026-12-14 05:55轮）
+
+### 中文核心摘要
+
+本篇核心：78 岁房颤患者长期华法林、INR 原稳定在 2.0–3.0，因尿路感染新加 TMP-SMX 两周后 INR 升至 8.6，伴牙龈出血、瘀斑与尿色偏红、血红蛋白下降，但无危及生命大出血体征。机制钩子是 TMP-SMX 抑制 CYP2C9 代谢并置换蛋白结合，叠加老年与感染期进食减少、维生素 K 摄入下降。处置四步「停、查、逆、教」：停华法林并协调停换相互作用抗菌药；查 INR 与血红蛋白趋势、尿粪隐血与神经红旗；无大出血时以停药观察加按风险口服维生素 K 的框架决策，大出血改走静脉维生素 K 加 PCC 急诊逆转；出院教育为新药先问相互作用、维生素 K 饮食求恒定、出血红旗即就医，INR 回目标区间后才恢复抗凝并加密复查。本文不写具体剂量。
+
+### English Core Summary
+
+Core of this case: a 78-year-old with atrial fibrillation on long-term warfarin, previously stable at INR 2.0–3.0, reaches INR 8.6 two weeks after TMP-SMX is added for a urinary tract infection, with gum bleeding, bruising, reddish urine, and a falling hemoglobin but no sign of life-threatening hemorrhage. The mechanism hook is TMP-SMX inhibiting CYP2C9 metabolism and displacing protein binding, layered on older age and reduced intake and vitamin K during infection. Management runs in four steps — hold, check, reverse, teach: hold warfarin and coordinate stopping or replacing the interacting antibiotic; check INR and hemoglobin trends, urine and stool blood, and neurologic red flags; without major bleeding, hold and observe plus a risk-based oral vitamin K framework decision, switching to intravenous vitamin K plus PCC for major bleeding; discharge teaching covers asking about interactions before any new drug, keeping dietary vitamin K consistent, and seeking care for bleeding red flags, with anticoagulation resumed only after the INR returns to target and closer monitoring at restart. No specific doses are given.
+
+### Español（初译待校）
+
+Núcleo de este caso: una paciente de 78 años con fibrilación auricular en warfarina a largo plazo, antes estable con INR de 2,0–3,0, llega a un INR de 8,6 dos semanas después de añadir TMP-SMX por una infección urinaria, con sangrado de encías, hematomas, orina rojiza y hemoglobina en descenso, pero sin signos de hemorragia mortal. El gancho mecanístico es que el TMP-SMX inhibe el metabolismo por CYP2C9 y desplaza la unión a proteínas, sumado a la edad avanzada y a la menor ingesta y vitamina K durante la infección. El manejo corre en cuatro pasos: suspender, comprobar, revertir y enseñar: suspender la warfarina y coordinar la suspensión o el cambio del antibiótico interactuante; comprobar la tendencia del INR y la hemoglobina, la sangre en orina y heces y las señales neurológicas de alarma; sin sangrado mayor, suspender y observar más una decisión marco de vitamina K oral según el riesgo, cambiando a vitamina K intravenosa más PCC ante sangrado mayor; la enseñanza al alta cubre preguntar por interacciones antes de cualquier fármaco nuevo, mantener constante la vitamina K de la dieta y acudir ante señales de alarma hemorrágicas, reanudando la anticoagulación solo cuando el INR vuelva al objetivo y con controles más frecuentes al reiniciar. No se dan dosis concretas. (初译待校)
+
+### 한국어（初译待校）
+
+이 사례의 핵심: 심방세동으로 와파린을 장기 복용하며 INR이 2.0–3.0에서 안정적이던 78세 환자가 요로감염으로 TMP-SMX를 추가한 지 2주 만에 INR 8.6에 도달했고, 잇몸 출혈, 멍, 붉은 소변, 혈색소 감소가 있으나 생명을 위협하는 출혈의 징후는 없다. 기전 고리는 TMP-SMX가 CYP2C9 대사를 억제하고 단백 결합을 치환하는 데 고령과 감염기 섭취·비타민 K 감소가 겹친 것이다. 대처는 「중단·확인·역전·교육」 네 단계로 간다. 와파린을 중단하고 상호작용 항균제의 중단·교체를 조율하고, INR과 혈색소 추이, 소변·대변 혈액, 신경학적 적신호를 확인하며, 대출혈이 없으면 중단·관찰에 위험 기반 경구 비타민 K 틀 결정을 더하고, 대출혈이면 정맥 비타민 K와 PCC로 바꾼다. 퇴원 교육은 새 약 시작 전 상호작용을 묻고, 식이 비타민 K를 일정하게 유지하며, 출혈 적신호 시 진료를 받는 것을 다루고, 항응고 재개는 INR이 목표 구간으로 돌아온 뒤에야 하며 재개 시 검사를 촘촘히 한다. 구체적 용량은 쓰지 않는다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Cốt lõi của ca này: bệnh nhân 78 tuổi rung nhĩ uống warfarin dài hạn, trước đây ổn định ở INR 2,0–3,0, đạt INR 8,6 hai tuần sau khi thêm TMP-SMX vì nhiễm trùng đường tiểu, với chảy máu nướu, bầm, nước tiểu đỏ và hemoglobin giảm nhưng không có dấu hiệu xuất huyết đe dọa tính mạng. Móc cơ chế là TMP-SMX ức chế chuyển hóa CYP2C9 và tranh chấp gắn kết protein, cộng thêm tuổi cao và ăn uống cùng vitamin K giảm trong đợt nhiễm trùng. Xử trí chạy theo bốn bước — ngừng, kiểm tra, đảo ngược, dạy: ngừng warfarin và phối hợp ngừng hoặc đổi kháng sinh gây tương tác; kiểm tra xu hướng INR và hemoglobin, máu trong nước tiểu và phân, và các dấu hiệu thần kinh báo động; khi không có chảy máu lớn, ngừng thuốc và theo dõi cộng quyết định khung về vitamin K đường uống theo nguy cơ, chuyển sang vitamin K tĩnh mạch cộng PCC khi chảy máu lớn; dạy khi xuất viện gồm hỏi về tương tác trước bất kỳ thuốc mới nào, giữ vitamin K khẩu phần ổn định, và đi khám khi có dấu hiệu báo động chảy máu, chỉ khôi phục chống đông sau khi INR trở về khoảng mục tiêu và kiểm tra dày hơn khi khởi động lại. Không ghi liều cụ thể. (初译待校)
+
+### हिन्दी（初译待校）
+
+इस मामले का सार: एट्रियल फिब्रिलेशन के लिए दीर्घकाल से वारफारिन ले रही 78 वर्षीय रोगी, जो पहले INR 2.0–3.0 में स्थिर थी, मूत्र-मार्ग संक्रमण के लिए TMP-SMX जोड़ने के दो सप्ताह बाद INR 8.6 तक पहुँचती है, साथ में मसूड़ों से खून, नील, लाल मूत्र और घटता हीमोग्लोबिन है, किंतु जानलेवा रक्तस्राव का कोई चिह्न नहीं। क्रियाविधि-सूत्र यह है कि TMP-SMX CYP2C9 चयापचय को रोकती है और प्रोटीन-बंधन विस्थापित करती है, जिस पर वृद्धावस्था और संक्रमण के दौरान घटा सेवन व विटामिन K जुड़ जाता है। प्रबंधन चार चरणों में चलता है — रोकें, जाँचें, उलटें, सिखाएँ: वारफारिन रोकें और परस्पर क्रिया करने वाले एंटीबायोटिक को रोकने या बदलने का समन्वय करें; INR और हीमोग्लोबिन की प्रवृत्ति, मूत्र और मल में रक्त, और तंत्रिका-संबंधी चेतावनी संकेत जाँचें; बड़ा रक्तस्राव न हो तो रोककर निरीक्षण करें साथ में जोखिम-आधारित मौखिक विटामिन K का ढाँचा-निर्णय, और बड़ा रक्तस्राव हो तो अंतःशिरा विटामिन K और PCC की ओर जाएँ; छुट्टी की शिक्षा में किसी भी नई दवा से पहले परस्पर क्रिया पूछना, आहार विटामिन K को स्थिर रखना, और चेतावनी संकेतों पर चिकित्सा लेना शामिल है, और थक्कारोधी केवल INR के लक्ष्य सीमा में लौटने के बाद ही पुनः शुरू होता है, पुनरारंभ पर निगरानी घनी रहती है। कोई विशिष्ट खुराक नहीं दी गई है। (初译待校)
