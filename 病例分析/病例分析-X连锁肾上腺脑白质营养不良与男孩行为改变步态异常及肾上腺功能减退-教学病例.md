@@ -59,3 +59,12 @@ Chẩn đoán khép lại trong bốn bước. Thứ nhất, mỏ neo sinh hóa:
 
 > 声明：本文为个人学习笔记，不构成医疗建议；具体事项请咨询持牌专业人士。本篇为完全虚构教学病例，全篇不写任何药物剂量与频次。
 > Note: Personal study notes only; not medical advice. Fully fictional teaching case; drug categories only, no dosages.
+
+## 补译增量（2026-12-14 13:55轮）
+
+- 中文核心摘要：X 连锁肾上腺脑白质营养不良虚构教学病例：7 岁男孩行为改变、步态不稳与皮肤色素沉着并行——ABCD1 缺陷使极长链脂肪酸堆积，同时打脑白质与肾上腺两条线；判读钥匙是「行为问题」背后找器质拼图，肾上腺功能减退与脑型进展分开评估、分开处置。
+- English: Fictional X-linked adrenoleukodystrophy case: a 7-year-old boy with behavioral change, gait instability, and skin hyperpigmentation — an ABCD1 defect accumulates very-long-chain fatty acids and strikes cerebral white matter and the adrenal glands on two tracks; the key is hunting an organic pattern behind a "behavior problem" and assessing adrenal insufficiency and cerebral progression separately.
+- Español: Caso ficticio de adrenoleucodistrofia ligada al X: niño de 7 años con cambios de conducta, inestabilidad de la marcha e hiperpigmentación cutánea; un defecto de ABCD1 acumula ácidos grasos de cadena muy larga y afecta la sustancia blanca cerebral y las glándulas suprarrenales en dos vías; la clave es buscar un patrón orgánico tras un «problema de conducta» y evaluar por separado la insuficiencia suprarrenal y la progresión cerebral.
+- 한국어（初译待校）: X연관 부신백질이영양증 가상 증례: 7세 남아의 행동 변화·보행 불안정·피부 색소침착 — ABCD1 결함으로 초장쇄 지방산이 쌓여 뇌백질과 부신을 두 갈래로 침범합니다. 열쇠는 '행동 문제' 뒤에서 기질적 그림을 찾고 부신부전과 뇌형 진행을 분리해 평가하는 것입니다.
+- Tiếng Việt（初译待校）: Ca hư cấu loạn dưỡng chất trắng thượng thận liên kết X: bé trai 7 tuổi thay đổi hành vi, dáng đi không vững và tăng sắc tố da — khiếm khuyết ABCD1 làm tích lũy axit béo chuỗi rất dài, tấn công chất trắng não và tuyến thượng thận theo hai đường; chìa khóa là tìm mẫu hình thực thể đằng sau "vấn đề hành vi" và đánh giá riêng suy thượng thận với tiến triển não.
+- हिन्दी（初译待校）: X-संबद्ध एड्रेनोल्यूकोडिस्ट्रॉफ़ी का काल्पनिक मामला: 7 वर्षीय लड़के में व्यवहार परिवर्तन, चाल अस्थिरता और त्वचा वर्णकता — ABCD1 दोष से अति-दीर्घ-शृंखला वसा अम्ल जमा होकर मस्तिष्क श्वेत पदार्थ और अधिवृक्क ग्रंथियों को दो मार्गों से प्रभावित करते हैं; कुंजी "व्यवहार समस्या" के पीछे जैविक पैटर्न खोजना और अधिवृक्क अपर्याप्तता व मस्तिष्कीय प्रगति का अलग-अलग मूल्यांकन है।
