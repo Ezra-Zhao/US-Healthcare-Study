@@ -94,3 +94,31 @@ Ca bệnh hoàn toàn hư cấu; đi theo chuỗi suy luận trước khung xử
 ### हिन्दी（初译待校）
 
 मामला पूरी तरह काल्पनिक है; तर्क श्रृंखला पहले, प्रबंधन ढांचा बाद में, और लाल झंडे हमेशा नियमित देखभाल से ऊपर हैं।
+
+---
+
+## 补译增量（2026-12-14 14:55轮）
+
+### 中文
+
+本教学病例（完全虚构）的核心链是：术后卧床患者的静脉血栓预防不能只看医嘱有没有开，要看间歇充气加压（IPC）装置实际穿戴的依从性；依从性不足时先查原因类别——疼痛、睡眠干扰、装置贴合与宣教缺口——再按出血风险决定药物预防是否衔接，并把下床活动与再评估写进每日清单。
+
+### English
+
+The teaching point of this fully fictional case is that postoperative VTE prophylaxis in a bedridden patient is not done when the order is written — it depends on actual wear-time compliance with the intermittent pneumatic compression (IPC) device; when compliance falls short, work through the cause categories (pain, sleep disturbance, fit, education gaps), decide on pharmacologic prophylaxis against bleeding risk, and put ambulation and reassessment on the daily checklist.
+
+### Español (初译待校)
+
+La cadena docente de este caso, totalmente ficticio, es que la profilaxis de TEV posoperatoria en el paciente encamado no se cumple con solo prescribirla: depende del uso real del dispositivo de compresión neumática intermitente (IPC); si la adherencia falla, se revisan las causas — dolor, alteración del sueño, ajuste, fallos de educación — se decide la profilaxis farmacológica frente al riesgo de sangrado y se anotan la deambulación y la reevaluación en la lista diaria.
+
+### 한국어 (初译待校)
+
+이 완전 허구 교육 사례의 핵심은, 침상 안정을 하는 수술 후 환자의 VTE 예방은 처방을 썼다고 끝나지 않고 간헐적 공기압박(IPC) 장치의 실제 착용 순응도에 달려 있다는 것입니다. 순응도가 모자라면 통증, 수면 방해, 착용감, 교육 부족 같은 원인 범주를 먼저 확인하고 출혈 위험과 견줘 약물 예방의 연계를 정하며, 보행과 재평가를 매일 목록에 넣습니다.
+
+### Tiếng Việt (初译待校)
+
+Chuỗi giảng dạy của ca hư cấu hoàn toàn này là: dự phòng VTE sau mổ ở bệnh nhân nằm liệt giường không xong khi đã kê đơn — nó phụ thuộc thời gian đeo thực tế của thiết bị nén khí ngắt quãng (IPC); khi tuân thủ kém, hãy rà các nhóm nguyên nhân (đau, rối loạn giấc ngủ, độ vừa, thiếu hướng dẫn), quyết định dự phòng bằng thuốc đối chiếu nguy cơ chảy máu, và đưa việc vận động cùng đánh giá lại vào danh sách hằng ngày. Không ghi liều cá nhân.
+
+### हिन्दी (初译待校)
+
+इस पूर्णतः काल्पनिक शिक्षण case की कड़ी है: बिस्तर पर रहने वाले postoperative मरीज़ में VTE prophylaxis केवल order लिखने से पूरी नहीं होती — यह intermittent pneumatic compression (IPC) device के वास्तविक पहनने के compliance पर निर्भर है; compliance कम हो तो पहले कारण-श्रेणियाँ देखें — दर्द, नींद में बाधा, fit, शिक्षा की कमी — फिर bleeding risk के सामने pharmacologic prophylaxis तय करें, और ambulation व reassessment दैनिक सूची में रखें।
