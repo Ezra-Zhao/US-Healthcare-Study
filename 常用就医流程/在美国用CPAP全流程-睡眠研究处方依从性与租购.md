@@ -63,3 +63,34 @@ Bổ sung: không qua được giai đoạn thử 90 ngày đầu không có ngh
 **अमेरिका में CPAP का उपयोग: नींद की जाँच, पर्चा, अनुपालन की शर्त और 13 महीने का सीमित किराया।** CPAP साधारण खर्राटों का नहीं, अवरोधक नींद अश्वसन (OSA) का इलाज करता है, और बीमा कवरेज एक योग्य नींद जाँच से शुरू होता है — प्रयोगशाला में पॉलीसोम्नोग्राफ़ी (Type I) या घर पर नींद अश्वसन परीक्षण (HSAT, Type II-IV)। CMS के स्थानीय कवरेज ढाँचे (LCD L33718) के अनुसार एप्निया-हाइपोप्निया सूचकांक (AHI) या श्वसन विक्षोभ सूचकांक (RDI) कम से कम 15 घटनाएँ प्रति घंटा चाहिए, या 5-14 के साथ दर्ज लक्षण या सह-रोग जैसे अत्यधिक दिन की नींद, संज्ञानात्मक कमी, अनिद्रा, उच्च रक्तचाप, इस्केमिक हृदय रोग या स्ट्रोक का इतिहास चाहिए। फिर इलाज करने वाला चिकित्सक आमने-सामने मुलाकात के नोट्स के साथ आदेश (HCPCS E0601) लिखता है, और उपकरण 42 C.F.R. § 424.57 के आपूर्तिकर्ता मानकों को पूरा करने वाले Medicare-पंजीकृत DME आपूर्तिकर्ता से ही लेना होता है; Medicare Advantage और वाणिज्यिक योजनाएँ आम तौर पर पूर्व प्राधिकरण और नेटवर्क-भीतर के नियम जोड़ती हैं। **पहले 90 दिन सब कुछ तय करते हैं:** कवरेज जारी रखने के लिए वस्तुनिष्ठ अनुपालन चाहिए — पहले 3 महीनों के भीतर लगातार 30 दिनों की अवधि में कम से कम 70% रातों में प्रति रात कम से कम 4 घंटे उपयोग — साथ ही 31वें से 91वें दिन के बीच लाभ दर्ज करती आमने-सामने पुनर्मूल्यांकन मुलाकात। **पैसा:** CPAP Part B के तहत सीमित किराए (capped rental) की वस्तु है; वार्षिक कटौती के बाद स्वीकृत राशि का 80% Medicare और 20% रोगी मासिक रूप से देता है, और 13 महीने किराए के बाद स्वामित्व रोगी को मिल जाता है, जबकि चिकित्सकीय रूप से ज़रूरी सामग्री अपने प्रतिस्थापन कार्यक्रम से मिलती रहती है। मास्क से रिसाव, नाक का सूखापन और घुटन की भावना आम तौर पर मास्क फिर से ठीक करने, गर्म नमी और ramp सेटिंग से ठीक हो जाती है — छोड़ने से पहले आपूर्तिकर्ता और नींद क्लिनिक को फ़ोन करें। सुरक्षा: नींद आते समय गाड़ी न चलाएँ, सीने में दर्द या साँस की गंभीर तकलीफ़ पर तुरंत आपात देखभाल लें (911 पर कॉल करें), और केंद्रीय अश्वसन या हृदय विफलता होने पर उपकरण का प्रकार नींद विशेषज्ञ से तय कराएँ। **कैलिफ़ोर्निया:** Medi-Cal और प्रबंधित देखभाल योजनाएँ भी DHCS नियमों के तहत निदान-फिर-अनुपालन की इसी तरह की संरचना अपनाती हैं, जिनके फ़ॉर्म और आपूर्तिकर्ता नेटवर्क हर योजना के अपने होते हैं। (अध्ययन हेतु प्रारंभिक अनुवाद, मूलभाषी समीक्षा लंबित है।) *व्यक्तिगत अध्ययन नोट्स; चिकित्सा सलाह नहीं है।*
 
 पूरक: पहले 90 दिनों की परीक्षण अवधि में असफल होना अंत नहीं है। कवरेज नियमों के अनुसार नींद की जाँच फिर से कराई जा सकती है, या पहले मास्क का ठीक न बैठना, रिसाव, नाक बंद होना और दबाव की असुविधा जैसे कारण ठीक करके, दस्तावेज़ों के साथ फिर से शुरुआत की जा सकती है; चुपचाप हार मानकर स्वयं पैसे से मशीन ख़रीदने का रास्ता न लें। सफ़ाई का विवरण भी मूल पाठ के अनुसार दर्ज है: मास्क कुशन रोज़ पोंछें, ट्यूब और पानी का डिब्बा नियमित रूप से धोकर सुखाएँ, फ़िल्टर कार्यक्रम के अनुसार बदलें; मशीन के भीतर ओज़ोन या पराबैंगनी कीटाणुनाशक उपकरणों का प्रयोग न करें — FDA ने ओज़ोन-प्रकार के CPAP सफ़ाई उपकरणों की सुरक्षा और प्रभावशीलता पर चेतावनी दी है, और अनधिकृत सफ़ाई-विधि वारंटी को भी प्रभावित कर सकती है। चिकित्सकीय रूप से आवश्यक प्रतिस्थापन ताल से अधिक सामग्री का भुगतान बीमा नहीं करता, इसलिए जमा करना व्यर्थ है। Medicare Advantage में आपूर्तिकर्ता के दस्तावेज़ों पर हस्ताक्षर करने से पहले 13 महीनों की कुल लागत और अनुपालन निगरानी की शर्तें स्पष्ट कर लें।
+
+
+---
+
+## 补译增量（2026-12-14 12:55轮）
+
+### 中文
+
+本增量重申该篇核心：CPAP 治的是阻塞性睡眠呼吸暂停，不是普通打鼾，保险覆盖从合格的睡眠检查起步——按 CMS 本地覆盖框架（LCD L33718），AHI 或 RDI 至少 15 次／小时，或 5–14 次／小时且有已记录的症状或合并症。头 90 天是依从性关：最初 3 个月内连续 30 天里至少 70% 的夜晚用满 4 小时以上，并有第 31–91 天之间的当面复评记录，覆盖才延续。钱的走法是 Part B 封顶租赁：免赔额后 Medicare 付批准额的 80%、患者付 20%，按月计，租满 13 个月所有权转移；面罩漏气、鼻干先回供应商与睡眠门诊调适，不要直接放弃。
+
+### English
+
+This increment restates the core: CPAP treats obstructive sleep apnea, not ordinary snoring, and coverage starts with a qualifying sleep study — under the CMS local coverage framework (LCD L33718), an AHI or RDI of at least 15 events per hour, or 5–14 with documented symptoms or comorbidities. The first 90 days are the compliance gate: use of at least 4 hours per night on at least 70% of nights during a consecutive 30-day period within the first 3 months, plus a face-to-face re-evaluation between day 31 and day 91, is what keeps coverage going. Money runs as a Part B capped rental: after the deductible Medicare pays 80% and the patient 20% of the approved amount, billed monthly, with ownership transferring after 13 rental months; for mask leak or dry nose, go back to the supplier and sleep clinic for refitting before giving up.
+
+### Español（初译待校）
+
+El CPAP trata la apnea obstructiva del sueño, no el ronquido común, y la cobertura empieza con un estudio del sueño válido (LCD L33718: AHI o RDI de al menos 15 por hora, o 5–14 con síntomas o comorbilidades documentados). Los primeros 90 días son el umbral de adherencia: al menos 4 horas por noche en al menos el 70 % de las noches de un período consecutivo de 30 días, más reevaluación presencial entre los días 31 y 91. Es alquiler con tope de la Parte B: tras el deducible, Medicare paga el 80 % y el paciente el 20 %, y la propiedad se transfiere a los 13 meses.
+
+### 한국어（初译待校）
+
+CPAP는 단순 코골이가 아니라 폐쇄성 수면무호흡증의 치료이며, 급여는 적격 수면검사에서 시작합니다(LCD L33718: AHI·RDI 시간당 15회 이상, 또는 5–14회이면서 기록된 증상·동반질환). 처음 90일이 순응도 관문입니다. 연속 30일 동안 최소 70%의 밤에 4시간 이상 사용하고 31–91일 사이 대면 재평가가 있어야 급여가 이어집니다. Part B 상한 임대로 공제액 후 Medicare 80%·환자 20%를 매달 나누어 내고 13개월 뒤 소유권이 이전됩니다.
+
+### Tiếng Việt（初译待校）
+
+CPAP điều trị ngưng thở khi ngủ do tắc nghẽn, không phải ngáy thông thường, và bao trả bắt đầu từ một xét nghiệm giấc ngủ đạt chuẩn (LCD L33718: AHI hoặc RDI ít nhất 15 lần/giờ, hoặc 5–14 kèm triệu chứng hay bệnh kèm theo đã ghi chép). 90 ngày đầu là ngưỡng tuân thủ: dùng ít nhất 4 giờ mỗi đêm vào ít nhất 70% số đêm trong 30 ngày liên tiếp, cộng tái khám trực tiếp trong ngày 31–91. Đây là thuê có giới hạn Part B: sau khấu trừ, Medicare trả 80%, bệnh nhân 20%, và quyền sở hữu chuyển sau 13 tháng.
+
+### हिन्दी（初译待校）
+
+CPAP साधारण खर्राटों का नहीं, अवरोधक नींद अश्वसन का इलाज है, और कवरेज योग्य नींद-जाँच से शुरू होता है (LCD L33718: AHI या RDI कम से कम 15 घटनाएँ प्रति घंटा, या 5–14 के साथ दर्ज लक्षण या सह-रोग)। पहले 90 दिन अनुपालन की कसौटी हैं: लगातार 30 दिनों में कम से कम 70% रातों में प्रति रात कम से कम 4 घंटे उपयोग, साथ ही 31वें–91वें दिन के बीच आमने-सामने पुनर्मूल्यांकन। यह Part B का सीमित किराया है: कटौती के बाद Medicare 80% और रोगी 20% देता है, और 13 महीनों बाद स्वामित्व मिल जाता है।
+
+声明：本增量为个人学习笔记的补译摘要，不构成医疗建议。
