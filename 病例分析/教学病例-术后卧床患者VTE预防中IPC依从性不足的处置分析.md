@@ -67,3 +67,30 @@ Español（初译待校）: Núcleo del caso docente sobre adherencia insuficien
 Tiếng Việt（初译待校）: Cốt lõi ca dạy học về tuân thủ IPC kém trong dự phòng VTE sau mổ: phân tầng nguy cơ (ví dụ Caprini) quyết định phối hợp dự phòng bằng thuốc và cơ học (IPC); tuân thủ kém trước hết được xử lý ở cấp thiết bị và quy trình (thời gian đeo, khoảng tháo máy, khó chịu của bệnh nhân) — tóm tắt không nêu liều.
 
 हिन्दी（初译待校）: शल्योत्तर बिस्तर-बद्ध रोगी में VTE रोकथाम हेतु IPC पालन अपर्याप्तता के शिक्षण-प्रकरण का सार: जोखिम स्तरीकरण (जैसे Caprini) औषधीय और यांत्रिक (IPC) रोकथाम का संयोजन तय करता है; खराब पालन पहले उपकरण व कार्यप्रवाह स्तर पर जाँचा जाता है — इस सार में खुराक नहीं है।
+
+
+## 补译增量（2026-12-14 09:55轮）
+
+### 中文
+
+本增量重申该教学病例读法：病例完全虚构，先走判读链再看处置框架，红旗征象永远优先于常规处理。
+
+### English
+
+Teaching-case method restated: the case is fully fictional; follow the reasoning chain before the management framework, and red flags always outrank routine care.
+
+### Español（初译待校）
+
+El caso es totalmente ficticio; siga la cadena de razonamiento antes del marco de actuación y dé prioridad a las señales de alarma.
+
+### 한국어（初译待校）
+
+사례는 완전 허구입니다. 판독 사슬을 먼저 따르고 처치 틀을 본 뒤, 적신호를 항상 통상 처치보다 우선하십시오.
+
+### Tiếng Việt（初译待校）
+
+Ca bệnh hoàn toàn hư cấu; đi theo chuỗi suy luận trước khung xử trí, và dấu hiệu đỏ luôn ưu tiên hơn chăm sóc thường quy.
+
+### हिन्दी（初译待校）
+
+मामला पूरी तरह काल्पनिक है; तर्क श्रृंखला पहले, प्रबंधन ढांचा बाद में, और लाल झंडे हमेशा नियमित देखभाल से ऊपर हैं।

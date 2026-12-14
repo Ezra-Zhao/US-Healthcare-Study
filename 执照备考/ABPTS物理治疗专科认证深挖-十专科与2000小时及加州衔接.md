@@ -74,3 +74,30 @@ ABPTS 公布的最低资格门有两件，缺一不可。第一件是执照：�
 - पुनःप्रमाणन का हिसाब: प्रमाणपत्र 10-वर्षीय चक्र पर चलता है। पुनःप्रमाणन के लिए पिछले प्रमाणन से प्रति वर्ष 200 घंटे के समकक्ष प्रत्यक्ष रोगी-देखभाल चाहिए — 200 गुणा 10 बराबर 2,000, जो प्रवेश के 2,000 घंटों से मेल खाता है — और उनमें 200 घंटे पिछले तीन वर्षों में होने चाहिए। रखरखाव कार्यक्रम (MOSC) के जाँच-बिंदु वर्ष 3, 6 और 9 पर, चक्र के बीच में पड़ते हैं, इसलिए विशेषज्ञ अभ्यास-घंटे और विकास गतिविधियाँ होते ही दर्ज करना सबसे आसान रखरखाव है।
 
 *增量说明：以上三语只补译中文主文已有细节（2,000 小时中 500 小时近三年即 25% 的比例账、复证每年 200 小时当量与 MOSC 第 3／6／9 年检查点），韩／越／印均标初译待校。*
+
+
+## 补译增量（2026-12-14 09:55轮）
+
+### 中文
+
+本增量重申该考点：考试机构与大纲版本先核，加州报考资格与州局要求单独看，临床内容只写类别框架不写剂量。
+
+### English
+
+Restated: verify the testing body and current blueprint first, read California eligibility separately, and keep clinical content at framework level without doses.
+
+### Español（初译待校）
+
+Verifique primero el organismo y el temario vigente, lea la elegibilidad de California por separado y mantenga el contenido clínico en marco sin dosis.
+
+### 한국어（初译待校）
+
+시험 기관과 현행 출제 기준을 먼저 확인하고, 캘리포니아 자격은 별도로 보며, 임상은 용량 없이 범주 틀로만 쓰십시오.
+
+### Tiếng Việt（初译待校）
+
+Kiểm tra cơ quan thi và đề cương hiện hành trước, đọc riêng điều kiện California, và giữ nội dung lâm sàng ở mức khung, không liều lượng.
+
+### हिन्दी（初译待校）
+
+पहले परीक्षा संस्था और वर्तमान रूपरेखा जांचें, कैलिफ़ोर्निया पात्रता अलग पढ़ें, और नैदानिक सामग्री खुराक रहित ढांचे में रखें।
