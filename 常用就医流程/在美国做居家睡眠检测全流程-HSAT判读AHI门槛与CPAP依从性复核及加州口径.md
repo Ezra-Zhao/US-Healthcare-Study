@@ -50,3 +50,24 @@ Medicare का प्रारंभिक CPAP (E0601) कवरेज NCD 240
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+
+## 补译增量（2026-12-14 08:55轮）
+
+### 中文核心摘要
+本篇核心两句：居家睡眠呼吸暂停检测（HSAT）只适合无复杂合并症成人的初筛，原始数据必须由合格医师判读，自动评分不能单独作诊断；结果接上 CPAP 覆盖靠 Medicare 国家覆盖决定 NCD 240.4.1——AHI 大于等于 15，或 AHI 5 至 14 且伴记录在案的症状或合并症，先给约 12 周试用，续用看前 90 天内连续 30 天至少 70% 的夜晚用满 4 小时并有临床复评。本增量与正文的关系：本轮新篇《在美国做舌下神经刺激植入全流程》里「24 个月内睡眠检查、AHI 区间、以阻塞性事件为主」等覆盖要件，正是这条检测线往下游的延伸——先测准，才谈得上 CPAP 或植入。
+
+### English Core Summary
+Two core points: home sleep apnea testing (HSAT) fits only the initial screening of uncomplicated adults, and a qualified physician must interpret the raw data — auto-scoring alone is not a diagnosis. The result connects to CPAP coverage through Medicare's National Coverage Determination 240.4.1: an AHI of 15 or more, or an AHI of 5 to 14 with documented symptoms or comorbidities, starts with roughly a 12-week trial, and continuation turns on use of at least 4 hours on 70 percent of nights during a consecutive 30-day period within the first 90 days, plus a clinical re-evaluation. Relation to this round's new implant article: the coverage elements there — a sleep study within 24 months, the AHI range, predominantly obstructive events — are the downstream extension of this testing line: measure accurately first, then talk about CPAP or an implant.
+
+### Español (初译待校)
+Dos puntos centrales: la prueba domiciliaria de apnea del sueño (HSAT) solo sirve para el cribado inicial de adultos sin complicaciones, y los datos brutos debe interpretarlos un médico calificado —la puntuación automática sola no diagnostica—. El resultado se conecta con la cobertura de CPAP mediante la Determinación Nacional de Cobertura 240.4.1 de Medicare: IAH de 15 o más, o IAH de 5 a 14 con síntomas o comorbilidades documentados, con un período de prueba de unas 12 semanas, y la continuidad depende de usar al menos 4 horas en el 70 por ciento de las noches durante 30 días consecutivos dentro de los primeros 90 días, más una reevaluación clínica. Relación con el artículo nuevo de esta ronda sobre el implante: los requisitos de cobertura allí citados —estudio del sueño dentro de 24 meses, rango de IAH, eventos predominantemente obstructivos— son la extensión aguas abajo de esta línea de pruebas: primero medir bien, después hablar de CPAP o de implante. (初译待校)
+
+### 한국어 (初译待校)
+핵심은 두 가지입니다. 재택 수면무호흡 검사(HSAT)는 합병증 없는 성인의 초기 선별에만 맞고, 원시 데이터는 자격 있는 의사가 판독해야 하며 자동 채점만으로는 진단이 되지 않습니다. 결과가 CPAP 보장으로 이어지는 길은 Medicare 국가 보장 결정 NCD 240.4.1입니다. AHI가 15 이상이거나, AHI 5에서 14이면서 기록된 증상이나 합병증이 있으면 약 12주의 시험 기간으로 시작하고, 계속 사용은 첫 90일 안의 연속 30일 중 70퍼센트 이상의 밤에 4시간 이상 사용했는지와 임상 재평가로 정해집니다. 이번 회차의 새 삽입 글과의 관계: 거기서 말하는 보장 요건——24개월 안의 수면 검사, AHI 구간, 폐쇄성 사건 위주——은 바로 이 검사 선의 하류 연장입니다. 먼저 정확히 재야 CPAP든 삽입이든 이야기가 됩니다. (초역, 初译待校)
+
+### Tiếng Việt (初译待校)
+Hai điểm cốt lõi: kiểm tra ngưng thở khi ngủ tại nhà (HSAT) chỉ phù hợp sàng lọc ban đầu cho người lớn không có biến chứng, và dữ liệu thô phải do bác sĩ đủ 자격 diễn giải — điểm tự động đơn thuần không phải chẩn đoán. Kết quả nối tới bao trả CPAP qua Quyết định Bao trả Quốc gia 240.4.1 của Medicare: AHI từ 15 trở lên, hoặc AHI 5 đến 14 kèm triệu chứng hay bệnh đi kèm có ghi chép, bắt đầu bằng khoảng 12 tuần thử, và việc tiếp tục tùy thuộc vào dùng ít nhất 4 giờ trong 70 phần trăm số đêm của một giai đoạn 30 ngày liên tiếp trong 90 ngày đầu, cộng tái đánh giá lâm sàng. Quan hệ với bài mới kỳ này về cấy ghép: các yếu tố bao trả nêu ở đó — đo giấc ngủ trong vòng 24 tháng, khoảng AHI, sự kiện chủ yếu tắc nghẽn — chính là phần nối dài xuôi dòng của tuyến kiểm tra này: đo cho đúng trước, rồi mới bàn CPAP hay cấy ghép. (bản dịch sơ bộ, 初译待校)
+
+### हिन्दी (अनुवाद, 初译待校)
+दो मुख्य बिंदु: होम स्लीप एपनिया टेस्ट (HSAT) केवल बिना जटिलता वाले वयस्कों की प्रारंभिक जाँच के लिए उपयुक्त है, और कच्चे डेटा की व्याख्या योग्य चिकित्सक ही करे — केवल ऑटो-स्कोरिंग निदान नहीं है। परिणाम Medicare के राष्ट्रीय कवरेज निर्णय NCD 240.4.1 से CPAP कवरेज से जुड़ता है: AHI 15 या अधिक, या AHI 5 से 14 के साथ दर्ज लक्षण या सह-रुग्णताएँ, शुरुआत लगभग 12 सप्ताह की परीक्षण अवधि से होती है, और जारी रखना पहले 90 दिनों के भीतर लगातार 30 दिनों में 70 प्रतिशत रातों में कम से कम 4 घंटे उपयोग तथा नैदानिक पुनर्मूल्यांकन पर निर्भर है। इस चक्र के नए इम्प्लांट लेख से संबंध: वहाँ बताए गए कवरेज तत्व — 24 महीनों के भीतर नींद-अध्ययन, AHI सीमा, मुख्यतः अवरोधी घटनाएँ — इसी परीक्षण-रेखा का अनुप्रवाह विस्तार हैं: पहले सही मापें, फिर CPAP या इम्प्लांट की बात करें। (अनुवाद, 初译待校)
