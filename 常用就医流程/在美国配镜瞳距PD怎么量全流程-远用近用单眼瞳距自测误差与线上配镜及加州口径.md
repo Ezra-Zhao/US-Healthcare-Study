@@ -123,3 +123,34 @@ Nguồn: Eyeglass Rule của FTC (16 C.F.R. Part 456) về cấp phát đơn và
 स्रोत: प्रिस्क्रिप्शन जारी करने और आवश्यक तत्वों पर FTC Eyeglass Rule (16 C.F.R. Part 456); कैलिफ़ोर्निया Business and Professions Code धारा 2541.1 (चश्मा प्रिस्क्रिप्शन सामग्री) और धारा 2550 से आगे (पंजीकृत डिस्पेंसिंग ऑप्टिशियन; fit की परिभाषा में मापना शामिल); दूर-पास PD अंतर और स्व-मापन त्रुटि सीमाएँ उद्योग के सामान्य अनुभव के रूप में (श्रेणी B), जिसमें डिस्पेंसर का वर्तमान मापन मान्य है।
 
 *केवल व्यक्तिगत अध्ययन नोट; चिकित्सा सलाह नहीं और उपभोक्ता-विवाद सलाह भी नहीं। डिस्पेंसर का आमने-सामने मापन ही मान्य है। प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित।*
+
+
+---
+
+## 补译增量（2026-12-15 05:55轮）
+
+> 说明：本节为存量补译增量，只追加、不改原文；内容为本篇核心要点的六语核心摘要，后四语标「初译待校」。本篇核心：瞳距（PD）是镜片光心对位的制作坐标而非处方度数本身；远用 PD 与近用 PD 因看近时双眼会聚而不同（近用通常略小）；单眼 PD 能保留左右不对称，渐进片、高屈光度与棱镜处方应以面对面实测为准，自测只宜作低度数单光应急参考；联邦《眼镜规则》（16 C.F.R. Part 456）管处方释放，PD 传统上属配制端测量，加州处方要素见《商业与职业法典》第 2541.1 条一带、配制端注册框架自第 2550 条起。
+
+### 中文核心摘要
+
+PD 量错，度数再对也会诱发不应有的棱镜效应，出现眼胀、头晕与地面倾斜感。动作顺序只有三件：先向开方者或上一家配镜处索取已记录的 PD；索取不到再请配镜处用瞳距仪面对面量（渐进片同时量瞳高）；自测排在最后，且至少量三次取平均。提交订单前核对四格：远用还是近用、双眼总 PD 还是单眼 PD，不要把近用值填进远用订单。
+
+### English Core Summary
+
+PD is a fabrication coordinate that seats each lens's optical center over the pupil; it is not part of the prescription power itself. Distance PD and near PD differ because the eyes converge at near, monocular PDs preserve left-right asymmetry, and progressive, high-power, and prism prescriptions should rely on in-person measurement — self-measurement is only an emergency reference for low-power single-vision orders. Under the FTC Eyeglass Rule (16 C.F.R. Part 456) the prescription must be released, while PD has traditionally been a dispensing-side measurement; in California, prescription contents sit around Business and Professions Code § 2541.1 and the dispensing framework begins at § 2550.
+
+### Español (初译待校) — Resumen central
+
+La distancia pupilar (PD) es una coordenada de fabricación que coloca el centro óptico de cada lente sobre la pupila; no forma parte de la graduación en sí. La PD de lejos y la de cerca difieren porque los ojos convergen al mirar de cerca, las PD monoculares conservan la asimetría izquierda-derecha, y los progresivos, las graduaciones altas y los prismas deben apoyarse en la medición presencial: la automedición solo sirve como referencia de emergencia en pedidos sencillos de baja graduación. Según la Regla de Gafas de la FTC (16 C.F.R. Part 456) la receta debe entregarse, mientras que la PD ha sido tradicionalmente una medición del lado dispensador; en California, el contenido de la receta se sitúa en torno al § 2541.1 del Código de Negocios y Profesiones y el marco de dispensación comienza en el § 2550. Notas personales de estudio; no es consejo médico. (初译待校)
+
+### 한국어 (初译待校) — 핵심 요약
+
+동공거리(PD)는 처방 도수 자체가 아니라 각 렌즈의 광학 중심을 동공 위에 앉히는 제작 좌표입니다. 먼 곳용 PD와 가까운 곳용 PD는 가까이 볼 때 눈이 모이기 때문에 다르고, 단안 PD는 좌우 비대칭을 그대로 살리며, 누진·고도수·프리즘 처방은 대면 측정을 기준으로 해야 합니다. 자가 측정은 낮은 도수의 단초점 응급 주문에만 참고로 쓸 수 있습니다. FTC 안경 규칙(16 C.F.R. Part 456)에 따라 처방전은 교부되어야 하고, PD는 전통적으로 조제 측 측정입니다. 캘리포니아에서는 처방전 기재 사항이 《사업·직업법전》 § 2541.1 부근에 있고 조제 틀은 § 2550부터 시작합니다. 개인 학습 노트이며 의료 조언이 아닙니다. (初译待校)
+
+### Tiếng Việt (初译待校) — Tóm tắt cốt lõi
+
+Khoảng cách đồng tử (PD) là tọa độ chế tác đặt tâm quang học của mỗi tròng lên đồng tử; nó không phải một phần của độ kính. PD nhìn xa và PD nhìn gần khác nhau vì mắt hội tụ khi nhìn gần, PD từng mắt giữ được sự bất đối xứng trái-phải, và kính đa tròng, độ cao cùng lăng kính phải dựa vào đo trực tiếp — tự đo chỉ là tham khảo khẩn cấp cho đơn kính một tròng độ thấp. Theo Quy tắc Kính mắt của FTC (16 C.F.R. Part 456), đơn kính phải được giao, trong khi PD xưa nay là phép đo phía cấp kính; tại California, nội dung đơn kính nằm quanh § 2541.1 Bộ luật Kinh doanh và Nghề nghiệp và khung cấp kính bắt đầu tại § 2550. Ghi chú học tập cá nhân, không phải tư vấn y tế. (初译待校)
+
+### हिन्दी (初译待校) — मुख्य सारांश
+
+पुतली दूरी (PD) निर्माण का वह निर्देशांक है जो प्रत्येक लेंस के प्रकाशिक केंद्र को पुतली के ऊपर बैठाता है; यह स्वयं प्रिस्क्रिप्शन की शक्ति का भाग नहीं है। दूर की PD और पास की PD इसलिए भिन्न हैं क्योंकि पास देखते समय आँखें अभिसरित होती हैं, एक-नेत्र PD बाएँ-दाएँ असममिति को बनाए रखती है, और प्रोग्रेसिव, उच्च शक्ति व प्रिज़्म प्रिस्क्रिप्शन आमने-सामने के मापन पर ही आधारित होने चाहिए — स्व-मापन केवल कम शक्ति वाले एकल-दृष्टि आपातकालीन आदेशों के लिए संदर्भ है। FTC के Eyeglass Rule (16 C.F.R. Part 456) के तहत प्रिस्क्रिप्शन जारी करना अनिवार्य है, जबकि PD पारंपरिक रूप से डिस्पेंसिंग-पक्ष का मापन रहा है; California में प्रिस्क्रिप्शन की सामग्री Business and Professions Code § 2541.1 के आसपास है और डिस्पेंसिंग ढाँचा § 2550 से शुरू होता है। ये व्यक्तिगत अध्ययन नोट हैं, चिकित्सा सलाह नहीं। (初译待校)
