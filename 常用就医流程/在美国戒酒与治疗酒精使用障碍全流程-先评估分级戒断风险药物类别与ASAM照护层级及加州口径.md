@@ -85,3 +85,23 @@ Bước đầu tiên là đánh giá, không phải ý chí. Tại tuyến chăm
 
 ### हिन्दी (初译待校)
 पहला कदम इच्छाशक्ति नहीं, मूल्यांकन है। प्राथमिक देखभाल में USPSTF की B-श्रेणी अनुशंसा के अनुसार AUDIT-C जैसे संक्षिप्त उपकरणों से अस्वास्थ्यकर मद्यपान की जाँच होती है। DSM-5-TR निदान: 12 महीनों में 11 मानदंडों में से 2–3 हल्का, 4–5 मध्यम, 6 या अधिक गंभीर है। लंबे समय से भारी मात्रा में पीने वाला व्यक्ति अचानक छोड़े तो दौरे और प्रलाप (delirium tremens) सहित घातक विदड्रॉल हो सकता है — काँपना, पसीना, धड़कन तेज़ होना, मतिभ्रम या भ्रम हो तो घर पर सहन न करें, आपातकालीन विभाग जाएँ या 911 बुलाएँ; विषहरण चिकित्सीय निगरानी में होना चाहिए। राष्ट्रीय प्रवेश SAMHSA हेल्पलाइन 1-800-662-4357 है (निःशुल्क, गोपनीय, 24/7); उपचार में FDA-अनुमोदित औषधि वर्ग और ASAM देखभाल स्तर मूल्यांकन के अनुसार जुड़ते हैं। कोई खुराक नहीं दी गई है।
+
+## 补译增量（2026-12-14 16:55轮）：治疗分级与加州 Drug Medi-Cal 六语齐套
+
+### 中文
+治疗按 ASAM 照护层级由评估定强度，从门诊、强化门诊到住宿型与医疗管理型住院，随进展升降。FDA 批准用于酒精使用障碍的药物为三类：纳曲酮、阿坎酸、双硫仑，只记类别、不写剂量，选择由医生结合肝肾功能决定。心理健康平价法要求物质使用障碍治疗的限制不得严于内外科治疗；加州 Medi-Cal 经 Drug Medi-Cal 体系（含郡县 ODS）覆盖，加州医疗保健服务部 DHCS 负责许可认证。无保险者可打 SAMHSA 热线 1-800-662-4357 或找郡县行为健康部门与 FQHC 起步。
+
+### English
+Treatment intensity is set by assessment under the ASAM levels of care, from outpatient and intensive outpatient to residential and medically managed inpatient care, stepping up or down with progress. FDA-approved medications for alcohol use disorder fall in three classes — naltrexone, acamprosate, and disulfiram; note classes only, no doses, with the choice made by a clinician based on liver and kidney function. Mental-health parity bars stricter limits on substance-use treatment than on medical/surgical care; in California, Medi-Cal covers treatment through Drug Medi-Cal (including county ODS systems), with DHCS licensing and certifying programs. If uninsured, start with the SAMHSA helpline at 1-800-662-4357, a county behavioral health department, or an FQHC.
+
+### Español (初译待校)
+La intensidad del tratamiento la fija la evaluación según los niveles ASAM, desde ambulatorio y ambulatorio intensivo hasta residencial y hospitalario con gestión médica, subiendo o bajando según la evolución. Los fármacos aprobados por la FDA para el trastorno por consumo de alcohol son tres clases — naltrexona, acamprosato y disulfiram; anote solo clases, sin dosis, y la elección la hace el médico según la función hepática y renal. La paridad en salud mental prohíbe límites más estrictos para el tratamiento de sustancias que para la atención médico-quirúrgica; en California, Medi-Cal cubre mediante Drug Medi-Cal (incluidos los sistemas ODS por condado), con licencias y certificación del DHCS. Sin seguro, empiece por la línea de SAMHSA 1-800-662-4357, el departamento de salud conductual del condado o un FQHC. (初译待校)
+
+### 한국어 (초역·검토 대기)
+치료 강도는 ASAM 돌봄 단계에 따라 평가로 정하며, 외래·집중 외래부터 주거형·의료 관리형 입원까지 진행 상황에 따라 오르내립니다. FDA가 알코올사용장애에 승인한 약물은 날트렉손, 아캄프로세이트, 다이설피람 세 부류이며, 용량은 쓰지 않고 부류만 기억합니다. 선택은 간·신장 기능을 보고 의사가 정합니다. 정신건강 패리티는 물질사용 치료에 내외과 치료보다 엄격한 제한을 금지합니다. 캘리포니아에서는 Medi-Cal이 Drug Medi-Cal 체계(카운티 ODS 포함)로 보장하고 DHCS가 인허가를 맡습니다. 무보험이면 SAMHSA 헬프라인 1-800-662-4357, 카운티 행동건강 부서, FQHC부터 시작하세요. (초역·검토 대기)
+
+### Tiếng Việt (bản dịch sơ bộ)
+Cường độ điều trị do đánh giá quyết định theo các cấp chăm sóc ASAM, từ ngoại trú và ngoại trú tích cực đến nội trú dạng cư trú và nội trú có quản lý y tế, tăng giảm theo tiến triển. Thuốc được FDA phê duyệt cho rối loạn sử dụng rượu gồm ba nhóm — naltrexone, acamprosate và disulfiram; chỉ ghi nhóm, không ghi liều, và việc lựa chọn do bác sĩ quyết định theo chức năng gan thận. Luật ngang bằng sức khỏe tâm thần cấm giới hạn chặt hơn đối với điều trị sử dụng chất so với điều trị nội ngoại khoa; tại California, Medi-Cal chi trả qua hệ thống Drug Medi-Cal (gồm ODS do quận tổ chức), với DHCS cấp phép và chứng nhận. Không có bảo hiểm, hãy bắt đầu từ đường dây SAMHSA 1-800-662-4357, sở sức khỏe hành vi của quận hoặc FQHC. (bản dịch sơ bộ)
+
+### हिन्दी (प्रारंभिक अनुवाद)
+इलाज की तीव्रता ASAM देखभाल-स्तरों के अनुसार मूल्यांकन से तय होती है — बाह्य-रोगी व गहन बाह्य-रोगी से लेकर आवासीय व चिकित्सकीय प्रबंधित भर्ती देखभाल तक, प्रगति के साथ बढ़ती-घटती है। शराब-उपयोग विकार के लिए FDA-अनुमोदित दवाएँ तीन वर्गों में हैं — नाल्ट्रेक्सोन, एकैम्प्रोसेट और डाइसल्फ़िराम; केवल वर्ग याद रखें, ख़ुराक नहीं, और चुनाव यकृत व गुर्दे के कार्य को देखकर चिकित्सक करता है। मानसिक स्वास्थ्य समानता, पदार्थ-उपयोग इलाज पर चिकित्सा/शल्य देखभाल से सख़्त सीमाएँ रोकती है; कैलिफ़ोर्निया में Medi-Cal, Drug Medi-Cal प्रणाली (काउंटी ODS सहित) से कवर करता है और DHCS लाइसेंस व प्रमाणन करता है। बिना बीमा हों तो SAMHSA हेल्पलाइन 1-800-662-4357, काउंटी व्यवहार-स्वास्थ्य विभाग या FQHC से शुरुआत करें। (प्रारंभिक अनुवाद)
