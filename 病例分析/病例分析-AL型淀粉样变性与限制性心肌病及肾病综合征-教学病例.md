@@ -77,3 +77,18 @@
 
 1. नमूना लेना जोड़ा जा सकता है: पेट की दीवार की वसा चूषण और अस्थि मज्जा बायोप्सी साथ करने से एकल स्थल की तुलना में पहचान दर अधिक होती है; दोनों नकारात्मक हों पर नैदानिक संदेह फिर भी ऊँचा रहे तो अगला कदम प्रभावित अंग की बायोप्सी है, जिसका मार्ग जोखिम स्थिति के अनुसार विशेषज्ञ तय करता है। इस मामले में गुर्दा बायोप्सी नामकरण के लिए अनिवार्य मार्ग नहीं है — जब मोनोक्लोनल प्रमाण और वसा व मज्जा प्रमाण पहले से शृंखला बना चुके हों, तो उसका अतिरिक्त मूल्य जोखिम के साथ तौला जाना चाहिए, और निर्णय गुर्दा विशेषज्ञ का होता है।
 2. कैलिफ़ोर्निया बीमा और प्रक्रिया: मुक्त हल्की शृंखला, इम्यूनोफ़िक्सेशन, हृदय चुंबकीय अनुनाद और बायोप्सी पैथोलॉजी जैसी प्रमुख जाँचें अधिकतर पूर्व-प्राधिकरण मार्ग से जाती हैं; पूर्व-प्राधिकरण और चिकित्सा आवश्यकता दस्तावेज़ों का मानक इस भंडार के पूर्व-प्राधिकरण लेखों के अनुसार है।
+
+## 补译增量（2026-12-14 23:55轮）
+
+**中文核心摘要：** 虚构教学病例：限制性心肌病与肾病综合征并存时要想到 AL 型淀粉样变性——单克隆轻链是源头，心脏与肾脏双轨评估、组织活检刚果红染色确认淀粉样物质、分型决定治疗方向，不能把心衰只按普通心肌病处理。
+
+**English core summary:** Fictional teaching case: when restrictive cardiomyopathy and nephrotic syndrome coexist, think AL amyloidosis — a monoclonal light chain is the source; assess heart and kidney on dual tracks, confirm amyloid with Congo red staining on biopsy, and let typing drive treatment direction rather than treating the heart failure as ordinary cardiomyopathy.
+
+**Resumen en español (traducción inicial):** Caso docente ficticio: cuando coexisten miocardiopatía restrictiva y síndrome nefrótico, piense en amiloidosis AL: una cadena ligera monoclonal es la fuente; valore corazón y riñón en doble vía, confirme el amiloide con rojo Congo en biopsia y deje que la tipificación guíe el tratamiento.
+
+**한국어 핵심 요약 (초역):** 가상 교육 사례: 제한성 심근병과 신증후군이 함께 있으면 AL 아밀로이드증을 생각해야 합니다. 단클론 경쇄가 원천이며 심장·신장 이중 평가, 생검 콩고레드 염색으로 아밀로이드 확인, 유형 분류가 치료 방향을 정합니다.
+
+**Tóm tắt tiếng Việt (bản dịch sơ bộ):** Ca giảng dạy hư cấu: khi bệnh cơ tim hạn chế và hội chứng thận hư cùng tồn tại, hãy nghĩ amyloidosis AL — chuỗi nhẹ đơn dòng là nguồn; đánh giá tim và thận hai đường, xác nhận amyloid bằng nhuộm Congo đỏ trên sinh thiết, và phân loại quyết định hướng điều trị.
+
+**हिन्दी मुख्य सारांश (प्रारंभिक अनुवाद):** काल्पनिक शिक्षण केस: जब प्रतिबंधात्मक कार्डियोमायोपैथी व नेफ़्रोटिक सिंड्रोम साथ हों, AL एमिलॉयडोसिस सोचें — मोनोक्लोनल लाइट चेन स्रोत है; हृदय व गुर्दे का दोहरा मूल्यांकन, बायोप्सी पर कांगो रेड से एमिलॉयड पुष्टि, और प्रकार-निर्धारण उपचार दिशा तय करता है।
+
