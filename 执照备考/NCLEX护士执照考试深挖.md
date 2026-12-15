@@ -487,3 +487,24 @@ NCLEX do NCSBN quản lý qua Pearson VUE với hình thức thi thích ứng tr
 
 ### हिन्दी（初译待校）
 NCLEX का संचालन NCSBN, Pearson VUE के माध्यम से कंप्यूटर अनुकूली परीक्षण (CAT) व नैदानिक निर्णय मापन मॉडल से करता है; कैलिफ़ोर्निया अभ्यर्थियों को Board of Registered Nursing से पात्रता स्वीकृति के बाद ATT मिलने पर ही बुकिंग मिलती है।
+
+
+## 补译增量（2026-12-15 04:55轮）
+
+### 中文（增量锚点）
+本篇核心摘要增量：NCLEX 由 NCSBN 开发、Pearson VUE 以计算机自适应考试（CAT）施考，RN 题量 85–150 题、时限 5 小时，含 NGN 病例题组，按临床判断测量模型六步考临床判断；现行 RN 通过标准为 −0.18 logits（2023 年 4 月 1 日起施行，NCSBN 理事会每三年复审）。加州考生须先经 BRN 资格审查取得 ATT 才能约考，通过考试不等于自动发照，指纹与学历审核同属发照环节。
+
+### English
+Supplement summary: the NCLEX is developed by NCSBN and delivered by Pearson VUE as a computerized adaptive test (CAT); the RN exam runs 85–150 items within 5 hours, includes NGN case studies, and measures clinical judgment through the six functions of the Clinical Judgment Measurement Model. The current RN passing standard is −0.18 logits, effective April 1, 2023, reviewed by the NCSBN Board of Directors every three years. California candidates must first be cleared by the BRN and receive an ATT before scheduling, and passing the exam does not by itself issue a license — fingerprint and education review are also licensure steps.
+
+### Español（初译待校）
+Resumen suplementario: el NCLEX lo desarrolla el NCSBN y lo administra Pearson VUE como examen adaptativo por ordenador (CAT); el examen de RN tiene 85–150 preguntas en 5 horas, incluye casos NGN y mide el juicio clínico con las seis funciones del modelo CJMM. El estándar vigente de aprobado para RN es −0,18 logits desde el 1 de abril de 2023, revisado cada tres años por la Junta del NCSBN. En California hay que obtener primero la autorización del BRN y el ATT para poder programar, y aprobar el examen no equivale a la licencia automática.（初译待校）
+
+### 한국어（初译待校）
+증보 요약: NCLEX는 NCSBN이 개발하고 Pearson VUE가 컴퓨터 적응형 시험(CAT)으로 시행하며, RN 시험은 5시간 안에 85–150문항, NGN 사례 문항군을 포함하고 임상판단 측정 모델의 여섯 기능으로 임상판단을 측정한다. 현행 RN 합격 기준은 −0.18 logits(2023년 4월 1일 시행)이며 NCSBN 이사회가 3년마다 재검토한다. 캘리포니아 응시자는 BRN 자격 심사를 거쳐 ATT를 받아야 예약할 수 있고, 시험 합격만으로 면허가 자동 발급되지 않는다.（초역 · 初译待校）
+
+### Tiếng Việt（初译待校）
+Tóm tắt bổ sung: NCLEX do NCSBN xây dựng và Pearson VUE tổ chức dưới hình thức thi thích ứng trên máy tính (CAT); kỳ thi RN có 85–150 câu trong 5 giờ, gồm các ca lâm sàng NGN, đo lường phán đoán lâm sàng qua sáu chức năng của mô hình CJMM. Chuẩn đạt RN hiện hành là −0,18 logits, hiệu lực từ 1 tháng 4 năm 2023, do Hội đồng NCSBN rà soát mỗi ba năm. Thí sinh California phải được BRN xét đủ điều kiện và nhận ATT trước khi đặt lịch, và đậu kỳ thi không đồng nghĩa được cấp phép tự động. (bản dịch sơ bộ · 初译待校)
+
+### हिन्दी（初译待校）
+पूरक सारांश: NCLEX का विकास NCSBN करता है और Pearson VUE इसे कंप्यूटर अनुकूली परीक्षण (CAT) के रूप में आयोजित करता है; RN परीक्षा में 5 घंटे में 85–150 प्रश्न होते हैं, NGN केस अध्ययन शामिल हैं, और यह नैदानिक निर्णय मापन मॉडल के छह कार्यों से नैदानिक निर्णय मापती है। वर्तमान RN उत्तीर्ण-मानक −0.18 लॉजिट्स है, 1 अप्रैल 2023 से प्रभावी, जिसकी समीक्षा NCSBN निदेशक मंडल हर तीन वर्ष करता है। कैलिफ़ोर्निया अभ्यर्थियों को पहले BRN से पात्रता और ATT प्राप्त करना होता है, और परीक्षा उत्तीर्ण करना अपने आप लाइसेंस जारी नहीं करता। (प्रारंभिक अनुवाद · 初译待校)
