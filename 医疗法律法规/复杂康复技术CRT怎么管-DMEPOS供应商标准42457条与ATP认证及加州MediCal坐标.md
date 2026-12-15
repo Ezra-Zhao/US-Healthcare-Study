@@ -58,3 +58,32 @@ CRT की तीन वास्तविक शर्तें हैं। �
 > 참고 (한국어 · 初译待校）: 개인 학습 노트이며 의료 조언이 아닙니다. 구체적인 사항은 면허를 가진 전문가와 상담하십시오.
 > Lưu ý (Tiếng Việt · 初译待校）: Ghi chú học tập cá nhân; không phải tư vấn y khoa; hãy hỏi ý kiến chuyên gia có giấy phép cho từng việc cụ thể.
 > टिप्पणी (हिन्दी · 初译待校）: व्यक्तिगत अध्ययन नोट; यह चिकित्सा सलाह नहीं है; विशिष्ट मामलों के लिए लाइसेंसधारी पेशेवर से परामर्श करें।
+
+
+## 补译增量（2026-12-15 07:55轮）
+
+> 说明：本节为存量补译增量，只追加、不改原文；内容为本篇核心要点的六语核心摘要，后四语标「初译待校」。本篇核心：CRT 在规制上是单独一档，监管抓手在给付与供应端而非产品上市端；供应端基础门是 42 C.F.R. § 424.57 的 DMEPOS 供应商标准（登记、营业场所、责任保险、维修售后＋NSC 供应商编号）；实质门三道——RESNA 认证 ATP 直接参与＋持牌临床人员专科评估、事先审核或交付后文书审核（文书链缺一环可整单拒付或追回）、维修与再评估的持续义务；加州 Medi-Cal 走事先授权（TAR）与临床文书审查，供应商另须州登记与供货资格。
+
+### 中文核心摘要
+
+CRT 与普通 DME 的差别不在价格，而在「配置责任」被写进给付条件：配置错误本身会造成压疮、姿势变形与跌倒，所以制度把评估人、供货人与文书链都管起来。两道签名（临床评估＋ATP 参与）把「卖货」与「配置」分开；身体状况变化触发再评估与再配置，不是一次交付终身不变。商业保险多沿用类似的专科评估＋事先授权结构，细则以各计划当期政策为准。
+
+### English Core Summary
+
+CRT is regulated as a tier of its own, and the regulatory grip sits at the payment and supply side rather than at market entry. The supply-side foundation is the DMEPOS supplier standards at 42 C.F.R. § 424.57 — enrollment, a physical place of business, liability insurance, repair and after-sale duties, and a supplier number issued through the National Supplier Clearinghouse. Three substantive gates sit on top: direct involvement of a RESNA-certified ATP plus a specialty evaluation by a licensed clinician; prior review or post-delivery documentation review, where a missing link in the documentation chain can mean denial of the whole claim or later recoupment; and a continuing duty of repair and re-evaluation as the user's condition changes. In California, Medi-Cal routes complex rehabilitative wheelchairs through prior authorization (TAR) and clinical documentation review, with state enrollment and billing qualifications for suppliers on top.
+
+### Español (初译待校) — Resumen central
+
+La CRT se regula como un nivel propio, y el agarre regulatorio está en el lado del pago y el suministro, no en la entrada al mercado. La base del suministro son los estándares de proveedores DMEPOS del 42 C.F.R. § 424.57: inscripción, local físico, seguro de responsabilidad, obligaciones de reparación y posventa, y un número de proveedor emitido a través del National Supplier Clearinghouse. Encima hay tres puertas sustantivas: la participación directa de un ATP certificado por RESNA junto con la evaluación especializada de un clínico con licencia; la revisión previa o la revisión documental posterior a la entrega, donde un eslabón documental faltante puede significar la denegación de toda la reclamación o su recuperación posterior; y el deber continuo de reparación y reevaluación cuando cambia la condición del usuario. En California, Medi-Cal tramita estas sillas con autorización previa (TAR) y revisión de documentación clínica, con requisitos estatales adicionales de inscripción y facturación para los proveedores. Notas personales de estudio; no es consejo médico ni legal. (初译待校)
+
+### 한국어 (初译待校) — 핵심 요약
+
+CRT는 별도 등급으로 규제되며, 규제의 손잡이는 시장 진입이 아니라 지급과 공급 쪽에 있습니다. 공급 쪽 기초는 42 C.F.R. § 424.57의 DMEPOS 공급업체 기준입니다 — 등록, 실제 사업장, 책임보험, 수리와 사후 서비스 의무, 그리고 국가공급업체정산기관(NSC)이 발급하는 공급업체 번호. 그 위에 실질 관문 세 가지가 있습니다. RESNA 인증 ATP의 직접 참여와 면허 있는 임상인의 전문 평가, 사전 심사 또는 인도 후 문서 심사(문서 사슬의 한 고리가 빠지면 청구 전체 거부나 사후 환수가 가능), 그리고 사용자 상태 변화에 따른 수리·재평가의 지속 의무. 캘리포니아 Medi-Cal은 사전 승인(TAR)과 임상 문서 심사로 처리하며, 공급업체에는 주 등록과 청구 자격이 추가로 요구됩니다. 개인 학습 노트이며 의료·법률 조언이 아닙니다. (初译待校)
+
+### Tiếng Việt (初译待校) — Tóm tắt cốt lõi
+
+CRT được quản lý như một tầng riêng, và tay nắm quản lý nằm ở phía thanh toán và cung ứng chứ không ở khâu đưa ra thị trường. Nền tảng phía cung ứng là tiêu chuẩn nhà cung cấp DMEPOS tại 42 C.F.R. § 424.57 — đăng ký, địa điểm kinh doanh thực tế, bảo hiểm trách nhiệm, nghĩa vụ sửa chữa và hậu mãi, và số nhà cung cấp do National Supplier Clearinghouse cấp. Trên đó là ba cửa thực chất: sự tham gia trực tiếp của ATP được RESNA chứng nhận cùng đánh giá chuyên khoa của nhà lâm sàng có giấy phép; rà soát trước hoặc rà soát hồ sơ sau giao hàng, nơi thiếu một mắt xích hồ sơ có thể dẫn đến từ chối toàn bộ yêu cầu hoặc thu hồi sau; và nghĩa vụ liên tục về sửa chữa và tái đánh giá khi tình trạng người dùng thay đổi. Ở California, Medi-Cal xử lý các xe này qua phê duyệt trước (TAR) và rà soát hồ sơ lâm sàng, kèm yêu cầu đăng ký và tư cách thanh toán cấp bang đối với nhà cung cấp. Ghi chú học tập cá nhân, không phải tư vấn y tế hay pháp lý. (初译待校)
+
+### हिन्दी (初译待校) — मुख्य सारांश
+
+CRT को एक अलग स्तर के रूप में नियंत्रित किया जाता है, और नियामक पकड़ बाज़ार-प्रवेश पर नहीं बल्कि भुगतान और आपूर्ति पक्ष पर है। आपूर्ति पक्ष की नींव 42 C.F.R. § 424.57 के DMEPOS आपूर्तिकर्ता मानक हैं — नामांकन, भौतिक व्यावसायिक स्थान, दायित्व बीमा, मरम्मत व बिक्री-पश्चात दायित्व, और National Supplier Clearinghouse से जारी आपूर्तिकर्ता नंबर। इसके ऊपर तीन वास्तविक शर्तें हैं: RESNA-प्रमाणित ATP की सीधी भागीदारी और लाइसेंसधारी चिकित्सक का विशेषज्ञ मूल्यांकन; पूर्व-समीक्षा या वितरण-पश्चात दस्तावेज़ समीक्षा, जहाँ दस्तावेज़ शृंखला की एक छूटी कड़ी पूरे दावे की अस्वीकृति या बाद में वसूली का कारण बन सकती है; और उपयोगकर्ता की स्थिति बदलने पर मरम्मत व पुनर्मूल्यांकन का निरंतर दायित्व। California में Medi-Cal इन कुर्सियों को पूर्व-अनुमति (TAR) और नैदानिक दस्तावेज़ समीक्षा से 처리 करता है, आपूर्तिकर्ताओं पर राज्य-स्तरीय नामांकन व बिलिंग योग्यता अतिरिक्त रूप से लागू होती है। ये व्यक्तिगत अध्ययन नोट हैं, चिकित्सा या कानूनी सलाह नहीं। (初译待校)

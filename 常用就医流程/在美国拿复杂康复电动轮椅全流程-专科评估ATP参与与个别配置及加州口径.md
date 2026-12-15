@@ -58,3 +58,32 @@ CRT व्हीलचेयर प्राप्त करना एक लं
 > 참고 (한국어 · 初译待校）: 개인 학습 노트이며 의료 조언이 아닙니다. 구체적인 사항은 면허를 가진 전문가와 상담하십시오.
 > Lưu ý (Tiếng Việt · 初译待校）: Ghi chú học tập cá nhân; không phải tư vấn y khoa; hãy hỏi ý kiến chuyên gia có giấy phép cho từng việc cụ thể.
 > टिप्पणी (हिन्दी · 初译待校）: व्यक्तिगत अध्ययन नोट; यह चिकित्सा सलाह नहीं है; विशिष्ट मामलों के लिए लाइसेंसधारी पेशेवर से परामर्श करें।
+
+
+## 补译增量（2026-12-15 07:55轮）
+
+> 说明：本节为存量补译增量，只追加、不改原文；内容为本篇核心要点的六语核心摘要，后四语标「初译待校」。本篇核心：复杂康复电动轮椅（CRT）与普通电动轮椅的分界在功能障碍的复杂程度；高组别电动轮椅判付多两道硬门——持牌临床人员的专科面对面评估＋RESNA 认证 ATP 直接参与选型与交付；流程五步（医嘱与面对面记录→专科评估与 ATP 选型→事先授权→交付现场调试与培训→交付后复评与维修衔接）文书缺一环即拒付风险陡增；加州 Medi-Cal 同走事先授权与临床文书路线，以 DHCS 当期政策为准。
+
+### 中文核心摘要
+
+先分档再走流程：需要电动座椅功能（倾斜／后仰／抬腿）、非标准驱动控制（头部、下巴等）或按体型与压力分布个别制作座椅靠背的，走 CRT 而不是普通电动轮椅。评估文书是授权的核心证据，量体、压疮风险与驱动试用都在评估段定型；交付必须有 ATP 与临床人员在场调试并完成使用者与照护者培训；交付后座椅不合、压疮新发或病情变化，先回临床评估改配置，不私下改装，维修走原厂件与合格维修商。
+
+### English Core Summary
+
+Tier first, then process: cases needing power seating functions (tilt, recline, elevating leg rests), non-standard drive controls (head, chin), or seating and back supports individually configured to body shape and pressure distribution go CRT rather than a standard power wheelchair. Two extra hard gates apply to higher-group power wheelchairs — a specialty face-to-face evaluation by a licensed clinician and direct involvement of a RESNA-certified ATP in selection and delivery. The five-step chain (order and face-to-face record → specialty evaluation and ATP selection → prior authorization → delivery fitting and training → post-delivery review and repair coordination) fails on any missing documentation link; in California, Medi-Cal follows the same prior-authorization and clinical-documentation route under current DHCS policy.
+
+### Español (初译待校) — Resumen central
+
+Primero el nivel, después el proceso: los casos que necesitan funciones eléctricas de asiento (inclinación, reclinación, reposapiernas elevables), controles de conducción no estándar (cabeza, barbilla) o asientos y respaldos configurados individualmente según la forma corporal y la distribución de presión van a CRT y no a una silla eléctrica estándar. Las sillas de grupos altos tienen dos puertas duras adicionales: una evaluación presencial especializada de un clínico con licencia y la participación directa de un ATP certificado por RESNA en la selección y la entrega. La cadena de cinco pasos (orden y registro presencial → evaluación especializada y selección con ATP → autorización previa → entrega con ajuste y capacitación → revisión posterior y coordinación de reparaciones) se rompe si falta un documento; en California, Medi-Cal sigue la misma ruta de autorización previa y documentación clínica según la política vigente del DHCS. Notas personales de estudio; no es consejo médico. (初译待校)
+
+### 한국어 (初译待校) — 핵심 요약
+
+먼저 등급, 그다음 절차입니다. 전동 좌석 기능(틸트·리클라인·다리받침 상승), 비표준 구동 제어(머리·턱), 체형과 압력 분포에 맞춘 개별 제작 좌석·등받이가 필요한 경우는 일반 전동휠체어가 아니라 CRT로 갑니다. 고그룹 전동휠체어에는 두 가지 경성 관문이 추가됩니다 — 면허 있는 임상인의 전문 대면 평가와 RESNA 인증 ATP의 선정·인도 직접 참여. 다섯 단계 사슬(오더와 대면 기록 → 전문 평가와 ATP 선정 → 사전 승인 → 인도 조정과 교육 → 인도 후 재평가와 수리 연계)은 문서 한 고리라도 빠지면 끊어집니다. 캘리포니아 Medi-Cal도 DHCS 현행 정책에 따라 같은 사전 승인과 임상 문서 경로를 따릅니다. 개인 학습 노트이며 의료 조언이 아닙니다. (初译待校)
+
+### Tiếng Việt (初译待校) — Tóm tắt cốt lõi
+
+Trước hết phân tầng, sau đó mới theo quy trình: các trường hợp cần chức năng ghế điện (nghiêng, ngả, nâng chân), điều khiển không tiêu chuẩn (đầu, cằm) hoặc ghế và tựa lưng cấu hình riêng theo hình thể và phân bố áp lực thì đi CRT thay vì xe lăn điện thông thường. Xe điện nhóm cao có thêm hai cửa cứng: đánh giá chuyên khoa trực tiếp của nhà lâm sàng có giấy phép và sự tham gia trực tiếp của ATP được RESNA chứng nhận vào việc lựa chọn và giao hàng. Chuỗi năm bước (chỉ định và hồ sơ trực tiếp → đánh giá chuyên khoa và chọn cùng ATP → phê duyệt trước → giao hàng kèm chỉnh và huấn luyện → tái đánh giá sau giao và nối kết sửa chữa) đứt nếu thiếu một mắt xích hồ sơ; ở California, Medi-Cal cũng đi theo đường phê duyệt trước và hồ sơ lâm sàng theo chính sách DHCS hiện hành. Ghi chú học tập cá nhân, không phải tư vấn y tế. (初译待校)
+
+### हिन्दी (初译待校) — मुख्य सारांश
+
+पहले स्तर, फिर प्रक्रिया: जिन मामलों में पावर सीटिंग सुविधाएँ (tilt, recline, पैर-टिका उठाना), गैर-मानक ड्राइव नियंत्रण (सिर, ठुड्डी) या शरीर के आकार व दबाव वितरण के अनुसार अलग से बनी सीट व पीठ-सहारे चाहिए, वे सामान्य पावर व्हीलचेयर के बजाय CRT में जाते हैं। उच्च-समूह पावर व्हीलचेयर पर दो अतिरिक्त कठोर शर्तें लागू होती हैं — लाइसेंसधारी चिकित्सक का विशेषज्ञ आमने-सामने मूल्यांकन और चयन व वितरण में RESNA-प्रमाणित ATP की सीधी भागीदारी। पाँच चरणों की शृंखला (आदेश व आमने-सामने अभिलेख → विशेषज्ञ मूल्यांकन व ATP चयन → पूर्व-अनुमति → वितरण-समायोजन व प्रशिक्षण → वितरण-पश्चात पुनर्मूल्यांकन व मरम्मत समन्वय) किसी एक दस्तावेज़ी कड़ी के छूटने से टूट जाती है; California में Medi-Cal भी DHCS की वर्तमान नीति के अनुसार यही पूर्व-अनुमति व नैदानिक दस्तावेज़ मार्ग अपनाता है। ये व्यक्तिगत अध्ययन नोट हैं, चिकित्सा सलाह नहीं। (初译待校)
