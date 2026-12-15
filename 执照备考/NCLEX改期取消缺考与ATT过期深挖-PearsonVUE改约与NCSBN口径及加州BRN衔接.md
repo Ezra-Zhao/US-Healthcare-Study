@@ -87,3 +87,32 @@ Thứ nhất, chi tiết về vắng mặt không báo trước: nếu không đ
 हिन्दी（प्रारंभिक अनुवाद, समीक्षा लंबित）
 
 पहला, बिना सूचना अनुपस्थित रहने का विवरण: बिना कारण नियुक्ति पर न पहुँचने पर वर्तमान अभ्यर्थी बुलेटिन के अनुसार परीक्षा शुल्क ज़ब्त हो जाता है, और नई नियुक्ति के लिए फिर से पंजीकरण करके फिर से शुल्क देना पड़ता है। दूसरा, नियुक्ति का समय बीत जाने का विवरण: समय बीतते ही पुनर्निर्धारण का मार्ग बंद हो जाता है और मामला अनुपस्थिति जैसा माना जाता है। उस समय अंकतालिका और उँगलियों के निशान जैसे जमा दस्तावेज़ों की वैधता की घड़ी हर एक के लिए अलग चलती है, इसलिए यह न मानें कि वे अब भी मान्य हैं; बोर्ड के वर्तमान नियमों की जाँच करें।
+
+
+---
+
+## 补译增量（2026-12-14 15:55轮）
+
+### 中文
+
+NCLEX 改期与缺考的后果分层：按 Pearson VUE 规则在考前至少提前一个工作日改约可保留本次授权窗口内的考试资格；无故缺考（no-show）通常使本次 ATT 作废、考试费不退，并须向加州 BRN 重新申请与重新缴费后取得新 ATT，ATT 本身过期未考同样须重新走授权流程。
+
+### English
+
+NCLEX rescheduling and absence consequences are layered: under Pearson VUE rules, rescheduling at least one business day before the appointment preserves eligibility within the current authorization window; a no-show generally voids the ATT, forfeits the exam fee, and requires reapplying to the California BRN with new fees for a fresh ATT, and an ATT that simply expires unused likewise requires a new authorization cycle.
+
+### Español (初译待校)
+
+Las consecuencias de reprogramar o no presentarse al NCLEX van por capas: según las reglas de Pearson VUE, reprogramar al menos un día hábil antes conserva la elegibilidad dentro de la ventana de autorización vigente; no presentarse (no-show) por lo general anula el ATT, pierde la tarifa del examen y obliga a volver a solicitar ante la BRN de California con nuevas tarifas para obtener un ATT nuevo, y un ATT que simplemente vence sin usarse también exige un nuevo ciclo de autorización.
+
+### 한국어 (初译待校)
+
+NCLEX 일정 변경과 무단 결시의 결과는 층이 나뉩니다. Pearson VUE 규칙상 최소 1영업일 전 변경하면 현 승인 창 안의 응시 자격이 유지되지만, 노쇼는 보통 ATT를 무효로 하고 응시료는 환불되지 않으며 캘리포니아 BRN에 수수료를 내고 재신청해 새 ATT를 받아야 합니다. 쓰지 않고 만료된 ATT도 새 승인 절차가 필요합니다.
+
+### Tiếng Việt (初译待校)
+
+Hậu quả đổi lịch và vắng thi NCLEX phân theo lớp: theo quy tắc Pearson VUE, đổi lịch ít nhất một ngày làm việc trước buổi thi giữ được tư cách trong cửa sổ ủy quyền hiện tại; vắng mặt không lý do (no-show) thường làm ATT mất hiệu lực, mất phí thi, và phải nộp lại cho BRN California với phí mới để lấy ATT mới; ATT hết hạn mà chưa thi cũng phải đi lại chu trình ủy quyền mới.
+
+### हिन्दी (初译待校)
+
+NCLEX पुनर्निर्धारण और अनुपस्थिति के परिणाम स्तरित हैं: Pearson VUE नियमों के तहत कम से कम एक कार्यदिवस पहले reschedule करने से वर्तमान authorization window में पात्रता बनी रहती है; no-show से सामान्यतः ATT रद्द, परीक्षा शुल्क जब्त, और California BRN में नई फीस के साथ पुनः आवेदन कर नया ATT लेना पड़ता है; बिना उपयोग समाप्त ATT हेतु भी नया authorization चक्र चाहिए।
