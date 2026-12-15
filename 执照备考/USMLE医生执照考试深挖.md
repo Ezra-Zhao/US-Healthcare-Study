@@ -420,3 +420,23 @@ Chi tiết bổ sung 1 (cấu trúc Step 1 và ngày chuyển sang đạt/không
 ### हिन्दी (初译待校)
 
 पूरक विवरण 1 (Step 1 की संरचना और पास/फ़ेल 전환 तिथि): Step 1 एक दिन में लगभग 8 घंटे, 7 ब्लॉकों और अधिकतम 280 बहुविकल्पीय प्रश्नों के साथ आधारभूत चिकित्सा विज्ञान का परीक्षण करता है। 26 जनवरी 2022 से परिणाम केवल Pass/Fail रूप में घोषित होते हैं, तीन अंकों का स्कोर नहीं मिलता, और इस बदलाव ने छात्रों की अध्ययन रणनीति काफी बदल दी। पूरक विवरण 2 (Step 3 की दो-दिवसीय संरचना, CCS और परीक्षा स्थान): Step 3 दो दिनों का होता है; पहले दिन लगभग 232 प्रश्न, दूसरे दिन लगभग 180 प्रश्न और साथ में 13 कंप्यूटर-आधारित केस सिमुलेशन (CCS) होते हैं, प्रत्येक केस 10 से 25 मिनट लेता है और अलग अभ्यास माँगता है। Step 3 केवल संयुक्त राज्य अमेरिका के भीतर Prometric केंद्रों पर दिया जा सकता है, विदेश में कोई केंद्र नहीं है। वर्तमान न्यूनतम उत्तीर्णांक Step 2 CK के लिए 218 और Step 3 के लिए 200 है; पंजीकरण से पहले usmle.org पर वर्तमान सूचना जाँचें।
+
+## 补译增量（2026-12-15 13:55轮）
+
+### 中文（增量锚点）
+本轮补译核心摘要：USMLE 由 FSMB 与 NBME 共同主办，是美国医生执照的全国统一考试链；Step 1 自 2022-01-26 起只报 Pass/Fail（约 8 小时、7 个 block、最多 280 题），Step 3 为两日考试（第二日含 13 个 CCS 计算机病例模拟）且只能在美国境内 Prometric 考点参加；加州发照由 Medical Board of California 负责，考试通过只是要件之一。
+
+### English
+Core summary for this top-up round: the USMLE, co-sponsored by the FSMB and NBME, is the national examination sequence for U.S. physician licensure; Step 1 has been reported Pass/Fail only since January 26, 2022 (about 8 hours, 7 blocks, up to 280 items), Step 3 runs over two days (day two includes 13 CCS computer-based case simulations) and can only be taken at Prometric centers inside the United States; California licensure is issued by the Medical Board of California, and passing the steps is only one of its requirements.
+
+### Español (初译待校)
+Resumen central de esta ronda de traducción complementaria: el USMLE, copatrocinado por la FSMB y la NBME, es la secuencia nacional de exámenes para la licencia médica en EE. UU.; el Step 1 se reporta solo como aprobado/reprobado desde el 26 de enero de 2022 (unas 8 horas, 7 bloques, hasta 280 preguntas), el Step 3 dura dos días (el segundo incluye 13 simulaciones computarizadas de casos CCS) y solo puede rendirse en centros Prometric dentro de Estados Unidos; la licencia de California la emite el Medical Board of California, y aprobar los pasos es solo uno de sus requisitos. (初译待校)
+
+### 한국어 (초역, 교정 대기)
+이번 보충 번역의 핵심 요약: USMLE는 FSMB와 NBME가 공동 주관하는 미국 의사 면허의 전국 통일 시험 사슬입니다. Step 1은 2022년 1월 26일부터 Pass/Fail로만 보고되며(약 8시간, 7개 블록, 최대 280문항), Step 3는 이틀간 시행되고(둘째 날 CCS 컴퓨터 사례 시뮬레이션 13개 포함) 미국 내 Prometric 시험장에서만 응시할 수 있습니다. 캘리포니아 면허는 Medical Board of California가 발급하며, 시험 합격은 그 요건 중 하나일 뿐입니다. (초역, 교정 대기)
+
+### Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính)
+Tóm tắt cốt lõi của đợt dịch bổ sung này: USMLE, do FSMB và NBME đồng tổ chức, là chuỗi kỳ thi quốc gia thống nhất cho giấy phép hành nghề y tại Hoa Kỳ; Step 1 chỉ báo Đạt/Không đạt từ ngày 26 tháng 1 năm 2022 (khoảng 8 giờ, 7 block, tối đa 280 câu), Step 3 kéo dài hai ngày (ngày hai gồm 13 ca mô phỏng máy tính CCS) và chỉ có thể thi tại các điểm Prometric trong lãnh thổ Hoa Kỳ; giấy phép California do Medical Board of California cấp, và thi đậu các bước chỉ là một trong các yêu cầu. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
+इस पूरक-अनुवाद दौर का मूल सार: USMLE, FSMB व NBME द्वारा सह-प्रायोजित, अमेरिकी चिकित्सक लाइसेंस की राष्ट्रीय एकीकृत परीक्षा-शृंखला है; Step 1 26 जनवरी 2022 से केवल Pass/Fail रूप में घोषित होता है (लगभग 8 घंटे, 7 ब्लॉक, अधिकतम 280 प्रश्न), Step 3 दो दिनों का होता है (दूसरे दिन 13 CCS कंप्यूटर केस सिमुलेशन सहित) और केवल संयुक्त राज्य अमेरिका के भीतर Prometric केंद्रों पर ही दिया जा सकता है; कैलिफ़ोर्निया लाइसेंस Medical Board of California जारी करता है, और चरणों में उत्तीर्ण होना उसकी आवश्यकताओं में से केवल एक है। (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
