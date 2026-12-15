@@ -57,3 +57,29 @@ Trước khi lấy máu, hãy xác nhận bảo hiểm, giá tự trả của ph
 ACOG Practice Bulletin No. 226（产前遗传筛查）；California Department of Public Health, Genetic Disease Screening Program — California Prenatal Screening Program（2022-09-19 起 cfDNA 为主要筛查手段）；各实验室检测说明（胎儿分数与无结果处置）。
 
 > 声明：本文为个人学习笔记，不构成医疗建议。具体筛查与确诊选择请与产检医生及遗传咨询师商定。
+
+## 补译增量（2026-12-14 17:55轮）
+
+**中文（核心摘要）**
+
+无创产前检测（NIPT／cfDNA 筛查）在孕 10 周后抽母血，筛查 21、18、13 三体等染色体异常风险；它只是筛查不是诊断——高风险结果不等于胎儿确诊，确诊只能靠绒毛取样（CVS，约孕 10–13 周）或羊膜腔穿刺（约孕 15 周后）。ACOG 第 226 号实践公告主张产前遗传筛查应在知情后向所有孕妇提供。胎儿分数不足会出「无结果」，可重抽一次；反复无结果本身与异常风险相关，应直接转遗传咨询。加州产前筛查计划自 2022-09-19 起以 cfDNA 为主要筛查手段。
+
+**English (core summary)**
+
+Noninvasive prenatal testing (NIPT, or cfDNA screening) draws maternal blood from 10 weeks of pregnancy to screen for trisomies 21, 18 and 13 and other chromosomal risks; it is screening, not diagnosis — a high-risk result does not confirm an affected fetus, and confirmation requires chorionic villus sampling (CVS, about 10 to 13 weeks) or amniocentesis (from about 15 weeks). ACOG Practice Bulletin No. 226 holds that prenatal genetic screening should be offered to all pregnant patients after counseling. A low fetal fraction yields a 'no result' call; one redraw is common, but repeated no-result calls are themselves associated with abnormality risk and go straight to genetic counseling. California's Prenatal Screening Program has used cfDNA as its primary screening method since September 19, 2022.
+
+**Español (resumen central)（初译待校）**
+
+La prueba prenatal no invasiva (NIPT, cribado de ADN fetal libre) extrae sangre materna desde la semana 10 para cribar las trisomías 21, 18 y 13; es cribado, no diagnóstico: un resultado de alto riesgo no confirma la afectación fetal, y la confirmación exige biopsia de vellosidades coriónicas (alrededor de las semanas 10 a 13) o amniocentesis (desde la semana 15 aproximadamente). El Boletín de Práctica n.º 226 del ACOG sostiene que el cribado genético prenatal debe ofrecerse a todas las embarazadas tras el asesoramiento. Una fracción fetal baja da un resultado «sin llamada»; repetir una vez es habitual, pero los «sin resultado» repetidos se asocian a riesgo de anomalía y van directos a consejo genético. El Programa de Cribado Prenatal de California usa el cfDNA como método principal desde el 19 de septiembre de 2022.
+
+**한국어 (핵심 요약) (초역, 교정 대기)**
+
+비침습 산전검사(NIPT, cfDNA 선별)는 임신 10주 이후 모체 혈액을 채취해 21·18·13 삼염색체성 등 염색체 위험을 선별합니다. 이는 확진이 아닌 선별검사로, 고위험 결과가 태아 확진을 뜻하지 않으며 확진은 융모막 채취(CVS, 약 10–13주)나 양수검사(약 15주 이후)로만 가능합니다. ACOG 실무공고 제226호는 산전 유전 선별을 상담 후 모든 임산부에게 제공해야 한다고 봅니다. 태아 분율이 낮으면 '결과 없음'이 나오고 한 번 재채혈이 흔하지만, 반복된 무결과 자체가 이상 위험과 연관되어 바로 유전 상담으로 갑니다. 캘리포니아 산전 선별 프로그램은 2022-09-19부터 cfDNA를 주요 선별법으로 씁니다.
+
+**Tiếng Việt (tóm tắt cốt lõi) (Bản dịch sơ bộ, chờ hiệu đính)**
+
+Xét nghiệm tiền sản không xâm lấn (NIPT, sàng lọc cfDNA) lấy máu mẹ từ tuần thai 10 để sàng lọc nguy cơ tam bội 21, 18, 13 và các bất thường nhiễm sắc thể khác; đây là sàng lọc, không phải chẩn đoán — kết quả nguy cơ cao không khẳng định thai nhi bị ảnh hưởng, và khẳng định cần sinh thiết gai nhau (CVS, khoảng tuần 10–13) hoặc chọc ối (từ khoảng tuần 15). Bản tin Thực hành số 226 của ACOG cho rằng sàng lọc di truyền tiền sản nên được cung cấp cho mọi thai phụ sau tư vấn. Phân suất thai thấp cho kết quả «không có kết quả»; lấy lại một lần là thường gặp, nhưng «không có kết quả» lặp lại tự nó liên quan nguy cơ bất thường và chuyển thẳng đến tư vấn di truyền. Chương trình Sàng lọc Tiền sản California dùng cfDNA làm phương pháp sàng lọc chính từ ngày 19 tháng 9 năm 2022.
+
+**हिन्दी (मुख्य सारांश) (प्रारंभिक अनुवाद, समीक्षा लंबित)**
+
+गैर-आक्रामक प्रसवपूर्व परीक्षण (NIPT, cfDNA screening) गर्भावस्था के 10 सप्ताह से मातृ रक्त लेकर trisomy 21, 18, 13 आदि गुणसूत्र जोखिमों की जाँच करता है; यह screening है, निदान नहीं — उच्च-जोखिम परिणाम भ्रूण की पुष्टि नहीं करता, पुष्टि केवल chorionic villus sampling (CVS, लगभग 10–13 सप्ताह) या amniocentesis (लगभग 15 सप्ताह से) से होती है। ACOG Practice Bulletin No. 226 के अनुसार प्रसवपूर्व आनुवंशिक screening परामर्श के बाद सभी गर्भवती रोगियों को प्रस्तावित होनी चाहिए। कम fetal fraction पर 'no result' आता है; एक बार पुनः नमूना सामान्य है, परंतु बार-बार no-result स्वयं असामान्यता जोखिम से जुड़ा है और सीधे genetic counseling जाता है। California Prenatal Screening Program 19 सितंबर 2022 से cfDNA को मुख्य screening विधि के रूप में उपयोग करता है।
