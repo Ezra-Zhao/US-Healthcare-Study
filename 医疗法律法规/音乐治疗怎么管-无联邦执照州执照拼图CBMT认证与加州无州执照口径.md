@@ -49,3 +49,31 @@ En escuelas públicas, la musicoterapia entra en el IEP cuando una evaluación i
 सरकारी स्कूलों में संगीत चिकित्सा IEP में तब आती है जब व्यक्तिगत मूल्यांकन उसे मुफ़्त उपयुक्त सार्वजनिक शिक्षा (FAPE) हेतु आवश्यक related service माने; व्यवस्था जिला करता है। कैलिफ़ोर्निया में **राज्य लाइसेंस नहीं** है और MT-BC शीर्षक-संरक्षण का वैधानिक अध्याय भी नहीं: व्यवहार राष्ट्रीय प्रमाणन व संस्थागत गेटकीपिंग पर चलता है, उपभोक्ता CBMT रजिस्ट्री से सत्यापन करे।
 
 > 本文为个人学习笔记，不构成法律、税务或医疗建议。/ This is a personal study note, not legal, tax, or medical advice.
+
+---
+
+## 补译增量（2026-12-16 04:55轮）
+
+### 中文
+
+核心摘要：音乐治疗在联邦层没有独立执照，行业门是认证而非执照：CBMT（Certification Board for Music Therapists）发 MT-BC 证书，前置是 AMTA 认可课程的音乐治疗学位加临床实习，再通过认证考试。少数州已设州执照或注册，其余州靠证书加雇主与保险方的凭据审查执业。答题落点：认证管胜任证明、执照管法定执业权，两者不能互相替代；无执照州收费多走自费或机构打包，医保独立计费空间有限。加州口径：加州没有音乐治疗师州执照，从业者以 MT-BC 证书在机构与学校体系内执业，不得冒用其他受照职业名衔。
+
+### English
+
+Core summary: Music therapy has no federal license; the profession's gate is certification rather than licensure. The Certification Board for Music Therapists (CBMT) awards the MT-BC credential, built on an AMTA-approved music-therapy degree with clinical training plus a certification examination. A minority of states have added a state license or registry; elsewhere practice rests on the credential plus employer and payer credentialing. Exam point: certification proves competence and licensure grants legal practice rights — neither substitutes for the other; in unlicensed states, payment is mostly private-pay or bundled into institutional services. California note: California has no state music-therapy license; practitioners work with the MT-BC inside institutional and school settings and may not use another licensed profession's title.
+
+### Español（初译待校）
+
+Resumen central: la musicoterapia no tiene licencia federal; su puerta profesional es la certificación MT-BC de la CBMT, basada en un título aprobado por la AMTA con formación clínica y un examen. Una minoría de estados ha creado licencia o registro estatal. Punto de examen: la certificación acredita competencia y la licencia otorga el derecho legal de ejercer; no se sustituyen. California no tiene licencia estatal de musicoterapeuta.
+
+### 한국어（初译待校）
+
+핵심 요약: 음악치료에는 연방 면허가 없고, 업계의 관문은 면허가 아닌 인증입니다. CBMT가 발급하는 MT-BC 자격은 AMTA 승인 학위와 임상 실습, 인증시험을 전제로 합니다. 일부 주만 주 면허나 등록제를 두고 있습니다. 요점: 인증은 역량을, 면허는 법적 개업권을 증명하며 서로 대체할 수 없습니다. 캘리포니아에는 음악치료사 주 면허가 없습니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: Trị liệu âm nhạc không có giấy phép liên bang; cổng nghề nghiệp là chứng chỉ chứ không phải giấy phép hành nghề. CBMT cấp chứng chỉ MT-BC dựa trên bằng trị liệu âm nhạc được AMTA công nhận, đào tạo lâm sàng và kỳ thi chứng chỉ. Chỉ một số ít bang có giấy phép hoặc đăng ký cấp bang. Điểm thi: chứng chỉ chứng minh năng lực, giấy phép cho quyền hành nghề hợp pháp — hai thứ không thay thế nhau. California không có giấy phép cấp bang cho nhà trị liệu âm nhạc.
+
+### हिन्दी（初译待校）
+
+मुख्य सारांश: संगीत चिकित्सा के लिए कोई संघीय लाइसेंस नहीं है; पेशे का द्वार लाइसेंस नहीं, प्रमाणन है। CBMT का MT-BC प्रमाणन AMTA-अनुमोदित डिग्री, नैदानिक प्रशिक्षण और प्रमाणन परीक्षा पर आधारित है। कुछ ही राज्यों में राज्य लाइसेंस या रजिस्ट्री है। परीक्षा बिंदु: प्रमाणन योग्यता साबित करता है और लाइसेंस कानूनी अभ्यास अधिकार देता है — दोनों एक-दूसरे के विकल्प नहीं। कैलिफ़ोर्निया में संगीत चिकित्सक का राज्य लाइसेंस नहीं है।

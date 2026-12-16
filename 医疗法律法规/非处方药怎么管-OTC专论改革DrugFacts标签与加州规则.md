@@ -82,3 +82,31 @@ Thuốc không kê đơn (OTC) tại Hoa Kỳ lên kệ theo hai đường, và 
 ### हिन्दी (初译待校)
 - पूरक 1: स्रोत ढाँचे में कैलिफ़ोर्निया स्वास्थ्य एवं सुरक्षा संहिता § 25249.6 (प्रस्ताव 65 चेतावनी प्रावधान) शामिल है, जो तीनों भाषाओं के स्रोत-उल्लेख में छूटा था।
 - पूरक 2: स्यूडोएफेड्रिन जैसे घटकों की बिक्री-सीमा का स्रोत Combat Methamphetamine Epidemic Act of 2005, 21 U.S.C. § 830 है; उद्धरण में वर्ष 2005 पूरक किया गया।
+
+---
+
+## 补译增量（2026-12-16 04:55轮）
+
+### 中文
+
+核心摘要：非处方药的主通道是 FDA 的 OTC 专论体系：2020 年《CARES 法》第 505G 条把旧专论规则制定改成行政命令式管理，成分与标签条件被认定为「一般公认安全有效」（GRASE）的药可不经个案批准上市。消费者侧的抓手是 Drug Facts 标签（21 C.F.R. § 201.66）：有效成分、用途、警告、用法与含量必须按固定格式写明。答题落点：专论管的是类别条件不是逐个产品批准；不在专论内又未经批准的 OTC 产品属未批准新药。加州由州卫生部门与药房委员会衔接零售与配发端。
+
+### English
+
+Core summary: The main channel for over-the-counter drugs is FDA's OTC monograph system: section 505G, added by the CARES Act in 2020, converted monograph rulemaking into an administrative-order system, and drugs meeting monograph conditions are treated as generally recognized as safe and effective (GRASE) without individual approval. The consumer handle is the Drug Facts label (21 C.F.R. § 201.66), which fixes the format for active ingredients, uses, warnings, directions, and strength. Exam point: a monograph sets category conditions, not product-by-product approvals; an OTC drug outside a monograph and unapproved is an unapproved new drug. California connects through state health authorities and the Board of Pharmacy at the retail end.
+
+### Español（初译待校）
+
+Resumen central: el canal principal de los medicamentos sin receta es el sistema de monografías OTC de la FDA: el § 505G, añadido por la ley CARES de 2020, lo convirtió en un sistema de órdenes administrativas y los productos conformes se consideran GRASE sin aprobación individual. La referencia del consumidor es la etiqueta Drug Facts (21 C.F.R. § 201.66). Punto de examen: la monografía fija condiciones de categoría, no aprobaciones producto por producto.
+
+### 한국어（初译待校）
+
+핵심 요약: 일반의약품의 주 통로는 FDA의 OTC 모노그래프 체계입니다. 2020년 CARES법이 추가한 제505G조는 이를 행정명령 방식으로 바꿨고, 조건에 맞는 약은 개별 승인 없이 GRASE로 취급됩니다. 소비자의 기준은 Drug Facts 라벨(21 C.F.R. § 201.66)입니다. 요점: 모노그래프는 제품별 승인이 아니라 범주 조건을 정합니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: Kênh chính của thuốc không kê đơn là hệ thống chuyên luận OTC của FDA: Điều 505G do Đạo luật CARES 2020 bổ sung đã chuyển sang cơ chế lệnh hành chính, và thuốc đáp ứng điều kiện chuyên luận được coi là GRASE mà không cần phê duyệt riêng. Điểm tựa của người tiêu dùng là nhãn Drug Facts (21 C.F.R. § 201.66). Điểm thi: chuyên luận đặt điều kiện theo nhóm, không phê duyệt từng sản phẩm.
+
+### हिन्दी（初译待校）
+
+मुख्य सारांश: बिना पर्ची दवाओं का मुख्य मार्ग FDA की OTC मोनोग्राफ़ प्रणाली है: 2020 के CARES अधिनियम से जुड़े § 505G ने इसे प्रशासनिक आदेश प्रणाली बना दिया, और शर्तें पूरी करने वाली दवाएँ बिना अलग अनुमोदन के GRASE मानी जाती हैं। उपभोक्ता का आधार Drug Facts लेबल (21 C.F.R. § 201.66) है। परीक्षा बिंदु: मोनोग्राफ़ श्रेणी-शर्तें तय करता है, उत्पाद-दर-उत्पाद अनुमोदन नहीं।
