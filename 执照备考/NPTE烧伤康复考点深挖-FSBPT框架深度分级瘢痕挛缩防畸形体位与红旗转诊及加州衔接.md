@@ -53,3 +53,33 @@ Can thiệp ghi điểm khi khớp giai đoạn. Khi vết thương còn hở, t
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-16 05:55轮）
+
+> 实查说明：本文正文两节（中文主文＋英／西／韩／越／印）已六语齐套；文末来源与声明仅有中英双语。本节按六语格式补齐核心摘要，使全文口径六语齐套，后四语标初译待校。只加不删，原文未改。
+
+### 中文核心摘要
+
+NPTE 烧伤康复的判读链是「深度分级＋范围＋愈合阶段」先行：表皮与浅真皮烧伤以保守处理与早期活动为主，深真皮与全层烧伤进入植皮与长期瘢痕管理账；增生性瘢痕（限于原创面范围内、随时间可回落）与瘢痕疙瘩（超出原边界、持续增生）必须先分界。干预按阶段对位：创面未闭合期走防畸形体位（关节放在瘢痕拉力的反方向、手部用静息夹板维持 intrinsic-plus 功能位类别）与水肿管理，闭合后转压力、硅胶、按摩与持续牵伸等瘢痕管理类别及功能训练；儿童另记生长账，瘢痕不随骨骼生长、随访以年计。加州衔接：物理治疗师执照由加州物理治疗委员会（PTBC）依《商业与职业法典》第 2600 条起管理，NPTE 经 FSBPT 注册；第 2620.1 条直接访问只在 45 天或 12 次就诊的限定框架内成立，感染、灌注、气道红旗出现时转诊义务优先。
+
+### English Core Summary
+
+The NPTE burn-rehabilitation reading chain runs "depth grade + extent + healing stage" first: epidermal and superficial dermal burns follow conservative care with early mobility, while deep dermal and full-thickness burns enter the grafting and long-term scar-management account; hypertrophic scar (confined to the original wound, able to regress over time) must be separated from keloid (extending beyond the original border, persistently growing) before anything else. Interventions match the stage: while wounds are open, anti-deformity positioning (each joint placed opposite the scar's pull, the hand held in a resting splint in the intrinsic-plus functional-position category) and edema management lead; after closure, the category set shifts to pressure, silicone, massage, and sustained-stretch scar management plus functional training. Children carry a growth account: scar does not grow with bone, and follow-up is counted in years. California coordinate: PT licensure is managed by the Physical Therapy Board of California under Business and Professions Code §2600 et seq., with NPTE registration through the FSBPT; direct access under §2620.1 operates only within its 45-day or 12-visit limits, and referral duties override it whenever infection, perfusion, or airway red flags appear.
+
+### Español（初译待校）
+
+La cadena de lectura de la rehabilitación de quemaduras en el NPTE va primero por «grado de profundidad + extensión + fase de cicatrización»: las quemaduras epidérmicas y dérmicas superficiales siguen cuidado conservador con movilidad temprana, mientras las dérmicas profundas y de espesor total entran en la cuenta de injertos y manejo cicatricial a largo plazo; la cicatriz hipertrófica (limitada a la herida original, capaz de remitir con el tiempo) debe separarse del queloide (que supera el borde original y crece de forma persistente) antes que nada. Las intervenciones se ajustan a la fase: con la herida abierta mandan la posición antideformidad (cada articulación en sentido contrario al tirón de la cicatriz, la mano en férula de reposo en la categoría de posición funcional intrinsic-plus) y el manejo del edema; tras el cierre, el conjunto pasa a categorías de presión, silicona, masaje y estiramiento sostenido, más entrenamiento funcional. En niños se suma la cuenta del crecimiento: la cicatriz no crece con el hueso y el seguimiento se cuenta en años. California: la licencia de PT la gestiona la PTBC (Código de Negocios y Profesiones §2600 y ss.), con registro NPTE ante la FSBPT; el acceso directo del §2620.1 opera solo dentro de sus límites de 45 días o 12 visitas, y las alertas de infección, perfusión o vía aérea imponen la derivación.
+
+### 한국어（初译待校）
+
+NPTE 화상 재활의 판독 사슬은 「깊이 분류 + 범위 + 치유 단계」가 먼저입니다. 표피·표재 진피 화상은 보존적 처치와 조기 가동이 중심이고, 심부 진피·전층 화상은 이식과 장기 흉터 관리 셈법으로 들어갑니다. 비후성 흉터(원래 창상 범위에 머물고 시간이 지나 가라앉을 수 있음)와 켈로이드(원래 경계를 넘어 지속적으로 자람)는 무엇보다 먼저 갈라야 합니다. 중재는 단계에 맞추는데, 창상이 열려 있는 동안은 변형 방지 체위(관절을 흉터 당김의 반대로 두고 손은 intrinsic-plus 기능위 범주의 안정 부목으로 유지)와 부종 관리가 앞장서고, 폐쇄 후에는 압박·실리콘·마사지·지속 신장의 흉터 관리 범주와 기능 훈련으로 넘어갑니다. 소아는 성장 셈법을 더합니다. 흉터는 뼈와 함께 자라지 않고 추적은 연 단위입니다. 캘리포니아: PT 면허는 PTBC가 사업·직업법전 제2600조 이하로 관리하고 NPTE는 FSBPT에 등록합니다. 제2620.1조 직접 접근은 45일 또는 12회 방문의 한정 틀 안에서만 성립하며, 감염·관류·기도 적신호가 있으면 의뢰 의무가 우선합니다.
+
+### Tiếng Việt（初译待校）
+
+Chuỗi đọc phục hồi bỏng của NPTE đi theo «độ sâu + diện tích + giai đoạn lành» trước: bỏng thượng bì và bì nông theo chăm sóc bảo tồn với vận động sớm, còn bỏng bì sâu và toàn bộ bề dày đi vào sổ ghép da và quản lý sẹo dài hạn; sẹo phì đại (giới hạn trong vết thương gốc, có thể thoái triển theo thời gian) phải tách khỏi sẹo lồi (vượt ranh giới gốc, tăng sinh liên tục) trước mọi thứ khác. Can thiệp khớp giai đoạn: khi vết thương còn hở, tư thế chống biến dạng (mỗi khớp đặt ngược hướng kéo của sẹo, bàn tay trong nẹp nghỉ thuộc nhóm vị trí chức năng intrinsic-plus) và xử lý phù đi đầu; sau khi đóng kín, nhóm can thiệp chuyển sang áp lực, silicone, xoa bóp và kéo giãn duy trì, cộng tập chức năng. Trẻ em cộng sổ tăng trưởng: sẹo không lớn theo xương và theo dõi tính bằng năm. California: giấy phép PT do PTBC quản theo Bộ luật Kinh doanh và Nghề nghiệp §2600 trở đi, đăng ký NPTE qua FSBPT; tiếp cận trực tiếp theo §2620.1 chỉ trong giới hạn 45 ngày hoặc 12 lần khám, và cờ đỏ nhiễm trùng, tưới máu hay đường thở luôn bắt buộc chuyển tuyến.
+
+### हिन्दी（初译待校）
+
+NPTE दहन-पुनर्वास की पठन-शृंखला पहले «गहराई श्रेणी + विस्तार + उपचार चरण» से चलती है: एपिडर्मल व सतही डर्मल दहन संरक्षणात्मक देखभाल व प्रारंभिक गतिशीलता से चलते हैं, जबकि गहरे डर्मल व पूर्ण-मोटाई दहन ग्राफ़्टिंग व दीर्घकालिक निशान-प्रबंधन के हिसाब में जाते हैं; हाइपरट्रॉफ़िक निशान (मूल घाव की सीमा में रहने वाला, समय के साथ घट सकने वाला) को केलॉइड (मूल सीमा से बाहर फैलता, लगातार बढ़ता) से सबसे पहले अलग करना होता है। हस्तक्षेप चरण के अनुरूप होते हैं: घाव खुला रहने तक विकृति-रोधी स्थिति (हर जोड़ निशान के खिंचाव की विपरीत दिशा में, हाथ विश्राम-स्प्लिंट में intrinsic-plus कार्यात्मक स्थिति-श्रेणी में) व शोफ प्रबंधन आगे रहते हैं; बंद होने के बाद श्रेणी-समूह दबाव, सिलिकॉन, मालिश व निरंतर खिंचाव के निशान-प्रबंधन और कार्यात्मक प्रशिक्षण की ओर जाता है। बच्चों में वृद्धि का हिसाब जुड़ता है: निशान हड्डी के साथ नहीं बढ़ता और अनुवर्ती वर्षों में गिना जाता है। कैलिफ़ोर्निया: PT लाइसेंस PTBC के पास है (व्यवसाय व पेशा संहिता §2600 आगे), NPTE पंजीकरण FSBPT से; §2620.1 का प्रत्यक्ष अभिगम केवल 45 दिन या 12 विज़िट की सीमाओं के भीतर चलता है, और संक्रमण, परिसंचरण या वायुमार्ग चेतावनियाँ हमेशा रेफ़रल माँगती हैं।
+
+> 个人学习笔记，不构成法律/税务/医疗建议。
