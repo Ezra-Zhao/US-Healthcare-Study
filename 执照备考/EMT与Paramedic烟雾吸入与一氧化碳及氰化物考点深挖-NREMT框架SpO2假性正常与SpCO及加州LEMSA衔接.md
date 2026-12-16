@@ -51,3 +51,34 @@ Cyanide sinh ra từ đốt vật liệu chứa nitơ (nhựa, xốp, vải) và
 सायनाइड नाइट्रोजनयुक्त पदार्थों (प्लास्टिक, फ़ोम, कपड़े) के जलने से आता है और साइटोक्रोम ऑक्सीडेज़ को रोककर कोशिकीय वायवीय श्वसन बंद कर देता है। संकेत हैं धुएँ का संपर्क + मानसिक स्थिति में बदलाव + प्रतिरोधी निम्न रक्तचाप या गंभीर लैक्टिक एसिडोसिस की तस्वीर। अस्पताल-पूर्व देखभाल है उच्च-प्रवाह ऑक्सीजन, श्वसन व परिसंचरण सहायता, स्थानीय प्रोटोकॉल व चिकित्सा नियंत्रण के अनुसार प्रतिविष (जैसे हाइड्रॉक्सोकोबालामिन वर्ग) पर विचार, और अस्पताल को पूर्व सूचना। कैलिफ़ोर्निया संबंध: EMT/Paramedic कैलिफ़ोर्निया EMS Authority के राज्य दायरे और अपने स्थानीय EMS अभिकरण (LEMSA) प्रोटोकॉल के तहत कार्य करते हैं; प्रतिविष व SpCO निगरानी स्थानीय प्रोटोकॉल में है या नहीं, यह काउंटी LEMSA नीति तय करती है। परीक्षा राष्ट्रीय NREMT ढाँचे से दें; व्यवहार स्थानीय प्रोटोकॉल से — दोनों को न मिलाएँ।
 
 > 个人学习笔记，不构成法律/税务/医疗建议。Personal study notes only; not legal, tax, or medical advice.
+
+
+---
+
+## 补译增量（2026-12-15 23:55轮）
+
+> 补译说明：本篇正文已具多语段落，本节按六语对照形式补齐核心摘要收口，后四语标初译待校，原文不改。
+
+### 中文核心摘要
+
+密闭空间火灾伤员同时想三件事：气道热损伤与水肿、一氧化碳中毒、氰化物中毒。CO 与血红蛋白的亲和力约为氧的 200 多倍，常规脉搏血氧可假性正常，SpO2 正常不能排除 CO，确认靠暴露病史加 CO-oximetry（SpCO）；樱桃红皮肤是迟发且不可靠的体征，不能等它出现。氰化物来自含氮材料燃烧、抑制细胞色素氧化酶，线索是烟雾暴露加意识改变加顽固低血压或严重乳酸性酸中毒背景。现场优先级：自身防护下脱离暴露、高流量氧、支持通气循环、按本地协议与医疗控制考虑羟钴胺类别解毒剂并提前通知接收医院。加州口径：按州 EMS Authority 范围与县 LEMSA 协议执业，解毒剂与 SpCO 监测是否入本地协议以所在县政策为准；考试按 NREMT 国家框架答，实务按本地协议，两者不混。
+
+### English Core Summary
+
+An enclosed-space fire patient raises three concerns at once: thermal airway injury and edema, carbon monoxide poisoning, and cyanide poisoning. CO binds hemoglobin with roughly 200-plus times the affinity of oxygen, and a standard pulse oximeter can read falsely normal, so a normal SpO2 does not rule out CO — confirmation rests on exposure history plus CO-oximetry (SpCO); cherry-red skin is a late, unreliable sign and must never be awaited. Cyanide comes from burning nitrogen-containing materials and inhibits cytochrome oxidase; the clue pattern is smoke exposure plus altered mental status plus refractory hypotension or a severe lactic-acidosis picture. Field priorities are removal from exposure with rescuer protection, high-flow oxygen, ventilatory and circulatory support, hydroxocobalamin-class antidote consideration per local protocol and medical control, and early hospital notification. California: practice follows the state EMS Authority scope and county LEMSA protocols, and whether antidotes and SpCO monitoring sit inside the local protocol is a county policy question; answer exams on the NREMT national framework and practice on the local protocol — never confuse the two.
+
+### Español（初译待校）Resumen central
+
+El paciente de incendio en espacio cerrado plantea tres problemas a la vez: lesión térmica de la vía aérea con edema, intoxicación por CO e intoxicación por cianuro. El CO se une a la hemoglobina con una afinidad unas 200 veces mayor que el oxígeno y el pulsioxímetro estándar puede dar una saturación falsamente normal, así que una SpO2 normal no descarta CO: la confirmación depende de la historia de exposición y de la CO-oximetría (SpCO); la piel rojo cereza es un signo tardío y poco fiable que nunca debe esperarse. El cianuro procede de materiales nitrogenados en combustión e inhibe la citocromo oxidasa; el patrón es exposición al humo más alteración de la conciencia más hipotensión refractaria o acidosis láctica grave. Prioridades: retirar de la exposición con protección del rescatador, oxígeno de alto flujo, apoyo ventilatorio y circulatorio, valorar el antídoto de la clase de la hidroxocobalamina según protocolo local y control médico, y aviso precoz al hospital. California: la práctica sigue el ámbito de la EMS Authority estatal y los protocolos LEMSA del condado; el examen se responde con el marco nacional NREMT y la práctica con el protocolo local, sin confundirlos.
+
+### 한국어（初译待校）핵심 요약
+
+밀폐 공간 화재 환자는 세 가지를 동시에 봅니다. 기도 열손상과 부종, 일산화탄소 중독, 시안화물 중독입니다. CO는 산소보다 200배 이상 강하게 헤모글로빈과 결합하고 일반 맥박산소측정기는 거짓 정상을 보일 수 있어 SpO2가 정상이어도 CO를 배제할 수 없으며, 확인은 노출 병력과 CO-옥시메트리(SpCO)에 의존합니다. 체리빛 피부는 늦고 신뢰할 수 없는 징후라 기다리면 안 됩니다. 시안화물은 질소 함유 물질 연소에서 나오며 시토크롬 산화효소를 억제하고, 단서는 연기 노출과 의식 변화, 난치성 저혈압 또는 심한 젖산산증 양상입니다. 현장 우선순위는 구조자 보호 하의 노출 이탈, 고유량 산소, 환기·순환 보조, 지역 프로토콜과 의료 지시에 따른 하이드록소코발라민 계열 해독제 고려, 수송 병원 사전 통지입니다. 캘리포니아: 주 EMS Authority 범위와 카운티 LEMSA 프로토콜로执业하고, 시험은 NREMT 국가 틀로, 실무는 지역 프로토콜로 답하며 둘을 혼동하지 않습니다.
+
+### Tiếng Việt（初译待校）Tóm tắt cốt lõi
+
+Bệnh nhân cháy trong không gian kín đặt ra ba vấn đề cùng lúc: tổn thương nhiệt đường thở và phù, ngộ độc CO và ngộ độc cyanide. CO gắn hemoglobin mạnh gấp hơn 200 lần oxy và máy SpO2 thông thường có thể cho kết quả bình thường giả, nên SpO2 bình thường không loại trừ CO — xác nhận dựa vào bệnh sử phơi nhiễm và CO-oximetry (SpCO); da đỏ anh đào là dấu hiệu muộn, không đáng tin và không bao giờ được chờ. Cyanide đến từ vật liệu chứa nitơ đang cháy và ức chế cytochrome oxidase; mẫu gợi ý là phơi nhiễm khói cộng thay đổi ý thức cộng hạ huyết áp kháng trị hoặc hình ảnh nhiễm toan lactic nặng. Ưu tiên hiện trường: đưa ra khỏi phơi nhiễm với bảo hộ cho nhân viên, oxy lưu lượng cao, hỗ trợ thông khí và tuần hoàn, cân nhắc thuốc giải nhóm hydroxocobalamin theo phác đồ địa phương và kiểm soát y tế, và báo trước cho bệnh viện. California: thực hành theo phạm vi của EMS Authority bang và phác đồ LEMSA của quận; thi theo khung quốc gia NREMT, thực hành theo phác đồ địa phương — không nhầm hai thứ.
+
+### हिन्दी（初译待校）मुख्य सारांश
+
+बंद स्थान की आग का रोगी एक साथ तीन चिंताएँ उठाता है: वायुमार्ग की तापीय चोट व सूजन, कार्बन मोनॉक्साइड विषाक्तता और सायनाइड विषाक्तता। CO हीमोग्लोबिन से ऑक्सीजन की तुलना में लगभग 200 गुना से अधिक बंधता है और सामान्य पल्स ऑक्सीमीटर भ्रामक सामान्य मान दिखा सकता है, इसलिए सामान्य SpO2 CO को नकारता नहीं — पुष्टि संपर्क-इतिहास और CO-ऑक्सीमेट्री (SpCO) पर निर्भर है; चेरी-लाल त्वचा देर से आने वाला अविश्वसनीय संकेत है, उसकी प्रतीक्षा कभी न करें। सायनाइड नाइट्रोजनयुक्त पदार्थों के जलने से आता है और साइटोक्रोम ऑक्सीडेज़ को रोकता है; संकेत-पैटर्न है धुएँ का संपर्क + बदली मानसिक स्थिति + प्रतिरोधी निम्न रक्तचाप या गंभीर लैक्टिक एसिडोसिस। क्षेत्र प्राथमिकताएँ: बचावकर्ता सुरक्षा सहित संपर्क से हटाना, उच्च-प्रवाह ऑक्सीजन, श्वसन व परिसंचरण सहायता, स्थानीय प्रोटोकॉल व चिकित्सा नियंत्रण के अनुसार हाइड्रॉक्सोकोबालामिन-वर्ग प्रतिविष पर विचार, और अस्पताल को पूर्व सूचना। कैलिफ़ोर्निया: अभ्यास राज्य EMS Authority के दायरे और काउंटी LEMSA प्रोटोकॉल से चलता है; परीक्षा राष्ट्रीय NREMT ढाँचे से दें, व्यवहार स्थानीय प्रोटोकॉल से — दोनों को न मिलाएँ।
