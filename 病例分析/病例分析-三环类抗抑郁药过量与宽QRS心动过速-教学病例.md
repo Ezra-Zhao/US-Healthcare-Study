@@ -68,3 +68,26 @@ Xử trí chỉ được sắp xếp theo khung nhóm; ghi chú này không nêu
 - 한국어: 개인 학습 노트이며 의학적 조언이 아닙니다. 본 사례는 가상의 교육용 사례입니다.（初译待校）
 - Tiếng Việt: Ghi chú học tập cá nhân, không phải tư vấn y tế. Ca bệnh này là hư cấu phục vụ giảng dạy.（初译待校）
 - हिन्दी: व्यक्तिगत अध्ययन नोट्स; यह चिकित्सा सलाह नहीं है। यह मामला काल्पनिक और शिक्षण हेतु है।（初译待校）
+
+
+## 补译增量（2026-12-15 17:55轮）
+
+> 本节为存量补译增量：只对原文核心要点作六语对照摘要，不新增事实、不改原文。
+
+### 中文核心摘要
+三环类抗抑郁药（TCA）过量的危险核心是心肌快钠通道阻断：QRS 增宽是其心电图签名，也是癫痫与恶性心律失常的风险分层标志，不能只按抗胆碱能毒征（嗜睡、皮肤干热、肠鸣音减弱）处理而漏看 QRS。处置只记类别框架：碳酸氢钠类别对应宽 QRS 的处理方向、苯二氮䓬类别对应癫痫处理方向、毒扁豆碱方向禁忌，全程与毒物中心会诊拼图（暴露史、药瓶清点、用药清单核对），医学处置稳定后接精神科安全评估。个人学习笔记，不构成医疗建议。
+
+### English
+The danger core of tricyclic antidepressant (TCA) overdose is cardiac fast sodium-channel blockade: QRS widening is its ECG signature and a risk-stratification marker for seizures and malignant arrhythmias, so the case must not be managed as a simple anticholinergic toxidrome (drowsiness, dry hot skin, reduced bowel sounds) while the QRS is overlooked. Management stays at category framework: the sodium bicarbonate category for the wide-QRS direction, the benzodiazepine category for the seizure direction, physostigmine contraindicated, poison-center consultation throughout to assemble the picture (exposure history, pill counts, medication-list reconciliation), and a psychiatric safety assessment once medically stable. Personal study notes, not medical advice.
+
+### Español — 初译待校
+El núcleo de peligro de la sobredosis de antidepresivos tricíclicos (ATC) es el bloqueo de los canales rápidos de sodio del miocardio: el ensanchamiento del QRS es su firma electrocardiográfica y un marcador de estratificación del riesgo de convulsiones y arritmias malignas, por lo que el caso no debe manejarse como un simple síndrome anticolinérgico (somnolencia, piel seca y caliente, ruidos intestinales disminuidos) pasando por alto el QRS. El manejo se queda en el marco por categorías: la categoría del bicarbonato de sodio para la dirección del QRS ancho, la categoría de las benzodiacepinas para la dirección convulsiva, fisostigmina contraindicada, consulta continua con el centro de toxicología para armar el cuadro (historia de exposición, recuento de pastillas, conciliación de la lista de medicación) y evaluación psiquiátrica de seguridad una vez estable en lo médico. Notas personales de estudio, no constituyen consejo médico.（初译待校）
+
+### 한국어 — 初译待校
+삼환계 항우울제(TCA) 과량의 위험 핵심은 심근 빠른 나트륨 통로 차단입니다. QRS 연장은 그 심전도 서명이자 경련과 악성 부정맥의 위험 층화 표지이므로, 증례를 단순한 항콜린성 독성 증후군(졸림, 건조하고 뜨거운 피부, 장음 감소)으로만 다루면서 QRS를 놓쳐서는 안 됩니다. 처치는 범주 틀로만 적습니다. 넓은 QRS 방향에는 중탄산나트륨 범주, 경련 방향에는 벤조디아제핀 범주, 피소스티그민은 금기 방향이며, 전 과정에 독극물 센터 자문으로 퍼즐(노출력, 약병 개수 세기, 약물 목록 대조)을 맞추고, 의학적으로 안정된 뒤에는 정신과 안전 평가로 잇습니다. 개인 학습 노트이며 의료 조언이 아닙니다.（초역 · 初译待校）
+
+### Tiếng Việt — 初译待校
+Cốt lõi nguy hiểm của quá liều thuốc chống trầm cảm ba vòng (TCA) là chẹn kênh natri nhanh của cơ tim: QRS giãn rộng là chữ ký điện tâm đồ của nó và là chỉ dấu phân tầng nguy cơ co giật và loạn nhịp ác tính, nên không được xử trí ca này như một hội chứng kháng cholinergic đơn thuần (buồn ngủ, da khô nóng, nhu động ruột giảm) mà bỏ qua QRS. Xử trí chỉ giữ ở khung nhóm: nhóm natri bicarbonate cho hướng QRS rộng, nhóm benzodiazepine cho hướng co giật, physostigmine chống chỉ định theo hướng, hội chẩn trung tâm chống độc xuyên suốt để ráp bức tranh (tiền sử phơi nhiễm, đếm số viên thuốc, đối chiếu danh sách thuốc), và đánh giá an toàn tâm thần sau khi ổn định về y khoa. Ghi chép học tập cá nhân, không phải tư vấn y tế. (Bản dịch sơ bộ · 初译待校)
+
+### हिन्दी — 初译待校
+Tricyclic antidepressant (TCA) overdose का ख़तरा-केंद्र हृदय के fast sodium channel का अवरोध है: QRS का चौड़ा होना उसकी ECG पहचान और seizures व malignant arrhythmias का जोखिम-स्तरीकरण चिह्न है, इसलिए मामले को केवल anticholinergic toxidrome (उनींदापन, सूखी गर्म त्वचा, घटी आंत्र-ध्वनि) मानकर QRS को नज़रअंदाज़ नहीं करना चाहिए। प्रबंधन श्रेणी-ढाँचे तक ही रहता है: चौड़े QRS की दिशा के लिए sodium bicarbonate श्रेणी, seizure की दिशा के लिए benzodiazepine श्रेणी, physostigmine वर्जित दिशा में, पूरी प्रक्रिया में poison center परामर्श से पहेली जोड़ना (exposure इतिहास, गोलियों की गिनती, दवा-सूची मिलान), और चिकित्सकीय रूप से स्थिर होने के बाद psychiatric safety मूल्यांकन। व्यक्तिगत अध्ययन नोट, चिकित्सा सलाह नहीं। (प्रारंभिक अनुवाद · 初译待校)
