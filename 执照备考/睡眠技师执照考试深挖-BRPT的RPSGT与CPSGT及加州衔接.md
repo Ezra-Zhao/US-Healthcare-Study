@@ -89,3 +89,24 @@ Español: Este artículo es solo una nota personal de estudio y no constituye as
 Tiếng Việt: Bài viết này chỉ là ghi chú học tập cá nhân, không phải tư vấn y tế. Với vấn đề cụ thể, hãy tham vấn chuyên gia có giấy phép và cơ quan quản lý.
 
 हिन्दी: यह लेख केवल व्यक्तिगत अध्ययन नोट है और चिकित्सा सलाह नहीं है। किसी विशिष्ट मामले के लिए कृपया लाइसेंस-प्राप्त पेशेवरों और नियामक संस्थाओं से परामर्श करें।
+
+
+## 补译增量（2026-12-15 20:55轮）
+
+### 中文核心摘要
+发证机构是 BRPT，两张证分工明确：CPSGT 是入门级、最长 3 年、不可续期，持证期间每年至少 10 个睡眠相关继续教育学分（CEC），且预期 3 年内考过 RPSGT，取得 RPSGT 后 CPSGT 自动失效；其临床经验路径要求至少 3 个月、累计 416 小时以上的多导睡眠临床经验并完成 STAR 自学项目，各路径都要求高中学历与含现场技能的现行 CPR/BLS。RPSGT 是注册级正式证书，也是加州多导睡眠技师注册所指定的考试，加州衔接走医委会注册通道（以 Medical Board of California 当年公布为准）。
+
+### English
+The credentialing body is the BRPT, and its two credentials divide cleanly: the CPSGT is entry-level, valid for a maximum of three years, non-renewable, requiring at least 10 sleep-related continuing education credits per year while held, with the expectation of passing the RPSGT within three years — once the RPSGT is earned, the CPSGT lapses automatically. Its clinical-experience pathway requires at least three months and 416+ hours of polysomnographic clinical experience plus the STAR self-study program; all pathways require a high-school credential and current CPR/BLS with an in-person skills component. The RPSGT is the registered-level credential and the exam California designates for polysomnographic technologist registration through the Medical Board of California.
+
+### Español（初译待校）
+El organismo certificador es el BRPT, con dos credenciales: el CPSGT es de nivel inicial, válido como máximo 3 años, no renovable, exige al menos 10 créditos anuales de educación continua en sueño (CEC) y la expectativa de aprobar el RPSGT en 3 años; al obtener el RPSGT, el CPSGT caduca automáticamente. Su vía de experiencia clínica pide al menos 3 meses y 416 horas de experiencia clínica en polisomnografía, más el programa de autoestudio STAR; todas las vías exigen título secundario y CPR/BLS vigente con componente práctico presencial. El RPSGT es la credencial registrada y el examen que California designa para el registro de tecnólogos en polisomnografía ante su Medical Board.
+
+### 한국어（初译待校）
+발급 기관은 BRPT이며 두 자격의 분업이 분명합니다. CPSGT는 입문급으로 최장 3년, 갱신 불가이며, 보유 기간 중 매년 최소 10학점의 수면 관련 보수교육(CEC)이 필요하고 3년 내 RPSGT 합격을 전제로 합니다. RPSGT를 취득하면 CPSGT는 자동 실효됩니다. 임상경험 경로는 최소 3개월, 누적 416시간 이상의 다원수면 임상경험과 STAR 자기학습 프로그램 이수를 요구하고, 모든 경로에 고졸 학력과 대면 실기 요소가 포함된 유효한 CPR/BLS가 필요합니다. RPSGT는 등록급 공식 자격으로, 캘리포니아가 다원수면기사 등록에 지정한 시험이며 주 의료위원회 등록 채널과 연결됩니다.
+
+### Tiếng Việt（初译待校）
+Cơ quan cấp chứng chỉ là BRPT với hai chứng chỉ phân vai rõ: CPSGT là cấp nhập môn, hiệu lực tối đa 3 năm, không gia hạn, mỗi năm cần ít nhất 10 tín chỉ giáo dục liên tục về giấc ngủ (CEC) và kỳ vọng thi đỗ RPSGT trong 3 năm; khi có RPSGT, CPSGT tự hết hiệu lực. Lộ trình kinh nghiệm lâm sàng yêu cầu ít nhất 3 tháng và trên 416 giờ kinh nghiệm lâm sàng đa ký giấc ngủ, cộng chương trình tự học STAR; mọi lộ trình đều cần bằng trung học và CPR/BLS còn hiệu lực có phần kỹ năng trực tiếp. RPSGT là chứng chỉ cấp đăng ký và là kỳ thi California chỉ định cho đăng ký kỹ thuật viên đa ký giấc ngủ qua Medical Board of California.
+
+### हिन्दी（初译待校）
+प्रमाणन संस्था BRPT है और उसकी दो साख स्पष्ट बँटी हैं: CPSGT प्रवेश-स्तरीय है, अधिकतम 3 वर्ष वैध, नवीकरणीय नहीं, धारण अवधि में प्रतिवर्ष कम-से-कम 10 नींद-संबंधी सतत शिक्षा क्रेडिट (CEC) चाहिए और 3 वर्ष में RPSGT उत्तीर्ण करने की अपेक्षा है; RPSGT मिलते ही CPSGT स्वतः समाप्त हो जाता है। नैदानिक अनुभव मार्ग में कम-से-कम 3 माह व 416+ घंटे का पॉलीसोम्नोग्राफ़ी नैदानिक अनुभव तथा STAR स्व-अध्ययन कार्यक्रम चाहिए; सभी मार्गों में हाई-स्कूल योग्यता व प्रत्यक्ष कौशल घटक सहित वर्तमान CPR/BLS आवश्यक है। RPSGT पंजीकृत-स्तरीय साख है और कैलिफ़ोर्निया द्वारा Medical Board के माध्यम से पॉलीसोम्नोग्राफ़ी तकनीशियन पंजीकरण हेतु निर्दिष्ट परीक्षा है।

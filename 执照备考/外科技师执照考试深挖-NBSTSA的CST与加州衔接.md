@@ -119,3 +119,24 @@ Este artículo es una nota personal de estudio y no constituye asesoría médica
 Bài viết này là ghi chú học tập cá nhân, không cấu thành tư vấn y tế. (Bản dịch sơ bộ, chờ hiệu đính)
 
 यह लेख एक व्यक्तिगत अध्ययन नोट है और चिकित्सा सलाह नहीं है। (प्रारंभिक अनुवाद, मूल-भाषी समीक्षा लंबित)
+
+
+## 补译增量（2026-12-15 20:55轮）
+
+### 中文核心摘要
+定位先行：美国没有全国统一的外科技师「执照」，走的是全国认证加州法拼图的路子。主流认证是 NBSTSA 的注册外科技师 CST，并行线是 NCCT 的 TS-C，进阶一档是同由 NBSTSA 颁发的外科第一助理 CSFA。约十余个州以法律要求持证或注册，多数州不设州法门槛、由雇主政策决定，而雇主几乎一律要求 CST——所以决定能不能上台的是三件事：认证、目标州法律、目标医院的招聘门槛，加州单独注明见原文第五节。
+
+### English
+Positioning first: there is no single national surgical-technologist license in the United States — the system is national certification laid over a patchwork of state law. The mainstream credential is the NBSTSA's Certified Surgical Technologist (CST); the parallel track is NCCT's TS-C, and one rung up is the NBSTSA's Certified Surgical First Assistant (CSFA). Roughly a dozen states require certification or registration by law; most states set no statutory bar and leave it to employer policy — and employers almost universally require the CST. Three things decide whether you can scrub in: the credential, the target state's law, and the target hospital's hiring floor, with California treated separately in the main text.
+
+### Español（初译待校）
+Primero la ubicación: en Estados Unidos no existe una «licencia» nacional única de tecnólogo quirúrgico; el sistema es certificación nacional sobre un mosaico de leyes estatales. La credencial principal es el CST del NBSTSA; la vía paralela es el TS-C del NCCT, y un peldaño arriba está el CSFA, también del NBSTSA. Alrededor de una docena de estados exige certificación o registro por ley; la mayoría no fija umbral estatal y lo deja a la política del empleador, que casi siempre exige el CST. Deciden tres cosas: la credencial, la ley del estado destino y el mínimo de contratación del hospital, con California tratada aparte en el texto principal.
+
+### 한국어（初译待校）
+위치부터 잡아야 합니다. 미국에는 전국 통일 외과기사 '면허'가 없고, 전국 인증 위에 주법이 조각보처럼 얹힌 구조입니다. 주류 자격은 NBSTSA의 공인 외과기사 CST이고, 병행 노선은 NCCT의 TS-C, 한 단계 위는 역시 NBSTSA가 발급하는 공인 외과 제1조수 CSFA입니다. 약 십여 개 주가 법으로 자격이나 등록을 요구하고, 대다수 주는 주법 문턱 없이 고용주 정책에 맡기는데 고용주는 거의 예외 없이 CST를 요구합니다. 수술에 들어갈 수 있는지는 자격, 목표 주의 법률, 목표 병원의 채용 기준 세 가지가 결정하며, 캘리포니아는 본문에서 별도로 다룹니다.
+
+### Tiếng Việt（初译待校）
+Định vị trước: Hoa Kỳ không có một «giấy phép» kỹ thuật viên phẫu thuật thống nhất toàn quốc; hệ thống là chứng chỉ quốc gia đặt trên mảng ghép luật bang. Chứng chỉ chính là CST của NBSTSA; đường song song là TS-C của NCCT, và bậc trên là CSFA cũng của NBSTSA. Khoảng hơn chục bang yêu cầu chứng chỉ hoặc đăng ký theo luật; đa số bang không đặt ngưỡng luật định mà để chính sách nhà tuyển dụng quyết định — và nhà tuyển dụng hầu như luôn yêu cầu CST. Ba yếu tố quyết định việc được vào phòng mổ: chứng chỉ, luật của bang đích và chuẩn tuyển dụng của bệnh viện, với California được nêu riêng trong bài chính.
+
+### हिन्दी（初译待校）
+पहले स्थिति स्पष्ट करें: अमेरिका में शल्य-तकनीशियन का कोई एकल राष्ट्रीय «लाइसेंस» नहीं है; व्यवस्था राष्ट्रीय प्रमाणन पर राज्य-विधि की चादर है। मुख्य साख NBSTSA की Certified Surgical Technologist (CST) है; समानांतर मार्ग NCCT की TS-C है, और एक सोपान ऊपर NBSTSA की ही CSFA है। लगभग एक दर्जन राज्य विधि द्वारा प्रमाणन या पंजीकरण माँगते हैं; अधिकांश राज्य कोई वैधानिक सीमा नहीं रखते और निर्णय नियोक्ता नीति पर छोड़ते हैं — और नियोक्ता लगभग सर्वत्र CST माँगते हैं। निर्णय तीन बातों से होता है: साख, लक्ष्य राज्य की विधि, और लक्ष्य अस्पताल का भर्ती-मानक; कैलिफ़ोर्निया मुख्य पाठ में अलग से है।
