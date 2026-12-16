@@ -46,3 +46,24 @@ La autorización de California proviene de la SB 159 (aprobada en 2019, vigente 
 
 ---
 声明：个人学习笔记，不构成法律或医疗建议。来源口径：CDC《非职业 HIV 暴露后抗逆转录病毒预防建议》（MMWR 2025;74(1)）；OSHA 血源性病原体标准 29 CFR 1910.1030；加州 SB 159（2019）、SB 339（2024）、《商业与职业法典》第 4052.03 条、《健康与安全法典》第 1342.74 条、《保险法典》第 10123.1933 条、《福利与机构法典》第 14132.968 条、16 CCR 第 1747 条。
+
+
+## 补译增量（2026-12-16 07:55轮）
+
+### 中文
+核心摘要：HIV 暴露后预防（PEP）的管理框架以 CDC 指引为底：暴露后尽早启动、越早越好且有明确的时间窗，完整疗程按指引走完并做基线与随访检测。加州坐标有两条硬规则：药师可依《商业与职业法典》第 4052.03 条在符合条件时直接配发完整疗程的 PEP，无需先拿到处方；健康计划不得对 PEP 设事先授权门槛，依据是《健康与安全法典》第 1342.74 条一带。判读要点：时间窗、完整疗程、检测随访三件缺一不可，支付端的事先授权不能成为延误启动的理由。
+
+### English
+Core summary: Post-exposure prophylaxis (PEP) for HIV is managed on the CDC guideline frame: start as soon as possible after exposure, the earlier the better and within a defined time window, complete the full course as the guidelines direct, and perform baseline and follow-up testing. California adds two hard rules: pharmacists may furnish a complete course of PEP directly when conditions are met, under Business and Professions Code section 4052.03, without first obtaining a prescription; and health plans may not impose prior-authorization barriers on PEP, under Health and Safety Code section 1342.74 and its surroundings. Reading points: the time window, the complete course, and testing follow-up are all indispensable, and a payer-side prior authorization may not become a reason to delay starting.
+
+### Español（初译待校）
+Resumen central: la profilaxis posexposición (PEP) frente al VIH se gestiona con el marco de las guías de los CDC: iniciar lo antes posible tras la exposición, cuanto antes mejor y dentro de una ventana temporal definida, completar el curso íntegro según las guías y realizar las pruebas basales y de seguimiento. California añade dos reglas duras: los farmacéuticos pueden dispensar directamente un curso completo de PEP cuando se cumplen las condiciones, según la sección 4052.03 del Código de Negocios y Profesiones, sin obtener antes una receta; y los planes de salud no pueden imponer autorización previa a la PEP, según la sección 1342.74 del Código de Salud y Seguridad y su entorno. Puntos de lectura: la ventana temporal, el curso completo y el seguimiento con pruebas son los tres indispensables, y una autorización previa del pagador no puede convertirse en motivo para retrasar el inicio. (初译待校)
+
+### 한국어（初译待校）
+핵심 요약: HIV 노출 후 예방(PEP)은 CDC 지침 틀에서 관리됩니다. 노출 후 가능한 한 빨리, 빠를수록 좋고 정해진 시간 창 안에 시작하며, 지침대로 전체 과정을 마치고 기저 검사와 추적 검사를 시행합니다. 캘리포니아에는 두 가지 단단한 규칙이 더해집니다. 약사는 조건이 충족되면 상업직업법전 제4052.03조에 따라 처방을 먼저 받지 않고도 PEP 전체 과정을 직접 조제할 수 있고, 건강보험 플랜은 보건안전법전 제1342.74조 일대에 따라 PEP에 사전 승인을 요구할 수 없습니다. 판독 요점: 시간 창, 전체 과정, 검사 추적 세 가지가 모두 필수이며, 지불 측의 사전 승인이 시작을 늦추는 이유가 되어서는 안 됩니다. (초역, 교정 대기)
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: dự phòng sau phơi nhiễm HIV (PEP) được quản lý theo khung hướng dẫn của CDC: bắt đầu càng sớm càng tốt sau phơi nhiễm, càng sớm càng tốt và trong một cửa sổ thời gian xác định, hoàn thành trọn liệu trình theo hướng dẫn, và làm xét nghiệm nền cùng xét nghiệm theo dõi. California bổ sung hai quy tắc cứng: dược sĩ có thể trực tiếp cấp phát trọn liệu trình PEP khi đủ điều kiện, theo Điều 4052.03 Bộ luật Kinh doanh và Nghề nghiệp, mà không cần đơn thuốc trước; và các chương trình bảo hiểm y tế không được áp đặt rào cản phê duyệt trước đối với PEP, theo Điều 1342.74 Bộ luật Sức khỏe và An toàn và các điều lân cận. Điểm đọc: cửa sổ thời gian, trọn liệu trình và theo dõi xét nghiệm — cả ba đều không thể thiếu, và phê duyệt trước từ phía chi trả không thể trở thành lý do trì hoãn việc bắt đầu. (bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（初译待校）
+मुख्य सार: HIV के लिए संपर्क-पश्चात रोकथाम (PEP) CDC दिशानिर्देश-ढाँचे से प्रबंधित होती है: संपर्क के बाद यथाशीघ्र शुरू करें, जितनी जल्दी उतना अच्छा और एक परिभाषित समय-खिड़की के भीतर, दिशानिर्देशों के अनुसार पूरा कोर्स पूरा करें, और आधारभूत व अनुवर्ती परीक्षण करें। कैलिफ़ोर्निया दो कठोर नियम जोड़ता है: फ़ार्मासिस्ट शर्तें पूरी होने पर Business and Professions Code धारा 4052.03 के तहत पहले नुस्खा लिए बिना PEP का पूरा कोर्स सीधे दे सकते हैं; और स्वास्थ्य योजनाएँ Health and Safety Code धारा 1342.74 और उसके आसपास के प्रावधानों के तहत PEP पर पूर्व-अनुमति की बाधा नहीं लगा सकतीं। पठन-बिंदु: समय-खिड़की, पूरा कोर्स और परीक्षण-अनुवर्ती — तीनों अनिवार्य हैं, और भुगतानकर्ता की पूर्व-अनुमति शुरुआत में देरी का कारण नहीं बन सकती। (प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित)
