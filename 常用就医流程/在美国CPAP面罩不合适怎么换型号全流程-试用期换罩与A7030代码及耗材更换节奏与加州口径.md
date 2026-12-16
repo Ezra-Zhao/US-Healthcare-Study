@@ -81,3 +81,17 @@ Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn y tế. (�
 Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính): Nếu mặt nạ CPAP không vừa, có thể đổi kiểu khác trong thời hạn đổi của nhà cung cấp; mặt nạ toàn mặt dùng mã HCPCS A7030 và lịch thay vật tư theo chuẩn bảo hiểm.
 
 हिन्दी (प्रारंभिक अनुवाद, समीक्षा लंबित): CPAP मास्क ठीक न बैठे तो आपूर्तिकर्ता की विनिमय अवधि में दूसरी शैली ली जा सकती है; पूर्ण-चेहरे वाले मास्क का कोड HCPCS A7030 है और उपभोग्य बदलने का चक्र बीमा मानकों से चलता है।
+
+## 补译增量（2026-12-15 15:55轮）：六语对照要点摘要
+
+### Español (traducción inicial · 初译待校)
+Si la mascarilla de CPAP no se ajusta bien, el cambio dentro de unos 30 días es una política del proveedor de equipos (DME), no un derecho federal uniforme: conviene confirmar el plazo por escrito antes de devolverla. Cambiar de mascarilla no reinicia el reloj de alquiler con tope de 13 meses de la máquina, que sigue contando desde la entrega inicial. Los códigos HCPCS orientan la facturación: A7030 corresponde a la mascarilla facial completa, con códigos distintos para la nasal y las almohadillas nasales, y cada componente tiene su propio código. El ritmo habitual de reposición cubre la mascarilla y el arnés cada pocos meses, los filtros con mayor frecuencia y el tubo y la cámara de agua en plazos más largos, siempre según la necesidad médica documentada y las reglas del plan. (初译待校)
+
+### 한국어 (초역, 교정 대기)
+CPAP 마스크가 잘 맞지 않을 때 약 30일 이내 교환은 장비 공급업체(DME)의 정책이지 일률적인 연방 권리가 아니므로, 반품 전에 기한을 서면으로 확인하는 것이 좋습니다. 마스크를 바꿔도 기기의 13개월 상한 임대 시계는 초기화되지 않고 최초 인도 시점부터 계속 셉니다. HCPCS 코드는 청구를 안내합니다. A7030은 전면 마스크에 해당하고, 비강 마스크와 비강 필로우는 각각 다른 코드를 쓰며, 구성품마다 고유 코드가 있습니다. 일반적인 교체 주기는 마스크와 헤드기어가 몇 달 단위, 필터는 더 자주, 튜브와 물통은 더 긴 간격이며, 모두 문서화된 의학적 필요와 보험 플랜 규칙을 따릅니다. (초역, 교정 대기)
+
+### Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính)
+Khi mặt nạ CPAP không vừa, việc đổi trong khoảng 30 ngày là chính sách của nhà cung cấp thiết bị (DME) chứ không phải quyền liên bang thống nhất, vì vậy nên xác nhận thời hạn bằng văn bản trước khi trả lại. Đổi mặt nạ không đặt lại đồng hồ thuê có trần 13 tháng của máy, vốn vẫn tính từ ngày giao máy ban đầu. Mã HCPCS hướng dẫn việc thanh toán: A7030 là mặt nạ toàn mặt, mặt nạ mũi và đệm mũi dùng các mã khác nhau, và mỗi bộ phận có mã riêng. Nhịp thay thế thường lệ là mặt nạ và dây đeo vài tháng một lần, màng lọc thường xuyên hơn, ống dẫn và khoang nước theo khoảng dài hơn, tất cả theo nhu cầu y tế được ghi hồ sơ và quy định của chương trình bảo hiểm. (bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
+CPAP मास्क ठीक न बैठे तो लगभग 30 दिनों में बदलाव उपकरण आपूर्तिकर्ता (DME) की नीति है, कोई एकसमान संघीय अधिकार नहीं, इसलिए लौटाने से पहले अवधि की लिखित पुष्टि कर लेना उचित है। मास्क बदलने से मशीन की 13 महीने की सीमित-किराया घड़ी फिर से शुरू नहीं होती; वह प्रारंभिक डिलीवरी से ही चलती रहती है। HCPCS कोड बिलिंग का मार्गदर्शन करते हैं: A7030 पूर्ण-चेहरे वाले मास्क का कोड है, नाक वाले मास्क और नेज़ल पिलो के कोड अलग हैं, और हर घटक का अपना कोड होता है। सामान्य प्रतिस्थापन लय में मास्क और हेडगियर कुछ महीनों में, फ़िल्टर अधिक बार, तथा ट्यूबिंग और वाटर चैंबर लंबे अंतराल पर बदले जाते हैं, हमेशा प्रलेखित चिकित्सीय आवश्यकता और योजना के नियमों के अनुसार। (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
