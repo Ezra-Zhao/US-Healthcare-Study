@@ -174,3 +174,12 @@ Bổ sung thứ tự hai cánh cửa. Cửa thứ nhất là công nhận (accre
 
 ### हिन्दी पूरक (प्रारंभिक अनुवाद · 初译待校)
 दो द्वारों का क्रम पूरक है। पहला द्वार मान्यता (accreditation) है: सुविधा पहले FDA-अनुमोदित मान्यता निकाय को आवेदन करती है, जो उपकरण, तीन वर्गों के कर्मियों (व्याख्या चिकित्सक, रेडियोग्राफ़र, चिकित्सा भौतिकविद) की योग्यता, नैदानिक छवि-गुणवत्ता और सुविधा-व्यवहार की जाँच करता है (21 C.F.R. § 900.4)। दूसरा द्वार प्रमाणन (certification) है: औपचारिक प्रमाणपत्र 3 वर्ष वैध होता है; नई सुविधा नैदानिक छवियाँ जुटाते समय अधिकतम 6 माह का अस्थायी प्रमाणपत्र पा सकती है। केवल मान्यता हो और प्रमाणपत्र न हो तो रोगियों की जाँच नहीं हो सकती। *व्यक्तिगत अध्ययन टिप्पणी; चिकित्सा या कानूनी सलाह नहीं।*
+
+## 补译增量（2026-12-16 08:55轮）
+
+- 中文：本篇核心框架复核摘要：联邦层以 MQSA/ESRD 等专门框架定底线（认证、检查、人员资质），州层以加州许可与给付衔接落地；读任何一篇同类条文先分「联邦底线—州许可—给付衔接」三层，再核本篇的具体条号。原文未改，本段为六语核心摘要复核。
+- English: Core-framework review summary: the federal layer sets the floor through its dedicated framework (certification, inspection, personnel qualifications), and the state layer lands it through California licensure and payment coordination; read any article of this kind in three layers — federal floor, state license, payment coordination — before checking its specific citations.
+- Español（初译待校）: Resumen de revisión del marco central: la capa federal fija el piso con su marco dedicado (certificación, inspección, cualificación del personal) y la capa estatal lo aterriza con la licencia de California y la coordinación de pago; lea cualquier artículo de este tipo en tres capas — piso federal, licencia estatal, coordinación de pago — antes de verificar sus citas concretas.
+- 한국어（初译待校）: 핵심 틀 복核 요약: 연방 층은 전용 틀(인증, 검사, 인력 자격)로 하한을 정하고 주 층은 캘리포니아 면허와 급여 연계로 이를 실행합니다. 이 부류의 글은 연방 하한—주 면허—급여 연계 세 층으로 나눠 읽은 뒤 구체 조문을 확인하십시오.
+- Tiếng Việt（初译待校）: Tóm tắt rà soát khung cốt lõi: tầng liên bang đặt mức sàn bằng khung chuyên dụng (chứng nhận, thanh tra, trình độ nhân sự), tầng bang triển khai qua giấy phép California và phối hợp thanh toán; hãy đọc mọi bài loại này theo ba tầng — sàn liên bang, giấy phép bang, phối hợp thanh toán — trước khi kiểm tra trích dẫn cụ thể.
+- हिन्दी（初译待校）: मुख्य ढाँचा पुनरावलोकन सारांश: संघीय परत अपने समर्पित ढाँचे (प्रमाणन, निरीक्षण, कार्मिक योग्यता) से न्यूनतम स्तर तय करती है और राज्य परत कैलिफ़ोर्निया लाइसेंस व भुगतान समन्वय से उसे लागू करती है; इस प्रकार के किसी भी लेख को तीन परतों — संघीय न्यूनतम, राज्य लाइसेंस, भुगतान समन्वय — में पढ़कर ही उसके विशिष्ट उद्धरण जाँचें।
