@@ -94,3 +94,32 @@ Tóm tắt cốt lõi tiếng Việt: Xét nghiệm tự lấy mẫu gửi qua b
 हिन्दी मूल सारांश: डाक द्वारा स्वयं-नमूना परीक्षण के तीन द्वार हैं: स्क्रीनिंग स्वयं-संग्रह (HPV सबसे आगे — FDA ने मई 2024 में स्वास्थ्य-स्थलों में योनि स्वयं-संग्रह और मई 2025 में पहला घरेलू स्वयं-संग्रह उपकरण Teal Wand अधिकृत किया); यौन संचारित संक्रमण डाक किट (क्लैमाइडिया, गोनोरिया, सिफ़िलिस, HIV आदि, लाइसेंसधारी प्रयोगशालाओं द्वारा भेजे गए और वापसी पर CLIA ढांचे में रिपोर्ट किए गए); और सामान्य प्रत्यक्ष-पहुँच प्रयोगशाला ऑर्डर, जिनकी सूची राज्य अनुसार बदलती है। साझा सीमा: स्वयं-संग्रह केवल यह बदलता है कि नमूना कौन और कहाँ लेता है, यह कभी नहीं कि व्याख्या कौन करता है — व्याख्या प्रमाणित प्रयोगशालाओं व नैदानिक जोड़ पर ही रहती है, और स्क्रीनिंग आयु व अंतराल USPSTF शर्तों पर ही रहते हैं (ग्रीवा स्क्रीनिंग 21–65 वर्ष, 30–65 में उच्च-जोखिम HPV परीक्षण हर पाँच वर्ष एक विकल्प)। पाँच चरण: ऑर्डर से पहले प्रयोगशाला व परिणाम-सौंफ़ पक्ष जाँचें, निर्देश कार्ड से सक्रियण व संग्रह करें, प्रीपेड लेबल से वापस भेजकर ट्रैकिंग नंबर रखें, रिपोर्ट विंडो-अवधि टिप्पणी सहित पढ़ें और सकारात्मक को पर्चे या रेफ़रल से जोड़ें, और रिपोर्ट PCP को देकर औपचारिक चार्ट में डालें। कैलिफ़ोर्निया में STI सकारात्मक परिणाम वैधानिक सार्वजनिक-स्वास्थ्य रिपोर्टिंग शृंखला में जाते हैं (प्रयोगशाला व प्रदाता के रिपोर्टिंग कर्तव्य, देखें 17 C.C.R. § 2500 व आसपास) — यह कानूनी कर्तव्य है, प्लेटफ़ॉर्म की शिकायत नहीं। (初译待校)
 
 声明：个人学习笔记，不构成医疗建议。Disclaimer: personal study notes, not medical advice.
+
+
+---
+
+## 2026-12-16 12:55轮补译增量：六语核心摘要（初译待校）
+
+### 中文
+
+核心摘要：邮寄自采检测有三条入口——筛查类自采（HPV 自采最靠前：FDA 2024 年 5 月先批准医疗场所内自采、2025 年 5 月批准首个居家自采器械 Teal Wand）、性感染邮寄盒（衣原体、淋病、梅毒、HIV 等由本人取样寄回 CLIA 认证实验室判读、阳性衔接处方或转诊）、普通化验的直接下单（direct-access，项目清单各州不同）。共同分界线：自采只改变谁取样、在哪取样，不改变谁判读；筛查年龄与间隔仍按 USPSTF 口径（宫颈筛查 21–65 岁，30–65 岁可选项之一为高危 HPV 检测每 5 年一次），自采阴性不等于排除一切疾病。
+
+### English
+
+Core summary: mail-in self-collection has three doors — screening self-collection (HPV leads: the FDA cleared self-collection inside healthcare settings in May 2024 and authorized the first at-home self-collection device, the Teal Wand, in May 2025); mail-in STI kits (chlamydia, gonorrhea, syphilis, HIV and similar panels, self-collected and returned to a CLIA-certified laboratory for interpretation, with positives routed to prescriptions or referral); and direct-access lab ordering, whose test menu varies by state. The shared boundary: self-collection changes who collects the sample and where, never who interprets it; screening ages and intervals still follow USPSTF guidance (cervical screening ages 21–65, with high-risk HPV testing every five years as one option at ages 30–65), and a negative self-collected result does not rule out all disease.
+
+### Español（初译待校）
+
+Resumen central: la autotomía por correo tiene tres puertas: la autorrecogida de cribado (liderada por el VPH: la FDA autorizó en mayo de 2024 la autorrecogida dentro de centros sanitarios y en mayo de 2025 el primer dispositivo de autorrecogida en casa, el Teal Wand); los kits postales de ITS (clamidia, gonorrea, sífilis, VIH y paneles similares, autorrecogidos y devueltos a un laboratorio con certificación CLIA para su interpretación, con los positivos derivados a prescripción o remisión); y el pedido directo de análisis (direct-access), cuyo menú varía por estado. La frontera común: la autorrecogida cambia quién toma la muestra y dónde, nunca quién la interpreta; las edades e intervalos de cribado siguen la guía de la USPSTF (cribado cervical de 21 a 65 años, con la prueba de VPH de alto riesgo cada cinco años como una opción entre los 30 y los 65), y un resultado negativo de una muestra autorrecogida no descarta toda enfermedad.
+
+### 한국어（初译待校）
+
+핵심 요약: 우편 자가채취 검사에는 세 개의 입구가 있습니다. 검진용 자가채취(HPV가 선두: FDA가 2024년 5월 의료기관 내 자가채취를 먼저 승인하고 2025년 5월 최초의 가정용 자가채취 기기 Teal Wand를 승인), 성감염 우편 키트(클라미디아, 임질, 매독, HIV 등을 본인이 채취해 CLIA 인증 검사실로 보내 판독하고 양성이면 처방이나 의뢰로 연결), 일반 검사의 직접 주문(direct-access, 항목 목록은 주마다 다름)입니다. 공통 경계선은 자가채취가 '누가, 어디서 채취하는가'만 바꾸고 '누가 판독하는가'는 바꾸지 않는다는 것입니다. 검진 연령과 간격은 USPSTF 기준(자궁경부 검진 21–65세, 30–65세에서는 고위험 HPV 검사 5년 간격이 선택지 중 하나)을 따르고, 자가채취 음성이 모든 질병을 배제하지는 않습니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: xét nghiệm tự lấy mẫu qua thư có ba cửa — tự lấy mẫu tầm soát (HPV đi đầu: FDA phê duyệt tự lấy mẫu trong cơ sở y tế vào tháng 5 năm 2024 và cấp phép thiết bị tự lấy mẫu tại nhà đầu tiên, Teal Wand, vào tháng 5 năm 2025); bộ kit STI qua thư (chlamydia, lậu, giang mai, HIV và các panel tương tự, tự lấy mẫu và gửi về phòng xét nghiệm được chứng nhận CLIA để đọc kết quả, dương tính được chuyển sang kê đơn hoặc giới thiệu); và đặt xét nghiệm trực tiếp (direct-access), với danh mục xét nghiệm khác nhau theo tiểu bang. Ranh giới chung: tự lấy mẫu chỉ thay đổi ai lấy mẫu và lấy ở đâu, không bao giờ thay đổi ai đọc kết quả; độ tuổi và khoảng cách tầm soát vẫn theo hướng dẫn USPSTF (tầm soát cổ tử cung 21–65 tuổi, với xét nghiệm HPV nguy cơ cao mỗi năm năm là một lựa chọn ở tuổi 30–65), và kết quả âm tính từ mẫu tự lấy không loại trừ mọi bệnh.
+
+### हिन्दी（初译待校）
+
+मूल सारांश: मेल-इन स्व-संग्रह के तीन द्वार हैं — स्क्रीनिंग स्व-संग्रह (HPV अग्रणी: FDA ने मई 2024 में स्वास्थ्य सुविधाओं के भीतर स्व-संग्रह को मंज़ूरी दी और मई 2025 में पहला घर पर स्व-संग्रह उपकरण Teal Wand अधिकृत किया); मेल-इन STI किट (क्लैमाइडिया, गोनोरिया, सिफलिस, HIV और समान पैनल, स्वयं एकत्र कर CLIA-प्रमाणित प्रयोगशाला को व्याख्या के लिए भेजे जाते हैं, सकारात्मक परिणाम प्रिस्क्रिप्शन या रेफरल से जुड़ते हैं); और direct-access लैब ऑर्डरिंग, जिसका परीक्षण मेनू राज्य अनुसार बदलता है। साझा सीमा: स्व-संग्रह केवल यह बदलता है कि नमूना कौन और कहाँ लेता है, यह कभी नहीं बदलता कि व्याख्या कौन करता है; स्क्रीनिंग आयु और अंतराल USPSTF मार्गदर्शन के अनुसार रहते हैं (सर्वाइकल स्क्रीनिंग 21–65 वर्ष, 30–65 वर्ष में उच्च-जोखिम HPV परीक्षण हर पाँच वर्ष एक विकल्प के रूप में), और स्व-एकत्र नमूने का नकारात्मक परिणाम सभी रोगों को खारिज नहीं करता।

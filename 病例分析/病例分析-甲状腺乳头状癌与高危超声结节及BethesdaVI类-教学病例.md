@@ -53,3 +53,32 @@ Xử trí xếp theo lớp nhóm, không ghi liều. Lớp một là phân tuy�
 
 > 个人学习笔记，不构成法律/税务/医疗建议。本病例为完全虚构教学病例，不对应任何真实患者。
 > Personal study notes; not legal, tax, or medical advice. This case is fully fictional and matches no real patient.
+
+
+---
+
+## 2026-12-16 12:55轮补译增量：六语核心摘要（初译待校）
+
+### 中文
+
+核心摘要（虚构教学病例）：38 岁女性体检发现甲状腺右叶约 1.8 cm 结节。判读链不可跳步：先查 TSH 分流（本例正常，不做核素扫描），再读超声风险分层（实性、低回声、微钙化、边缘不规则、纵横比大于 1，属 ATA 高怀疑形态，≥1 cm 达 FNA 门槛），最后 FNA 回报 Bethesda VI 类（恶性，恶性风险约 97–99%，见核沟、核内假包涵体与毛玻璃样核），讨论重点随即转为手术范围与分期评估。本病例为完全虚构教学病例，不对应任何真实患者，不写药物剂量。
+
+### English
+
+Core summary (fully fictional teaching case): a 38-year-old woman has an approximately 1.8 cm right-lobe thyroid nodule found on screening ultrasound. The reading chain cannot skip steps: TSH first for triage (normal here, so no radionuclide scan), then ultrasound risk stratification (solid, hypoechoic, microcalcifications, irregular margins, taller-than-wide — an ATA high-suspicion pattern, meeting the FNA threshold at ≥1 cm), and finally an FNA reported as Bethesda VI (malignant, roughly 97–99% risk of malignancy, with nuclear grooves, intranuclear pseudoinclusions, and ground-glass nuclei), after which the discussion shifts to surgical extent and staging. This case is entirely fictional, corresponds to no real patient, and states no drug doses.
+
+### Español（初译待校）
+
+Resumen central (caso docente totalmente ficticio): una mujer de 38 años presenta un nódulo tiroideo de unos 1,8 cm en el lóbulo derecho, hallado en una ecografía de cribado. La cadena de lectura no admite saltos: primero la TSH para el triaje (normal aquí, por lo que no se hace gammagrafía), después la estratificación ecográfica de riesgo (sólido, hipoecoico, microcalcificaciones, márgenes irregulares, más alto que ancho: patrón de alta sospecha de la ATA, que alcanza el umbral de PAAF a partir de 1 cm) y, por último, una PAAF informada como Bethesda VI (maligno, riesgo de malignidad aproximado del 97–99%, con surcos nucleares, pseudoinclusiones intranucleares y núcleos en vidrio esmerilado), tras lo cual la discusión pasa a la extensión quirúrgica y la estadificación. El caso es enteramente ficticio, no corresponde a ningún paciente real y no indica dosis de fármacos.
+
+### 한국어（初译待校）
+
+핵심 요약(완전 허구의 교육 사례): 38세 여성이 검진 초음파에서 우엽 약 1.8cm 갑상선 결절이 발견됐습니다. 판독 순서는 단계를 건너뛸 수 없습니다. 먼저 TSH로 분류하고(본 사례는 정상이라 핵의학 스캔을 하지 않음), 다음 초음파 위험 층화를 읽으며(고형, 저에코, 미세석회화, 불규칙한 경계, 세로가 가로보다 긴 모양 — ATA 고도 의심 패턴으로 1cm 이상이면 FNA 기준 충족), 마지막으로 FNA가 Bethesda VI류(악성, 악성 위험 약 97–99%, 핵구·핵내 가성봉입체·간유리핵 관찰)로 보고되면 논의의 초점은 수술 범위와 병기 평가로 이동합니다. 본 사례는 완전히 허구이며 실제 환자와 무관하고 약물 용량을 기재하지 않습니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi (ca bệnh giảng dạy hoàn toàn hư cấu): một phụ nữ 38 tuổi có nhân giáp khoảng 1,8 cm ở thùy phải, phát hiện qua siêu âm tầm soát. Chuỗi đọc không thể bỏ bước: trước tiên xét TSH để phân luồng (ở đây bình thường nên không chụp xạ hình), sau đó phân tầng nguy cơ qua siêu âm (đặc, giảm âm, vi vôi hóa, bờ không đều, cao hơn rộng — mẫu nghi ngờ cao theo ATA, đạt ngưỡng FNA ở ≥1 cm), và cuối cùng FNA trả kết quả Bethesda VI (ác tính, nguy cơ ác tính khoảng 97–99%, có rãnh nhân, giả thể vùi trong nhân và nhân kính mờ), sau đó trọng tâm thảo luận chuyển sang phạm vi phẫu thuật và đánh giá giai đoạn. Ca này hoàn toàn hư cấu, không tương ứng với bệnh nhân thật nào và không ghi liều thuốc.
+
+### हिन्दी（初译待校）
+
+मूल सारांश (पूर्णतः काल्पनिक शिक्षण मामला): 38 वर्षीय महिला के दाहिने लोब में स्क्रीनिंग अल्ट्रासाउंड पर लगभग 1.8 सेमी थायरॉयड नोड्यूल पाया गया। पठन-शृंखला में चरण नहीं छोड़े जा सकते: पहले triage के लिए TSH (यहाँ सामान्य, इसलिए कोई radionuclide scan नहीं), फिर अल्ट्रासाउंड जोखिम स्तरीकरण (ठोस, hypoechoic, microcalcifications, अनियमित किनारे, चौड़ाई से अधिक ऊँचाई — ATA उच्च-संदेह पैटर्न, ≥1 सेमी पर FNA सीमा पूरी), और अंत में FNA की रिपोर्ट Bethesda VI (घातक, घातकता का जोखिम लगभग 97–99%, nuclear grooves, intranuclear pseudoinclusions और ground-glass nuclei सहित), जिसके बाद चर्चा शल्य-विस्तार और staging पर केंद्रित हो जाती है। यह मामला पूरी तरह काल्पनिक है, किसी वास्तविक मरीज़ से संबंधित नहीं है और इसमें कोई दवा-खुराक नहीं दी गई है।
