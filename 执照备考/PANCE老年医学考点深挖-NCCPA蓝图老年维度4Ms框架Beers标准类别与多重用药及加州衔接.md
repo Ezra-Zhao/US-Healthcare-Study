@@ -59,3 +59,31 @@ Geriatric prescribing का आधार AGS Beers Criteria® (2023) है: po
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 
 Disclaimer: personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-16 14:55轮）
+
+> 选取理由：经脚本实查，本篇正文天城体字符数在执照备考板块无既有「补译增量」标记的旧文中最少（印地语最薄弱），故本轮补此篇。以下为六语核心摘要，原文一字未改。
+
+### 中文
+
+PANCE 老年医学是横切各系统的老年变式，判读先过 Age-Friendly 的 4Ms 框架——What Matters（患者目标与预先指示）、Medication（多重用药与潜在不适当用药）、Mentation（谵妄、痴呆、抑郁三联鉴别）、Mobility（步态、跌倒、衰弱）——再谈单病种。用药安全轴以 AGS Beers 标准（2023 年版）为锚：它按类别警示而非禁药清单，考法是识别强抗胆碱能、苯二氮䓬类镇静催眠等风险类别并换更安全类别或非药物方案；谵妄题先找感染、脱水、电解质、药物等可逆诱因。加州 PA 由 Physician Assistant Board 依《商业与职业法典》第 3500 条起监管、按执业协议执业。全文只写类别框架，不写剂量。
+
+### English
+
+Geriatrics on the PANCE is cross-cutting: read items through the Age-Friendly 4Ms first — What Matters (goals and advance directives), Medication (polypharmacy and potentially inappropriate medications), Mentation (the delirium–dementia–depression triad), and Mobility (gait, falls, frailty) — before any single disease. The prescribing anchor is the AGS Beers Criteria (2023), a category-level warning list rather than a ban list: spot risk categories such as strong anticholinergics and benzodiazepine sedative-hypnotics and switch to a safer category or a non-drug plan; in delirium, hunt reversible causes such as infection, dehydration, electrolytes, and medications first. California PAs are regulated by the Physician Assistant Board under Business and Professions Code § 3500 et seq. and practise under a practice agreement. Categories only; no doses.
+
+### Español（初译待校）
+
+La geriatría del PANCE es transversal: lea primero con el marco 4Ms — What Matters, Medication (polifarmacia y medicamentos potencialmente inapropiados), Mentation (delirium, demencia, depresión) y Mobility (marcha, caídas, fragilidad). El ancla de prescripción son los criterios Beers de AGS (2023), una lista de advertencia por categorías y no de prohibiciones: identifique categorías de riesgo como los anticolinérgicos potentes y las benzodiazepinas y cambie a una categoría más segura o a un plan no farmacológico; en el delirium busque primero causas reversibles. En California el PA se regula por el Physician Assistant Board (Bus. & Prof. Code § 3500 y ss.). Solo categorías, sin dosis. (初译待校)
+
+### 한국어（初译待校）
+
+PANCE 노인 의학은 시스템을 가로지른다. 먼저 4Ms 틀로 읽는다 — What Matters(환자 목표와 사전 지시), Medication(다제 복용과 잠재적 부적절 약물), Mentation(섬망·치매·우울 감별), Mobility(보행, 낙상, 노쇠). 처방의 닻은 AGS Beers 기준(2023)으로, 금지 목록이 아니라 범주 수준의 경고 목록이다. 강한 항콜린제와 벤조디아제핀 진정수면제 같은 위험 범주를 가려 더 안전한 범주나 비약물 계획으로 바꾸고, 섬망에서는 감염·탈수·전해질·약물 같은 가역 원인을 먼저 찾는다. 캘리포니아 PA는 Physician Assistant Board가 Business and Professions Code §3500 이하로 규율한다. 범주만 쓰고 용량은 쓰지 않는다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Lão khoa trong PANCE mang tính xuyên suốt: đọc câu hỏi qua khung 4Ms trước — What Matters (mục tiêu và chỉ thị trước), Medication (đa dược và thuốc có thể không phù hợp), Mentation (phân biệt mê sảng, sa sút trí tuệ, trầm cảm) và Mobility (dáng đi, ngã, suy nhược). Mỏ neo kê đơn là tiêu chuẩn Beers của AGS (2023), một danh sách cảnh báo theo nhóm chứ không phải danh sách cấm: nhận diện các nhóm nguy cơ như kháng cholinergic mạnh và benzodiazepine rồi chuyển sang nhóm an toàn hơn hoặc kế hoạch không dùng thuốc; với mê sảng, tìm nguyên nhân có thể đảo ngược trước. PA ở California chịu quản lý của Physician Assistant Board theo Business and Professions Code § 3500 trở đi. Chỉ viết nhóm, không liều lượng. (初译待校)
+
+### हिन्दी（初译待校）
+
+PANCE में geriatrics सभी systems को काटती है: पहले 4Ms ढाँचे से पढ़ें — What Matters (रोगी के लक्ष्य व advance directives), Medication (polypharmacy व potentially inappropriate medications), Mentation (delirium, dementia, depression का भेद) और Mobility (चाल, गिरना, frailty)। Prescribing का आधार AGS Beers Criteria (2023) है, जो प्रतिबंध-सूची नहीं, श्रेणी-स्तरीय चेतावनी सूची है: strong anticholinergics व benzodiazepines जैसे जोखिम वर्ग पहचानकर सुरक्षित वर्ग या ग़ैर-दवा योजना अपनाएँ; delirium में पहले संक्रमण, निर्जलीकरण, electrolytes व दवाओं जैसे reversible कारण खोजें। California में PA का नियमन Physician Assistant Board, Business and Professions Code § 3500 से आगे, करता है। केवल श्रेणियाँ, कोई खुराक नहीं। (初译待校)
