@@ -94,3 +94,30 @@ American Midwifery Certification Board (AMCB) दो स्नातकोत्
 पूरक: California में केवल CM के लिए कोई लाइसेंस श्रेणी नहीं है; RN लाइसेंस के बिना केवल CM प्रमाणपत्र धारक California में दाई के रूप में अभ्यास नहीं कर सकता — राज्य प्रमाणपत्र BRN केवल CNM मार्ग पर, RN और AMCB CNM प्रमाणन के आधार पर देता है। (प्रारंभिक अनुवाद·初译待校)
 
 पूरक: SB 1237 के बाद चिकित्सक-पर्यवेक्षण के बिना प्रसव कराने योग्य 'कम-जोखिम' की वैधानिक परिभाषा है: एकल गर्भ, प्रसव आरंभ पर शीर्ष प्रस्तुति, अपेक्षित प्रसव के समय पूर्ण 37 सप्ताह से पूर्ण 42 सप्ताह की गर्भावधि, स्वतः या प्रेरित प्रसव-आरंभ, और ऐसी कोई पूर्व-स्थिति न होना जिसे दाई स्वतंत्र रूप से संभालने के योग्य न हो; इस दायरे से बाहर चिकित्सक के साथ सहयोग और लिखित नीति व प्रक्रिया के अनुसार परामर्श, सहयोग, रेफ़रल व देखभाल-हस्तांतरण लागू होता है। (प्रारंभिक अनुवाद·初译待校)
+
+
+## 补译增量（2026-12-16 01:55轮）
+
+### 中文主文
+
+本篇正文为单节六语对照，本轮补译增量聚焦报考资格硬门：AMCB 认证考试的门不开给「经验换资格」——申请人必须毕业于 ACME（助产教育认证委员会）认可或预认可的助产教育项目并取得研究生学位，硕士为最低学位门槛；项目负责人须核验申请人已达 ACNM 核心胜任力口径。分轨附加条件只有一条差：报 CNM 须另持现行有效的美国 RN 执照，报 CM 不需要 RN，但须满足项目列明的健康或科学学术背景与前置课程。认证在 AMCB、执业许可在各州，两个环节不能互相替代。
+
+### English
+
+Increment focus — the hard eligibility gate: the AMCB certification examination does not trade experience for credentials. An applicant must have graduated from an ACME-accredited (or preaccredited) midwifery education program with a graduate degree — a master's is the minimum degree floor — and the program director must verify that the applicant meets the ACNM core competencies for basic midwifery practice. The tracks differ on exactly one add-on: CNM candidates must also hold a current, active U.S. RN license, while CM candidates need no RN license but must satisfy the program's stated health- or science-related academic background and prerequisites. Certification sits with AMCB and licensure with the states; neither substitutes for the other.
+
+### Español（初译待校）
+
+Foco del incremento — la puerta dura de elegibilidad: el examen de certificación de AMCB no cambia experiencia por credenciales. La persona solicitante debe haberse graduado de un programa de formación en partería acreditado (o preacreditado) por ACME y con título de posgrado — el máster es el suelo mínimo —, y la dirección del programa debe verificar que cumple las competencias básicas de ACNM para la práctica básica de partería. Las vías difieren en un solo requisito adicional: quien se presenta a CNM debe además tener una licencia de RN estadounidense vigente y activa; quien opta a CM no necesita RN, pero debe acreditar la formación académica en salud o ciencias y los prerrequisitos que fije el programa. La certificación la da AMCB y la licencia los estados; ninguna sustituye a la otra.
+
+### 한국어（초역, 교정 대기）
+
+증량 초점 — 응시 자격의 경성 관문: AMCB 인증 시험은 경력을 자격으로 바꿔 주지 않는다. 지원자는 ACME(조산 교육 인증 위원회)의 인증 또는 예비인증을 받은 조산 교육 프로그램을 졸업하고 대학원 학위를 취득해야 하며, 석사가 최소 학위 문턱이다. 프로그램 책임자는 지원자가 ACNM 기본 조산 실무 핵심 역량을 충족했음을 확인해야 한다. 두 트랙의 차이는 단 하나의 추가 조건뿐이다. CNM 응시자는 현행 유효한 미국 RN 면허를 추가로 보유해야 하고, CM 응시자는 RN이 필요 없지만 프로그램이 명시한 보건·과학 학문 배경과 선수 과목을 충족해야 한다. 인증은 AMCB에, 개업 면허는 각 주에 있어 서로 대체할 수 없다.
+
+### Tiếng Việt（初译待校）
+
+Trọng tâm phần bổ sung — cửa cứng về tư cách dự thi: kỳ thi chứng nhận của AMCB không đổi kinh nghiệm lấy bằng cấp. Ứng viên phải tốt nghiệp một chương trình đào tạo hộ sinh được ACME công nhận (hoặc tiền công nhận) và có bằng sau đại học — thạc sĩ là sàn tối thiểu — đồng thời giám đốc chương trình phải xác nhận ứng viên đáp ứng các năng lực cốt lõi của ACNM cho hành nghề hộ sinh cơ bản. Hai tuyến chỉ khác nhau ở một điều kiện cộng thêm: ứng viên CNM phải có thêm giấy phép RN của Mỹ đang còn hiệu lực, còn ứng viên CM không cần RN nhưng phải thỏa mãn nền tảng học thuật về sức khỏe hoặc khoa học và các môn tiên quyết do chương trình quy định. Chứng nhận thuộc về AMCB, giấy phép hành nghề thuộc về các bang; hai khâu không thay thế nhau.
+
+### हिन्दी（初译待校）
+
+वृद्धि का केंद्र — पात्रता का कठोर द्वार: AMCB प्रमाणन परीक्षा अनुभव के बदले प्रमाण-पत्र नहीं देती। आवेदक ने ACME (दाई-शिक्षा प्रत्यायन आयोग) से मान्यता-प्राप्त (या पूर्व-मान्यता-प्राप्त) दाई शिक्षा कार्यक्रम से स्नातक होना चाहिए और स्नातकोत्तर डिग्री होनी चाहिए — मास्टर न्यूनतम डिग्री-स्तर है — और कार्यक्रम निदेशक को सत्यापित करना होगा कि आवेदक ACNM की बुनियादी दाई अभ्यास की मुख्य दक्षताओं को पूरा करता है। दोनों पथों में केवल एक अतिरिक्त शर्त का अंतर है: CNM अभ्यर्थी के पास वर्तमान, सक्रिय अमेरिकी RN लाइसेंस भी होना चाहिए, जबकि CM अभ्यर्थी को RN नहीं चाहिए, परंतु कार्यक्रम द्वारा निर्दिष्ट स्वास्थ्य- या विज्ञान-संबंधी शैक्षणिक पृष्ठभूमि और पूर्वापेक्षाएँ पूरी करनी होंगी। प्रमाणन AMCB के पास है और लाइसेंस राज्यों के पास; दोनों एक-दूसरे का विकल्प नहीं हैं।
