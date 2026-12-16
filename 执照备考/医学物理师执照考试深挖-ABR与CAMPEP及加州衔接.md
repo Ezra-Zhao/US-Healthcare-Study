@@ -110,3 +110,14 @@ California không có license bang độc lập cho nhà vật lý y khoa. Đi�
 ---
 
 > 个人学习笔记，不构成医疗或报考建议。依据：ABR Medical Physics 认证结构（Part 1 General/Clinical、Part 2 三方向、Part 3 口试）与 CAMPEP 学历及 residency 要求（2014 年起）；10 CFR Part 35（§ 35.51 AMP）；21 CFR § 900.12(a)(3)（MQSA 物理师资格）；加州由 CDPH Radiologic Health Branch 以协议州框架监管放射性物质。考试日期、费用与报考资格以 ABR 与 CAMPEP 当期公告为准。后四语（西／韩／越／印）为初译待校。
+
+---
+
+## 补译增量（2026-12-16 03:55轮）
+
+- 中文核心摘要：医学物理师在美国无全国统一执照考试，走 ABR 认证＋CAMPEP 认可学历与住院医式训练（residency）组合路线；ABR 医学物理考试分 Part 1（General＋Clinical）、Part 2（分治疗／诊断／核医学三方向）、Part 3（口试）。加州不发独立医学物理师执照，但 NRC／协议州规则与 MQSA 等场景把「合格医学物理师」资格写进岗位要求——认证管资格、州法管场景。
+- English core summary: Medical physicists in the United States have no single national licensing exam; the route combines ABR certification with a CAMPEP-accredited education and residency. The ABR medical physics examination runs Part 1 (General and Clinical), Part 2 (by subspecialty—therapeutic, diagnostic, or nuclear), and Part 3 (oral). California issues no standalone medical-physicist license, but NRC/agreement-state rules and settings such as MQSA write "qualified medical physicist" requirements into specific roles: certification attests qualification, state and federal rules govern the setting.
+- Español（初译待校）: El físico médico no tiene un examen nacional único de licencia en EE. UU.: la ruta combina la certificación ABR con formación y residencia acreditadas por CAMPEP. El examen ABR consta de Parte 1 (General y Clinical), Parte 2 por subespecialidad (terapéutica, diagnóstica o nuclear) y Parte 3 oral. California no emite licencia propia, pero las normas NRC/estatales y escenarios como MQSA fijan requisitos de «físico médico cualificado» por puesto.
+- 한국어（初译待校）: 미국 의학물리사는 전국 통일 면허시험이 없고 ABR 인증과 CAMPEP 인증 학위·레지던시 훈련을 결합한 경로를 따릅니다. ABR 시험은 Part 1(General+Clinical), Part 2(치료·진단·핵의학 방향별), Part 3(구술)로 구성됩니다. 캘리포니아는 독립 면허를 발급하지 않지만 NRC·협약주 규칙과 MQSA 같은 현장에서 '자격을 갖춘 의학물리사' 요건을 직무별로 규정합니다.
+- Tiếng Việt（初译待校）: Nhà vật lý y khoa ở Mỹ không có kỳ thi cấp phép quốc gia thống nhất; lộ trình kết hợp chứng nhận ABR với đào tạo và nội trú được CAMPEP công nhận. Kỳ thi ABR gồm Phần 1 (General và Clinical), Phần 2 theo chuyên ngành (điều trị, chẩn đoán, y học hạt nhân) và Phần 3 vấn đáp. California không cấp giấy phép vật lý y khoa độc lập, nhưng quy tắc NRC/bang thỏa thuận và các bối cảnh như MQSA ghi yêu cầu «nhà vật lý y khoa đủ điều kiện» vào từng vị trí.
+- हिन्दी（初译待校）: अमेरिका में medical physicist हेतु कोई एकीकृत राष्ट्रीय लाइसेंस परीक्षा नहीं है; मार्ग ABR प्रमाणन तथा CAMPEP-मान्यता प्राप्त शिक्षा व residency का संयोजन है। ABR परीक्षा: Part 1 (General+Clinical), Part 2 (उपचार/निदान/नाभिकीय उप-विशेषता अनुसार), Part 3 (मौखिक)। कैलिफ़ोर्निया स्वतंत्र लाइसेंस नहीं देता, परंतु NRC/agreement-state नियम व MQSA जैसे परिदृश्य «योग्य medical physicist» की शर्तें पद-विशेष में लिखते हैं।

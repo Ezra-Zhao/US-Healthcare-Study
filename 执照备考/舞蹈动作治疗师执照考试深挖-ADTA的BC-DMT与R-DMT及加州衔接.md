@@ -103,3 +103,14 @@ Chứng chỉ trị liệu múa/chuyển động do ADTA cấp trên toàn quố
 ### हिन्दी (初译待校)
 
 नृत्य/गति चिकित्सा के प्रमाण-पत्र ADTA राष्ट्रीय स्तर पर दो स्तरों में देता है: प्रवेश-स्तर R-DMT (ADTA-अनुमोदित स्नातकोत्तर, या संबंधित स्नातकोत्तर के साथ मुख्य पाठ्यक्रम, इंटर्नशिप और पर्यवेक्षण वाला वैकल्पिक मार्ग) और उन्नत BC-DMT (R-DMT के ऊपर अतिरिक्त भुगतान-युक्त पर्यवेक्षित नैदानिक घंटे और समीक्षा)। कैलिफ़ोर्निया में नृत्य-चिकित्सक का अलग राज्य लाइसेंस नहीं है: अभ्यास की अनुमति BBS लाइसेंस (LMFT/LPCC/LCSW) से मिलती है और पेशेवर पहचान ADTA प्रमाण-पत्र से — ये दो अलग खाते हैं। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+---
+
+## 补译增量（2026-12-16 03:55轮）
+
+- 中文核心摘要：舞蹈／动作治疗（DMT）资历由 ADTA 全国发证、两级阶梯：入门级 R-DMT（ADTA 批准硕士课程主路，或相关硕士加补修的备选路），高级 BC-DMT 在 R-DMT 之上叠加临床经验与督导要求。加州无独立舞蹈治疗师执照，ADTA 资历是专业认证而非州执照，执业须衔接 BBS 的 LMFT／LPCC／LCSW 等执照体系。
+- English core summary: Dance/Movement Therapy credentials are issued nationally by ADTA in two tiers: entry-level R-DMT (an ADTA-approved master's program, or an alternate route for holders of a related master's degree) and advanced BC-DMT, which adds clinical experience and supervision on top of R-DMT. California has no standalone dance-therapy license; the ADTA credential is a professional certification, and practice must sit inside a BBS license such as LMFT, LPCC, or LCSW.
+- Español（初译待校）: Las credenciales de terapia de danza/movimiento las emite ADTA a nivel nacional en dos niveles: R-DMT inicial (máster aprobado por ADTA o ruta alternativa) y BC-DMT avanzado, con experiencia clínica y supervisión adicionales. California no tiene licencia propia de terapeuta de danza: la credencial ADTA es certificación profesional y la práctica se apoya en licencias BBS como LMFT, LPCC o LCSW.
+- 한국어（初译待校）: 무용·동작치료 자격은 ADTA가 전국 단위로 두 단계로 발급합니다. 입문 R-DMT(ADTA 승인 석사 과정 또는 대체 경로)와 그 위에 임상 경험과 감독을 더한 고급 BC-DMT입니다. 캘리포니아에는 독립된 무용치료 면허가 없어, ADTA 자격은 전문 인증이며 개업은 LMFT·LPCC·LCSW 등 BBS 면허 체계에 연결됩니다.
+- Tiếng Việt（初译待校）: Chứng chỉ trị liệu múa/chuyển động do ADTA cấp toàn quốc theo hai bậc: R-DMT nhập môn (thạc sĩ được ADTA phê duyệt hoặc lộ trình thay thế) và BC-DMT nâng cao, cộng thêm kinh nghiệm lâm sàng và giám sát. California không có giấy phép trị liệu múa độc lập; chứng chỉ ADTA là chứng nhận chuyên môn, hành nghề phải gắn với giấy phép BBS như LMFT, LPCC hay LCSW.
+- हिन्दी（初译待校）: Dance/Movement Therapy प्रमाणपत्र ADTA राष्ट्रीय स्तर पर दो स्तरों में देता है: प्रारंभिक R-DMT (ADTA-अनुमोदित स्नातकोत्तर या वैकल्पिक मार्ग) और उन्नत BC-DMT, जिसमें अतिरिक्त नैदानिक अनुभव व पर्यवेक्षण जुड़ता है। कैलिफ़ोर्निया में स्वतंत्र dance-therapy लाइसेंस नहीं है; ADTA प्रमाणन पेशेवर certification है और अभ्यास LMFT, LPCC या LCSW जैसी BBS लाइसेंस प्रणाली से जुड़ता है।
