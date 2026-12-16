@@ -115,3 +115,32 @@ Phần này bổ sung, theo sát văn bản chính tiếng Trung, những chi ti
 - 한국어 요약: INBDE는 JCNDE가 DENTPIN으로 주관하며, 합격은 캘리포니아 면허의 한 요소일 뿐입니다. (初译待校)
 - Tiếng Việt tóm tắt: INBDE do JCNDE quản lý qua DENTPIN; đậu kỳ thi chỉ là một phần của giấy phép California. (初译待校)
 - हिन्दी सार: INBDE का संचालन JCNDE DENTPIN से करता है; पास करना कैलिफ़ोर्निया लाइसेंस का केवल एक अंग है। (初译待校)
+
+
+---
+
+## 补译增量（2026-12-15 21:55轮）
+
+### 中文核心摘要
+
+INBDE 是 JCNDE 主办的国家牙科综合考试，通过只是发照链条中的国家考试一步、本身不发照；报考主路径为 CODA 认证项目在读或毕业，海外受训者另走学历评估与各州附加要求。加州由 Dental Board of California 按《商业与职业法典》第 1600 条起的《牙科执业法》发照，一般还要求临床能力证明、加州法律与伦理考试与 Live Scan 指纹背景审查，申请前以委员会现行公布为准。
+
+### English Core Summary
+
+The INBDE is the integrated national dental examination administered by the JCNDE; passing it is only the national-examination step in the licensure chain and grants no licence by itself. The main eligibility pathway is enrolment in or graduation from a CODA-accredited programme, while internationally trained dentists follow credential evaluation plus state-specific additional requirements. In California, the Dental Board of California licenses dentists under the Dental Practice Act beginning at Business and Professions Code section 1600, generally also requiring proof of clinical competency, the California Law and Ethics Examination, and Live Scan fingerprint background review; verify against the Board's current published requirements before applying.
+
+### Español（初译待校）
+
+El INBDE es el examen nacional integrado de odontología administrado por la JCNDE; aprobarlo es solo el paso del examen nacional dentro de la cadena de licencias y no otorga licencia por sí mismo. La vía principal de elegibilidad es estar matriculado en un programa acreditado por CODA o haberse graduado de él, mientras los dentistas formados en el extranjero siguen la evaluación de credenciales más requisitos estatales adicionales. En California, la Dental Board of California otorga licencias conforme a la Dental Practice Act, que comienza en la sección 1600 del Business and Professions Code, exigiendo por lo general también prueba de competencia clínica, el California Law and Ethics Examination y la revisión de antecedentes con huellas Live Scan; verifíquelo contra los requisitos vigentes publicados por la Junta antes de solicitar. (初译待校)
+
+### 한국어（初译待校）
+
+INBDE는 JCNDE가 주관하는 국가 치과 통합시험으로, 합격은 면허 사슬에서 국가시험 단계일 뿐 그 자체로 면허를 주지 않는다. 주요 응시 경로는 CODA 인증 프로그램 재학 또는 졸업이며, 해외에서 교육받은 치과의사는 학력 평가와 주별 추가 요건을 따른다. 캘리포니아에서는 Dental Board of California가 Business and Professions Code 제1600조부터의 Dental Practice Act에 따라 면허를 발급하며, 일반적으로 임상 능력 입증, 캘리포니아 법률 및 윤리 시험, Live Scan 지문 신원 조회도 요구한다. 신청 전에 위원회의 현행 공표 요건으로 확인해야 한다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+INBDE là kỳ thi nha khoa quốc gia tích hợp do JCNDE tổ chức; đạt kỳ thi này chỉ là bước thi quốc gia trong chuỗi cấp phép và tự nó không cấp giấy phép. Lộ trình tư cách chính là đang học hoặc đã tốt nghiệp chương trình được CODA công nhận, trong khi nha sĩ đào tạo ở nước ngoài đi theo thẩm định bằng cấp cộng yêu cầu bổ sung của từng bang. Tại California, Dental Board of California cấp phép theo Dental Practice Act bắt đầu tại Điều 1600 của Business and Professions Code, nói chung còn đòi hỏi chứng minh năng lực lâm sàng, California Law and Ethics Examination và rà soát lý lịch qua dấu vân tay Live Scan; hãy kiểm chứng theo yêu cầu hiện hành do Hội đồng công bố trước khi nộp đơn. (初译待校)
+
+### हिन्दी（初译待校）
+
+INBDE, JCNDE द्वारा आयोजित राष्ट्रीय एकीकृत दंत परीक्षा है; इसे उत्तीर्ण करना लाइसेंस-शृंखला में केवल राष्ट्रीय परीक्षा का चरण है और स्वयं लाइसेंस नहीं देता। मुख्य पात्रता मार्ग CODA-मान्यता प्राप्त कार्यक्रम में नामांकन या स्नातक होना है, जबकि विदेश-प्रशिक्षित दंत चिकित्सक प्रमाण-पत्र मूल्यांकन और राज्य-विशिष्ट अतिरिक्त आवश्यकताओं का पालन करते हैं। कैलिफ़ोर्निया में Dental Board of California, Business and Professions Code की धारा 1600 से शुरू होने वाले Dental Practice Act के तहत लाइसेंस देता है, जिसमें सामान्यतः नैदानिक दक्षता का प्रमाण, California Law and Ethics Examination और Live Scan उँगलियों के निशान पृष्ठभूमि जाँच भी चाहिए; आवेदन से पहले बोर्ड की वर्तमान प्रकाशित आवश्यकताओं से जाँचें। (初译待校)
