@@ -84,3 +84,30 @@ Nửa sau của việc cai thuốc quan trọng hơn chính ngày bỏ thuốc, 
 
 ### हिन्दी (प्रारंभिक अनुवाद·待校)
 छोड़ने का दूसरा हिस्सा quit day से अधिक महत्वपूर्ण है, इसलिए फ़ॉलो-अप पहले से तय करना चाहिए: quit date के एक से दो सप्ताह के भीतर फ़ोन या क्लिनिक में एक बार जाँच, जिसमें withdrawal लक्षण, दवा के दुष्प्रभाव और वज़न में बदलाव देखे जाएँ, और उसके बाद कुछ समय तक समय-समय पर फ़ॉलो-अप। सबसे पहले साफ़ कहने वाली बात यह है: फिर से पी लेना आम बात है, और इसका मतलब असफलता नहीं है। सफलतापूर्वक छोड़ने वाले अधिकांश लोगों के साथ एक, दो या अधिक बार lapse या पूर्ण relapse हुआ है, और मायने यह रखता है कि एक सिगरेट कोशिश खत्म कर देती है या डेटा बन जाती है — नोट करें कि trigger खाना था, तनाव था या सुबह की आदत थी, और अगली बार लॉज़ेंज पहले से तैयार रखें, रास्ता बदलें या पहले Quitline को कॉल करें। फ़ॉलो-अप में चिकित्सक को ईमानदारी से बताएँ कि आपने पिया या नहीं; चिकित्सक उसी आधार पर दवा बदलेगा या व्यवहारगत सहायता बढ़ाएगा, और इस वजह से इलाज रोककर आपको वापस नहीं भेजेगा। यदि लगातार सीने में दर्द या स्पष्ट सांस फूलने जैसे लक्षण दिखें, तो उन्हें छोड़ने की प्रतिक्रिया मानकर सहते न रहें; समय पर चिकित्सा सहायता लें। छोड़ने को एक बार की परीक्षा के बजाय किसी पुरानी बीमारी के दीर्घकालिक प्रबंधन की तरह लेना वास्तव में सफलता की संभावना बढ़ाता है। (व्यक्तिगत अध्ययन नोट; चिकित्सा सलाह नहीं।)
+
+
+## 补译增量（2026-12-16 06:55轮）
+
+### 中文
+
+核心摘要：戒烟先评估、定戒烟日，再把行为支持与药物一起用上。全国戒烟热线 1-800-QUIT-NOW（1-800-784-8669）可接通本州 quitline，提供辅导，部分州还寄送试用装。一线药物只有三类，只记类别、不记剂量：尼古丁替代治疗（nicotine replacement）、伐尼克兰（varenicline）、安非他酮（bupropion），具体选用由医生结合病史决定。覆盖上，戒烟在《平价医疗法案》（ACA）下属预防服务，USPSTF 成人戒烟推荐为 A 级，合规计划通常按预防服务口径覆盖戒烟咨询与 FDA 批准的戒烟药物，细节以本计划清单为准。复吸是常见过程，不等于失败，随访中如实告知、调整方案再出发。
+
+### English
+
+Core summary: quitting starts with an assessment and a set quit date, with behavioral support and medication used together. The national quitline 1-800-QUIT-NOW (1-800-784-8669) connects you to your state quitline for coaching, and some states also mail trial supplies. First-line pharmacotherapy has only three classes — named by class only, with no doses: nicotine replacement, varenicline, and bupropion — and the choice among them is made by a clinician who knows your history. On coverage, cessation is a preventive service under the Affordable Care Act (ACA): the USPSTF adult cessation recommendation carries an A grade, so compliant plans ordinarily cover cessation counseling and FDA-approved cessation medications on preventive-service terms, with details set by the plan's own list. Relapse is a common part of the process, not failure; report honestly at follow-up, adjust the plan, and start again.
+
+### Español（初译待校）
+
+Resumen central: dejar de fumar empieza con una evaluación y una fecha fijada, con apoyo conductual y medicación a la vez. La línea nacional 1-800-QUIT-NOW (1-800-784-8669) conecta con la quitline estatal para acompañamiento, y algunos estados envían además material de prueba. La farmacoterapia de primera línea tiene solo tres clases — nombradas solo por clase, sin dosis: reemplazo de nicotina, vareniclina y bupropión — y la elección la hace un médico que conoce su historial. En cobertura, la cesación es un servicio preventivo bajo la ACA: la recomendación del USPSTF para adultos tiene grado A, por lo que los planes conformes suelen cubrir el asesoramiento y los fármacos de cesación aprobados por la FDA en términos de servicio preventivo, con detalles según la lista de cada plan. Recaer es parte frecuente del proceso, no un fracaso.
+
+### 한국어（初译待校）
+
+핵심 요약: 금연은 평가와 금연 시작일 설정에서 시작하며, 행동 지원과 약물을 함께 사용합니다. 전국 금연 전화 1-800-QUIT-NOW(1-800-784-8669)로 전화하면 거주 주의 quitline으로 연결되어 코칭을 받을 수 있고, 일부 주는 체험용 물품을 우편으로 보내기도 합니다. 1차 약물치료는 세 가지 부류뿐이며, 용량은 적지 않고 부류 이름만 적습니다. 니코틴 대체요법, 바레니클린, 부프로피온이 그것이며, 선택은 병력을 아는 의사가 합니다. 보장 면에서 금연은 ACA 하의 예방 서비스입니다. USPSTF 성인 금연 권고가 A 등급이므로 규정을 따르는 플랜은 보통 예방 서비스 기준으로 금연 상담과 FDA 승인 금연 약물을 보장하고, 세부 사항은 플랜 목록을 따릅니다. 재흡연은 흔한 과정의 일부이지 실패가 아닙니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: cai thuốc bắt đầu bằng đánh giá và ấn định ngày bỏ thuốc, với hỗ trợ hành vi và thuốc dùng cùng nhau. Đường dây quốc gia 1-800-QUIT-NOW (1-800-784-8669) nối bạn tới quitline của bang để được huấn luyện, và một số bang còn gửi vật phẩm dùng thử qua thư. Thuốc hàng đầu chỉ có ba nhóm — chỉ nêu theo nhóm, không nêu liều: thay thế nicotine, varenicline và bupropion — và việc lựa chọn do bác sĩ nắm rõ bệnh sử của bạn quyết định. Về bao phủ, cai thuốc là dịch vụ dự phòng theo ACA: khuyến nghị cai thuốc ở người lớn của USPSTF đạt mức A, nên các chương trình tuân thủ thường bao phủ tư vấn cai thuốc và thuốc cai thuốc được FDA phê duyệt theo điều khoản dịch vụ dự phòng, chi tiết theo danh mục của từng chương trình. Tái hút là phần thường gặp của quá trình, không phải thất bại.
+
+### हिन्दी（初译待校）
+
+मुख्य सारांश: धूम्रपान छोड़ना मूल्यांकन और एक तय quit date से शुरू होता है, जिसमें व्यवहारगत सहायता और दवा साथ-साथ चलती हैं। राष्ट्रीय quitline 1-800-QUIT-NOW (1-800-784-8669) आपको आपके राज्य की quitline से जोड़ती है जहाँ coaching मिलता है, और कुछ राज्य परीक्षण सामग्री डाक से भी भेजते हैं। पहली पंक्ति की दवा-चिकित्सा के केवल तीन वर्ग हैं — केवल वर्ग के नाम से, कोई खुराक नहीं: nicotine replacement, varenicline और bupropion — और इनमें चुनाव आपका इतिहास जानने वाला चिकित्सक करता है। कवरेज में, cessation ACA के तहत preventive service है: USPSTF की वयस्क cessation सिफ़ारिश A ग्रेड की है, इसलिए अनुपालन करने वाले plan आमतौर पर cessation परामर्श और FDA-स्वीकृत cessation दवाओं को preventive-service शर्तों पर कवर करते हैं, विवरण plan की अपनी सूची से तय होता है। फिर से पी लेना प्रक्रिया का आम हिस्सा है, असफलता नहीं।
