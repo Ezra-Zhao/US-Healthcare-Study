@@ -68,3 +68,32 @@
 *Ghi chú học tập cá nhân, không phải tư vấn y tế. (初译待校)*
 *व्यक्तिगत अध्ययन नोट, चिकित्सा सलाह नहीं। (初译待校)*
 ---
+
+
+## 补译增量（2026-12-16 10:55轮）
+
+> 本节为存量补译：以六语核心摘要补齐本文要点，后四语标「初译待校」，原文未改。
+
+### 中文
+
+本文要点：冠状动脉钙化（CAC）积分是一次低剂量 CT 的风险分层工具，不是诊断冠心病的检查本身；结果按 0、1–99、100–399、400 以上分层，与他汀等预防决策衔接时要结合整体风险，由医生解读。多数情形属自付筛查，先问清价格与辐射说明；积分高不等于马上有症状，积分为零也不等于可以停掉医生已开的药。
+
+### English
+
+Key points: a coronary artery calcium (CAC) score is a risk-stratification tool from a single low-dose CT, not a stand-alone diagnosis of coronary disease. Results are read in bands — 0, 1–99, 100–399, and 400 or above — and connect to prevention decisions such as statins only in the context of overall risk, interpreted by a clinician. It is usually a self-pay screen, so ask the price and the radiation explanation up front; a high score does not mean symptoms are imminent, and a zero score does not mean prescribed medication can be stopped on your own.
+
+### Español（初译待校）
+
+Puntos clave: la puntuación de calcio coronario (CAC) es una herramienta de estratificación de riesgo de una sola TC de baja dosis, no un diagnóstico en sí de enfermedad coronaria. Los resultados se leen por bandas —0, 1–99, 100–399 y 400 o más— y se conectan con decisiones preventivas como las estatinas solo en el contexto del riesgo global, interpretados por un clínico. Suele ser un cribado de pago propio, así que pregunte antes el precio y la explicación sobre radiación; una puntuación alta no significa síntomas inminentes, y una puntuación de cero no significa que pueda suspender por su cuenta la medicación recetada.
+
+### 한국어（初译待校）
+
+요점: 관상동맥 칼슘(CAC) 점수는 저선량 CT 한 번으로 얻는 위험 층화 도구이지, 그 자체로 관상동맥 질환의 진단은 아닙니다. 결과는 0, 1–99, 100–399, 400 이상 구간으로 읽고, 스타틴 같은 예방 결정과 연결할 때는 전체 위험과 함께 임상의가 해석해야 합니다. 대개 자비 검사이므로 가격과 방사선 설명을 먼저 물으십시오. 점수가 높다고 곧 증상이 온다는 뜻은 아니고, 0점이라고 처방약을 임의로 끊어도 된다는 뜻도 아닙니다.
+
+### Tiếng Việt（初译待校）
+
+Điểm chính: điểm canxi động mạch vành (CAC) là công cụ phân tầng nguy cơ từ một lần chụp CT liều thấp, không phải chẩn đoán độc lập về bệnh mạch vành. Kết quả được đọc theo dải — 0, 1–99, 100–399 và 400 trở lên — và chỉ nối với các quyết định phòng ngừa như statin trong bối cảnh nguy cơ tổng thể, do bác sĩ diễn giải. Đây thường là sàng lọc tự trả, nên hãy hỏi giá và phần giải thích về bức xạ trước; điểm cao không có nghĩa là triệu chứng sắp đến, và điểm 0 không có nghĩa là có thể tự ý ngừng thuốc đã kê.
+
+### हिन्दी（初译待校）
+
+मुख्य बिंदु: कोरोनरी धमनी कैल्शियम (CAC) स्कोर एकल कम-खुराक CT से मिलने वाला जोखिम-स्तरीकरण उपकरण है, कोरोनरी रोग का स्वतंत्र निदान नहीं। परिणाम बैंड में पढ़े जाते हैं — 0, 1–99, 100–399 और 400 या अधिक — और स्टैटिन जैसे निवारक निर्णयों से केवल समग्र जोखिम के संदर्भ में, चिकित्सक की व्याख्या के साथ जुड़ते हैं। यह आमतौर पर स्व-भुगतान स्क्रीन है, इसलिए कीमत और विकिरण संबंधी स्पष्टीकरण पहले पूछें; ऊँचा स्कोर मतलब लक्षण तुरंत आएँगे नहीं, और शून्य स्कोर मतलब निर्धारित दवा अपने आप बंद कर सकते हैं नहीं।
