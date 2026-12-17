@@ -59,3 +59,33 @@ Red-flag प्रश्न स्थिर हैं: गहरे रंग �
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 
 Disclaimer: personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-16 16:55轮）
+
+> 选取理由（实查口径）：脚本统计天城体（हिन्दी）字符数，本文为所在板块无既有「补译增量」标记的旧文中印地语最薄弱者（约 333 字符）。本节按六语格式补齐核心摘要，后四语标初译待校。只加不删，原文未改。
+
+### 中文核心摘要
+
+NPTE 药物学只考类别不考剂量，核心问题是「这组药怎样改变今天的治疗」：非甾体抗炎药与对乙酰氨基酚类别可掩盖疼痛反馈、抬高过度负荷风险；阿片类别带来镇静、体位性低血压与转移跌倒风险；抗凝与抗血小板类别抬高软组织手法与深部加压的出血与血肿风险；降压药类别中 β 受体阻滞剂最典型地压低心率反应，运动强度须改用自觉用力程度（RPE）与谈话测试；降糖药类别带来运动中与运动后迟发低血糖，训练前后测血糖与随身快糖是安全动作；皮质类固醇类别长期使用与肌腱脆弱、骨量下降相连。红旗固定三型：新发肌痛伴深色尿（他汀类别肌病方向）、抗凝患者手法后迅速扩大的血肿、降糖药使用者训练中出汗颤抖与意识改变——都是先停、先测、先转诊。PT 的合法动作只有识别、记录与沟通医师药师，不自行停药调药。加州衔接：执照由加州物理治疗委员会（PTBC）发放，主干为 CAPTE 认可项目毕业并通过 FSBPT 管理的 NPTE，另考加州法律考试，药物调整不在 PT 执业范围内。
+
+### English Core Summary
+
+NPTE pharmacology tests drug classes, never doses, and its core question is how a class changes today's session: NSAIDs and acetaminophen can mask pain feedback and invite overload; opioids bring sedation, orthostatic hypotension, and transfer fall risk; anticoagulant and antiplatelet classes raise bleeding and hematoma risk with soft-tissue and deep-pressure techniques; among antihypertensives, beta blockers classically blunt heart-rate response, so intensity is guided by RPE and the talk test; glucose-lowering classes create exercise and delayed post-exercise hypoglycemia risk, making glucose checks and carried fast sugar safety moves; long-term corticosteroid classes are linked to tendon fragility and bone loss. Three red-flag stems are stable — new muscle pain with dark urine (statin-class myopathy direction), a rapidly expanding hematoma after manual therapy in an anticoagulated patient, and sweating, tremor, and altered mentation during exercise on glucose-lowering drugs — and all mean stop, measure, and refer. The PT's lawful moves are recognition, documentation, and communication with physician and pharmacist, never adjusting medication. California coordinate: licensure runs through the Physical Therapy Board of California, built on graduation from a CAPTE-accredited program and passing the FSBPT-administered NPTE, plus the California Law Examination; medication adjustment is outside PT scope.
+
+### Español（初译待校）
+
+La farmacología del NPTE examina clases, nunca dosis, y su pregunta central es cómo una clase cambia la sesión de hoy: los AINE y el paracetamol pueden enmascarar el dolor e invitar a la sobrecarga; los opioides traen sedación, hipotensión ortostática y riesgo de caída en transferencias; las clases anticoagulantes y antiagregantes elevan el riesgo de sangrado y hematoma con técnicas de tejidos blandos; entre los antihipertensivos, los betabloqueantes atenúan la respuesta cardíaca y la intensidad se guía por RPE y la prueba de conversación; las clases hipoglucemiantes crean riesgo de hipoglucemia durante y después del ejercicio; los corticoides prolongados se asocian a fragilidad tendinosa y pérdida ósea. Tres alertas estables —dolor muscular nuevo con orina oscura, hematoma en expansión en paciente anticoagulado, sudor con temblor y alteración mental al ejercitar— exigen detener, medir y derivar. El PT reconoce, documenta y comunica; no ajusta medicamentos. California: licencia de la PTBC, con graduación CAPTE, NPTE de FSBPT y examen de ley estatal.
+
+### 한국어（初译待校）
+
+NPTE 약리학은 용량이 아니라 계열을 묻고, 핵심 질문은 「이 계열이 오늘의 치료를 어떻게 바꾸는가」입니다. NSAID와 아세트아미노펜 계열은 통증 피드백을 가려 과부하 위험을 높이고, 오피오이드 계열은 진정·기립성 저혈압·이송 낙상 위험을 가져오며, 항응고·항혈소판 계열은 연부조직 기법의 출혈·혈종 위험을 높입니다. 혈압약 계열 중 베타차단제가 대표적으로 심박 반응을 둔화시켜 운동 강도는 RPE와 대화 테스트로 정합니다. 혈당강하 계열은 운동 중 및 운동 후 지연 저혈당 위험이 있어 전후 혈당 확인과 휴대용 빠른 당분이 안전 동작이고, 코르티코스테로이드 계열의 장기 사용은 힘줄 취약성과 골량 감소와 연결됩니다. 적신호 세 유형(짙은 소변을 동반한 새 근육통, 항응고 환자의 빠르게 커지는 혈종, 혈당강하제 사용자의 운동 중 발한·떨림·의식 변화)은 모두 중단·측정·의뢰입니다. PT는 인식·기록·의사·약사와의 소통만 하고 약을 조정하지 않습니다. 캘리포니아: 면허는 PTBC가 발급하고 CAPTE 인정 프로그램 졸업과 FSBPT의 NPTE 합격이 뼈대이며 주법 시험이 별도로 있습니다.
+
+### Tiếng Việt（初译待校）
+
+Dược lý NPTE hỏi nhóm thuốc, không hỏi liều, và câu hỏi cốt lõi là nhóm thuốc thay đổi buổi trị liệu hôm nay thế nào: NSAID và acetaminophen có thể che phản hồi đau và mời gọi quá tải; opioid gây an thần, hạ huyết áp tư thế và nguy cơ ngã khi di chuyển; nhóm chống đông và kháng tiểu cầu tăng nguy cơ chảy máu và tụ máu với kỹ thuật mô mềm; trong nhóm hạ áp, chẹn beta điển hình làm giảm đáp ứng nhịp tim nên cường độ tập đi theo RPE và test nói chuyện; nhóm hạ đường huyết tạo nguy cơ hạ đường huyết trong và sau tập, nên đo đường huyết trước sau và mang theo đường nhanh là động tác an toàn; corticoid dài hạn liên quan gân yếu và mất xương. Ba cờ đỏ cố định — đau cơ mới kèm nước tiểu sẫm, khối tụ máu lan nhanh ở bệnh nhân chống đông, vã mồ hôi run và thay đổi ý thức khi tập — đều là dừng, đo và chuyển tuyến. PT chỉ nhận biết, ghi chép và liên lạc với bác sĩ, dược sĩ; không tự chỉnh thuốc. California: giấy phép do PTBC cấp, xương sống là tốt nghiệp chương trình CAPTE và đỗ NPTE của FSBPT, cộng kỳ thi luật bang.
+
+### हिन्दी（初译待校）
+
+NPTE pharmacology खुराक नहीं, drug classes पूछता है, और मूल प्रश्न है कि कोई class आज के session को कैसे बदलती है: NSAIDs व acetaminophen दर्द-प्रतिक्रिया छिपाकर overload का जोखिम बढ़ाते हैं; opioids sedation, orthostatic hypotension व transfer में गिरने का जोखिम लाते हैं; anticoagulant व antiplatelet classes soft-tissue तकनीकों में bleeding व hematoma का जोखिम बढ़ाती हैं; antihypertensives में beta blockers heart-rate response घटाते हैं, इसलिए तीव्रता RPE व talk test से तय होती है; glucose-lowering classes व्यायाम के दौरान व बाद में delayed hypoglycemia का जोखिम बनाती हैं, इसलिए पहले-बाद glucose जाँच व साथ में fast sugar सुरक्षा-कदम हैं; लंबे समय के corticosteroid classes tendon की नाज़ुकता व bone loss से जुड़े हैं। तीन red flags स्थिर हैं — गहरे मूत्र के साथ नया मांसपेशी दर्द, anticoagulated रोगी में तेज़ी से फैलता hematoma, और व्यायाम में पसीना, कंपन व बदली चेतना — सबमें रुकें, मापें, refer करें। PT केवल पहचान, दस्तावेज़ व चिकित्सक-फार्मासिस्ट से संवाद करता है; दवा समायोजित नहीं करता। California में लाइसेंस PTBC देता है; CAPTE-मान्यता प्राप्त कार्यक्रम से स्नातक व FSBPT का NPTE पास करना आधार है, साथ में राज्य-कानून परीक्षा भी है।
+
+> 个人学习笔记，不构成法律/税务/医疗建议。
