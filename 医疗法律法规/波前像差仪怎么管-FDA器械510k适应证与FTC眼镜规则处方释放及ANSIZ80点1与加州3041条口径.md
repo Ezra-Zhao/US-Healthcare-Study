@@ -57,3 +57,24 @@ Phía đơn kính và thành phẩm có ba nhóm quy tắc hiện hành. Một, 
 prescription और तैयार उत्पाद की ओर तीन नियम-समूह हैं। एक, release: FTC Eyeglass Rule (16 C.F.R. Part 456) कहता है कि जाँच पूरी होते ही spectacle prescription मरीज़ को बिना शर्त दिया जाए — चाहे कोई भी यंत्र इस्तेमाल हुआ हो। दो, तैयार उत्पाद की tolerances: तैयार चश्मा ANSI Z80.1 tolerances से जाँचा जाता है; aberrometer data कितना भी सूक्ष्म हो, दिया गया चश्मा sphere-cylinder prescription और Z80.1 से ही स्वीकृत होगा। तीन, lens सुरक्षा: FDA का impact-resistance नियम (21 C.F.R. § 801.410) सभी spectacle lenses पर लागू है, customized हों या न हों। California: optometry scope Business and Professions Code § 3041 में, registered dispensing optician § 2550 आदि में; aberration माप जाँच का चरण है और dispensing निर्माण-वितरण का, दोनों के license अलग — शिकायत के द्वार भी अलग।
 
 > 声明：个人学习笔记，不构成法律、税务或医疗建议。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+
+## 补译增量（2026-12-17 14:55轮）六语核心摘要
+
+### 中文
+波前像差仪的监管分三层不要混：器械层归 FDA，多数像差仪走上市前通知 510(k) 并只能在获准适应证内使用，把测量包装成超范围「全眼筛查」属超范围宣传风险；处方层归 FTC《眼镜规则》16 C.F.R. Part 456，检查后须释放眼镜处方；验收层看成品，成品眼镜按 ANSI Z80.1 公差验收、镜片耐冲击底线是 21 C.F.R. § 801.410，不因用了像差仪而豁免。加州分工：《商业与职业法典》第 3041 条是验光执业范围、第 2550 条以下是注册配镜师，两段执照与投诉门分开。
+
+### English
+Wavefront aberrometer regulation has three separate layers: the device layer belongs to the FDA — most aberrometers clear through premarket notification 510(k) and may be used only within cleared indications, so marketing measurement as out-of-scope "whole-eye screening" is off-label promotion risk; the prescription layer belongs to the FTC Eyeglass Rule, 16 C.F.R. Part 456, which requires release of the spectacle prescription after an examination; and the acceptance layer judges the finished product — finished spectacles are verified against ANSI Z80.1 tolerances and the impact-resistance floor of 21 C.F.R. § 801.410, which no aberrometer waives. In California, optometric scope sits at Business and Professions Code § 3041 and registered dispensing opticians at § 2550 et seq., with separate licenses and complaint doors.
+
+### Español (初译待校)
+La regulación del aberrómetro tiene tres capas separadas: el dispositivo es de la FDA — la mayoría pasa por la notificación 510(k) y solo puede usarse dentro de las indicaciones autorizadas, así que vender la medición como «cribado ocular general» fuera de ellas es riesgo de promoción fuera de indicación; la prescripción es de la Regla de Gafas de la FTC, 16 C.F.R. Parte 456, que exige entregar la prescripción tras el examen; y la aceptación juzga el producto terminado, con las tolerancias ANSI Z80.1 y el suelo de resistencia al impacto de 21 C.F.R. § 801.410, que ningún aberrómetro exime. En California, el ámbito optométrico está en el § 3041 y los ópticos dispensadores registrados en el § 2550 y siguientes, con licencias y vías de queja separadas.
+
+### 한국어 (初译待校)
+파면수차계의 규제는 세 층이 분리되어 있다: 기기 층은 FDA 소관으로, 대부분 510(k) 사전신고로 허가받아 승인된 적응증 안에서만 써야 하며 측정을 범위 밖 '전안 건강검진'으로 파는 것은 적응증 외 홍보 위험이다. 처방 층은 FTC 안경규칙 16 C.F.R. Part 456 소관으로 검사 후 안경 처방을 교부해야 한다. 검수 층은 완성품을 보며, 완성 안경은 ANSI Z80.1 공차로 검증하고 충격저항 하한 21 C.F.R. § 801.410은 어떤 수차계도 면제하지 않는다. 캘리포니아에서는 검안 범위가 상업·직업법전 §3041, 등록 조제안경사는 §2550 이하로 면허와 민원 창구가 분리되어 있다.
+
+### Tiếng Việt (初译待校)
+Quy định về máy đo quang sai mặt sóng có ba lớp tách biệt: lớp thiết bị thuộc FDA — đa số máy qua thông báo tiền thị trường 510(k) và chỉ được dùng trong chỉ định đã duyệt, nên quảng bá phép đo thành "tầm soát sức khỏe toàn mắt" ngoài phạm vi là rủi ro quảng bá ngoài chỉ định; lớp đơn kính thuộc Quy tắc Kính mắt của FTC, 16 C.F.R. Phần 456, yêu cầu giao đơn kính sau khám; và lớp nghiệm thu xét thành phẩm — kính hoàn thiện kiểm theo dung sai ANSI Z80.1 và mức sàn chịu va đập 21 C.F.R. § 801.410, không máy đo nào được miễn. Tại California, phạm vi đo thị lực ở § 3041 và thợ lắp kính đăng ký ở § 2550 trở đi, giấy phép và cửa khiếu nại tách riêng.
+
+### हिन्दी (初译待校)
+Wavefront aberrometer के नियमन की तीन अलग परतें हैं: उपकरण परत FDA की है — अधिकांश aberrometer premarket notification 510(k) से clear होते हैं और केवल cleared indications में ही उपयोग हो सकते हैं, इसलिए माप को दायरे से बाहर "पूरी आँख की screening" कहकर बेचना off-label promotion जोखिम है; prescription परत FTC Eyeglass Rule, 16 C.F.R. Part 456 की है, जो जाँच के बाद चश्मे का prescription देने को कहती है; और स्वीकृति परत तैयार उत्पाद को देखती है — तैयार चश्मा ANSI Z80.1 tolerances से जाँचा जाता है और impact-resistance का न्यूनतम स्तर 21 C.F.R. § 801.410 है, जिसे कोई aberrometer माफ़ नहीं करता। California में optometry scope § 3041 में और registered dispensing optician § 2550 आदि में है, license व शिकायत-द्वार अलग-अलग।
