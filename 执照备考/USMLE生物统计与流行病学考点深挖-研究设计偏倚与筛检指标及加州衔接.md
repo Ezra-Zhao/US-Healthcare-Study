@@ -43,3 +43,23 @@ Các xét nghiệm sàng lọc và chẩn đoán rút gọn thành bốn chỉ s
 ---
 
 声明：本文为个人学习笔记，不构成医疗建议；具体事项请咨询持牌专业人士。来源：USMLE 官方内容大纲（Content Outline）、FSMB 与 NBME 公开资料、加州医师委员会（Medical Board of California）公开资料。四格表数字为教学算例。考试结构与执照申请要求以当期官方说明为准。 / Disclaimer: Personal study notes only; not medical advice.
+
+## 补译增量（2026-12-17 13:55轮）
+
+### 中文
+核心摘要（只复述原文已有事实）：其一，研究设计与关联指标的配对不能错位——病例对照研究从结局出发回头看暴露、适合罕见病、测比值比（OR），队列研究与随机对照试验（RCT）从暴露向前看结局、测相对危险度（RR）。其二，筛检指标里敏感度与特异度是试验本身的属性，而阳性预测值（PPV）与阴性预测值（NPV）随人群患病率变化：患病率升高时 PPV 升高，患病率很低时即便敏感度与特异度都不低，PPV 也会明显下降。
+
+### English
+Core summary (restating only facts already in the article): First, study designs and their association measures must not be crossed — a case-control study starts from the outcome and looks back at exposure, suits rare diseases, and measures the odds ratio (OR), while cohort studies and randomized controlled trials (RCTs) start from exposure and follow forward to the outcome and measure the relative risk (RR). Second, among screening measures, sensitivity and specificity are properties of the test itself, whereas the positive predictive value (PPV) and negative predictive value (NPV) move with population prevalence: as prevalence rises, PPV rises, and when prevalence is very low, PPV falls substantially even if sensitivity and specificity are both respectable.
+
+### Español（初译待校）
+Resumen central (solo hechos ya presentes en el texto): primero, los diseños y sus medidas de asociación no deben cruzarse — el estudio de casos y controles parte del desenlace y mira hacia atrás a la exposición, sirve para enfermedades raras y mide la razón de momios (OR), mientras que las cohortes y los ensayos controlados aleatorizados (RCT) parten de la exposición hacia el desenlace y miden el riesgo relativo (RR). Segundo, la sensibilidad y la especificidad son propiedades de la prueba misma, pero el valor predictivo positivo (PPV) y el negativo (NPV) cambian con la prevalencia: si la prevalencia sube, el PPV sube, y si es muy baja, el PPV cae de forma notable aunque sensibilidad y especificidad sean aceptables.（初译待校）
+
+### 한국어（初译待校）
+핵심 요약(원문에 이미 있는 사실만 되풀이): 첫째, 연구 설계와 연관 지표의 짝을 섞으면 안 됩니다. 환자-대조군 연구는 결과에서 출발해 노출을 되돌아보며 희귀 질환에 적합하고 오즈비(OR)를 쓰고, 코호트 연구와 무작위 대조 시험(RCT)은 노출에서 결과로 나아가며 상대위험도(RR)를 씁니다. 둘째, 선별 지표 중 민감도와 특이도는 검사 자체의 속성이지만, 양성 예측도(PPV)와 음성 예측도(NPV)는 집단의 유병률에 따라 움직입니다. 유병률이 오르면 PPV가 오르고, 유병률이 매우 낮으면 민감도와 특이도가 모두 괜찮아도 PPV가 눈에 띄게 떨어집니다.（初译待校）
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi (chỉ nhắc lại sự kiện đã có trong bài): một, không được lẫn cặp thiết kế nghiên cứu và chỉ số liên quan — nghiên cứu bệnh-chứng bắt đầu từ kết cục rồi nhìn lại phơi nhiễm, phù hợp với bệnh hiếm và đo bằng tỷ suất chênh (OR), còn nghiên cứu đoàn hệ và thử nghiệm ngẫu nhiên có đối chứng (RCT) bắt đầu từ phơi nhiễm đi tới kết cục và đo nguy cơ tương đối (RR). Hai, trong các chỉ số sàng lọc, độ nhạy và độ đặc hiệu là thuộc tính của chính xét nghiệm, còn giá trị tiên đoán dương (PPV) và giá trị tiên đoán âm (NPV) thay đổi theo tỷ lệ hiện mắc: tỷ lệ hiện mắc tăng thì PPV tăng, và khi tỷ lệ hiện mắc rất thấp, PPV giảm rõ rệt dù độ nhạy và độ đặc hiệu đều khá.（初译待校）
+
+### हिन्दी（初译待校）
+मुख्य सारांश (केवल मूल पाठ में पहले से मौजूद तथ्य): पहला, अध्ययन अभिकल्पों और उनके संबद्धता-मापों की जोड़ियाँ नहीं मिलानी चाहिए — केस-कंट्रोल अध्ययन परिणाम से शुरू करके एक्सपोज़र की ओर पीछे देखता है, दुर्लभ रोगों के लिए उपयुक्त है और ऑड्स अनुपात (OR) मापता है, जबकि कोहोर्ट अध्ययन और यादृच्छिक नियंत्रित परीक्षण (RCT) एक्सपोज़र से परिणाम की ओर बढ़ते हैं और सापेक्ष जोखिम (RR) मापते हैं। दूसरा, स्क्रीनिंग मापों में संवेदनशीलता और विशिष्टता परीक्षण के अपने गुण हैं, जबकि सकारात्मक भविष्यवाणी मूल्य (PPV) और नकारात्मक भविष्यवाणी मूल्य (NPV) आबादी की व्यापकता के साथ बदलते हैं: व्यापकता बढ़ने पर PPV बढ़ता है, और व्यापकता बहुत कम होने पर PPV काफ़ी गिरता है, भले ही संवेदनशीलता और विशिष्टता दोनों ठीक-ठाक हों।（初译待校）
