@@ -59,3 +59,29 @@ Ngoài tiêu chí còn có tầng nhà cung cấp: phải là nhà cung cấp DM
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 
 Disclaimer: personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-17 01:55轮）
+
+### 中文核心摘要
+
+压疮支撑面进 Medicare 靠社会保障法第 1861(n) 条 DME 定义；Group 1–3 分级由 CMS 的 LCD 拼出而非法条原文：Group 1 静态覆盖层门槛最低，Group 2 交替压力／低气损床垫须压疮分期或高风险加既往史判据，Group 3 只有空气流体化床 E0194、须重度分期与标准治疗失败及避免机构化三件齐备。三级共用纪律：分期、量测、治疗经过的同期记录是覆盖判据，处方一句话不够；加州侧走 Medi-Cal 与 DMEPOS 供应商标准坐标。
+
+### English Core Summary
+
+Support surfaces qualify under the DME definition in Social Security Act § 1861(n); the Group 1–3 tiers come from CMS LCDs, not the statute. Group 1 covers static overlays at the lowest threshold; Group 2 alternating-pressure and low-air-loss mattresses require ulcer staging or high-risk-plus-history criteria; Group 3 is the air-fluidized bed E0194 alone, requiring advanced staging, failed standard care, and avoided institutionalization. Across all tiers, contemporaneous records of staging, measurement, and treatment course are the coverage currency — a one-line prescription is never enough. California runs through Medi-Cal and DMEPOS supplier standards.
+
+### Español（初译待校）
+
+Las superficies de apoyo califican por la definición DME del § 1861(n); los Grupos 1–3 vienen de los LCD de CMS, no de la ley. Grupo 1: sobrecolchones estáticos, umbral mínimo. Grupo 2: presión alternante y baja pérdida de aire, con criterios de estadiaje o alto riesgo más historial. Grupo 3: solo la cama de aire fluidizado E0194, con estadiaje avanzado, fracaso del cuidado estándar e institucionalización evitada. En todos: el historial contemporáneo de estadiaje, medición y tratamiento es la moneda de la cobertura. California: Medi-Cal y estándares de proveedores DMEPOS.
+
+### 한국어（初译待校）
+
+지지면은 사회보장법 §1861(n)의 DME 정의로 자격을 얻으며 Group 1–3 등급은 법문이 아니라 CMS의 LCD에서 온다. Group 1은 정적 오버레이로 문턱이 가장 낮고, Group 2 교대압·저공기손실 매트리스는 욕창 단계 또는 고위험+병력 기준이 필요하며, Group 3은 공기유동침대 E0194 단독으로 중증 단계·표준치료 실패·시설입원 회피가 모두 필요하다. 전 등급 공통으로 단계·계측·치료 경과의 동시기 기록이 커버리지의 화폐이다. 캘리포니아는 Medi-Cal과 DMEPOS 공급자 기준이 좌표이다.
+
+### Tiếng Việt（初译待校）
+
+Bề mặt hỗ trợ đủ điều kiện theo định nghĩa DME tại § 1861(n); các Nhóm 1–3 đến từ LCD của CMS chứ không phải văn bản luật. Nhóm 1: lớp phủ tĩnh, ngưỡng thấp nhất. Nhóm 2: nệm áp lực luân phiên và thất thoát khí thấp, cần tiêu chí giai đoạn loét hoặc nguy cơ cao kèm tiền sử. Nhóm 3: chỉ giường tầng sôi khí E0194, cần giai đoạn nặng, thất bại chăm sóc chuẩn và tránh nhập viện dài hạn. Mọi nhóm đều lấy hồ sơ đồng thời về giai đoạn, đo đạc và quá trình điều trị làm tiền tệ chi trả. California đi qua Medi-Cal và tiêu chuẩn nhà cung cấp DMEPOS.
+
+### हिन्दी（初译待校）
+
+Support surfaces § 1861(n) की DME परिभाषा से अर्हता पाती हैं; Group 1–3 स्तर CMS के LCD से आते हैं, कानून से नहीं। Group 1: static overlays, न्यूनतम सीमा। Group 2: alternating-pressure व low-air-loss mattresses, जिनके लिए ulcer staging या उच्च-जोखिम+इतिहास कसौटियाँ चाहिए। Group 3: केवल air-fluidized bed E0194, जिसके लिए उन्नत staging, मानक देखभाल की विफलता और संस्थागतकरण से बचाव तीनों चाहिए। सभी स्तरों पर staging, माप व उपचार-क्रम के समकालीन अभिलेख ही coverage की मुद्रा हैं। California में Medi-Cal व DMEPOS आपूर्तिकर्ता मानक निर्देशांक हैं।
