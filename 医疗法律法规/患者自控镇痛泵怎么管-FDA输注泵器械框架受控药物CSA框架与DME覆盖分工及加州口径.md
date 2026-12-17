@@ -59,3 +59,29 @@ California में infusion pharmacy Board of Pharmacy के अधीन ह
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 
 Disclaimer: personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-16 17:55轮）
+
+### 中文核心摘要
+
+PCA 泵没有单行法，靠三层拼图管：器械层，输注泵按 21 C.F.R. § 880.5725 一带归 FDA 医疗器械框架，锁定、限量与报警是器械安全设计，参数由处方者设定；药物层，泵内阿片类等受控物质受联邦 CSA 与 DEA 登记框架约束，不得转借、不得自行续配；给付层，Medicare 按 DME／外部输注泵与居家输注框架分别审泵、药与服务，DME 定义在《社会保障法》第 1861 条 (n) 款，商业计划多以事先授权控量。加州坐标：居家输注药房归 Board of Pharmacy 许可，处方受联邦 CSA 与加州《健康与安全法典》第 11000 条起的州受控物质法双轨约束并查 CURES（第 11165.4 条一带）；自调参数、留存剩余受控药、家属代按按钮，三件都是明确禁区。
+
+### English Core Summary
+
+There is no single PCA statute; three layers govern. Device: infusion pumps sit in FDA's medical-device framework around 21 C.F.R. § 880.5725, with lockouts, limits, and alarms as safety design and parameters set by the prescriber. Drug: opioids and other controlled substances in the pump are governed by the federal CSA and DEA registration — no sharing, no self-refilling. Payment: Medicare reviews pump, drug, and services under its DME / external infusion pump and home-infusion framework, with the DME definition at Social Security Act § 1861(n), and commercial plans rely on prior authorization. California: home infusion pharmacies are licensed by the Board of Pharmacy, prescribing is bound by both the federal CSA and the state controlled-substances law starting at Health and Safety Code § 11000, with CURES checks (around § 11165.4); self-adjusting parameters, keeping leftover controlled medication, and family members pressing the button are all prohibited.
+
+### Español（初译待校）
+
+No hay una ley única de PCA: mandan tres capas. Dispositivo: las bombas de infusión están en el marco de dispositivos médicos de la FDA en torno a 21 C.F.R. § 880.5725, con bloqueos, límites y alarmas como diseño de seguridad y parámetros fijados por el prescriptor. Fármaco: los opioides y demás sustancias controladas de la bomba se rigen por la CSA federal y el registro DEA — no compartir ni rellenar por cuenta propia. Pago: Medicare revisa bomba, fármaco y servicios bajo el marco DME / bomba de infusión externa e infusión domiciliaria, con la definición DME en § 1861(n) de la Ley de Seguridad Social, y los planes comerciales usan autorización previa. California: las farmacias de infusión domiciliaria tienen licencia de la Board of Pharmacy, la prescripción se rige por la CSA federal y la ley estatal de sustancias controladas desde el Código de Salud y Seguridad § 11000, con consulta CURES (en torno a § 11165.4); ajustar parámetros por cuenta propia, guardar el fármaco sobrante o que un familiar pulse el botón están prohibidos. (初译待校)
+
+### 한국어（初译待校）
+
+PCA 전용법은 없고 세 층이 나눠 관할합니다. 기기층: 수액 펌프는 21 C.F.R. §880.5725 일대의 FDA 의료기기 틀에 있고, 잠금·한도·알람은 안전 설계이며 파라미터는 처방자가 정합니다. 약물층: 펌프 안의 아편류 등 통제물질은 연방 CSA와 DEA 등록 틀의 규율을 받으며, 나눠 쓰거나 스스로 재충전할 수 없습니다. 지급층: Medicare는 DME·외부 주입펌프·가정주입 틀로 펌프·약·서비스를 나눠 심사하고, DME 정의는 사회보장법 §1861(n)에 있으며, 상업 플랜은 사전승인으로 조절합니다. 캘리포니아 좌표: 가정주입 약국은 Board of Pharmacy 허가 대상이고, 처방은 연방 CSA와 보건안전법전 §11000 이하의 주 통제물질법 이중 규율을 받으며 CURES 조회(§11165.4 일대)가 적용됩니다. 파라미터 자가 조정, 남은 통제약 보관, 가족의 대리 버튼 누르기는 모두 금지입니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Không có luật riêng cho PCA; ba tầng chia nhau quản. Thiết bị: bơm truyền nằm trong khung thiết bị y tế của FDA quanh 21 C.F.R. § 880.5725, với khóa, giới hạn và báo động là thiết kế an toàn, thông số do người kê đơn đặt. Thuốc: opioid và các chất bị kiểm soát khác trong bơm chịu khung CSA liên bang và đăng ký DEA — không chia sẻ, không tự nạp lại. Thanh toán: Medicare xét bơm, thuốc và dịch vụ theo khung DME / bơm truyền ngoài và truyền tại nhà, định nghĩa DME tại § 1861(n) Đạo luật An sinh Xã hội, và các chương trình thương mại dùng duyệt trước. California: nhà thuốc truyền tại nhà do Board of Pharmacy cấp phép, kê đơn chịu cả CSA liên bang và luật chất bị kiểm soát của bang bắt đầu từ Bộ luật Sức khỏe và An toàn § 11000, kèm tra cứu CURES (quanh § 11165.4); tự chỉnh thông số, giữ lại thuốc kiểm soát còn thừa, hay người nhà nhấn thay nút đều bị cấm. (初译待校)
+
+### हिन्दी（初译待校）
+
+PCA का कोई एकल कानून नहीं है; तीन स्तर शासन करते हैं। उपकरण: infusion pump 21 C.F.R. § 880.5725 के आसपास FDA के चिकित्सा-उपकरण ढाँचे में है, lockout, सीमाएँ और alarm सुरक्षा डिज़ाइन हैं और parameters prescriber तय करता है। दवा: pump में opioid व अन्य नियंत्रित पदार्थ संघीय CSA और DEA पंजीकरण ढाँचे से बँधे हैं — न साझा करना, न स्वयं refill। भुगतान: Medicare pump, दवा और सेवाओं को DME / external infusion pump और home-infusion ढाँचे में अलग-अलग जाँचती है, DME परिभाषा Social Security Act § 1861(n) में है, और वाणिज्यिक योजनाएँ prior authorization का उपयोग करती हैं। California: home infusion pharmacy Board of Pharmacy से licensed है, prescribing संघीय CSA और Health & Safety Code § 11000 से शुरू राज्य controlled-substances कानून दोनों से बँधी है, CURES जाँच (§ 11165.4 के आसपास) सहित; parameter स्वयं बदलना, बची नियंत्रित दवा रखना, और परिवार का button दबाना — तीनों वर्जित हैं। (初译待校)
