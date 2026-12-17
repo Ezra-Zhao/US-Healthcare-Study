@@ -58,3 +58,32 @@ Trẻ em không dùng nguyên START người lớn: JumpSTART, bản nhi khoa, �
 
 *声明：本文为个人学习笔记，不构成医疗建议。处置只到类别层，不写药物剂量。*
 *来源：NREMT 考试框架；START／JumpSTART 公开教学框架；CDC SALT 大规模伤亡分诊指南框架；California Health & Safety Code Division 2.5（§ 1797 et seq.）与 EMSA／LEMSA 公开资料。*
+
+
+---
+
+## 补译增量（2026-12-17 05:55轮）
+
+### 中文核心摘要
+
+START 分诊六语核心摘要：大规模伤亡中目标是「以有限资源救最多的人」。成人 START 先全局分流——能行走者至集合点标绿并二次复评；不能行走者逐人查 RPM（口诀 30-2-can do）：无呼吸先开放气道、仍无呼吸标黑；呼吸 >30/分标红；灌注不过（毛细血管再充盈 >2 秒或无桡动脉搏动）标红；不能服从简单指令标红，能服从标黄。分诊阶段只做开放气道、控制大出血等最少类别干预与挂牌，不在单人身上停留。儿童用 JumpSTART 变体。本增量为六语核心摘要补译，原文未改，不写个体处置参数。
+
+### English
+
+Core summary: in a mass casualty incident the goal is to save the most people with limited resources. Adult START begins with global sorting — everyone who can walk goes to a collection point, is tagged green, and is re-triaged later. Each non-walker is checked with RPM ("30-2-can do"): if apneic, open the airway; still apneic means black. Breathing over 30/min is red; failing perfusion (capillary refill over 2 seconds or no radial pulse) is red; unable to follow simple commands is red; able to follow commands is yellow. During triage only minimal category interventions — airway opening, major-hemorrhage control — plus tagging are performed; do not linger on one patient. Children use the JumpSTART variant. This increment is a six-language core-summary backfill; the original text is unchanged and no individual treatment parameters are given.
+
+### Español（初译待校）
+
+Resumen: en un incidente con múltiples víctimas el objetivo es salvar al mayor número con recursos limitados. START en adultos empieza con la separación global: quienes caminan van al punto de reunión, se marcan verde y se reevalúan después. A cada no caminante se aplica RPM («30-2-can do»): si no respira, abrir la vía aérea; si sigue apneico, negro. Respiración >30/min: rojo; perfusión fallida (relleno capilar >2 s o sin pulso radial): rojo; no sigue órdenes simples: rojo; sí sigue: amarillo. En triaje solo se hacen intervenciones mínimas por categoría — vía aérea, control de hemorragia mayor — y el etiquetado, sin detenerse en un paciente. En niños se usa la variante JumpSTART. Este incremento es una retraducción resumida en seis idiomas; el texto original no se modifica y no se dan parámetros individuales.
+
+### 한국어（初译待校）
+
+핵심 요약: 다중 사상자 사고의 목표는 제한된 자원으로 가장 많은 사람을 살리는 것이다. 성인 START는 전체 분리부터 시작한다. 걸을 수 있는 사람은 집합 지점으로 이동해 녹색으로 표시하고 나중에 재분류한다. 걷지 못하는 사람은 RPM(암기법 「30-2-can do」)으로 확인한다. 무호흡이면 기도를 열고 그래도 무호흡이면 흑색이다. 호흡이 분당 30회를 넘으면 적색, 관류 불합격(모세혈관 재충만 2초 초과 또는 요골 맥박 없음)이면 적색, 간단한 지시를 따르지 못하면 적색, 따르면 황색이다. 분류 단계에서는 기도 개방, 대출혈 통제 같은 최소 범주 처치와 표지 부착만 하고 한 환자에게 머물지 않는다. 소아는 JumpSTART 변형을 쓴다. 본 증량은 6개 언어 핵심 요약 보역이며 원문은 변경하지 않았고 개별 처치 수치는 기재하지 않는다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: trong sự cố nhiều nạn nhân, mục tiêu là cứu được nhiều người nhất với nguồn lực hạn chế. START ở người lớn bắt đầu bằng phân loại toàn cục — ai đi được thì tới điểm tập kết, gắn thẻ xanh và được phân loại lại sau. Mỗi người không đi được được kiểm tra bằng RPM ("30-2-can do"): nếu ngừng thở, mở đường thở; vẫn ngừng thở thì gắn đen. Thở trên 30 lần/phút: đỏ; tưới máu không đạt (thời gian đầy mao mạch trên 2 giây hoặc không có mạch quay): đỏ; không làm theo lệnh đơn giản: đỏ; làm theo được: vàng. Trong giai đoạn phân loại chỉ thực hiện các can thiệp tối thiểu theo nhóm — mở đường thở, kiểm soát chảy máu lớn — cùng gắn thẻ, không dừng lâu ở một bệnh nhân. Trẻ em dùng biến thể JumpSTART. Phần bổ sung này là bản dịch tóm tắt cốt lõi sáu ngôn ngữ; văn bản gốc không thay đổi và không ghi thông số xử trí cá nhân.
+
+### हिन्दी（初译待校）
+
+मूल सारांश: बहु-हताहत घटना में लक्ष्य सीमित संसाधनों से सबसे अधिक लोगों को बचाना है। वयस्क START वैश्विक छँटाई से शुरू होता है — जो चल सकते हैं वे संग्रह-बिंदु पर जाते हैं, हरे रंग से चिह्नित होते हैं और बाद में पुनः वर्गीकृत होते हैं। प्रत्येक न चल सकने वाले की जाँच RPM («30-2-can do») से होती है: श्वास न हो तो वायुमार्ग खोलें; फिर भी श्वास न हो तो काला। श्वास 30/मिनट से अधिक हो तो लाल; परिसंचरण विफल (केशिका पुनर्भरण 2 सेकंड से अधिक या त्रिज्या-नाड़ी अनुपस्थित) हो तो लाल; सरल आदेश न मान सके तो लाल; मान सके तो पीला। वर्गीकरण के दौरान केवल न्यूनतम श्रेणी-हस्तक्षेप — वायुमार्ग खोलना, बड़े रक्तस्राव का नियंत्रण — और टैग लगाना किया जाता है; एक रोगी पर न रुकें। बच्चों के लिए JumpSTART रूपांतर प्रयुक्त होता है। यह वृद्धि छह-भाषा मूल-सारांश पुनःअनुवाद है; मूल पाठ अपरिवर्तित है और कोई व्यक्तिगत उपचार-मान नहीं दिया गया।
