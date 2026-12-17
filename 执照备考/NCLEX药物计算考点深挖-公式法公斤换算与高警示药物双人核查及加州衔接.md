@@ -42,3 +42,25 @@ Với thuốc nguy cơ cao (insulin, heparin, điện giải đậm đặc), đi
 
 
 > 声明：个人学习笔记，不构成法律/税务/医疗建议。／ Disclaimer: personal study notes, not legal/tax/medical advice.
+
+---
+
+## 补译增量（2026-12-17 10:55轮）
+
+### 中文
+核心摘要：药物计算的得分链是「公式法（所需量÷现有量×体积）＋单位先统一＋公斤换算先行」；高警示药物（胰岛素、肝素、浓电解质）必须双人独立核查，不一致即停；儿科题叠加体重与最大剂量上限核查。加州衔接：执照由加州护理局（BRN）发放，计算能力在执照后仍是执业标准，机构双人核查政策优先于个人习惯。
+
+### English
+Core summary: the scoring chain for medication calculation is the formula method (desired ÷ on-hand × volume), units unified first, and kilogram conversion done first; high-alert medications (insulin, heparin, concentrated electrolytes) require an independent double check, and any mismatch stops the process; pediatric items add weight and maximum-dose verification. California: licensure is issued by the Board of Registered Nursing (BRN), calculation competence remains a practice standard after licensure, and employer double-check policy governs over personal habit.
+
+### Español
+Resumen central: la cadena que puntúa en el cálculo de medicamentos es el método de la fórmula (deseado ÷ disponible × volumen), unidades unificadas primero y conversión a kilogramos primero; los medicamentos de alto riesgo (insulina, heparina, electrolitos concentrados) exigen doble verificación independiente, y cualquier discrepancia detiene el proceso; los ítems pediátricos añaden verificación de peso y dosis máxima. California: la licencia la expide la Junta de Enfermería Registrada (BRN), la competencia de cálculo sigue siendo un estándar de práctica tras la licencia y la política institucional de doble verificación prevalece sobre el hábito personal.
+
+### 한국어（初译待校）
+핵심 요약: 약물 계산의 득점 사슬은 공식법(필요량÷보유량×부피), 단위 통일 우선, 킬로그램 환산 우선입니다. 고위험 약물(인슐린, 헤파린, 고농도 전해질)은 독립적 이중 확인이 필요하고 불일치가 있으면 중단합니다. 소아 문항에는 체중과 최대 용량 확인이 더해집니다. 캘리포니아: 면허는 간호국(BRN)이 발급하고, 계산 능력은 면허 후에도 실무 기준이며, 기관의 이중 확인 정책이 개인 습관보다 우선합니다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: chuỗi ghi điểm của tính liều thuốc là phương pháp công thức (liều cần ÷ liều có sẵn × thể tích), thống nhất đơn vị trước và quy đổi sang kilôgam trước; thuốc nguy cơ cao (insulin, heparin, điện giải đậm đặc) đòi hỏi kiểm tra kép độc lập, lệch nhau là dừng; câu nhi khoa cộng thêm kiểm tra cân nặng và liều tối đa. California: giấy phép do Hội đồng Điều dưỡng (BRN) cấp, năng lực tính toán vẫn là chuẩn thực hành sau khi có phép, và chính sách kiểm tra kép của cơ sở làm việc ưu tiên hơn thói quen cá nhân.
+
+### हिन्दी（初译待校）
+मुख्य सारांश: दवा-गणना की अंक-शृंखला है सूत्र विधि (वांछित ÷ उपलब्ध × आयतन), पहले इकाइयाँ एक करें और पहले किलोग्राम रूपांतरण करें; उच्च-सतर्कता औषधियों (इंसुलिन, हेपरिन, सांद्र इलेक्ट्रोलाइट) के लिए स्वतंत्र दोहरी जाँच आवश्यक है, और असंगति पर प्रक्रिया रुकती है; बाल-प्रश्नों में भार व अधिकतम खुराक की जाँच जुड़ती है। कैलिफ़ोर्निया: लाइसेंस Board of Registered Nursing (BRN) जारी करता है, गणना-क्षमता लाइसेंस के बाद भी अभ्यास-मानक है, और नियोक्ता की दोहरी-जाँच नीति व्यक्तिगत आदत से ऊपर है।
