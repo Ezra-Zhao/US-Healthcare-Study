@@ -95,3 +95,10 @@ Khi mặt nạ CPAP không vừa, việc đổi trong khoảng 30 ngày là chí
 
 ### हिन्दी (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
 CPAP मास्क ठीक न बैठे तो लगभग 30 दिनों में बदलाव उपकरण आपूर्तिकर्ता (DME) की नीति है, कोई एकसमान संघीय अधिकार नहीं, इसलिए लौटाने से पहले अवधि की लिखित पुष्टि कर लेना उचित है। मास्क बदलने से मशीन की 13 महीने की सीमित-किराया घड़ी फिर से शुरू नहीं होती; वह प्रारंभिक डिलीवरी से ही चलती रहती है। HCPCS कोड बिलिंग का मार्गदर्शन करते हैं: A7030 पूर्ण-चेहरे वाले मास्क का कोड है, नाक वाले मास्क और नेज़ल पिलो के कोड अलग हैं, और हर घटक का अपना कोड होता है। सामान्य प्रतिस्थापन लय में मास्क और हेडगियर कुछ महीनों में, फ़िल्टर अधिक बार, तथा ट्यूबिंग और वाटर चैंबर लंबे अंतराल पर बदले जाते हैं, हमेशा प्रलेखित चिकित्सीय आवश्यकता और योजना के नियमों के अनुसार। (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
+
+
+## 补译增量（2026-12-16 15:55轮）：English 补齐
+
+### English
+
+Core points: when a CPAP mask does not fit, swapping it within about 30 days is a policy of the equipment supplier (DME), not a uniform federal right, so confirm the deadline in writing before returning anything. Changing the mask does not restart the machine's 13-month capped-rental clock, which keeps counting from the original delivery. HCPCS codes steer the billing: A7030 is the full-face mask, nasal masks and nasal pillows carry different codes, and each component has its own code. The usual replacement rhythm runs to a mask and headgear every few months, filters more often, and tubing and the water chamber at longer intervals, always according to documented medical necessity and the plan's rules. Personal study notes, not medical advice.
