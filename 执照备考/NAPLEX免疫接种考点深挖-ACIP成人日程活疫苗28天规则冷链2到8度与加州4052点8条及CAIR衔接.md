@@ -54,3 +54,27 @@ Dây chuyền lạnh là chủ đề hay thi: bảo quản lạnh 2–8°C, đô
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+---
+
+## 补译增量（2026-12-17 12:55轮）
+
+> 本增量为六语核心摘要补译，原文未改。/ This increment adds a six-language core summary; the original text is unchanged.
+
+### 中文
+本篇考点核心：NAPLEX 免疫以 CDC/ACIP 现行推荐为纲——成人流感每年、Tdap 一次后每 10 年 Td/Tdap、RZV 两剂、肺炎球菌按年龄与风险分层；活疫苗（MMR、水痘、LAIV）孕期与重度免疫抑制禁用，活疫苗之间同日接种或间隔 28 天；接种后观察 15 分钟。加州药师经培训认证后可依《商业与职业法典》第 4052.8 条施打 CDC 推荐疫苗并报告 CAIR。
+
+### English
+Core: NAPLEX immunization follows current CDC/ACIP recommendations — annual adult influenza, one Tdap then Td/Tdap every 10 years, two-dose RZV, and pneumococcal vaccination by age and risk. Live vaccines (MMR, varicella, LAIV) are contraindicated in pregnancy and severe immunosuppression; live vaccines are given the same day or spaced 28 days apart; patients are observed 15 minutes after vaccination. Trained, certified California pharmacists may administer CDC-recommended vaccines under Business and Professions Code § 4052.8 and must report to CAIR.
+
+### Español（初译待校）
+Núcleo: la inmunización del NAPLEX sigue CDC/ACIP: gripe anual, Tdap una vez y Td/Tdap cada 10 años, RZV de dos dosis y neumococo por edad y riesgo. Las vacunas vivas (MMR, varicela, LAIV) están contraindicadas en embarazo e inmunosupresión grave; entre vivas, el mismo día o 28 días de intervalo; observación de 15 minutos. En California, farmacéuticos capacitados administran vacunas recomendadas por los CDC (§ 4052.8) y reportan a CAIR.
+
+### 한국어（初译待校）
+핵심: NAPLEX 면역은 CDC/ACIP 현행 권고를 따릅니다. 성인 독감 매년, Tdap 1회 후 10년마다 Td/Tdap, RZV 2회, 폐렴구균은 연령·위험별. 생백신(MMR, 수두, LAIV)은 임신과 중증 면역억제에서 금기이며 생백신끼리는 같은 날 또는 28일 간격, 접종 후 15분 관찰. 캘리포니아 약사는 교육·인증 후 사업·전문직법 § 4052.8에 따라 CDC 권고 백신을 접종하고 CAIR에 보고합니다.
+
+### Tiếng Việt（初译待校）
+Cốt lõi: tiêm chủng NAPLEX theo khuyến nghị CDC/ACIP hiện hành — cúm hằng năm cho người lớn, Tdap một lần rồi Td/Tdap mỗi 10 năm, RZV hai liều, phế cầu theo tuổi và nguy cơ. Vắc-xin sống (MMR, thủy đậu, LAIV) chống chỉ định khi mang thai và suy giảm miễn dịch nặng; các vắc-xin sống tiêm cùng ngày hoặc cách 28 ngày; theo dõi 15 phút sau tiêm. Dược sĩ California được đào tạo, chứng nhận có thể tiêm vắc-xin CDC khuyến nghị theo § 4052.8 và phải báo cáo CAIR.
+
+### हिन्दी（初译待校）
+सार: NAPLEX टीकाकरण CDC/ACIP की वर्तमान सिफ़ारिशों पर चलता है — वयस्कों में वार्षिक इन्फ़्लूएंज़ा, एक बार Tdap फिर हर 10 वर्ष Td/Tdap, दो-खुराक RZV, और आयु व जोखिम अनुसार न्यूमोकोकल। जीवित टीके (MMR, वैरिसेला, LAIV) गर्भावस्था और गंभीर प्रतिरक्षा-दमन में वर्जित हैं; जीवित टीके उसी दिन या 28 दिन अंतर पर; टीके के बाद 15 मिनट निगरानी। कैलिफ़ोर्निया के प्रशिक्षित, प्रमाणित फार्मासिस्ट § 4052.8 के तहत CDC-अनुशंसित टीके दे सकते हैं और CAIR को रिपोर्ट करते हैं।
