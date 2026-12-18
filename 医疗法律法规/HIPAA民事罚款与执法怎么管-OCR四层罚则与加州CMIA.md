@@ -162,6 +162,18 @@ Nguồn: các trang thi hành HIPAA chính thức của Văn phòng Dân quyền
 
 ## 补译增量（2026-11-16 00:55 轮）
 
+### English
+
+Supplement 1 — This article's position and the division of labor within this repository: the Chinese preamble pins this article down as the enforcement-penalty specialty piece in the medical-law area. In this repository, the HIPAA overview covers rights, the breach-notification article covers notification, and the ransomware and security-rule articles cover characterizing the incident, but there had never been a dedicated article on how much is actually fined after a violation, by what culpability the tier is set, who imposes it, and what separate litigation channel California's medical confidentiality law opens. This article fills exactly that gap. The earlier English text lacked this positioning statement, which is now added.
+
+Supplement 2 — Sources and number discipline in the preamble: the Chinese preamble fixes the sources as follows — on the federal side, 45 C.F.R. § 160.404 (penalty structure), § 160.408 (factors considered in setting the tier), §§ 164.404 to 164.408 and their neighborhood (breach notification), and the official enforcement pages of HHS's Office for Civil Rights (OCR); on the California side, the CMIA beginning at Civil Code section 56. The dollar amounts for each year are adjusted annually for inflation and sit in the table around § 102.3, so this article writes only the structure and the framework of the original statutory amounts, does not pin down specific figures, and directs the reader to check OCR's current table when a number is needed. The preamble of the earlier English text lacked this discipline, which is now added.
+
+### Español (初译待校)
+
+Suplemento 1 — La posición de este artículo y el reparto de trabajo dentro de este repositorio: el preámbulo chino fija este artículo como la pieza especializada en sanciones de ejecución dentro del área del derecho médico. En este repositorio, la visión general de HIPAA se ocupa de los derechos, el artículo de notificación de filtraciones se ocupa de la notificación, y los artículos sobre ransomware y la regla de seguridad se ocupan de la caracterización del incidente, pero nunca había habido un artículo dedicado a cuánto se multa en realidad tras una infracción, según qué culpabilidad se fija el nivel, quién lo impone y qué canal de litigio separado abre la ley de confidencialidad médica de California. Este artículo llena exactamente ese hueco. El texto español anterior carecía de esta explicación de posición, que ahora se añade. (初译待校)
+
+Suplemento 2 — Fuentes y disciplina de cifras en el preámbulo: el preámbulo chino fija las fuentes así: por el lado federal, 45 C.F.R. § 160.404 (estructura de multas), § 160.408 (factores que se consideran al fijar el nivel), §§ 164.404 a 164.408 y su entorno (notificación de filtraciones) y las páginas oficiales de ejecución de la Oficina de Derechos Civiles (OCR) del HHS; por el lado de California, la CMIA a partir de la sección 56 del Código Civil. Los montos en dólares de cada año se ajustan anualmente por inflación y figuran en la tabla situada en torno al § 102.3, por lo que este artículo solo escribe la estructura y el marco de los montos legales originales, no fija cifras concretas, e indica al lector que consulte la tabla vigente de la OCR cuando necesite un número. El preámbulo del texto español anterior carecía de esta disciplina, que ahora se añade. (初译待校)
+
 ### 한국어 (初译待校)
 
 보충 1 — 이 글의 위치와 저장소 안 분업: 중국어 머리말은 이 글이 의료 법률 분야의 집행 벌칙 전문 글이라고 못 박습니다. 이 저장소의 HIPAA 총론은 권리를, 유출 통지 글은 통지를, 랜섬웨어와 보안 규칙 글은 사건의 성격을 각각 맡고 있어, 위반 뒤에 실제로 얼마를 물리는지, 어떤 과실로 층이 정해지는지, 누가 부과하는지, 캘리포니아의 의료 비밀법이 여는 별도의 소송 통로는 무엇인지를 맡은 전용 글이 없었습니다. 이 글이 바로 그 빈칸을 메웁니다. 기존 한국어 본문에는 이 위치 설명이 없어 보탭니다. (初译待校)
