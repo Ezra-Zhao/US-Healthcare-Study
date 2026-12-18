@@ -94,3 +94,24 @@ Tóm tắt cốt lõi tiếng Việt: Vật tư lọc màng bụng không đi th
 हिन्दी मूल सारांश: पेरिटोनियल डायलिसिस सामग्री सामान्य DME की तरह टुकड़ों में नहीं खरीदी जाती; वह सामाजिक सुरक्षा अधिनियम की धारा 1881 के ESRD-विशेष लाभ से जाती है। पात्रता स्वयं ESRD से बनती है, द्रव व सामग्री सिद्धांततः प्रमाणित डायलिसिस सुविधा के माध्यम से बंडल के रूप में दी व बिल की जाती है, और 42 C.F.R. § 410.52 घरेलू डायलिसिस की सामग्री व सहायता सेवाएँ संभालता है। प्रक्रिया का आधार प्रशिक्षण है: घरेलू चिकित्सा प्रमाणित सुविधा में घरेलू डायलिसिस प्रशिक्षण पूरा होने के बाद ही शुरू होती है; सुविधा चिकित्सक के आदेश अनुसार डिलीवरी तय करती है और रोगी मासिक रूप से वस्तुएँ व मात्रा जाँचकर हस्ताक्षरित रसीदें रखता है। पर्याप्तता व प्रयोगशाला जाँच सुविधा में पुनः आँकी जाती है, मात्रा केवल नेफ़्रोलॉजी टीम आदेश बदलकर बदलती है। लाल-झंडे उसी दिन बताए जाते हैं — धुँधला बहिर्वाह, पेट दर्द, बुख़ार, या निकास-स्थल पर लाली व रिसाव। कैलिफ़ोर्निया में सुविधाएँ CDPH दीर्घकालिक डायलिसिस क्लिनिक लाइसेंस के तहत चलती हैं, और अंतर-राज्य स्थानांतरण में पुरानी डिलीवरी रोकने से पहले नई सुविधा जोड़ी जाती है। (初译待校)
 
 声明：个人学习笔记，不构成医疗建议。Disclaimer: personal study notes, not medical advice.
+
+
+## 补译增量（2026-12-17 15:55轮）
+
+### 中文核心摘要
+本篇核心摘要：终末期肾病（ESRD）患者选择腹膜透析（PD）后，用品获取走 Medicare ESRD 专项给付通道——先完成居家培训（由透析机构提供并计入专项支付），再由机构或指定供应商按月配送透析液、管路与辅料，续供节奏跟着处方与库存走，不是一次性自购。流程要点：确认 ESRD 资格与给付生效日、培训结业记录、每月用量盘点与提前续订、感染等异常先联系透析团队。加州口径：Medi-Cal 对 ESRD 相关用品另有州计划规则，与 Medicare 双轨时以主支付方为准逐项核对。
+
+### English（Core Summary）
+Core summary: after an ESRD patient chooses peritoneal dialysis (PD), supplies flow through the Medicare ESRD payment channel — home training first (provided by the dialysis facility and bundled into the ESRD payment), then monthly delivery of dialysate, tubing, and ancillary supplies by the facility or its supplier, refilled against the prescription and on-hand stock rather than one-off self-purchase. Key steps: confirm ESRD entitlement and effective dates, keep the training-completion record, reconcile monthly usage and reorder early, and contact the dialysis team first for problems such as suspected infection. California: Medi-Cal applies its own state-plan rules to ESRD supplies, so dual-coverage cases are checked payer by payer.
+
+### Español（初译待校）
+Resumen central: cuando un paciente con enfermedad renal terminal (ESRD) elige diálisis peritoneal (PD), los suministros fluyen por el canal de pago ESRD de Medicare: primero la capacitación en casa (a cargo del centro de diálisis e incluida en el pago ESRD) y luego la entrega mensual de dializado, tubos y materiales por el centro o su proveedor, repuesta según la prescripción y el inventario, no como compra única. Pasos clave: confirmar la elegibilidad ESRD y fechas de vigencia, guardar el registro de capacitación, conciliar el uso mensual y reordenar con anticipación, y contactar primero al equipo de diálisis ante problemas como sospecha de infección. California: Medi-Cal aplica sus propias reglas estatales a los suministros ESRD; con doble cobertura se verifica pagador por pagador. (初译待校)
+
+### 한국어（初译待校）
+핵심 요약: 말기신부전(ESRD) 환자가 복막투석(PD)을 선택하면 용품은 Medicare ESRD 전용 급여 경로로 흐릅니다. 먼저 투석 기관이 제공하는 재택 교육(ESRD 지급에 포함)을 마치고, 이후 기관이나 지정 공급업체가 처방과 재고에 맞춰 투석액·튜브·부속 용품을 매월 배송하며 일회성 자가 구매가 아닙니다. 핵심 단계: ESRD 자격과 발효일 확인, 교육 수료 기록 보관, 월 사용량 점검과 조기 재주문, 감염 의심 등 이상 시 투석 팀에 먼저 연락. 캘리포니아: Medi-Cal은 ESRD 용품에 주 계획 규칙을 적용하므로 이중 보장 시 지급자별로 확인합니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: khi bệnh nhân suy thận giai đoạn cuối (ESRD) chọn lọc màng bụng (PD), vật tư đi qua kênh thanh toán ESRD của Medicare — trước hết là đào tạo tại nhà (do cơ sở lọc máu cung cấp và gộp trong khoản trả ESRD), rồi giao hàng tháng dịch lọc, dây truyền và vật tư phụ bởi cơ sở hoặc nhà cung cấp, bổ sung theo đơn và tồn kho chứ không phải tự mua một lần. Các bước chính: xác nhận quyền ESRD và ngày hiệu lực, giữ hồ sơ hoàn thành đào tạo, đối chiếu mức dùng hàng tháng và đặt lại sớm, liên hệ đội lọc máu trước khi có vấn đề như nghi nhiễm trùng. California: Medi-Cal có quy tắc kế hoạch bang riêng cho vật tư ESRD, trường hợp hai lớp bảo hiểm kiểm tra theo từng bên chi trả. (初译待校)
+
+### हिन्दी（初译待校）
+मुख्य सारांश: ESRD रोगी द्वारा पेरिटोनियल डायलिसिस (PD) चुनने पर आपूर्ति Medicare ESRD भुगतान मार्ग से मिलती है — पहले घर पर प्रशिक्षण (डायलिसिस सुविधा द्वारा, ESRD भुगतान में सम्मिलित), फिर सुविधा या उसके आपूर्तिकर्ता द्वारा डायलिसेट, ट्यूबिंग और सहायक सामग्री की मासिक सुपुर्दगी, जो पर्चे और स्टॉक के अनुसार होती है, एकबारगी स्व-खरीद नहीं। मुख्य चरण: ESRD पात्रता व प्रभावी तिथि की पुष्टि, प्रशिक्षण-पूर्णता रिकॉर्ड, मासिक उपयोग का मिलान व समय पर पुनः ऑर्डर, और संक्रमण जैसी समस्या पर पहले डायलिसिस टीम से संपर्क। कैलिफ़ोर्निया: Medi-Cal ESRD आपूर्ति पर अपने राज्य-योजना नियम लगाता है, इसलिए दोहरे कवरेज में भुगतानकर्ता अनुसार जाँचें। (初译待校)
