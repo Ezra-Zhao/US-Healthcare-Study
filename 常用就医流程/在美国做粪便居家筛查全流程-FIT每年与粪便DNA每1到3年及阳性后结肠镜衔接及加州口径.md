@@ -57,3 +57,32 @@ Ba việc khép kín lộ trình: gửi lại bộ kit trong hạn hiệu lực 
 USPSTF《结直肠癌筛查建议声明》（2021 年，JAMA 2021;325(19):1965-1977）；ACA／《公共卫生服务法》第 2713 条（42 U.S.C. § 300gg-13）与 2022 年三部门 FAQ；42 C.F.R. § 410.37（Medicare 结直肠癌筛查覆盖）；FDA 对 Cologuard 的批准（2014 年）；加州《健康与安全法典》第 1367.668 条、《保险法典》第 10123.207 条（AB 342，2021 年）。
 
 > 声明：本文为个人学习笔记，不构成医疗建议。具体筛查路径选择请与 PCP 或消化科医生商定。
+
+
+---
+
+## 补译增量（2026-12-17 16:55轮）
+
+### 中文核心摘要
+
+粪便居家筛查路径：FIT 每年一次、粪便 DNA 每 1–3 年一次，免肠道准备与镇静；USPSTF 2021 年建议 50–75 岁筛查为 A 级、45–49 岁为 B 级、76–85 岁为 C 级选择性提供；此路径只适用于无症状、平均风险人群，高风险与有症状者直接走结肠镜或诊断性检查。阳性不等于癌症，但必须做跟进结肠镜收尾，绝不用重复粪便检测「再确认」。费用上，ACA／《公共卫生服务法》第 2713 条（42 U.S.C. § 300gg-13）要求 A、B 级预防服务零自付，跟进结肠镜按筛查组成部分处理；加州《健康与安全法典》第 1367.668 条与《保险法典》第 10123.207 条（AB 342）同口径要求零自付。本增量为六语核心摘要补译，原文未改动。
+
+### English
+
+Home stool screening runs on an annual FIT or a stool DNA test every 1–3 years, with no bowel prep or sedation. Under USPSTF 2021, screening is Grade A at ages 50–75, Grade B at 45–49, and Grade C (selective) at 76–85, and this route is only for asymptomatic, average-risk people; higher-risk or symptomatic patients go straight to colonoscopy or diagnostic testing. A positive result is not cancer, but it must be closed out with a follow-up colonoscopy — never "re-checked" by repeating the stool test. On cost, ACA / Public Health Service Act § 2713 (42 U.S.C. § 300gg-13) requires zero cost sharing for Grade A and B preventive services, with the follow-up colonoscopy treated as part of screening; California Health and Safety Code § 1367.668 and Insurance Code § 10123.207 (AB 342) require the same. This increment is a six-language core-summary backfill; the original text is unchanged.
+
+### Español（初译待校）
+
+El cribado domiciliario con heces funciona con FIT anual o ADN en heces cada 1–3 años, sin preparación intestinal ni sedación. Según USPSTF 2021, el cribado es grado A de 50 a 75 años, grado B de 45 a 49 y grado C (selectivo) de 76 a 85, y esta vía es solo para personas asintomáticas de riesgo promedio; el riesgo alto o los síntomas van directos a colonoscopia o estudio diagnóstico. Un positivo no es cáncer, pero exige colonoscopia de seguimiento para cerrar el proceso, nunca una repetición de la prueba de heces. En costos, la sección 2713 de la ACA (42 U.S.C. § 300gg-13) exige costo compartido cero para los servicios preventivos de grado A y B, y California lo replica en el Código de Salud y Seguridad § 1367.668 y el Código de Seguros § 10123.207 (AB 342). Este incremento es una retraducción resumida en seis idiomas; el texto original no se modifica. （初译待校）
+
+### 한국어（初译待校）
+
+가정 대변 선별은 매년 FIT 또는 1–3년마다 대변 DNA 검사로 진행되며 장 정결이나 진정이 필요 없다. USPSTF 2021 기준 50–75세는 A등급, 45–49세는 B등급, 76–85세는 C등급(선택적)이며, 이 경로는 무증상 평균 위험군 전용이다. 고위험군이나 증상이 있으면 바로 대장내시경이나 진단 검사로 간다. 양성은 암이 아니지만 반드시 추적 대장내시경으로 마무리해야 하며, 대변 검사를 반복해 '재확인'해서는 안 된다. 비용은 ACA／공중보건서비스법 제2713조(42 U.S.C. § 300gg-13)에 따라 A·B등급 예방 서비스가 본인부담 없고, 캘리포니아 건강안전법 § 1367.668과 보험법 § 10123.207(AB 342)도 같은 기준이다. 본 증량은 6개 언어 핵심 요약 보역이며 원문은 변경하지 않았다. （초역 대기 중 / 初译待校）
+
+### Tiếng Việt（初译待校）
+
+Sàng lọc tại nhà bằng phân dùng FIT mỗi năm hoặc DNA trong phân mỗi 1–3 năm, không cần chuẩn bị ruột hay an thần. Theo USPSTF 2021, sàng lọc là hạng A ở tuổi 50–75, hạng B ở 45–49 và hạng C (chọn lọc) ở 76–85, và lộ trình này chỉ dành cho người không triệu chứng, nguy cơ trung bình; nguy cơ cao hoặc có triệu chứng thì đi thẳng tới nội soi đại tràng hoặc xét nghiệm chẩn đoán. Kết quả dương tính không có nghĩa là ung thư, nhưng bắt buộc nội soi theo dõi để khép kín quy trình, tuyệt đối không «kiểm tra lại» bằng cách lặp lại xét nghiệm phân. Về chi phí, Mục 2713 ACA (42 U.S.C. § 300gg-13) yêu cầu không chia sẻ chi phí cho dịch vụ dự phòng hạng A và B; California áp dụng cùng chuẩn tại Bộ luật Sức khỏe và An toàn § 1367.668 và Bộ luật Bảo hiểm § 10123.207 (AB 342). Phần bổ sung này là bản dịch tóm tắt cốt lõi sáu ngôn ngữ; văn bản gốc không thay đổi. （初译待校）
+
+### हिन्दी（初译待校）
+
+घरेलू मल-स्क्रीनिंग का मार्ग है: हर वर्ष FIT या हर 1–3 वर्ष stool DNA, बिना bowel prep और बिना sedation के। USPSTF 2021 के अनुसार 50–75 वर्ष में स्क्रीनिंग grade A, 45–49 में grade B और 76–85 में grade C (चुनिंदा) है, और यह मार्ग केवल लक्षण-रहित, औसत-जोखिम लोगों के लिए है; उच्च-जोखिम या लक्षण वाले लोग सीधे colonoscopy या diagnostic जाँच की ओर जाते हैं। Positive परिणाम का अर्थ cancer नहीं है, परंतु प्रक्रिया को follow-up colonoscopy से ही बंद करना अनिवार्य है — मल-जाँच दोहराकर «पुनः पुष्टि» कभी न करें। लागत पर, ACA धारा 2713 (42 U.S.C. § 300gg-13) grade A व B निवारक सेवाओं के लिए शून्य लागत-साझेदारी माँगती है, और California में Health and Safety Code § 1367.668 तथा Insurance Code § 10123.207 (AB 342) यही मानक लागू करते हैं। यह वृद्धि छह-भाषा मूल-सारांश पूरक अनुवाद है; मूल पाठ अपरिवर्तित है। （初译待校）
