@@ -62,3 +62,29 @@ CMS CY2020 与 CY2021 OPPS／ASC 最终规则（CPT 27447 移出 IPO 清单、�
 > 안내: 개인 학습 노트이며 의료·법률 조언이 아닙니다.（初译待校）
 > Lưu ý: Ghi chú học tập cá nhân; không phải tư vấn y tế hay pháp lý.（初译待校）
 > सूचना: व्यक्तिगत अध्ययन नोट; चिकित्सा या कानूनी सलाह नहीं।（初译待校）
+
+## 补译增量（2026-12-18 02:55轮）
+
+### 中文核心摘要
+
+全膝关节置换（CPT 27447）的给付先看场地定性：住院身份走 Part A（IPPS 打包），医院门诊部或门诊手术中心走 Part B（OPPS／ASC 支付），自付结构不同、不可混算。27447 经 CMS CY2018 规则（CMS-1678-FC）自 2018 年 1 月 1 日起移出仅限住院（IPO）清单、经 CY2020 规则（CMS-1717-FC）自 2020 年起进入 ASC 覆盖手术清单（更正注：原文第一节所记 CY2020／CY2021 与 2021 年移出，以本注的 CMS 规则年份为准）；移出只是取消「必须住院」，不创设「必须门诊」，个案仍按医疗必要性判定。捆绑支付的 CJR 模式已于 2024 年 12 月 31 日结束，现行质量与支付安排按当期 CMS 规则与计划合同核对（以现行口径为准）。
+
+### English Core Summary
+
+Payment for total knee arthroplasty (CPT 27447) turns first on site of service: inpatient status pays under Part A (IPPS bundle), while a hospital outpatient department or ambulatory surgical center pays under Part B (OPPS/ASC), with different, non-blendable cost-sharing. CMS removed 27447 from the Inpatient Only list effective January 1, 2018 (CY2018 rule, CMS-1678-FC) and placed it on the ASC Covered Procedures List effective 2020 (CY2020 rule, CMS-1717-FC) (correction note: these CMS rule years supersede the CY2020/CY2021 and 2021 dating in section one above); removal lifts a 'must be inpatient' constraint without creating a 'must be outpatient' duty — admission still follows individual medical necessity. The CJR bundled-payment model ended on December 31, 2024; current quality and payment arrangements follow current CMS rules and plan contracts (verify against the rules in force).
+
+### Español（初译待校）
+
+El pago de la artroplastia total de rodilla (CPT 27447) depende primero del lugar: con ingreso va por la Parte A (paquete IPPS) y en departamento ambulatorio o ASC por la Parte B (OPPS/ASC), con copagos distintos y no mezclables. CMS retiró el 27447 de la lista Inpatient Only con efecto el 1 de enero de 2018 (regla CY2018, CMS-1678-FC) y lo incluyó en la lista de procedimientos cubiertos en ASC en 2020 (regla CY2020, CMS-1717-FC) (nota de corrección sobre las fechas de la sección primera); salir de la lista elimina el «debe ser hospitalario», no crea un «debe ser ambulatorio»: manda la necesidad médica del caso. El modelo de pago agrupado CJR terminó el 31 de diciembre de 2024; rigen las reglas CMS y los contratos vigentes.
+
+### 한국어（初译待校）
+
+전슬관절치환술(CPT 27447)의 지급은 먼저 장소 성격으로 갈립니다. 입원이면 Part A(IPPS 묶음), 병원 외래부나 외래수술센터(ASC)면 Part B(OPPS/ASC)로 가고 본인부담 구조가 달라 섞어 계산할 수 없습니다. CMS는 CY2018 규칙(CMS-1678-FC)으로 27447을 2018년 1월 1일부터 Inpatient Only 목록에서 제외하고 CY2020 규칙(CMS-1717-FC)으로 2020년 ASC 보장 수술 목록에 넣었습니다(위 첫 절의 연도 표기에 대한 정정 주). 목록 제외는 '반드시 입원'의 해제를 뜻할 뿐 '반드시 외래'를 만들지 않으며 입원은 개별 의료 필요성으로 정합니다. 묶음지급 CJR 모델은 2024년 12월 31일 종료됐고, 현행 품질·지급 체계는 현행 CMS 규칙과 플랜 계약으로 확인합니다.
+
+### Tiếng Việt（初译待校）
+
+Chi trả thay khớp gối toàn phần (CPT 27447) trước hết theo địa điểm: nội trú đi Part A (gói IPPS), khoa ngoại trú bệnh viện hoặc trung tâm phẫu thuật ngoại trú (ASC) đi Part B (OPPS/ASC), cơ cấu đồng chi trả khác nhau và không trộn lẫn. CMS đã đưa 27447 ra khỏi danh sách Inpatient Only từ ngày 1 tháng 1 năm 2018 (quy tắc CY2018, CMS-1678-FC) và đưa vào danh sách thủ thuật được chi trả tại ASC từ năm 2020 (quy tắc CY2020, CMS-1717-FC) (ghi chú đính chính về niên đại ở phần một phía trên); rời danh sách chỉ bỏ ràng buộc 'phải nội trú', không tạo nghĩa vụ 'phải ngoại trú' — nhập viện vẫn theo nhu cầu y tế từng ca. Mô hình thanh toán gộp CJR đã kết thúc vào ngày 31 tháng 12 năm 2024; sắp xếp hiện hành theo quy tắc CMS và hợp đồng chương trình hiện hành.
+
+### हिन्दी（初译待校）
+
+संपूर्ण घुटना प्रतिस्थापन (CPT 27447) का भुगतान पहले स्थल-परिभाषा से तय होता है: भर्ती स्थिति में Part A (IPPS बंडल), अस्पताल बाह्य-रोगी विभाग या ASC में Part B (OPPS/ASC), लागत-साझेदारी भिन्न व अमिश्रणीय। CMS ने CY2018 नियम (CMS-1678-FC) से 27447 को 1 जनवरी 2018 से Inpatient Only सूची से हटाया और CY2020 नियम (CMS-1717-FC) से 2020 में ASC Covered Procedures List में रखा (ऊपर प्रथम खंड की तिथियों पर शुद्धि-टिप्पणी); हटना 'अनिवार्य भर्ती' का अंत है, 'अनिवार्य बाह्य-रोगी' नहीं — भर्ती व्यक्तिगत चिकित्सीय आवश्यकता से तय होती है। CJR बंडल-भुगतान मॉडल 31 दिसंबर 2024 को समाप्त हो चुका है; वर्तमान व्यवस्था वर्तमान CMS नियमों व योजना-अनुबंधों से सत्यापित करें।
