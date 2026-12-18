@@ -65,3 +65,31 @@ AMDUCA (1994) ने § 512(a)(4)–(5) में **ऑफ़-लेबल उ�
 ---
 
 *声明：本文为个人学习笔记，不构成法律、税务或医疗建议。*
+
+---
+
+## 补译增量（2026-12-17 20:55轮）
+
+### 中文核心摘要
+
+动物药联邦监管在 FDA 兽药中心（CVM）：FDCA 第 512 条（21 U.S.C. § 360b）设 NADA/ANADA 审批轨，食用动物另看人体食品安全与休药期；1994 年 AMDUCA 只在持照兽医、有效 VCPR、治疗目的、不走饲料途径且守 21 C.F.R. Part 530 禁用清单的条件下为超说明书使用开口；加州兽医发照归兽医医学委员会（《商业与职业法典》第 4800 条起），州法不免除联邦审批层。本段为六语核心摘要，原文只增不删。
+
+### English Core Summary
+
+Federal animal-drug regulation sits with FDA's Center for Veterinary Medicine (CVM): FDCA section 512 (21 U.S.C. § 360b) creates the NADA/ANADA approval track, with human food-safety assessment and withdrawal periods for food-producing animals. AMDUCA (1994) allows extralabel use only through a licensed veterinarian within a valid VCPR, for therapeutic purposes, never in feed, and never for drugs prohibited in 21 C.F.R. Part 530. In California, veterinary licensure sits with the Veterinary Medical Board (Business and Professions Code section 4800 et seq.); state law does not displace the federal approval layer.
+
+### Español（初译待校）
+
+La regulación federal de medicamentos animales corresponde al CVM de la FDA: la sección 512 de la FDCA (21 U.S.C. § 360b) crea la vía NADA/ANADA, con evaluación de seguridad alimentaria humana y períodos de retiro en animales de consumo. AMDUCA (1994) permite el uso fuera de etiqueta solo con veterinario licenciado, dentro de una VCPR válida, con fines terapéuticos, nunca en piensos y nunca con fármacos prohibidos en 21 CFR Parte 530. En California licencia la Junta Médica Veterinaria (§ 4800 y ss.); la ley estatal no desplaza la capa federal. (初译待校)
+
+### 한국어（初译待校）
+
+동물약 연방 규제는 FDA 수의약품센터(CVM)가 맡습니다. FDCA 제512조(21 U.S.C. § 360b)가 NADA/ANADA 승인 트랙을 만들고, 식용 동물에서는 인체 식품 안전성과 휴약기간을 봅니다. 1994년 AMDUCA는 면허 수의사가 유효한 VCPR 안에서 치료 목적으로만, 사료 경로 없이, 그리고 21 CFR Part 530 금지 약물을 쓰지 않는 조건에서만 허가 외 사용을 허용합니다. 캘리포니아 면허는 수의학위원회(사업·직업법 제4800조 이하)가 맡으며 주법이 연방 승인 층위를 대체하지 않습니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Quản lý thuốc thú y cấp liên bang thuộc Trung tâm Thuốc thú y (CVM) của FDA: mục 512 FDCA (21 U.S.C. § 360b) lập đường phê duyệt NADA/ANADA, với đánh giá an toàn thực phẩm cho người và thời gian ngừng thuốc ở động vật làm thực phẩm. AMDUCA (1994) chỉ cho phép dùng ngoài nhãn qua bác sĩ thú y có giấy phép, trong VCPR hợp lệ, vì mục đích điều trị, không qua thức ăn và không dùng thuốc bị cấm trong 21 C.F.R. Part 530. Tại California, cấp phép do Veterinary Medical Board phụ trách (§ 4800 trở đi); luật bang không thay thế tầng phê duyệt liên bang. (初译待校)
+
+### हिन्दी（初译待校）
+
+पशु-दवाओं का संघीय नियमन FDA के Center for Veterinary Medicine (CVM) के पास है: FDCA धारा 512 (21 U.S.C. § 360b) NADA/ANADA अनुमोदन मार्ग बनाती है, और खाद्य-उत्पादक पशुओं में मानव खाद्य-सुरक्षा मूल्यांकन व withdrawal period देखा जाता है। AMDUCA (1994) extralabel उपयोग केवल licensed पशु-चिकित्सक द्वारा, वैध VCPR के भीतर, चिकित्सीय उद्देश्य से, feed मार्ग के बिना, और 21 C.F.R. Part 530 में निषिद्ध दवाओं के बिना ही अनुमति देता है। कैलिफ़ोर्निया में license Veterinary Medical Board (§ 4800 इत्यादि) देती है; राज्य-कानून संघीय अनुमोदन परत को नहीं हटाता। (初译待校)
