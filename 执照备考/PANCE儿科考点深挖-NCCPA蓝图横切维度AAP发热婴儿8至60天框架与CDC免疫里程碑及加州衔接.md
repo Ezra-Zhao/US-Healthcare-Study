@@ -59,3 +59,31 @@ Nửa còn lại của câu hỏi nhi nằm ở phòng khám: lịch tiêm chủ
 声明：本文为个人学习笔记，不构成医疗建议；具体事项请咨询持牌专业人士。
 
 Disclaimer: personal study notes only; not medical advice.
+
+---
+
+## 补译增量（2026-12-17 21:55轮）
+
+### 中文核心摘要
+
+PANCE 儿科是横切维度：同一发热按月龄变式判读。AAP 2021 指南管外观良好的 8–60 天发热婴儿，分 8–21／22–28／29–60 天三带，尿培养须导尿或耻骨上穿刺取样、尿袋标本不能作数，中毒貌等情形不走此线。另一半在门诊：CDC 免疫时间表按月龄对表、漏种走补种不重头，CDC 里程碑核查表（2022 修订）每项代表同龄儿童至少约 75% 能做到、技能倒退在任何年龄都是红旗。加州 PA 由 Physician Assistant Board 依《商业与职业法典》第 3500 条起监管。本篇不写药物剂量。
+
+### English Core Summary
+
+Pediatrics on the PANCE is cross-cutting: the same fever reads differently by age in days. The AAP 2021 guideline covers well-appearing febrile infants 8–60 days in three bands (8–21, 22–28, 29–60 days); urine culture must be obtained by catheterization or suprapubic aspiration — a bagged specimen does not count — and a toxic appearance takes the infant off this pathway. The other half is outpatient: read the CDC immunization schedule by age, catch up missed doses rather than restarting, and use the CDC milestone checklists (2022 revision), where each milestone is what at least about 75% of children that age can do and loss of skills at any age is a red flag. California PAs are regulated by the Physician Assistant Board under Business & Professions Code § 3500 et seq. No drug doses.
+
+### Español（初译待校）
+
+La pediatría en el PANCE es transversal: la misma fiebre se lee distinto según la edad en días. La guía AAP 2021 cubre lactantes febriles de buen aspecto de 8 a 60 días en tres franjas (8–21, 22–28, 29–60 días); el urocultivo debe obtenerse por sonda o punción suprapúbica — la orina de bolsa no sirve — y el aspecto tóxico saca al lactante de esta vía. La otra mitad es ambulatoria: calendario CDC por edad, recuperación sin reiniciar, e hitos CDC (revisión 2022) fijados en lo que al menos ~75 % de los niños de esa edad puede hacer; perder habilidades a cualquier edad es señal de alarma. El PA de California se regula por el Physician Assistant Board (Bus. & Prof. Code § 3500 y ss.). Sin dosis. (初译待校)
+
+### 한국어（初译待校）
+
+PANCE 소아 의학은 횡단 주제입니다. 같은 발열도 일령에 따라 판독이 달라집니다. AAP 2021 지침은 겉보기에 양호한 생후 8–60일 발열 영아를 세 구간(8–21, 22–28, 29–60일)으로 나누며, 요 배양은 도뇨 또는 치골상부 천자로 얻어야 하고 소변 백 검체는 쓸 수 없으며, 중독 양상은 이 경로에서 제외됩니다. 나머지 절반은 외래입니다. CDC 접종 일정은 월령 대조, 누락분은 재시작이 아닌 catch-up, CDC 이정표(2022 개정)는 같은 연령 아동의 최소 약 75%가 할 수 있는 수준이며 어느 연령에서든 기술 퇴행은 적신호입니다. 캘리포니아 PA는 Physician Assistant Board가 Bus. & Prof. Code §3500 이하로 규율합니다. 용량은 쓰지 않습니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Nhi khoa trong PANCE mang tính xuyên suốt: cùng một cơn sốt nhưng đọc khác nhau theo tuổi tính bằng ngày. Hướng dẫn AAP 2021 áp dụng cho trẻ sốt vẻ ngoài khỏe mạnh 8–60 ngày theo ba dải (8–21, 22–28, 29–60 ngày); cấy nước tiểu phải lấy qua thông tiểu hoặc chọc trên xương mu — mẫu hứng túi không dùng được — và vẻ ngoài nhiễm độc loại khỏi lộ trình này. Nửa còn lại ở phòng khám: đối chiếu lịch tiêm CDC theo tuổi, tiêm bù chứ không làm lại, và bảng mốc phát triển CDC (sửa đổi 2022) đặt mỗi mốc ở mức ít nhất khoảng 75% trẻ cùng tuổi làm được; mất kỹ năng ở bất kỳ tuổi nào là dấu hiệu đỏ. PA California chịu quản lý của Physician Assistant Board theo Bus. & Prof. Code § 3500 trở đi. Không ghi liều thuốc. (初译待校)
+
+### हिन्दी（初译待校）
+
+PANCE में pediatrics cross-cutting है: वही बुख़ार दिनों की आयु के अनुसार अलग पढ़ा जाता है। AAP 2021 guideline दिखने में स्वस्थ 8–60 दिन के बुख़ार वाले शिशुओं को तीन पट्टियों (8–21, 22–28, 29–60 दिन) में बाँटती है; urine culture catheterization या suprapubic aspiration से ही लेना है — bag specimen नहीं चलेगा — और toxic रूप इस मार्ग से बाहर है। दूसरा आधा clinic में है: CDC टीकाकरण अनुसूची आयु से मिलाएँ, छूटी खुराकें catch-up से जोड़ें, फिर से शुरू न करें, और CDC milestones (2022 संशोधन) हर milestone को उस स्तर पर रखते हैं जो उस आयु के कम से कम लगभग 75% बच्चे कर सकते हैं; किसी भी आयु में कौशल खोना red flag है। California PA का नियमन Physician Assistant Board, Bus. & Prof. Code § 3500 से करता है। कोई खुराक नहीं। (初译待校)
