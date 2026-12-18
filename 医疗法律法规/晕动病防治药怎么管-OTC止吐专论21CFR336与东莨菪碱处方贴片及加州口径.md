@@ -57,3 +57,30 @@ California संघीय पर्चा-रेखा नहीं बदल�
 21 C.F.R. Part 336（§ 336.10 活性成分、§ 336.50 适应症／警告／用法，含第 (c)(5) 项美克洛嗪 12 岁线、第 (c) 项茶苯海明 2 岁线与嗜睡警告）；21 C.F.R. § 201.66（Drug Facts）；FDA 批准的 Transderm Scōp 说明书（1979 年首次批准，2025 年 4 月修订：成人适应症、1 mg/3 天、闭角型青光眼禁忌）；加州《商业与职业法典》第 4000 条起与 16 C.C.R. § 1707.2。
 
 > 声明：本文为个人学习笔记，不构成法律或医疗建议。具体用药请咨询医生与药师，法律问题请咨询执业律师。
+
+
+## 补译增量（2026-12-17 18:55轮）六语核心摘要
+
+### 中文
+
+核心摘要：晕动病药按「要不要处方」分两层管。OTC 层走专论制：21 C.F.R. Part 336 不逐个批准产品，第 336.10 条把可用活性成分限定为赛克利嗪、茶苯海明、苯海拉明、美克洛嗪四种，第 336.50 条统一适应症、警告与用法措辞，含年龄线（美克洛嗪 12 岁以下非经医生指导不要用、茶苯海明 2 岁以下不要用）与嗜睡警告。处方层走逐产品批准：东莨菪碱透皮贴（Transderm Scōp）1979 年在美国获批，每贴 3 天释放约 1 毫克、须提前至少 4 小时贴耳后、闭角型青光眼禁忌，只能凭处方配发。加州不重定处方界线，只管配发与咨询：《商业与职业法典》第 4000 条起的药房法与 16 C.C.R. § 1707.2 的药师咨询义务。本文只梳理管制框架，不写个人剂量。
+
+### English
+
+Core summary: motion-sickness drugs are regulated in two layers divided by prescription status. The OTC layer runs on the monograph system: 21 C.F.R. Part 336 does not approve products one by one; § 336.10 limits permitted active ingredients to cyclizine, dimenhydrinate, diphenhydramine, and meclizine, and § 336.50 standardizes indications, warnings, and directions, including age lines (meclizine not for children under 12 unless directed by a doctor; dimenhydrinate not under age 2) and drowsiness warnings. The prescription layer approves products individually: the scopolamine transdermal patch (Transderm Scōp), approved in the United States in 1979, delivers about 1 mg over 3 days, must be applied behind the ear at least 4 hours ahead, is contraindicated in narrow-angle glaucoma, and is dispensed only on prescription. California does not redraw the Rx/OTC line; it governs dispensing and consultation through the Pharmacy Law, Business and Professions Code § 4000 et seq., and the pharmacist consultation duty in 16 C.C.R. § 1707.2. This summary maps the regulatory framework only and gives no personal dosing advice.
+
+### Español（初译待校）
+
+Resumen central: los fármacos contra el mareo por movimiento se regulan en dos capas según requieran receta. La capa OTC funciona por monografía: 21 C.F.R. Parte 336 no aprueba producto por producto; el § 336.10 limita los ingredientes activos a ciclizina, dimenhidrinato, difenhidramina y meclizina, y el § 336.50 unifica indicaciones, advertencias y modo de empleo, con límites de edad (meclizina no bajo los 12 años sin indicación médica; dimenhidrinato no bajo los 2 años) y aviso de somnolencia. La capa con receta aprueba cada producto: el parche transdérmico de escopolamina (Transderm Scōp), aprobado en EE. UU. en 1979, libera cerca de 1 mg en 3 días, se aplica tras la oreja al menos 4 horas antes, está contraindicado en glaucoma de ángulo estrecho y solo se dispensa con receta. California regula la dispensación y la consulta farmacéutica (Código de Negocios y Profesiones § 4000 y siguientes; 16 C.C.R. § 1707.2).
+
+### 한국어（初译待校）
+
+핵심 요약: 멀미약은 처방 필요 여부로 두 층으로 나뉩니다. OTC 층은 모노그래프 제도입니다. 21 C.F.R. Part 336은 제품을 개별 승인하지 않고 §336.10에서 허용 활성성분을 사이클리진·디멘히드리네이트·디펜히드라민·메클리진 네 가지로 한정하며, §336.50은 적응증·경고·용법을 통일하고 연령선(메클리진 12세 미만은 의사 지시 없이 사용 금지, 디멘히드리네이트 2세 미만 사용 금지)과 졸음 경고를 포함합니다. 처방 층은 개별 제품 승인입니다. 스코폴라민 경피 패치(Transderm Scōp)는 1979년 미국에서 승인되어 3일간 약 1mg을 방출하고, 최소 4시간 전에 귀 뒤에 붙이며, 폐쇄각 녹내장에 금기이고 처방으로만 조제됩니다. 캘리포니아는 처방 경계를 다시 긋지 않고 약사법(사업·직업법 §4000 이하)과 약사 상담 의무(16 C.C.R. §1707.2)로 조제와 상담을 규율합니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: thuốc chống say tàu xe được quản theo hai lớp dựa trên việc có cần đơn hay không. Lớp OTC theo chế độ chuyên luận: 21 C.F.R. Phần 336 không phê duyệt từng sản phẩm; § 336.10 giới hạn hoạt chất được phép ở cyclizine, dimenhydrinate, diphenhydramine và meclizine, § 336.50 thống nhất chỉ định, cảnh báo và cách dùng, gồm giới hạn tuổi (meclizine không dùng cho trẻ dưới 12 tuổi nếu không có chỉ định của bác sĩ; dimenhydrinate không dùng dưới 2 tuổi) và cảnh báo buồn ngủ. Lớp kê đơn phê duyệt từng sản phẩm: miếng dán qua da scopolamine (Transderm Scōp), được phê duyệt tại Mỹ năm 1979, giải phóng khoảng 1 mg trong 3 ngày, phải dán sau tai trước ít nhất 4 giờ, chống chỉ định với glôcôm góc hẹp, chỉ cấp phát theo đơn. California không vẽ lại ranh giới kê đơn; bang quản khâu cấp phát và tư vấn qua Luật Dược (Bộ luật Kinh doanh và Nghề nghiệp § 4000 trở đi) và nghĩa vụ tư vấn của dược sĩ tại 16 C.C.R. § 1707.2.
+
+### हिन्दी（初译待校）
+
+मूल सारांश: गति-रोग की दवाएँ पर्चे की आवश्यकता के आधार पर दो परतों में नियंत्रित हैं। OTC परत मोनोग्राफ़ प्रणाली पर चलती है: 21 C.F.R. भाग 336 उत्पाद-दर-उत्पाद अनुमोदन नहीं करता; § 336.10 अनुमत सक्रिय घटकों को साइक्लिज़िन, डाइमेनहाइड्रिनेट, डाइफ़ेनहाइड्रैमिन और मेक्लिज़िन तक सीमित करता है, और § 336.50 संकेत, चेतावनियाँ व निर्देश एकरूप करता है, जिसमें आयु-सीमाएँ (मेक्लिज़िन 12 वर्ष से कम में चिकित्सक के निर्देश बिना नहीं; डाइमेनहाइड्रिनेट 2 वर्ष से कम में नहीं) और उनींदापन की चेतावनी शामिल है। पर्चा परत प्रत्येक उत्पाद को अलग से अनुमोदित करती है: स्कोपोलामिन ट्रांसडर्मल पैच (Transderm Scōp), अमेरिका में 1979 में अनुमोदित, 3 दिनों में लगभग 1 मि.ग्रा. छोड़ता है, कान के पीछे कम से कम 4 घंटे पहले लगाना होता है, संकीर्ण-कोण ग्लूकोमा में वर्जित है और केवल पर्चे पर मिलता है। कैलिफ़ोर्निया पर्चा-रेखा नहीं बदलता; वह फार्मेसी क़ानून (व्यवसाय व पेशा संहिता § 4000 आदि) और 16 C.C.R. § 1707.2 के फार्मासिस्ट परामर्श दायित्व से वितरण व परामर्श नियंत्रित करता है।
