@@ -55,3 +55,34 @@ Phân loại thảm họa đảo ngược logic cấp cứu thường ngày: m�
 
 ---
 > 声明：个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
+
+---
+
+## 补译增量（2026-12-17 22:55轮）
+
+本节为存量补译增量：以六语核心摘要补齐本篇完整口径，原文未改动、只增不删。
+
+### 中文核心摘要
+
+成人 START 先分能走者为绿标，不能走者依次看呼吸、灌注与指令服从：开放气道后仍无呼吸为黑标，呼吸过快、再充盈过慢或无桡动脉搏动、不能服从简单指令任一不过为红标，全过为黄标；儿童走 JumpSTART，无呼吸但有脉搏先给一轮抢救呼吸。灾难分诊与日常急诊分诊方向相反，目标是让最多的人活下来：可挽救的红标优先，存活希望极低者不占稀缺复苏资源。加州由 EMSA 统筹、护士执业依《商业与职业法典》第 2700 条以下，答题以 NCSBN 全国口径为准。
+
+### English Core Summary
+
+Adult START tags everyone who can walk as green; for the rest, check breathing, perfusion, and command-following in order — no breathing after opening the airway is black, any failure on respiratory rate, refill/radial pulse, or following commands is red, and passing all is yellow. Children use JumpSTART, with a round of rescue breaths first for an apneic child with a pulse. Disaster triage reverses everyday emergency-department logic: the goal is the greatest good for the greatest number, so salvageable red tags come first and the least salvageable do not consume scarce resuscitation resources. In California, EMSA coordinates disaster medical response and nursing practice sits under Business and Professions Code section 2700 et seq.; exam answers follow the national NCSBN framing.
+
+### Español（初译待校）
+
+El START para adultos etiqueta en verde a quien puede caminar; en los demás se comprueban en orden respiración, perfusión y obediencia de órdenes: sin respiración tras abrir la vía aérea es negro, cualquier fallo es rojo y superarlo todo es amarillo. Los niños usan JumpSTART, con una ronda de ventilaciones de rescate si hay pulso. El triaje de desastres invierte la lógica habitual: se busca el mayor bien para el mayor número, con prioridad para los rojos salvables. En California coordina EMSA y la práctica de enfermería se rige por el § 2700 y ss.; el examen sigue el marco nacional de NCSBN. (初译待校)
+
+### 한국어（初译待校）
+
+성인 START는 걸을 수 있는 사람을 녹색으로 분류하고, 나머지는 호흡·관류·지시 수행을 순서대로 봅니다. 기도 개방 후에도 무호흡이면 흑색, 어느 하나라도 통과하지 못하면 적색, 모두 통과하면 황색입니다. 소아는 JumpSTART를 쓰며 맥박이 있으면 먼저 구조 호흡을 시도합니다. 재난 분류는 일상 응급실 분류와 방향이 반대입니다: 목표는 가장 많은 사람을 살리는 것이며, 살릴 수 있는 적색이 우선하고 생존 가능성이 극히 낮은 환자는 희소한 소생 자원을 차지하지 않습니다. 캘리포니아에서는 EMSA가 총괄하고 간호 실무는 사업·직업법 제2700조 이하를 따르며, 시험 답안은 NCSBN 전국 기준을 따릅니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+START cho người lớn gắn thẻ xanh cho người đi được; với người còn lại, kiểm tra theo thứ tự hô hấp, tưới máu và làm theo lệnh: không thở sau khi mở đường thở là thẻ đen, trượt bất kỳ mục nào là thẻ đỏ, đạt tất cả là thẻ vàng. Trẻ em dùng JumpSTART, thổi ngạt cứu hộ trước nếu còn mạch. Phân loại thảm họa ngược với logic cấp cứu thường ngày: mục tiêu là lợi ích lớn nhất cho số đông nhất, thẻ đỏ còn cứu được ưu tiên trước và người ít khả năng sống nhất không chiếm nguồn lực hồi sức khan hiếm. Tại California, EMSA điều phối và hành nghề điều dưỡng theo § 2700 trở đi; đáp án thi theo khung quốc gia của NCSBN. (初译待校)
+
+### हिन्दी（初译待校）
+
+वयस्क START चल सकने वालों को हरा टैग देता है; शेष में क्रम से श्वसन, perfusion और आदेश-पालन जाँचें — वायुमार्ग खोलने पर भी श्वास न हो तो काला, कोई भी जाँच विफल हो तो लाल, सभी पास हों तो पीला। बच्चों में JumpSTART है, नाड़ी होने पर पहले rescue breaths दी जाती हैं। आपदा triage सामान्य आपात-तर्क से उलटा है: लक्ष्य सबसे अधिक लोगों का सबसे बड़ा भला है, इसलिए बचाए जा सकने वाले लाल टैग पहले आते हैं और सबसे कम बचने-योग्य रोगी दुर्लभ resuscitation संसाधन नहीं लेते। कैलिफ़ोर्निया में EMSA समन्वय करता है और nursing अभ्यास § 2700 इत्यादि के अधीन है; परीक्षा उत्तर NCSBN के राष्ट्रीय ढांचे से चलते हैं। (初译待校)
+

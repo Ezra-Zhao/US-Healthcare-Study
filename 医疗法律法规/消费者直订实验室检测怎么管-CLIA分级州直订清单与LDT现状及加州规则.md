@@ -39,3 +39,34 @@ Quién puede pedir lo decide la ley estatal: cada estado lista las pruebas de ac
 
 ### हिन्दी（初译待校）
 'कौन ऑर्डर कर सकता है' यह राज्य-क़ानून तय करता है: प्रत्येक राज्य direct-access टेस्ट व शर्तें सूचीबद्ध करता है — California का आधार Bus. & Prof. Code § 1246.5 है — और राज्य लैब-लाइसेंस CLIA के ऊपर जुड़ता है। दूसरी अनिश्चित रेखा laboratory-developed tests (LDT) है: FDA के 2024 अंतिम नियम ने LDT को क्रमिक रूप से device नियमन में लाना चाहा, किंतु संघीय न्यायालय ने 31 मार्च 2025 को वह नियम रद्द (vacated) कर दिया, जिससे LDT निगरानी CLIA-केंद्रित पुराने ढाँचे पर लौट गई; इस रेखा का हवाला देते समय तारीख़ व 'अनिश्चित' चिह्न आवश्यक है। स्रोत: Cal. Bus. & Prof. Code § 1246.5; FDA LDT Final Rule (2024), vacated Mar. 31, 2025. व्यक्तिगत अध्ययन नोट्स; चिकित्सा सलाह नहीं।
+
+---
+
+## 补译增量（2026-12-17 22:55轮）
+
+本节为存量补译增量：以六语核心摘要补齐本篇完整口径，原文未改动、只增不删。
+
+### 中文核心摘要
+
+联邦层由 CLIA（42 U.S.C. § 263a、42 C.F.R. Part 493）管实验室质量：凡做人体检验的实验室须持 CLIA 证书，按豁免、中等与高复杂度分级，人员、质控与能力验证要求随级别上升；判断直订平台先问实际检测的实验室是谁、证书号是什么。「谁能下单」由州法决定，加州落点为《商业与职业法典》第 1246.5 条。实验室自研检测（LDT）一条线未定：FDA 2024 年最终规则已于 2025 年 3 月 31 日被联邦法院撤销，监管回到以 CLIA 为主的旧格局，引用须标日期。直订前查本州清单与 CLIA 证书、结果异常接回正规就医，两步不因争议而变。
+
+### English Core Summary
+
+At the federal level, CLIA (42 U.S.C. § 263a; 42 C.F.R. Part 493) governs laboratory quality: every laboratory testing human specimens must hold a CLIA certificate, tiered as waived, moderate, and high complexity, with personnel, quality-control, and proficiency requirements rising by tier — so the first question for any direct-access platform is which laboratory actually performs the test and what its certificate number is. Who may order is a matter of state law; in California the anchor is Business and Professions Code section 1246.5. The laboratory-developed test (LDT) line remains unsettled: the FDA's 2024 final rule was vacated by a federal court on March 31, 2025, returning oversight to the CLIA-centered framework, so citations must carry the date. Before ordering directly, check the state list and the laboratory's CLIA certificate, and route abnormal results back into regular care.
+
+### Español（初译待校）
+
+A nivel federal, CLIA (42 U.S.C. § 263a; 42 C.F.R. Part 493) regula la calidad del laboratorio: todo laboratorio que analice muestras humanas necesita certificado CLIA, por niveles —exento, moderado y alto— con exigencias crecientes; ante una plataforma de acceso directo, la primera pregunta es qué laboratorio hace la prueba y su número de certificado. Quién puede pedir lo decide la ley estatal; en California, el § 1246.5 del Código de Negocios y Profesiones. La línea de los LDT sigue sin definir: la regla final de la FDA de 2024 fue anulada por un tribunal federal el 31 de marzo de 2025 y la supervisión volvió al marco centrado en CLIA, por lo que toda cita debe llevar fecha. (初译待校)
+
+### 한국어（初译待校）
+
+연방 층에서는 CLIA(42 U.S.C. § 263a, 42 C.F.R. Part 493)가 검사실 품질을 관합니다. 인체 검체를 검사하는 모든 검사실은 CLIA 인증이 필요하고 면제·중등·고도로 나뉘어 요건이 단계별로 높아집니다. 직접주문 플랫폼을 볼 때 첫 질문은 실제로 검사하는 검사실과 인증번호입니다. 누가 주문할 수 있는지는 주법이 정하며 캘리포니아의 근거는 사업·직업법 제1246.5조입니다. 검사실 자체개발 검사(LDT) 노선은 미정입니다: FDA의 2024년 최종 규칙은 2025년 3월 31일 연방 법원에서 무효화되어 감독은 CLIA 중심 틀로 돌아갔으므로 인용에는 날짜를 붙여야 합니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Ở cấp liên bang, CLIA (42 U.S.C. § 263a; 42 C.F.R. Part 493) quản chất lượng phòng xét nghiệm: mọi phòng xét nghiệm mẫu bệnh phẩm người phải có chứng nhận CLIA, phân cấp miễn trừ, trung bình và cao với yêu cầu tăng theo cấp; với nền tảng truy cập trực tiếp, câu hỏi đầu tiên là phòng xét nghiệm nào thực sự làm xét nghiệm và số chứng nhận là gì. Ai được đặt xét nghiệm do luật bang quyết định; tại California, điểm neo là § 1246.5 của Bộ luật Kinh doanh và Nghề nghiệp. Tuyến xét nghiệm do phòng xét nghiệm tự phát triển (LDT) vẫn chưa ngã ngũ: quy tắc cuối cùng năm 2024 của FDA đã bị tòa liên bang hủy bỏ ngày 31 tháng 3 năm 2025, giám sát quay về khung lấy CLIA làm trung tâm, nên trích dẫn phải kèm ngày tháng. (初译待校)
+
+### हिन्दी（初译待校）
+
+संघीय स्तर पर CLIA (42 U.S.C. § 263a; 42 C.F.R. Part 493) लैब गुणवत्ता नियंत्रित करता है: मानव नमूनों की जाँच करने वाली हर लैब को CLIA प्रमाणपत्र चाहिए, जो waived, मध्यम और उच्च जटिलता स्तरों में बँटा है और आवश्यकताएँ स्तर के साथ बढ़ती हैं; किसी direct-access प्लेटफ़ॉर्म पर पहला प्रश्न यही है कि वास्तविक जाँच कौन-सी लैब करती है और उसका प्रमाणपत्र नंबर क्या है। कौन ऑर्डर कर सकता है, यह राज्य कानून तय करता है; कैलिफ़ोर्निया में आधार Business and Professions Code § 1246.5 है। Laboratory-developed test (LDT) रेखा अभी अनिश्चित है: FDA का 2024 अंतिम नियम 31 मार्च 2025 को संघीय न्यायालय द्वारा रद्द कर दिया गया, जिससे निगरानी CLIA-केंद्रित ढांचे में लौट आई, इसलिए उद्धरण में तिथि अनिवार्य है। (初译待校)
+
