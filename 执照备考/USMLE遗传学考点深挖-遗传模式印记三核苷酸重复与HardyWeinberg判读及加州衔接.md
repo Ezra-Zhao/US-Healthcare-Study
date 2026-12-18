@@ -86,3 +86,28 @@ Tóm tắt cốt lõi di truyền USMLE: trước hết xác định kiểu di t
 ### हिन्दी（प्रारंभिक अनुवाद, समीक्षा लंबित）: मुख्य सारांश
 
 USMLE आनुवंशिकी मुख्य सारांश: पहले वंशागति प्रतिरूप तय करें — autosomal dominant (हर पीढ़ी, 50% संचरण; Huntington, Marfan); autosomal recessive (पीढ़ियाँ छोड़कर, सगोत्र विवाह में अधिक, 25% प्रभावित; cystic fibrosis, sickle cell); X-linked recessive (अधिकतर पुरुष, पिता-से-पुत्र संचरण नहीं; hemophilia, Duchenne); mitochondrial मातृ-पक्ष से। तीन तंत्र: genomic imprinting — गुणसूत्र 15 का पितृ-विलोपन Prader-Willi, मातृ-विलोपन Angelman; trinucleotide repeat विस्तार व anticipation — CAG, CGG, CTG; और penetrance बनाम expressivity का भेद। Hardy-Weinberg: p² + 2pq + q² = 1; recessive घटना q² से वाहक दर 2pq निकाली जाती है।
+
+
+---
+
+## 补译增量（2026-12-18 03:55轮）六语核心摘要
+
+### 中文
+本篇核心摘要：遗传判读先认模式再算风险——常染色体显性看代代相传与新发突变，常染色体隐性看近亲与携带者频率，X 连锁分显隐；基因组印记让同一缺失因亲源不同而表型不同（如 Prader-Willi 与 Angelman 的 15q11-q13 对照）；三核苷酸重复病有早现现象，代际扩增解释发病提前；Hardy-Weinberg 只在随机婚配、无选择等前提近似成立时用于由发病率反推携带率。加州衔接：USMLE 由 FSMB／NBME 体系管理，加州无州级附加笔试，成绩与申请递交 Medical Board of California。
+
+### English
+Core summary: read the inheritance pattern before computing risk — autosomal dominant disease tracks through generations with new mutations in view, autosomal recessive risk turns on consanguinity and carrier frequency, and X-linked disease splits into dominant and recessive forms. Genomic imprinting makes the same deletion produce different phenotypes by parent of origin, as in the 15q11-q13 contrast between Prader-Willi and Angelman syndromes. Trinucleotide-repeat diseases show anticipation, with intergenerational expansion explaining earlier onset. Hardy-Weinberg estimates convert incidence into carrier frequency only under its approximation assumptions. California: the USMLE is run by the FSMB/NBME system, California adds no state examination, and scores and applications go to the Medical Board of California.
+
+### Español (初译待校)
+Resumen central: lea primero el patrón de herencia y luego calcule el riesgo: lo autosómico dominante se sigue por generaciones con mutaciones nuevas a la vista, lo recesivo depende de consanguinidad y frecuencia de portadores, y lo ligado al X se divide en dominante y recesivo. La impronta genómica hace que la misma deleción dé fenotipos distintos según el progenitor de origen, como en el contraste 15q11-q13 entre Prader-Willi y Angelman. Las enfermedades por repetición de trinucleótidos muestran anticipación, con expansión intergeneracional que explica el inicio más temprano. Hardy-Weinberg solo convierte incidencia en frecuencia de portadores bajo sus supuestos de aproximación. California: el USMLE lo gestiona el sistema FSMB/NBME, California no añade examen estatal y las puntuaciones y solicitudes van al Medical Board of California. (初译待校)
+
+### 한국어 (初译待校)
+핵심 요약: 위험을 계산하기 전에 유전 양식부터 읽으십시오. 상염색체 우성은 세대마다 이어지는 양상과 신생 돌연변이를 함께 보고, 상염색체 열성은 근친과 보인자 빈도가 관건이며, X 연관은 우성과 열성으로 갈립니다. 유전체 각인은 같은 결실이라도 부모 기원에 따라 표현형이 달라지게 하는데, 15q11-q13의 Prader-Willi와 Angelman 대조가 그 예입니다. 삼염기 반복 질환에서는 세대 간 확장이 조기 발병을 설명하는 표현촉진(anticipation)이 나타납니다. Hardy-Weinberg 추정은 그 근사 전제가 성립할 때만 발병률에서 보인자 빈도를 환산합니다. 캘리포니아 연계: USMLE는 FSMB/NBME 체계가 운영하고 캘리포니아는 주 시험을 추가하지 않으며, 성적과 신청은 Medical Board of California로 갑니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Tóm tắt cốt lõi: đọc kiểu di truyền trước khi tính nguy cơ — trội trên nhiễm sắc thể thường theo dõi qua các thế hệ kèm đột biến mới, lặn trên nhiễm sắc thể thường xoay quanh hôn nhân cận huyết và tần suất người mang gen, và liên kết X chia thành trội và lặn. Dấu ấn bộ gen (imprinting) khiến cùng một mất đoạn cho kiểu hình khác nhau tùy nguồn gốc cha hay mẹ, như tương phản 15q11-q13 giữa Prader-Willi và Angelman. Bệnh lặp bộ ba nucleotide có hiện tượng khởi phát sớm dần (anticipation), với sự mở rộng qua các thế hệ giải thích khởi phát sớm hơn. Ước lượng Hardy-Weinberg chỉ chuyển tỷ lệ mắc thành tần suất người mang gen khi các giả định xấp xỉ của nó đứng vững. California: USMLE do hệ thống FSMB/NBME quản lý, California không thêm kỳ thi bang, điểm và hồ sơ nộp cho Medical Board of California. (初译待校)
+
+### हिन्दी (初译待校)
+मुख्य सारांश: जोखिम गिनने से पहले वंशागति पैटर्न पढ़ें — autosomal dominant पीढ़ियों में दिखता है और नए उत्परिवर्तन भी ध्यान में रहते हैं, autosomal recessive में सगोत्रता व वाहक आवृत्ति निर्णायक है, और X-linked dominant व recessive में बँटता है। Genomic imprinting के कारण एक ही deletion माता या पिता से आने पर अलग phenotype देता है, जैसे 15q11-q13 पर Prader-Willi व Angelman का अंतर। Trinucleotide-repeat रोगों में anticipation दिखता है, जहाँ पीढ़ियों में विस्तार जल्दी शुरुआत समझाता है। Hardy-Weinberg अनुमान केवल अपने सन्निकटन पूर्वानुमानों के तहत incidence को वाहक आवृत्ति में बदलता है। कैलिफ़ोर्निया: USMLE FSMB/NBME प्रणाली चलाती है, कैलिफ़ोर्निया कोई राज्य परीक्षा नहीं जोड़ता, और अंक व आवेदन Medical Board of California को जाते हैं। (初译待校)
+
+声明：个人学习笔记，不构成医疗建议。本增量只复述原文已有要点，未新增数字与结论。
