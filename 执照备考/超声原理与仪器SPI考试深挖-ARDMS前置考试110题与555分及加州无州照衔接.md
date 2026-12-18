@@ -73,3 +73,24 @@ SPI (Sonography Principles and Instrumentation) परीक्षा ARDMS प�
 ARDMS की वर्तमान प्रकाशित विशिष्टताओं के अनुसार प्रारूप (उस वर्ष की अभ्यर्थी पुस्तिका से पुनः जाँचें): कंप्यूटर-आधारित परीक्षा, **2 घंटे में 110 बहुविकल्पीय प्रश्न**, 300–700 के स्केल पर **555 उत्तीर्णांक**। केवल SPI पास करने से कोई प्रमाणपत्र नहीं मिलता। क्लासिक जाल पैरामीटर समझौते हैं: उच्च आवृत्ति से विभेदन बेहतर पर भेदन कम होता है, और PRF व Nyquist सीमा डॉपलर aliasing तय करती है। कैलिफ़ोर्निया में नैदानिक सोनोग्राफ़र के लिए **कोई राज्य लाइसेंस नहीं** है — ARDMS पंजीकरण ही व्यावहारिक रोज़गार द्वार है।
 
 *व्यक्तिगत अध्ययन नोट, चिकित्सा सलाह नहीं।*
+
+
+## 补译增量（2026-12-18 06:55轮）
+
+### 中文核心摘要
+SPI（超声原理与仪器）是 ARDMS 各主要证照共用的前置考试：110 道选择题、2 小时，量表分区间 300–700、555 分通过；内容五块——临床安全与患者护理、物理原理、脉冲回波仪器、多普勒仪器与血流动力学、质量保证与图像优化。高频权衡只有一条主线：频率升高则分辨率变好、穿透变差；PRF 与 Nyquist 极限决定多普勒混叠何时出现；MI 与 TI 是生物效应安全的两个仪表。SPI 本身不是独立执业证照，单独通过不能注册为 RDMS／RDCS／RVT。加州没有诊断医学超声技师的州级执照，ARDMS 注册就是实际的就业门。
+
+### English Core Summary
+The SPI (Sonography Principles and Instrumentation) examination is the prerequisite examination shared across ARDMS credentials: 110 multiple-choice questions in 2 hours, scored on a 300–700 scale with 555 as the passing score, across five content blocks — clinical safety and patient care, physical principles, pulsed-wave instrumentation, Doppler instrumentation and hemodynamics, and quality assurance and image optimization. The recurring trade-offs run on one thread: higher frequency improves resolution and reduces penetration; PRF and the Nyquist limit govern when Doppler aliasing appears; MI and TI are the two bioeffects safety gauges. The SPI alone is not a standalone practice credential and by itself does not register the holder as RDMS, RDCS, or RVT. California has no state license for diagnostic medical sonographers; ARDMS registration is the practical employment gate.
+
+### Español — Resumen central (初译待校)
+El examen SPI (Sonography Principles and Instrumentation) es el examen previo compartido por las credenciales de ARDMS: 110 preguntas de opción múltiple en 2 horas, con escala de 300 a 700 y aprobación en 555, en cinco bloques — seguridad clínica y atención al paciente, principios físicos, instrumentación de onda pulsada, instrumentación Doppler y hemodinámica, y garantía de calidad y optimización de imagen. Los equilibrios recurrentes siguen un solo hilo: mayor frecuencia mejora la resolución y reduce la penetración; la PRF y el límite de Nyquist gobiernan cuándo aparece el aliasing Doppler; MI y TI son los dos indicadores de seguridad por bioefectos. El SPI por sí solo no es una credencial de práctica independiente ni registra por sí mismo como RDMS, RDCS o RVT. California no tiene licencia estatal para ecografistas médicos diagnósticos; el registro ARDMS es la puerta práctica de empleo. (初译待校)
+
+### 한국어 — 핵심 요약 (初译待校)
+SPI(초음파 원리와 기기) 시험은 ARDMS 각 주요 자격이 공유하는 전제 시험입니다. 객관식 110문항, 2시간, 300–700점 척도에 합격선 555점이며, 내용은 다섯 블록 — 임상 안전과 환자 돌봄, 물리 원리, 펄스파 기기, 도플러 기기와 혈류역학, 품질 보증과 영상 최적화 — 입니다. 반복되는 상충 관계는 한 줄기로 이어집니다. 주파수가 오르면 해상도는 좋아지고 투과력은 떨어지며, PRF와 Nyquist 한계가 도플러 앨리어싱이 나타나는 시점을 결정하고, MI와 TI는 생물학적 효과 안전의 두 계기입니다. SPI 자체는 독립적인 진료 자격이 아니며, 그것만으로는 RDMS·RDCS·RVT로 등록할 수 없습니다. 캘리포니아에는 진단 의학 초음파 기사의 주 면허가 없고, ARDMS 등록이 실제 취업의 문입니다. (初译待校)
+
+### Tiếng Việt — Tóm tắt cốt lõi (初译待校)
+Kỳ thi SPI (Nguyên lý và Thiết bị Siêu âm) là kỳ thi tiên quyết chung cho các chứng chỉ của ARDMS: 110 câu trắc nghiệm trong 2 giờ, thang điểm 300–700 với 555 là điểm đạt, gồm năm khối nội dung — an toàn lâm sàng và chăm sóc bệnh nhân, nguyên lý vật lý, thiết bị sóng xung, thiết bị Doppler và huyết động học, và đảm bảo chất lượng cùng tối ưu hình ảnh. Các đánh đổi lặp lại chạy trên một sợi chỉ: tần số cao hơn cải thiện độ phân giải và giảm độ xuyên thấu; PRF và giới hạn Nyquist quyết định khi nào xuất hiện hiện tượng aliasing Doppler; MI và TI là hai đồng hồ an toàn về hiệu ứng sinh học. SPI tự nó không phải chứng chỉ hành nghề độc lập và một mình nó không đăng ký được RDMS, RDCS hay RVT. California không có giấy phép bang cho kỹ thuật viên siêu âm chẩn đoán; đăng ký ARDMS là cánh cửa việc làm thực tế. (初译待校)
+
+### हिन्दी — मुख्य सारांश (初译待校)
+SPI (Sonography Principles and Instrumentation) परीक्षा ARDMS की प्रमुख साखों की साझा पूर्व-अपेक्षित परीक्षा है: 2 घंटों में 110 बहुविकल्पीय प्रश्न, 300–700 के पैमाने पर अंक और 555 उत्तीर्णांक, पाँच विषय-खंडों में — नैदानिक सुरक्षा और रोगी देखभाल, भौतिक सिद्धांत, स्पंद-तरंग उपकरण, डॉप्लर उपकरण और रक्त-गतिकी, तथा गुणवत्ता आश्वासन और छवि अनुकूलन। बार-बार आने वाले संतुलन एक ही सूत्र से बंधे हैं: आवृत्ति बढ़ने से विभेदन सुधरता है और भेदन घटता है; PRF और Nyquist सीमा तय करती है कि Doppler aliasing कब प्रकट होगा; MI और TI जैव-प्रभाव सुरक्षा के दो मापक हैं। SPI अपने आप में स्वतंत्र अभ्यास-साख नहीं है और अकेले इससे RDMS, RDCS या RVT पंजीकरण नहीं मिलता। California में नैदानिक चिकित्सा सोनोग्राफ़र के लिए कोई राज्य लाइसेंस नहीं है; ARDMS पंजीकरण ही व्यावहारिक रोज़गार द्वार है। (初译待校)
