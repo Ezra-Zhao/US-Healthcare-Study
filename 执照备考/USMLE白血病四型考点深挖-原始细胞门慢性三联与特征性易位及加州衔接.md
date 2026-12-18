@@ -56,3 +56,30 @@ Cặp mạn tính chia theo độ trưởng thành và nhịp bệnh. CML là t�
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+
+## 补译增量（2026-12-18 10:55轮）
+
+### 中文
+
+本节只复述原文已有事实：急性白血病按 WHO／ICC 口径以原始细胞 ≥20% 为常用分界，AML 可见 Auer 小体、髓过氧化物酶阳性且好发于成人，ALL 过氧化物酶阴性、TdT 阳性且好发于儿童、是儿童最常见恶性肿瘤；APL 带 t(15;17) PML-RARA、常合并 DIC 并提示 ATRA 类别。CML 的锚点是 t(9;22) BCR-ABL1、LAP 低，与类白血病反应 LAP 高、无 BCR-ABL1 正好相反；CLL 见涂抹细胞与 CD5／CD23 共表达。加州无州加试，USMLE 由 FSMB 与 NBME 共同主办，成绩经 FSMB 传递至 Medical Board of California。
+
+### English
+
+This section restates only facts already in the article above: under the WHO/ICC framing, acute leukemia uses a blast proportion of ≥20% as the working threshold; AML blasts may show Auer rods, are myeloperoxidase-positive, and predominate in adults, while ALL blasts are peroxidase-negative and TdT-positive, predominate in children, and ALL is the most common childhood malignancy; APL carries t(15;17) PML-RARA, frequently comes with DIC, and points to the ATRA category. CML's anchor is t(9;22) BCR-ABL1 with low LAP, exactly opposite to a leukemoid reaction, which has high LAP and no BCR-ABL1; CLL shows smudge cells and CD5/CD23 co-expression. California adds no state examination, the USMLE is co-sponsored by FSMB and NBME, and scores reach the Medical Board of California through FSMB.
+
+### Español（初译待校）
+
+Esta sección solo repite hechos ya presentes en el artículo: con el marco OMS/ICC, la leucemia aguda usa una proporción de blastos ≥20% como umbral de trabajo; los blastos de LMA pueden mostrar bastones de Auer, son mieloperoxidasa positivos y predominan en adultos, mientras que los de LLA son peroxidasa negativos y TdT positivos, predominan en niños, y la LLA es la neoplasia infantil más frecuente; la LPA lleva t(15;17) PML-RARA, cursa con frecuencia con DIC y evoca la categoría ATRA. El ancla de la LMC es t(9;22) BCR-ABL1 con LAP baja, exactamente lo contrario de la reacción leucemoide, que tiene LAP alta y no tiene BCR-ABL1; la LLC muestra células aplastadas y coexpresión CD5/CD23. California no añade examen estatal, el USMLE lo copatrocinan FSMB y NBME, y las notas llegan al Medical Board of California vía FSMB. (初译待校)
+
+### 한국어（初译待校）
+
+이 절은 원문에 이미 있는 사실만 다시 적습니다. WHO/ICC 틀에서 급성 백혈병은 모세포 비율 ≥20%를 실무 문턱으로 씁니다. AML 모세포는 Auer rod가 보일 수 있고 골수과산화효소 양성이며 성인에 많고, ALL 모세포는 과산화효소 음성·TdT 양성이며 소아에 많고 소아 최다 악성종양입니다. APL은 t(15;17) PML-RARA를 지니고 DIC를 자주 동반하며 ATRA 범주를 가리킵니다. CML의 앵커는 t(9;22) BCR-ABL1과 낮은 LAP로, LAP가 높고 BCR-ABL1이 없는 백혈병양 반응과 정반대입니다. CLL은 smudge cells와 CD5/CD23 공동발현을 보입니다. 캘리포니아는 주 추가 시험이 없고, USMLE는 FSMB와 NBME가 공동 주관하며, 성적은 FSMB를 통해 Medical Board of California에 전달됩니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Mục này chỉ nhắc lại những sự kiện đã có trong bài: theo khung WHO/ICC, bạch cầu cấp dùng tỷ lệ tế bào non ≥20% làm ngưỡng làm việc; blasts của AML có thể có thể Auer, dương tính myeloperoxidase và chủ yếu ở người lớn, trong khi blasts của ALL âm tính peroxidase, dương tính TdT, chủ yếu ở trẻ em, và ALL là ung thư trẻ em thường gặp nhất; APL mang t(15;17) PML-RARA, thường kèm DIC và gợi đến nhóm ATRA. Neo của CML là t(9;22) BCR-ABL1 với LAP thấp, đúng ngược lại phản ứng dạng bạch cầu, vốn có LAP cao và không có BCR-ABL1; CLL có smudge cells và đồng biểu hiện CD5/CD23. California không có kỳ thi riêng của bang, USMLE do FSMB và NBME đồng tổ chức, và điểm được chuyển qua FSMB tới Medical Board of California. (初译待校)
+
+### हिन्दी（初译待校）
+
+यह खंड केवल लेख में पहले से मौजूद तथ्य दोहराता है: WHO/ICC ढांचे में तीव्र ल्यूकेमिया के लिए blast अनुपात ≥20% कार्यात्मक सीमा है; AML blasts में Auer rods दिख सकते हैं, वे myeloperoxidase-सकारात्मक होते हैं और वयस्कों में प्रमुख हैं, जबकि ALL blasts peroxidase-नकारात्मक व TdT-सकारात्मक होते हैं, बच्चों में प्रमुख हैं, और ALL सबसे आम बाल्यावस्था कैंसर है; APL में t(15;17) PML-RARA होता है, वह अक्सर DIC के साथ आता है और ATRA श्रेणी की ओर इशारा करता है। CML का एंकर निम्न LAP सहित t(9;22) BCR-ABL1 है, जो leukemoid reaction के ठीक विपरीत है, जिसमें LAP उच्च होता है और BCR-ABL1 नहीं होता; CLL में smudge cells व CD5/CD23 सह-अभिव्यक्ति दिखती है। California कोई राज्य परीक्षा नहीं जोड़ता, USMLE FSMB व NBME द्वारा सह-आयोजित है, और अंक FSMB के माध्यम से Medical Board of California तक पहुँचते हैं। (初译待校)
