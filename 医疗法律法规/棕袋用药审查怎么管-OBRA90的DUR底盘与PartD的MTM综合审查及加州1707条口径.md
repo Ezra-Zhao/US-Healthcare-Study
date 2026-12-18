@@ -59,3 +59,30 @@ Tầng bang quản ba việc. Hồ sơ: 16 C.C.R. § 1707.1 và các quy định
 ### हिन्दी（初译待校）
 
 राज्य-स्तर तीन चीज़ें चलाता है। Record: 16 C.C.R. § 1707.1 के आसपास के प्रावधान pharmacy से patient medication record system रखने को कहते हैं; review में मिली बिना-prescription वस्तुएँ व supplements तभी अगली screening में काम आएँगे जब वे profile में दर्ज हों, और मरीज़ निष्कर्ष दर्ज करवाने को कह सकता है। Consultation: § 1707.2 pharmacist consultation के trigger व content तय करता है; review यदि अलग सेवा हो तो booking, समय व शुल्क pharmacy व plan के contract-policy से तय होते हैं। Privacy: HIPAA Privacy Rule (45 C.F.R. Part 164) के तहत provider का गोपनीयता दायित्व और California का CMIA (Civil Code § 56 से) लागू है; अपेक्षाकृत निजी consultation क्षेत्र माँगें। सार एक वाक्य में: screening, counseling, record व confidentiality कड़े नियम हैं, brown bag प्रारूप स्वयं नरम संगठन है। (初译待校)
+
+
+## 补译增量（2026-12-18 04:55轮）：六语核心摘要
+
+### 中文
+
+核心摘要：棕袋审查没有同名联邦法，底盘由两块拼成。审查义务在 OBRA '90 的药物利用审查（DUR）框架——《社会保障法》第 1927 条 (g) 款（42 U.S.C. § 1396r-8(g)）：州 Medicaid 计划须运行 DUR，药师配药前做前瞻性筛查（重复治疗、药物—疾病冲突、相互作用、过敏）并提供咨询；综合审查给付在 Medicare Part D 的药物治疗管理（MTM），成文于第 1860D-4 条 (c) 款，面向多药慢病等目标人群做全面药物审查。加州口径落在药师咨询义务一侧（原文以加州第 1707 条坐标落位），患者把家里所有药装袋带来逐一核对，就是这套审查在柜台上的样子。
+
+### English
+
+Core summary: brown-bag review has no federal statute of its own name; its base is two pieces. The review duty sits in OBRA '90's drug utilization review (DUR) framework—Social Security Act §1927(g) (42 U.S.C. §1396r-8(g)): state Medicaid programs must run DUR, and pharmacists screen prospectively before dispensing (therapeutic duplication, drug-disease conflicts, interactions, allergies) and offer counseling. The paid comprehensive-review benefit sits in Medicare Part D medication therapy management (MTM) under §1860D-4(c), which targets beneficiaries with multiple chronic conditions and medications for a comprehensive medication review. The California coordinate falls on the pharmacist-consultation side (the original text anchors it at California's §1707 coordinate); a patient bringing every home medication in a bag for a line-by-line check is what this review looks like at the counter.
+
+### Español（初译待校）
+
+Resumen central: la revisión de la bolsa marrón no tiene una ley federal con su nombre; su base son dos piezas. El deber de revisión está en el marco de revisión de utilización de medicamentos (DUR) de OBRA '90: §1927(g) de la Ley de Seguridad Social (42 U.S.C. § 1396r-8(g)): los programas estatales de Medicaid deben operar DUR y los farmacéuticos deben cribar prospectivamente antes de dispensar (duplicación terapéutica, conflictos fármaco-enfermedad, interacciones, alergias) y ofrecer consejería. La prestación pagada de revisión integral está en la gestión de terapia medicamentosa (MTM) de la Parte D de Medicare, §1860D-4(c), dirigida a beneficiarios con múltiples enfermedades crónicas y medicamentos para una revisión integral de la medicación. La coordenada de California cae del lado del deber de consejería del farmacéutico (el texto original la ancla en la coordenada §1707 de California); el paciente que trae todos sus medicamentos de casa en una bolsa para revisarlos uno por uno es la imagen de esta revisión en el mostrador.（初译待校）
+
+### 한국어（初译待校）
+
+핵심 요약: 브라운백 리뷰에는 동명의 연방 법률이 없고, 바닥은 두 조각으로 이루어집니다. 심사 의무는 OBRA '90의 약물 이용 심사(DUR) 틀, 사회보장법 제1927조 (g)항(42 U.S.C. § 1396r-8(g))에 있습니다. 주 Medicaid 프로그램은 DUR를 운영해야 하고, 약사는 조제 전에 전향적 심사(치료 중복, 약물-질병 충돌, 상호작용, 알레르기)를 하고 상담을 제공해야 합니다. 포괄 심사의 급여는 Medicare Part D의 약물치료관리(MTM), 제1860D-4조 (c)항에 있으며, 여러 만성질환과 약물을 가진 수급자를 대상으로 포괄적 약물 검토를 합니다. 캘리포니아 좌표는 약사 상담 의무 쪽에 떨어지며(원문은 캘리포니아 제1707조 좌표로 고정합니다), 환자가 집의 모든 약을 봉지에 담아 와 하나씩 대조하는 것이 카운터에서의 이 심사의 모습입니다.（初译待校）
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: rà soát túi nâu không có luật liên bang mang cùng tên; nền của nó gồm hai mảnh. Nghĩa vụ rà soát nằm ở khung rà soát sử dụng thuốc (DUR) của OBRA '90 — §1927(g) Đạo luật An sinh Xã hội (42 U.S.C. § 1396r-8(g)): chương trình Medicaid của bang phải vận hành DUR, và dược sĩ phải sàng lọc tiến cứu trước khi cấp phát (trùng lặp điều trị, xung đột thuốc-bệnh, tương tác, dị ứng) và tư vấn. Phúc lợi rà soát toàn diện được trả nằm ở quản lý trị liệu bằng thuốc (MTM) của Medicare Part D, §1860D-4(c), hướng tới người thụ hưởng có nhiều bệnh mạn tính và nhiều thuốc để rà soát thuốc toàn diện. Tọa độ California rơi về phía nghĩa vụ tư vấn của dược sĩ (văn bản gốc neo tại tọa độ §1707 của California); bệnh nhân mang mọi thuốc ở nhà trong một túi đến để đối chiếu từng món chính là hình ảnh của việc rà soát này tại quầy.（初译待校）
+
+### हिन्दी（初译待校）
+
+मुख्य सारांश: ब्राउन-बैग समीक्षा का अपने नाम का कोई संघीय कानून नहीं; इसका आधार दो टुकड़ों से बनता है। समीक्षा कर्तव्य OBRA '90 के दवा उपयोग समीक्षा (DUR) ढाँचे में है — सामाजिक सुरक्षा अधिनियम §1927(g) (42 U.S.C. § 1396r-8(g)): राज्य Medicaid कार्यक्रमों को DUR चलाना होता है, और फार्मासिस्ट वितरण से पहले अग्रिम जाँच (उपचार दोहराव, दवा-रोग टकराव, अंतःक्रियाएँ, एलर्जी) करके परामर्श देते हैं। भुगतान वाली व्यापक समीक्षा का लाभ Medicare Part D की दवा चिकित्सा प्रबंधन (MTM) सेवा, §1860D-4(c), में है, जो कई पुरानी बीमारियों और दवाओं वाले लाभार्थियों को व्यापक दवा समीक्षा देती है। कैलिफ़ोर्निया निर्देशांक फार्मासिस्ट के परामर्श कर्तव्य की ओर पड़ता है (मूल पाठ इसे कैलिफ़ोर्निया के §1707 निर्देशांक पर रखता है); रोगी का घर की सारी दवाएँ थैले में लाकर एक-एक मिलान कराना ही काउंटर पर इस समीक्षा का रूप है।（初译待校）
