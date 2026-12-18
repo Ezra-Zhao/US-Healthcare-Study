@@ -81,3 +81,30 @@ California: Bộ luật Sức khỏe & An toàn § 1367.656 (AB 219) giới hạ
 कैलिफ़ोर्निया में Health & Safety Code § 1367.656 (AB 219) राज्य-विनियमित योजनाओं में प्रति prescription मासिक लागत-साझेदारी $250 तक सीमित करता है।
 
 *व्यक्तिगत अध्ययन नोट; चिकित्सा सलाह नहीं।*
+
+
+## 补译增量（2026-12-17 17:55轮）六语核心摘要
+
+### 中文
+
+核心摘要：口服抗肿瘤药多属专科药，走保险指定专科药房而非普通柜台。流程三步：①福利核查——先分清走药房福利（Part D）还是医疗福利（Part B），口服多在前者、自付结构不同；②事先授权——看诊断、分期、既往线数与生物标志物，延误多出在此；③自付减负平行申请——厂家共付卡（政府保险受益人通常不可用）、慈善基金与患者援助计划。安全线：部分药带 FDA REMS（认证、周期监测后才续发）；居家不得徒手触碎裂药片、余药走回收点不进垃圾与马桶、记依从与毒性日记。加州口径：《健康与安全法典》第 1367.656 条对州监管计划封顶口服抗癌药自付每月每处方 250 美元，自筹雇主计划与 Medicare 不在州封顶内。不写剂量。
+
+### English
+
+Core summary: oral anticancer drugs are usually specialty drugs dispensed through a plan-designated specialty pharmacy, not a retail counter. Three steps: (1) benefits investigation — pharmacy benefit (Part D) versus medical benefit (Part B); oral agents usually sit in the former with a different cost structure; (2) prior authorization — diagnosis, stage, prior lines, and biomarkers are reviewed, and most delays happen here; (3) cost relief in parallel — manufacturer copay cards (generally unavailable to government-program beneficiaries), charitable foundations, and patient assistance programs. Safety rails: some agents carry FDA REMS (certification and periodic monitoring before refills); at home, do not handle broken cytotoxic tablets bare-handed (especially in pregnancy), return leftovers to take-back programs rather than trash or toilet, and keep an adherence/toxicity diary. California: Health & Safety Code § 1367.656 caps cost sharing for oral anticancer drugs at $250 per month per prescription for state-regulated plans; self-funded employer plans and Medicare sit outside the state cap. No dosing information.
+
+### Español（初译待校）
+
+Resumen central: los antineoplásicos orales suelen ser medicamentos especializados que dispensa una farmacia especializada designada por el plan, no el mostrador minorista. Tres pasos: (1) investigación de beneficios — beneficio de farmacia (Parte D) frente a beneficio médico (Parte B); los orales suelen ir en el primero, con otra estructura de costos; (2) autorización previa — se revisan diagnóstico, estadio, líneas previas y biomarcadores, y ahí ocurren la mayoría de los retrasos; (3) alivio de costos en paralelo — tarjetas de copago del fabricante (en general no válidas para beneficiarios de programas públicos), fundaciones benéficas y programas de asistencia al paciente. Barras de seguridad: algunos fármacos llevan REMS de la FDA (certificación y monitoreo periódico antes de reponer); en casa, no manipule comprimidos citotóxicos rotos con las manos desnudas (especialmente en embarazo), devuelva los sobrantes a programas de recogida y lleve un diario de adherencia y toxicidad. California: el Código de Salud y Seguridad § 1367.656 limita el costo compartido de antineoplásicos orales a $250 por mes por receta en planes regulados por el estado; los planes autofinanciados y Medicare quedan fuera del tope estatal. Sin información de dosis. (初译待校)
+
+### 한국어（初译待校）
+
+핵심 요약: 경구 항암제는 대개 전문약으로, 일반 약국이 아닌 보험 지정 전문약국에서 조제됩니다. 세 단계: (1) 급여 확인 — 약국급여(Part D)와 의료급여(Part B) 중 어디인지 먼저 가르고 경구제는 보통 전자에 속해 본인부담 구조가 다릅니다. (2) 사전 승인 — 진단, 병기, 이전 치료 차수, 바이오마커를 심사하며 지연은 대부분 여기서 생깁니다. (3) 본인부담 경감을 병행 신청 — 제조사 코페이 카드(정부보험 수혜자는 보통 사용 불가), 자선재단, 환자 지원 프로그램. 안전선: 일부 약물은 FDA REMS(인증, 주기적 모니터링 후 재조제)가 붙습니다. 가정에서는 깨진 세포독성 정제를 맨손으로 만지지 말고(특히 임산부), 남은 약은 쓰레기나 변기가 아닌 회수 프로그램으로 보내며 복약·독성 일지를 기록하십시오. 캘리포니아: 건강안전법 §1367.656은 주 규제 플랜에서 경구 항암제 본인부담을 처방당 월 250달러로 상한하고, 자가부담 고용주 플랜과 Medicare는 주 상한 밖에 있습니다. 용량은 쓰지 않습니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: thuốc chống ung thư đường uống thường là thuốc chuyên khoa, cấp qua nhà thuốc chuyên khoa do chương trình chỉ định chứ không phải quầy bán lẻ. Ba bước: (1) điều tra quyền lợi — quyền lợi dược (Part D) hay quyền lợi y tế (Part B); thuốc uống thường ở phía đầu với cấu trúc chi phí khác; (2) phê duyệt trước — xem chẩn đoán, giai đoạn, số tuyến điều trị trước và dấu ấn sinh học, và phần lớn chậm trễ xảy ra ở đây; (3) giảm chi phí song song — thẻ đồng trả của hãng (thường không dùng được cho người hưởng chương trình công), quỹ từ thiện và chương trình hỗ trợ bệnh nhân. Thanh an toàn: một số thuốc có REMS của FDA (chứng nhận và theo dõi định kỳ trước khi cấp tiếp); tại nhà không dùng tay trần chạm viên tế bào độc đã vỡ (nhất là thai phụ), thuốc thừa đưa về điểm thu hồi thay vì rác hay bồn cầu, và ghi nhật ký tuân thủ/độc tính. California: Bộ luật Sức khỏe & An toàn § 1367.656 giới hạn chia sẻ chi phí thuốc chống ung thư đường uống ở $250 mỗi tháng mỗi đơn cho các chương trình do bang quản lý; chương trình chủ lao động tự tài trợ và Medicare nằm ngoài trần của bang. Không viết liều lượng. (初译待校)
+
+### हिन्दी（初译待校）
+
+मूल सारांश: मौखिक कैंसर-रोधी दवाएँ प्रायः विशेषज्ञ दवाएँ होती हैं जो योजना-निर्दिष्ट विशेषज्ञ फ़ार्मेसी से मिलती हैं, सामान्य काउंटर से नहीं। तीन चरण: (1) लाभ जाँच — फ़ार्मेसी लाभ (Part D) बनाम चिकित्सा लाभ (Part B); मौखिक दवाएँ प्रायः पहले में होती हैं और लागत संरचना अलग होती है; (2) पूर्व-प्राधिकरण — निदान, अवस्था, पूर्व उपचार पंक्तियाँ व बायोमार्कर देखे जाते हैं, अधिकांश देरी यहीं होती है; (3) लागत-राहत समानांतर में — निर्माता कोपे कार्ड (सरकारी कार्यक्रम लाभार्थियों के लिए सामान्यतः अनुपलब्ध), धर्मार्थ फ़ाउंडेशन व रोगी सहायता कार्यक्रम। सुरक्षा रेखाएँ: कुछ दवाओं पर FDA REMS होता है (प्रमाणन व आवधिक निगरानी के बाद ही पुनः आपूर्ति); घर पर टूटी साइटोटॉक्सिक गोलियाँ नंगे हाथों से न छुएँ (विशेषकर गर्भवती), बची दवाएँ कचरे या शौचालय में नहीं, वापसी कार्यक्रमों में दें, और पालन/विषाक्तता डायरी रखें। कैलिफ़ोर्निया: स्वास्थ्य व सुरक्षा कोड § 1367.656 राज्य-विनियमित योजनाओं में मौखिक कैंसर-रोधी दवाओं की लागत-साझेदारी प्रति पर्चा प्रति माह $250 पर सीमित करता है; स्व-वित्तपोषित नियोक्ता योजनाएँ व Medicare राज्य सीमा से बाहर हैं। खुराक सूचना नहीं। (初译待校)
