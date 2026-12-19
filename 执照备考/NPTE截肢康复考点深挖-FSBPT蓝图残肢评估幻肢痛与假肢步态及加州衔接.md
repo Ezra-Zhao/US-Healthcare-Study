@@ -31,3 +31,18 @@
 
 
 > 声明：个人学习笔记，不构成医疗建议；病例均为虚构教学病例。 / Disclaimer: Personal study notes, not medical advice; all cases are fictional teaching cases.
+
+
+## 补译增量（2026-12-18 17:55轮）
+
+中文引导：本节为补译增量，只复述原文已有事实，不新增内容、不写剂量。原文要点：NPTE（由 FSBPT 管理）在肌肉骨骼与神经肌肉板块考截肢康复；经胫骨截肢保留膝关节、功能预后通常优于步行能耗明显更高的经股骨截肢；残肢评估查水肿与塑形、切口愈合、活动度与挛缩风险——经胫骨防膝屈曲挛缩、经股骨防髋屈曲与外展挛缩；幻肢痛是已不存在肢体的疼痛，须与神经瘤、骨刺或接受腔不合所致的残肢痛分开，两者处置路径不同。
+
+English summary: The NPTE, administered by FSBPT, tests amputation rehabilitation in its musculoskeletal and neuromuscular content. A transtibial amputation preserves the knee and usually carries a better functional prognosis than a transfemoral amputation, which costs markedly more energy to walk with. Residual-limb assessment covers edema and shaping, incision healing, range of motion, and contracture risk — knee flexion contracture after transtibial amputation, hip flexion and abduction contracture after transfemoral amputation. Phantom limb pain, felt in a limb that no longer exists, must be distinguished from residual limb pain due to neuroma, bone spur, or poor socket fit, because the management paths differ.
+
+Español（初译待校）: El NPTE, administrado por FSBPT, evalúa la rehabilitación de amputaciones en sus contenidos musculoesquelético y neuromuscular. La amputación transtibial conserva la rodilla y suele tener mejor pronóstico funcional que la transfemoral, de coste energético claramente mayor al caminar. La evaluación del muñón cubre edema y moldeado, cicatrización, rango de movimiento y riesgo de contracturas: de flexión de rodilla en la transtibial y de flexión y abducción de cadera en la transfemoral. El dolor fantasma, sentido en un miembro que ya no existe, debe distinguirse del dolor del muñón por neuroma, espolón óseo o mal ajuste del encaje, porque el manejo difiere.
+
+한국어（초역, 교정 대기 중）: FSBPT가 관리하는 NPTE는 근골격·신경근육 영역에서 절단 재활을 출제합니다. 경골 절단은 무릎을 보존해 보통 경대퇴 절단보다 기능적 예후가 좋고, 경대퇴 절단은 보행 에너지 소모가 현저히 큽니다. 잔여지 평가는 부종과 성형, 절개 치유, 관절가동범위, 구축 위험을 보는데, 경골 절단은 무릎 굴곡 구축을, 경대퇴 절단은 고관절 굴곡·외전 구축을 주의합니다. 이미 없는 사지에서 느끼는 환상지통은 신경종, 골극, 소켓 부적합으로 인한 잔여지통과 구분해야 하며 처치 경로가 다릅니다.
+
+Tiếng Việt（bản dịch sơ bộ, chờ hiệu đính）: NPTE, do FSBPT quản lý, kiểm tra phục hồi chức năng sau cắt cụt trong nội dung cơ xương và thần kinh cơ. Cắt cụt qua xương chày giữ được khớp gối và thường có tiên lượng chức năng tốt hơn cắt qua xương đùi, vốn tốn năng lượng đi lại cao hơn rõ rệt. Đánh giá mỏm cụt gồm phù và tạo hình, liền vết mổ, tầm vận động và nguy cơ co rút — co rút gấp gối sau cắt qua chày, co rút gấp và dạng háng sau cắt qua đùi. Đau chi ma, cảm thấy ở chi đã mất, phải phân biệt với đau mỏm cụt do u thần kinh, gai xương hoặc ổ lắp không vừa, vì hướng xử trí khác nhau.
+
+हिन्दी（प्रारंभिक अनुवाद, समीक्षा लंबित）: FSBPT द्वारा संचालित NPTE अपनी मस्कुलोस्केलेटल और न्यूरोमस्कुलर सामग्री में अंग-विच्छेदन पुनर्वास परखता है। ट्रांसटिबियल विच्छेदन घुटना बचाता है और सामान्यतः ट्रांसफ़ेमोरल विच्छेदन से बेहतर कार्यात्मक पूर्वानुमान देता है, जिसमें चलने की ऊर्जा-लागत स्पष्ट रूप से अधिक होती है। अवशिष्ट-अंग मूल्यांकन में शोफ और आकार देना, चीरा-भरना, गति-परास और संकुचन-जोखिम शामिल हैं — ट्रांसटिबियल के बाद घुटना-आकुंचन संकुचन, ट्रांसफ़ेमोरल के बाद कूल्हा-आकुंचन और अपवर्तन संकुचन। जो अंग अब है ही नहीं उसमें महसूस होने वाला प्रेत-अंग दर्द, न्यूरोमा, अस्थि-कंटक या ख़राब सॉकेट-फ़िट से होने वाले अवशिष्ट-अंग दर्द से अलग रखना होगा, क्योंकि प्रबंधन-मार्ग भिन्न हैं।
