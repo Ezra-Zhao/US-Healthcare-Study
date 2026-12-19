@@ -65,3 +65,29 @@ California अलग से लिखें: ढाँचा Health and Safety C
 声明：本文为个人学习笔记，不构成医疗建议；文中不写任何药物剂量。
 
 Disclaimer: personal study notes only; not medical advice. No drug doses are given.
+
+## 补译增量（2026-12-18 16:55轮）
+
+### 中文核心摘要
+
+本篇核心：开放性气胸立即用带排气阀的胸封贴封住伤口并持续监护张力演变；张力性气胸靠进行性呼吸窘迫、患侧呼吸音减弱、低血压与颈静脉怒张判读，气管偏移是晚期体征、不能等；针刺减压属 Paramedic 及当地协议层级、不在 EMT 动作内；连枷胸是相邻两根以上肋骨各两处以上骨折、反常运动，麻烦多在其下肺挫伤，处置给氧与球囊面罩正压通气，不用沙袋压迫或胶布固定；大量血胸与心包填塞（Beck 三联征）顺手排查，共同收尾是压短现场时间、边转运边复评、提前通知创伤中心。加州坐标：《健康与安全法典》第 2.5 编第 1797 条起 EMS 法，州 EMSA、县 LEMSA 协议定现场权限，EMT 由加州认证机构认证、Paramedic 由州 EMS Authority 发照，过 NREMT 只是考试门。
+
+### English
+
+Core summary: an open pneumothorax gets an immediate vented chest seal plus continuous monitoring for tension physiology; tension pneumothorax is judged by progressive distress, diminished breath sounds on the injured side, hypotension and distended neck veins — tracheal deviation is a late sign and must not be awaited; needle decompression sits at the paramedic level under local protocol, not in the EMT skill set; flail chest means two or more adjacent ribs fractured in two or more places each, moving paradoxically, with the pulmonary contusion underneath usually the real problem — care is oxygen and bag-valve-mask positive pressure, never sandbags or taping; massive hemothorax and tamponade (Beck's triad) stay in the differential, and every answer ends with minimum scene time, reassessment en route and prenotification. California: the EMS Act, Health and Safety Code Division 2.5 beginning at § 1797, with state EMSA and county LEMSA protocols; EMTs are certified by a California certifying entity while paramedics are licensed by the state EMS Authority, and passing the NREMT is only the examination gate.
+
+### Español（初译待校）
+
+Resumen central: el neumotórax abierto recibe de inmediato un sello torácico con válvula y vigilancia continua de la evolución a tensión; el neumotórax a tensión se juzga por distrés progresivo, ruidos respiratorios disminuidos del lado lesionado, hipotensión y venas del cuello distendidas — la desviación traqueal es un signo tardío que no debe esperarse; la descompresión con aguja es del nivel paramédico según protocolo local, no del EMT; el tórax inestable son dos o más costillas adyacentes fracturadas en dos o más puntos, con movimiento paradójico, y el problema de fondo suele ser la contusión pulmonar: oxígeno y presión positiva con bolsa-válvula-mascarilla, nunca sacos de arena ni esparadrapo. California: ley EMS, Código de Salud y Seguridad División 2.5 desde el § 1797, EMSA estatal y protocolos LEMSA por condado; el EMT se certifica ante una entidad certificadora y el paramédico recibe licencia de la EMS Authority; aprobar el NREMT es solo la puerta del examen. （初译待校）
+
+### 한국어（初译待校）
+
+핵심 요약: 개방성 기흉은 즉시 배기형 흉부 밀봉을 붙이고 긴장성으로의 진행을 계속 관찰한다. 긴장성 기흉은 진행성 호흡곤란, 손상측 호흡음 감소, 저혈압, 경정맥 팽대로 판단하며 기관 편위는 후기 징후라 기다리면 안 된다. 바늘 감압은 지역 프로토콜 아래 Paramedic 단계의 일이지 EMT의 기술이 아니다. 동요가슴은 인접 늑골 두 개 이상이 각각 두 곳 이상 골절되어 역설적으로 움직이는 상태로, 실제 문제는 그 아래 폐좌상인 경우가 많다: 산소와 백밸브마스크 양압 환기가 정답이고 모래주머니 압박이나 테이프 고정은 하지 않는다. 캘리포니아 좌표는 《건강·안전법전》 제2.5편 제1797조 이하 EMS 법, 주 EMSA와 카운티 LEMSA 프로토콜이며, EMT는 캘리포니아 인증 기관의 인증을, Paramedic은 주 EMS Authority의 면허를 받고, NREMT 합격은 시험 관문일 뿐이다. （초역 대기 중 / 初译待校）
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: tràn khí màng phổi hở được dán ngay miếng dán ngực có van thoát khí và theo dõi liên tục diễn tiến thành tràn khí áp lực; tràn khí áp lực được nhận định qua khó thở tiến triển, rì rào phế nang giảm ở bên tổn thương, hạ huyết áp và tĩnh mạch cổ nổi — lệch khí quản là dấu hiệu muộn, không được chờ; giải áp bằng kim thuộc cấp Paramedic theo phác đồ địa phương, không thuộc kỹ năng EMT; mảng sườn di động là hai xương sườn kề nhau trở lên gãy ở hai chỗ trở lên, chuyển động nghịch thường, vấn đề thật thường là đụng dập phổi bên dưới: oxy và thông khí áp lực dương bằng bóng-mặt nạ, tuyệt đối không chèn bao cát hay dán cố định. Tọa độ California: Luật EMS, Phân mục 2.5 Bộ luật Sức khỏe và An toàn từ Điều 1797, EMSA cấp bang và phác đồ LEMSA cấp quận; EMT được tổ chức chứng nhận của California chứng nhận, Paramedic được EMS Authority của bang cấp phép, đỗ NREMT mới chỉ là cửa thi. （初译待校）
+
+### हिन्दी（初译待校）
+
+मूल सारांश: खुले pneumothorax पर तुरंत vented chest seal लगाएँ और tension की ओर बढ़त की निरंतर निगरानी करें; tension pneumothorax का निर्णय बढ़ती साँस-कठिनाई, घायल पक्ष में घटी श्वास-ध्वनि, निम्न रक्तचाप और फूली गर्दन-नसों से होता है — tracheal deviation देर का संकेत है, उसकी प्रतीक्षा न करें; needle decompression स्थानीय protocol के अंतर्गत Paramedic स्तर का कार्य है, EMT का नहीं; flail chest में दो या अधिक सटी पसलियाँ प्रत्येक दो या अधिक स्थानों पर टूटकर विपरीत हिलती हैं और असली समस्या प्रायः नीचे का pulmonary contusion होता है: उपचार ऑक्सीजन व bag-valve mask positive pressure है, रेत-थैली या tape कभी नहीं। California निर्देशांक: Health and Safety Code Division 2.5 में § 1797 से EMS Act, राज्य EMSA व county LEMSA protocols; EMT को California certifying entity प्रमाणित करती है, Paramedic को राज्य EMS Authority license देती है, और NREMT पास करना केवल परीक्षा-द्वार है। （初译待校）
