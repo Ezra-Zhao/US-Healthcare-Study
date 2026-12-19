@@ -83,3 +83,16 @@ Xét nghiệm tiền sản không xâm lấn (NIPT, sàng lọc cfDNA) lấy má
 **हिन्दी (मुख्य सारांश) (प्रारंभिक अनुवाद, समीक्षा लंबित)**
 
 गैर-आक्रामक प्रसवपूर्व परीक्षण (NIPT, cfDNA screening) गर्भावस्था के 10 सप्ताह से मातृ रक्त लेकर trisomy 21, 18, 13 आदि गुणसूत्र जोखिमों की जाँच करता है; यह screening है, निदान नहीं — उच्च-जोखिम परिणाम भ्रूण की पुष्टि नहीं करता, पुष्टि केवल chorionic villus sampling (CVS, लगभग 10–13 सप्ताह) या amniocentesis (लगभग 15 सप्ताह से) से होती है। ACOG Practice Bulletin No. 226 के अनुसार प्रसवपूर्व आनुवंशिक screening परामर्श के बाद सभी गर्भवती रोगियों को प्रस्तावित होनी चाहिए। कम fetal fraction पर 'no result' आता है; एक बार पुनः नमूना सामान्य है, परंतु बार-बार no-result स्वयं असामान्यता जोखिम से जुड़ा है और सीधे genetic counseling जाता है। California Prenatal Screening Program 19 सितंबर 2022 से cfDNA को मुख्य screening विधि के रूप में उपयोग करता है।
+
+
+## 补译增量（2026-12-18 19:55轮）
+
+中文引导：本节为存量补译增量，只复述原文已有事实——NIPT（cfDNA 筛查）孕 10 周以后抽母血，筛查 21、18、13 三体等染色体风险；它是筛查不是诊断，高风险结果须以绒毛取样（CVS，约孕 10–13 周）或羊膜腔穿刺（约孕 15 周以后）确诊；ACOG《第 226 号实践公告》主张产前遗传筛查经咨询后向所有孕妇提供；胎儿分数不足会出现「无结果」，通常重抽一次，反复无结果本身与异常风险相关、应直接转遗传咨询；加州产前筛查计划自 2022 年 9 月 19 日起以 cfDNA 为主要筛查方法。以下为韩／越／印三语核心摘要。
+
+한국어 (초역 검토 필요): NIPT(cfDNA 선별)는 임신 10주 이후 모체 혈액으로 21·18·13번 삼염색체 등의 위험을 선별합니다. 이는 진단이 아니므로 고위험 결과는 융모검사(약 10–13주)나 양수검사(약 15주 이후)로 확진해야 합니다. ACOG 공보 226은 상담 후 모든 임산부에게 산전 유전 선별을 제안하도록 합니다. 태아 분율이 낮으면 '결과 없음'이 나오며 보통 한 번 재채혈하지만, 반복된 무결과 자체가 이상 위험과 관련되어 바로 유전 상담으로 가야 합니다. 캘리포니아 산전 선별 프로그램은 2022년 9월 19일부터 cfDNA를 주요 선별 방법으로 사용합니다.
+
+Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính): NIPT (sàng lọc cfDNA) lấy máu mẹ từ tuần 10 của thai kỳ để sàng lọc nguy cơ trisomy 21, 18, 13 và các bất thường nhiễm sắc thể khác; đây là sàng lọc, không phải chẩn đoán — kết quả nguy cơ cao phải xác nhận bằng sinh thiết gai nhau (CVS, khoảng tuần 10–13) hoặc chọc ối (từ khoảng tuần 15). ACOG Practice Bulletin số 226 cho rằng sàng lọc di truyền tiền sản nên được cung cấp cho mọi thai phụ sau tư vấn. Phân suất thai thấp cho kết quả «không có kết quả»; lấy lại một lần là thường gặp, nhưng «không có kết quả» lặp lại tự nó liên quan nguy cơ bất thường và nên chuyển thẳng đến tư vấn di truyền. Chương trình Sàng lọc Tiền sản California dùng cfDNA làm phương pháp sàng lọc chính từ ngày 19 tháng 9 năm 2022.
+
+हिन्दी (प्रारंभिक अनुवाद, समीक्षा लंबित): NIPT (cfDNA screening) गर्भावस्था के 10 सप्ताह से मातृ रक्त लेकर trisomy 21, 18, 13 आदि गुणसूत्र जोखिमों की जाँच करता है; यह screening है, निदान नहीं — उच्च-जोखिम परिणाम की पुष्टि chorionic villus sampling (CVS, लगभग 10–13 सप्ताह) या amniocentesis (लगभग 15 सप्ताह से) से होती है। ACOG Practice Bulletin No. 226 के अनुसार प्रसवपूर्व आनुवंशिक screening परामर्श के बाद सभी गर्भवती रोगियों को प्रस्तावित होनी चाहिए। कम fetal fraction पर 'no result' आता है; एक बार पुनः नमूना सामान्य है, परंतु बार-बार no-result स्वयं असामान्यता जोखिम से जुड़ा है और सीधे genetic counseling जाना चाहिए। California Prenatal Screening Program 19 सितंबर 2022 से cfDNA को मुख्य screening विधि के रूप में उपयोग करता है।
+
+> 声明：个人学习笔记，不构成医疗建议。 / Disclaimer: Personal study notes, not medical advice.
