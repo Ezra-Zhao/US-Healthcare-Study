@@ -59,3 +59,26 @@ Nửa còn lại của minh bạch là một thước đo chi phí công khai: N
 California SB 17（2017）与《健康与安全法典》第 127675 条起；加州医疗可及与信息部（HCAI）Prescription Drug Cost Transparency Program 公开材料；CMS 的 NADAC 方法学说明与公开数据（每周更新）；42 C.F.R. Part 447（Covered Outpatient Drugs 报销框架）。
 
 > 声明：本文为个人学习笔记，不构成法律或医疗建议。Personal study notes only; not legal or medical advice.
+
+
+## 补译增量（2026-12-18 23:55轮）
+
+补译核心摘要：加州 2017 年 SB 17 落在《健康与安全法典》第 127675 条起，管的不是价格本身而是披露：当处方药批发采购成本（WAC）在当年加此前两年累计涨幅超过 16%、且一个疗程 WAC 高于 40 美元时，生产商须提前 60 天通知州内登记购买方，并在涨价生效后向州医疗可及与信息部（HCAI）报告涨价理由等信息，由 HCAI 公开。它不设价格上限、不授权州政府否决涨价；联邦层面没有针对一般商业市场的统一涨价报告法，Medicare 药价谈判是另一套机制。
+
+Backfill core summary: California's SB 17 (2017), codified at Health and Safety Code § 127675 et seq., regulates disclosure rather than prices themselves: when a prescription drug's wholesale acquisition cost (WAC) rises by more than 16% cumulatively over the current calendar year plus the preceding two, and the WAC for a course of therapy exceeds $40, the manufacturer must give registered in-state purchasers 60 days' advance notice and, after the increase takes effect, report the reasons and related information to the Department of Health Care Access and Information (HCAI), which publishes summaries. It sets no price cap and does not authorize the state to veto an increase; federally there is no general commercial-market increase-reporting law, and Medicare drug-price negotiation is a separate mechanism.
+
+### Español（初译待校）
+
+Resumen central: la SB 17 de California (2017), codificada en el Código de Salud y Seguridad § 127675 y siguientes, regula la divulgación y no los precios: cuando el costo mayorista de adquisición (WAC) de un medicamento recetado sube más del 16% acumulado en el año en curso más los dos anteriores, y el WAC de un curso de terapia supera los $40, el fabricante debe avisar con 60 días a los compradores registrados en el estado y, tras la entrada en vigor, reportar las razones al Departamento de Acceso e Información de Salud (HCAI), que publica resúmenes. No fija topes de precio ni autoriza al estado a vetar la subida; a nivel federal no existe una ley general de reporte de subidas para el mercado comercial, y la negociación de precios de Medicare es un mecanismo aparte.
+
+### 한국어（初译待校）
+
+보충 핵심 요약: 캘리포니아 2017년 SB 17은 건강·안전법전 §127675 이하에 규정되어 가격 자체가 아니라 공시를 규율합니다. 처방약의 도매 취득 비용(WAC)이 해당 연도와 이전 2년을 합쳐 누적 16%를 초과해 오르고, 1개 치료 과정의 WAC가 $40를 넘으면 제조사는 주 내 등록 구매자에게 60일 전에 통지하고, 인상 발효 후 그 이유 등을 의료 접근·정보부(HCAI)에 보고해야 하며 HCAI가 요약을 공개합니다. 가격 상한을 두거나 주가 인상을 거부할 권한을 주지는 않습니다. 연방 차원에는 일반 상업 시장을 대상으로 한 통일된 인상 보고법이 없고, Medicare 약가 협상은 별도 메커니즘입니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi bổ sung: SB 17 của California (2017), được quy định tại Bộ luật Sức khỏe và An toàn § 127675 trở đi, quản lý việc công bố chứ không quản giá tự thân: khi chi phí mua buôn (WAC) của một thuốc kê đơn tăng lũy kế hơn 16% trong năm hiện tại cộng hai năm trước, và WAC của một liệu trình vượt $40, nhà sản xuất phải thông báo trước 60 ngày cho các bên mua đã đăng ký trong bang và, sau khi tăng giá có hiệu lực, báo cáo lý do cùng thông tin liên quan cho Sở Tiếp cận và Thông tin Y tế (HCAI), cơ quan này sẽ công bố tóm tắt. Luật không đặt trần giá và không cho phép bang phủ quyết việc tăng giá; ở cấp liên bang không có luật báo cáo tăng giá chung cho thị trường thương mại, và đàm phán giá thuốc Medicare là một cơ chế riêng.
+
+### हिन्दी（初译待校）
+
+पूरक मुख्य सारांश: कैलिफ़ोर्निया की SB 17 (2017), स्वास्थ्य और सुरक्षा संहिता §127675 आगे में संहिताबद्ध, कीमतों को नहीं बल्कि प्रकटीकरण को नियंत्रित करती है: जब किसी प्रिस्क्रिप्शन दवा की थोक अधिग्रहण लागत (WAC) वर्तमान कैलेंडर वर्ष और पिछले दो वर्षों में संचयी रूप से 16% से अधिक बढ़े, और एक उपचार कोर्स का WAC $40 से अधिक हो, तो निर्माता को राज्य में पंजीकृत खरीदारों को 60 दिन पूर्व सूचना देनी होगी और वृद्धि लागू होने के बाद कारण सहित जानकारी स्वास्थ्य देखभाल पहुँच और सूचना विभाग (HCAI) को देनी होगी, जो सारांश प्रकाशित करता है। यह कोई मूल्य सीमा नहीं लगाती और राज्य को वृद्धि रोकने का अधिकार नहीं देती; संघीय स्तर पर सामान्य वाणिज्यिक बाज़ार के लिए कोई एकीकृत वृद्धि-रिपोर्टिंग कानून नहीं है, और Medicare दवा मूल्य वार्ता एक अलग तंत्र है।
