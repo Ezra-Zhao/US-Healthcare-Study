@@ -64,3 +64,22 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 면책: 개인 학습 노트이며 법률·세무·의료 조언이 아닙니다. 구체적인 사안은 자격 있는 전문가와 상담하십시오. (初译待校)
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. Hãy hỏi chuyên gia có giấy phép cho trường hợp cụ thể. (初译待校)
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट हैं; कानूनी, कर या चिकित्सा सलाह नहीं। अपने मामले के लिए लाइसेंसधारी पेशेवर से परामर्श करें। (初译待校)
+
+
+## 补译增量（2026-12-19 12:55轮）
+
+本节为存量补译增量（原文只增不删）：实查正文韩／越／印三语小节为压缩摘要、未展开中文主文的两组细节，现各补核心摘要，只复述原文已有事实，不新增数字与法规，全篇无剂量。其一，供应商门：DMEPOS 供应商须经国家供应商清算所（NSC）登记，42 C.F.R. §424.57 一带为核心规则，每个营业地点一般须 50,000 美元担保债券，并守约三十项供应商标准（实体地点对外开放、营业时间公示、接受现场检查、维护投诉记录、不得向受益人电话推销）；无登记与计费资格者 Medicare 不付。其二，竞价与加州：DMEPOS 竞争性招标（法源《社会保障法》第 1847 条）曾限定中标合同供应商供货、淋巴水肿压缩类目曾入部分轮次，计划自 2019 年起处空档期，须按当年 CMS 公告与邮编核；Medi-Cal 另有供应商登记与事先授权体系、与 Medicare 并行，双资格者先问哪套付主账；供应商不得以「免费」诱导放弃选择权或收现金绕开保险规则。
+
+### 한국어（초역, 교정 대기）
+
+① 공급업체 문: DMEPOS 공급업체는 국가 공급업체 청산소(NSC)를 통해 등록해야 하며 핵심 규칙은 42 C.F.R. §424.57 일대입니다. 영업 장소마다 원칙적으로 50,000달러의 보증 채권이 필요하고, 대중에게 개방된 실물 영업 장소, 영업시간 게시, 현장 점검 허용, 불만 기록 유지, 수혜자에게 원치 않는 전화 판매 금지 등 약 30개 항목의 공급업체 표준을 지켜야 합니다. 등록과 청구 자격이 없는 판매자에게는 Medicare가 지급하지 않으므로, 환자는 주문 전에 등록 상태와 제외 여부를 확인하십시오. ② 경쟁입찰과 캘리포니아: DMEPOS 경쟁입찰 프로그램(《사회보장법》 제1847조 근거)은 낙찰 계약 공급업체의 물품만 지급 대상으로 한정한 적이 있고 림프부종 압박 품목도 일부 라운드에 포함됐으나, 프로그램은 2019년 이후 공백기에 있어 주문 당시 CMS 공고와 우편번호로 확인해야 합니다. Medi-Cal은 Medicare와 병행하는 별도의 DME 공급업체 등록·사전승인 체계를 운영하며 이중 자격자는 어느 프로그램이 1차 지급자인지 물어야 합니다. 공급업체는 '무료'를 내세워 선택권을 빼앗거나 현금으로 보험 규칙을 우회하게 해서는 안 됩니다. (초역, 교정 대기)
+
+### Tiếng Việt（Bản dịch sơ bộ, chờ hiệu đính）
+
+① Cổng nhà cung cấp: nhà cung cấp DMEPOS phải đăng ký qua National Supplier Clearinghouse (NSC), với quy tắc cốt lõi quanh 42 C.F.R. § 424.57 — thường yêu cầu bảo lãnh 50.000 đô la cho mỗi địa điểm kinh doanh và tuân thủ khoảng ba mươi tiêu chuẩn nhà cung cấp, gồm địa điểm thực tế mở cửa cho công chúng, niêm yết giờ làm việc, cho phép kiểm tra tại chỗ, lưu hồ sơ khiếu nại và không chào hàng qua điện thoại không được yêu cầu tới người thụ hưởng; người bán không có đăng ký và quyền thanh toán thì Medicare không trả, nên bệnh nhân hãy kiểm tra tình trạng đăng ký và loại trừ trước khi đặt hàng. ② Đấu thầu và California: chương trình đấu thầu cạnh tranh DMEPOS (căn cứ § 1847 của Đạo luật An sinh Xã hội) từng giới hạn thanh toán cho nhà cung cấp trúng thầu, hạng mục nén cho phù bạch huyết từng vào một số vòng, nhưng chương trình ở giai đoạn gián đoạn từ năm 2019, nên phải kiểm tra thông báo CMS của năm đặt hàng và mã ZIP; Medi-Cal vận hành hệ thống đăng ký nhà cung cấp DME và phê duyệt trước riêng, song song với Medicare, và người đủ điều kiện kép nên hỏi chương trình nào trả chính; nhà cung cấp không được dùng chào 'miễn phí' để lái lựa chọn hay nhận tiền mặt để lách quy tắc bảo hiểm. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（प्रारंभिक अनुवाद, संशोधन प्रतीक्षित）
+
+① आपूर्तिकर्ता द्वार: DMEPOS आपूर्तिकर्ता को National Supplier Clearinghouse (NSC) के माध्यम से नामांकन कराना होता है, मुख्य नियम 42 C.F.R. § 424.57 के आसपास हैं — प्रत्येक व्यावसायिक स्थान के लिए सामान्यतः 50,000 डॉलर का surety bond चाहिए और लगभग तीस आपूर्तिकर्ता मानक पूरे करने होते हैं, जिनमें जनता के लिए खुला भौतिक स्थान, प्रदर्शित कार्य-समय, स्थल निरीक्षण की अनुमति, शिकायत रिकॉर्ड रखना और लाभार्थियों को अनचाही टेलीफ़ोन बिक्री न करना शामिल हैं; नामांकन और बिलिंग विशेषाधिकार के बिना विक्रेता को Medicare भुगतान नहीं करेगा, इसलिए रोगी order से पहले नामांकन व बहिष्करण स्थिति जाँचें। ② बोली और California: DMEPOS प्रतिस्पर्धी बोली कार्यक्रम (Social Security Act § 1847 में आधार) कभी भुगतान केवल ठेका-विजेता आपूर्तिकर्ताओं तक सीमित करता था और लिम्फ़ेडीमा संपीड़न श्रेणियाँ कुछ दौरों में शामिल थीं, परंतु कार्यक्रम 2019 से अंतराल अवधि में है, इसलिए order के वर्ष की CMS घोषणाएँ और अपना ZIP कोड जाँचें; Medi-Cal की अपनी DME आपूर्तिकर्ता नामांकन और पूर्व-अनुमति प्रणाली Medicare के समानांतर चलती है और दोहरी पात्रता वाले पूछें कि कौन सा कार्यक्रम प्राथमिक है; आपूर्तिकर्ता 'मुफ़्त' ऑफ़र से पसंद न छीने और बीमा नियमों को दरकिनार करने के लिए नकद न ले। (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
+
+*个人学习笔记，不构成医疗建议。*
