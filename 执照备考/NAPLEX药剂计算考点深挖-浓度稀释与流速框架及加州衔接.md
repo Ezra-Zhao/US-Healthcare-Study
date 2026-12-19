@@ -61,3 +61,16 @@ Bài toán tốc độ truyền dịch chỉ có hai lớp. Lớp một là mL m
 **来源**：NABP《NAPLEX Content Outline》与 NABP 考试公告；USP 通则公开口径；加州药房委员会发照页。数字例题均为无药名通用数字并已本地复算。
 
 声明：个人学习笔记，不构成医疗建议；全文不写任何个体药物剂量与频次。
+
+
+---
+
+## 补译增量（2026-12-19 14:55轮）
+
+中文引导：本篇六语小节已齐，但流速一节的西、韩、越、印四语相对中文主文明显压缩。本节只复述原文已有事实与已复算的通用数字例做核心摘要补强，不新增事实、不写任何个体药物剂量，原文只增不删。
+
+- English: Flow-rate problems have two layers — mL per hour equals total volume divided by total time (1,000 mL over 8 hours gives 125 mL/h), and drops per minute appear only with a stated drop factor, gtt/min = (mL/h × drop factor) ÷ 60, so a 15 gtt/mL set gives about 31 gtt/min; with a 60 gtt/mL microdrip set, gtt/min numerically equals mL/h, and the unit-chain habit — carrying units on every number until only the target unit remains — prevents most errors.
+- Español（初译待校）：Los problemas de velocidad de infusión tienen dos capas: los mL por hora equivalen al volumen total dividido por el tiempo total (1.000 mL en 8 horas dan 125 mL/h), y las gotas por minuto solo aparecen con un factor de goteo dado, gotas/min = (mL/h × factor) ÷ 60, de modo que un equipo de 15 gotas/mL da unas 31 gotas/min; con microgoteo de 60 gotas/mL, las gotas/min coinciden numéricamente con los mL/h, y el hábito de la cadena de unidades —llevar la unidad en cada número hasta dejar solo la buscada— evita la mayoría de errores. (初译待校)
+- 한국어（初译待校）：주입 속도 문제는 두 층입니다. 시간당 mL는 전체 부피를 전체 시간으로 나눈 값이고(1,000mL를 8시간에 주면 시간당 125mL), 분당 방울 수는 방울 계수가 주어질 때만 등장하며 분당 방울 수=(시간당 mL×방울 계수)÷60이라 15gtt/mL 세트에서는 약 31방울/분이 됩니다. 60gtt/mL 미세 세트에서는 분당 방울 수가 시간당 mL와 수치상 같고, 모든 숫자에 단위를 붙여 목표 단위만 남기는 단위 사슬 습관이 대부분의 오류를 막습니다. (초역 · 初译待校)
+- Tiếng Việt（初译待校）：Bài toán tốc độ truyền dịch có hai lớp: mL mỗi giờ bằng tổng thể tích chia tổng thời gian (1.000 mL trong 8 giờ cho 125 mL/giờ), và giọt mỗi phút chỉ xuất hiện khi đề cho hệ số giọt, giọt/phút = (mL/giờ × hệ số giọt) ÷ 60, nên bộ truyền 15 giọt/mL cho khoảng 31 giọt/phút; với bộ microdrip 60 giọt/mL, số giọt/phút bằng đúng số mL/giờ, và thói quen chuỗi đơn vị — mọi con số đều mang đơn vị cho đến khi chỉ còn đơn vị đích — ngăn được phần lớn sai sót. (Bản dịch sơ bộ · 初译待校)
+- हिन्दी（初译待校）：प्रवाह-दर की समस्याओं की दो परतें हैं — mL प्रति घंटा बराबर कुल आयतन भाग कुल समय (1,000 mL को 8 घंटे में देने पर 125 mL/घंटा), और बूँद प्रति मिनट तभी आती है जब बूँद-गुणांक दिया हो, gtt/min = (mL/घंटा × गुणांक) ÷ 60, इसलिए 15 gtt/mL सेट पर लगभग 31 gtt/min आती है; 60 gtt/mL माइक्रोड्रिप सेट पर gtt/min संख्यात्मक रूप से mL/घंटा के बराबर होती है, और इकाई-शृंखला की आदत — हर संख्या के साथ इकाई लिखते जाना जब तक केवल लक्ष्य इकाई न बचे — अधिकांश त्रुटियाँ रोकती है। (प्रारंभिक अनुवाद · 初译待校)

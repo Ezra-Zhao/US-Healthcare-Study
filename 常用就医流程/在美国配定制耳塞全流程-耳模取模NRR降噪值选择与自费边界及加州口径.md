@@ -57,3 +57,16 @@ La atenuación se lee en el NRR (índice de reducción de ruido), etiquetado seg
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议。具体事项请咨询持牌专业人士。
 >
 > Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+
+---
+
+## 补译增量（2026-12-19 14:55轮）
+
+中文引导：本篇六语小节已齐，但第二小节的西、韩、越、印四语明显压缩。本节只复述原文已有事实做核心摘要补强，不新增事实、不写任何剂量，原文只增不删。
+
+- English: The NRR (Noise Reduction Rating) is labeled under EPA rules at 40 CFR Part 211 and reflects laboratory conditions, so real-world attenuation is usually lower and seal matters more than the number; where workplace noise reaches OSHA action levels, hearing protection is first the employer's legal duty rather than something to self-fund; custom earplugs are usually self-pay, Medicare and most commercial plans generally do not cover purely protective use, and California impressions and fitting belong to licensed audiologists or hearing-aid dispensers.
+- Español（初译待校）：El NRR se etiqueta según las reglas de la EPA en 40 CFR Parte 211 y refleja condiciones de laboratorio, por lo que la atenuación real suele ser menor y el sellado importa más que la cifra; cuando el ruido laboral alcanza los niveles de acción de OSHA, la protección auditiva es ante todo obligación legal del empleador y no algo que deba autofinanciarse; los tapones a medida suelen pagarse de bolsillo, Medicare y la mayoría de los planes no cubren el uso meramente protector, y en California la impresión y la adaptación corresponden a audiólogos o dispensadores con licencia. (初译待校)
+- 한국어（初译待校）：NRR은 EPA의 40 CFR Part 211 라벨 규칙을 따르는 실험실 조건 수치라 실제 감쇠는 보통 더 낮고, 밀착이 숫자보다 중요합니다. 작업장 소음이 OSHA 행동 수준에 닿으면 청력 보호는 자비로 메울 일이 아니라 우선 고용주의 법적 의무입니다. 맞춤 귀마개는 대개 자비이며 Medicare와 대부분의 보험은 단순 보호 목적을 보장하지 않고, 캘리포니아에서는 귓본과 피팅을 면허 있는 청능사나 보청기 전문가가 해야 합니다. (초역 · 初译待校)
+- Tiếng Việt（初译待校）：NRR được ghi nhãn theo quy tắc EPA tại 40 CFR Phần 211 và phản ánh điều kiện phòng thí nghiệm, nên độ giảm ồn thực tế thường thấp hơn và độ kín quan trọng hơn con số; khi tiếng ồn nơi làm việc đạt mức hành động của OSHA, bảo vệ thính giác trước hết là nghĩa vụ pháp lý của người sử dụng lao động chứ không phải việc tự bỏ tiền; nút tai tùy chỉnh thường tự trả, Medicare và đa số chương trình không bao phủ mục đích bảo vệ thuần túy, và tại California việc lấy khuôn và lắp thuộc về chuyên gia thính học hoặc người phân phối máy trợ thính có giấy phép. (Bản dịch sơ bộ · 初译待校)
+- हिन्दी（初译待校）：NRR की लेबलिंग EPA नियमों 40 CFR Part 211 के तहत होती है और यह प्रयोगशाला-स्थिति का मान है, इसलिए वास्तविक क्षीणन आमतौर पर कम होता है और सील संख्या से अधिक महत्वपूर्ण है; जहाँ कार्यस्थल का शोर OSHA कार्रवाई स्तर तक पहुँचे, वहाँ श्रवण सुरक्षा पहले नियोक्ता का कानूनी कर्तव्य है, स्वयं धन लगाने की बात नहीं; कस्टम इयरप्लग आमतौर पर स्वयं-भुगतान होते हैं, Medicare और अधिकांश योजनाएँ केवल सुरक्षात्मक उपयोग को कवर नहीं करतीं, और कैलिफ़ोर्निया में सांचा व फिटिंग लाइसेंसधारी ऑडियोलॉजिस्ट या हियरिंग-एड वितरक ही कर सकते हैं। (प्रारंभिक अनुवाद · 初译待校)
