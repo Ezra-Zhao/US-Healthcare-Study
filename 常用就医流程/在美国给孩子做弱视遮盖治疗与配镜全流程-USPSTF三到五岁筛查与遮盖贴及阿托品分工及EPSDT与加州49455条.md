@@ -63,3 +63,17 @@ Nhược thị là thị lực chỉnh kính tối đa vẫn giảm mà không c
 ---
 
 *个人学习笔记，不构成医疗建议。/ Personal study notes; not medical advice.*
+
+## 补译增量（2026-12-19 06:55轮）
+
+中文引导：本节为存量补译增量，只把原文已有的核心事实再用五种语言各作一遍摘要复述，不新增原文之外的事实，也不写任何药物剂量。核心事实链：USPSTF 建议 3–5 岁儿童至少做一次视力筛查以发现弱视及其风险因素（B 级）；加州学校视力评估落在《教育法典》第 49455 条；筛查不过不等于确诊，须转眼科做散瞳验光，配准眼镜本身就是治疗第一步；治疗阶梯为戴镜、按医生确定的方案遮盖好眼、必要时由医生决定阿托品压抑，并定期复查、逐步递减遮盖；Medicaid 儿童可经 EPSDT 获得筛查、诊断、治疗与眼镜覆盖。
+
+**English** — Core summary: The USPSTF recommends vision screening at least once in children aged 3 to 5 years to detect amblyopia and its risk factors (Grade B). In California, school vision assessment sits in Education Code § 49455. A failed screen is not a diagnosis: referral for cycloplegic refraction follows, and accurate glasses are themselves the first treatment step. The treatment ladder is glasses, patching of the better eye on the schedule set by the eye doctor, atropine penalization only if the doctor decides, regular follow-up, and a gradual taper of patching. Medicaid children can receive screening, diagnosis, treatment, and glasses through EPSDT.
+
+**Español (traducción preliminar, pendiente de revisión — 初译待校)** — Resumen: el USPSTF recomienda al menos un cribado visual entre los 3 y los 5 años para detectar la ambliopía y sus factores de riesgo (grado B). En California, la evaluación visual escolar está en el Código de Educación § 49455. No pasar el cribado no es diagnóstico: sigue la derivación para refracción ciclopléjica, y las gafas correctas ya son el primer paso del tratamiento. La escalera terapéutica es gafas, parche en el ojo bueno según el esquema que fije el oftalmólogo, atropina solo si el médico lo decide, controles regulares y reducción gradual del parche. Los niños de Medicaid pueden recibir cribado, diagnóstico, tratamiento y gafas vía EPSDT.
+
+**한국어 — 초역, 교정 대기 중 (初译待校)** — 핵심 요약: USPSTF는 3–5세 아동에게 약시와 그 위험요인을 발견하기 위한 시력 선별을 최소 한 번 권고합니다(B등급). 캘리포니아의 학교 시력 평가는 교육법 제49455조에 있습니다. 선별 불합격은 진단이 아니며, 다음은 산동 굴절검사를 위한 의뢰이고, 정확한 안경 자체가 치료의 첫 단계입니다. 치료 사다리는 안경 착용, 안과 의사가 정한 일정에 따른 좋은 눈 가림, 의사 결정이 있을 때만 시행하는 아트로핀 억제, 정기 추적, 그리고 가림의 점진적 감량입니다. Medicaid 아동은 EPSDT를 통해 선별·진단·치료와 안경을 보장받을 수 있습니다.
+
+**Tiếng Việt — bản dịch sơ bộ, chờ hiệu đính (初译待校)** — Tóm tắt cốt lõi: USPSTF khuyến nghị sàng lọc thị lực ít nhất một lần cho trẻ 3–5 tuổi để phát hiện nhược thị và các yếu tố nguy cơ (hạng B). Ở California, đánh giá thị lực trường học nằm ở Bộ luật Giáo dục § 49455. Trượt sàng lọc không phải chẩn đoán: bước tiếp theo là chuyển khám khúc xạ liệt điều tiết, và kính đúng độ tự nó đã là bước điều trị đầu tiên. Bậc thang điều trị gồm đeo kính, bịt mắt tốt theo lịch do bác sĩ mắt ấn định, chỉ dùng atropine khi bác sĩ quyết định, tái khám định kỳ và giảm bịt dần. Trẻ Medicaid có thể nhận sàng lọc, chẩn đoán, điều trị và kính qua EPSDT.
+
+**हिन्दी — प्रारंभिक अनुवाद, समीक्षा लंबित (初译待校)** — मुख्य सारांश: USPSTF 3–5 वर्ष के बच्चों में एंब्लियोपिया और उसके जोखिम कारकों का पता लगाने के लिए कम से कम एक बार दृष्टि स्क्रीनिंग की सिफारिश करता है (ग्रेड B)। कैलिफ़ोर्निया में स्कूल दृष्टि मूल्यांकन शिक्षा संहिता § 49455 में है। स्क्रीनिंग में असफल होना निदान नहीं है: अगला कदम साइक्लोप्लेजिक अपवर्तन हेतु रेफ़रल है, और सही चश्मा स्वयं उपचार का पहला चरण है। उपचार सीढ़ी है: चश्मा, नेत्र चिकित्सक द्वारा तय कार्यक्रम से अच्छी आँख पर पैच, एट्रोपीन केवल चिकित्सक के निर्णय पर, नियमित फ़ॉलो-अप और पैच का क्रमिक घटना। Medicaid बच्चों को EPSDT से स्क्रीनिंग, निदान, उपचार और चश्मा मिल सकता है।

@@ -55,3 +55,17 @@ Biến chứng suy ra từ tan máu mạn tính: lách to gần như mặc đị
 ---
 
 > 声明：个人学习笔记，不构成医疗建议。/ Disclaimer: Personal study notes only; not medical advice.
+
+## 补译增量（2026-12-19 06:55轮）
+
+中文引导：本节为存量补译增量，只把原文两小节已有的核心事实再用五种语言各作一遍摘要复述，不新增原文之外的事实，也不写任何药物剂量。核心事实链：遗传性球形红细胞增多症多为常染色体显性遗传，缺陷在锚蛋白等红细胞膜骨架蛋白；球形红细胞、MCHC 升高、渗透脆性增加、Coombs 阴性构成判读指纹；细小病毒 B19 感染可引发网织红细胞骤降的再生障碍危象；脾切除可减轻溶血但不纠正膜缺陷，并带来长期感染风险考量。
+
+**English** — Core summary: Hereditary spherocytosis is mostly autosomal dominant and stems from red-cell membrane skeleton protein defects such as ankyrin. Spherocytes, a raised MCHC, increased osmotic fragility, and a negative Coombs test form the reading fingerprint. Parvovirus B19 infection can trigger an aplastic crisis in which the reticulocyte count collapses. Splenectomy reduces hemolysis but does not correct the membrane defect and carries long-term infection-risk considerations.
+
+**Español (traducción preliminar, pendiente de revisión — 初译待校)** — Resumen: la esferocitosis hereditaria es en su mayoría autosómica dominante y nace de defectos en proteínas del esqueleto de membrana como la anquirina. Esferocitos, CHCM elevada, fragilidad osmótica aumentada y Coombs negativo forman la huella de lectura. El parvovirus B19 puede desencadenar una crisis aplásica con desplome de reticulocitos. La esplenectomía reduce la hemólisis, pero no corrige el defecto de membrana y deja consideraciones de riesgo infeccioso a largo plazo.
+
+**한국어 — 초역, 교정 대기 중 (初译待校)** — 핵심 요약: 유전성 구상적혈구증은 대부분 상염색체 우성이며 앵커린 같은 적혈구 막 골격 단백질 결함에서 비롯됩니다. 구상적혈구, MCHC 상승, 삼투 취약성 증가, Coombs 음성이 판독의 지문을 이룹니다. 파보바이러스 B19 감염은 망상적혈구가 급락하는 무형성 위기를 촉발할 수 있습니다. 비장 절제는 용혈을 줄이지만 막 결함을 고치지는 못하고 장기 감염 위험에 대한 고려를 남깁니다.
+
+**Tiếng Việt — bản dịch sơ bộ, chờ hiệu đính (初译待校)** — Tóm tắt cốt lõi: bệnh hồng cầu hình cầu di truyền phần lớn di truyền trội nhiễm sắc thể thường, bắt nguồn từ khiếm khuyết protein khung màng hồng cầu như ankyrin. Hồng cầu hình cầu, MCHC tăng, độ bền thẩm thấu giảm và Coombs âm tính tạo thành dấu vân tay đọc kết quả. Nhiễm parvovirus B19 có thể gây cơn bất sản với hồng cầu lưới sụt mạnh. Cắt lách làm giảm tan máu nhưng không sửa được khiếm khuyết màng và để lại cân nhắc nguy cơ nhiễm trùng dài hạn.
+
+**हिन्दी — प्रारंभिक अनुवाद, समीक्षा लंबित (初译待校)** — मुख्य सारांश: वंशानुगत spherocytosis अधिकांशतः autosomal dominant है और ankyrin जैसी लाल-कोशिका झिल्ली-कंकाल प्रोटीन की खराबी से उत्पन्न होती है। Spherocyte, बढ़ा MCHC, बढ़ी osmotic fragility और negative Coombs मिलकर इसकी पहचान बनाते हैं। Parvovirus B19 संक्रमण aplastic crisis ला सकता है जिसमें reticulocyte अचानक गिर जाता है। Splenectomy hemolysis घटाती है, पर झिल्ली-दोष ठीक नहीं करती और दीर्घकालिक संक्रमण-जोखिम के प्रश्न छोड़ती है।
