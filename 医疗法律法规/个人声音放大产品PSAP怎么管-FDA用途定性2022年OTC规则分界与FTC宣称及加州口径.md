@@ -41,3 +41,29 @@ PSAP được quản lý thế nào (bản dịch sơ bộ, chờ hiệu đính)
 ## हिन्दी
 
 PSAP का विनियमन (प्रारंभिक अनुवाद, संशोधन लंबित): संघीय खाद्य, औषधि और प्रसाधन अधिनियम के तहत किसी उत्पाद का चिकित्सा उपकरण होना उसके लेबल और प्रचार से प्रकट इच्छित उपयोग पर निर्भर करता है। सामान्य श्रवण वाले उपभोक्ताओं (पक्षी-दर्शन, व्याख्यान) के लिए बेचा गया कान-स्तरीय प्रवर्धक PSAP है — एक सामान्य उपभोक्ता उत्पाद जिसे FDA की पूर्व समीक्षा नहीं चाहिए; किंतु श्रवण हानि के उपचार या भरपाई का कोई भी दावा उसे श्रवण यंत्र बना देता है। FDA का 2022 अंतिम मार्गदर्शन ठीक यही रेखा खींचता है। OTC श्रवण यंत्र अंतिम नियम (87 Fed. Reg. 50698, 17 अगस्त 2022, 21 CFR 800.30 में संहिताबद्ध) ने हल्की से मध्यम हानि महसूस करने वाले वयस्कों के लिए एक विनियमित मध्यवर्ती श्रेणी बनाई, जिसमें उत्पादन सीमा, चेतावनी लेबल और परस्पर विरोधी राज्य फिटिंग आवश्यकताओं पर संघीय अधिभाविता है; यह PSAP को उपकरण दावे करने का अधिकार नहीं देता। अलग से, FTC अधिनियम धारा 5 भ्रामक 'श्रवण बहाली' विज्ञापनों तक पहुँचती है, और कैलिफ़ोर्निया में पर्चे वाले श्रवण यंत्र केवल लाइसेंसधारी वितरक या ऑडियोलॉजिस्ट ही बेच और फिट कर सकते हैं (व्यवसाय और पेशा संहिता धारा 3300 और आगे), जबकि PSAP के लिए कोई वैधानिक परीक्षण या फिटिंग अधिकार नहीं है। ये अध्ययन नोट हैं, चिकित्सकीय या कानूनी सलाह नहीं।
+
+## 补译增量（2026-12-19 01:55轮）
+
+### 中文引导
+
+本节只复述原文已有事实，作六语核心摘要便于跨语检索，不新增任何事实：PSAP 的定性看预期用途（intended use）——面向听力正常者的环境放大是消费电子，宣称改善听力损失即成助听器；2022 年 OTC 助听器最终规则（87 Fed. Reg. 50698，21 CFR 800.30）只为 18 岁以上、自觉轻到中度听损者新设器械类别，不给 PSAP 借道贴器械功效；FTC 法第 5 条管欺骗性宣称；加州处方助听器须由第 3300 条起框架下的持照配发师或听力师销售验配，PSAP 无任何法定验配与试用期权利，退换只看商家政策。
+
+### English
+
+Core summary of the original text only: a PSAP's status turns on intended use — amplification marketed to normal-hearing users is a consumer product, while any claim to compensate hearing loss makes it a hearing aid. The 2022 OTC hearing aid final rule (87 Fed. Reg. 50698; 21 CFR 800.30) created a device category only for adults with perceived mild-to-moderate loss and does not let PSAPs borrow device claims. FTC Act §5 reaches deceptive claims. In California, prescription hearing aids are sold and fitted by licensed dispensers or audiologists under Business and Professions Code §3300 et seq., while PSAPs carry no statutory fitting or trial rights — returns follow store policy only.
+
+### Español（初译待校）
+
+Resumen central, solo con hechos del texto original: la condición de un PSAP depende del uso previsto — la amplificación para usuarios con audición normal es un producto de consumo, y cualquier afirmación de compensar la pérdida auditiva lo convierte en audífono. La regla final OTC de 2022 (87 Fed. Reg. 50698; 21 CFR 800.30) creó una categoría de dispositivo solo para adultos con pérdida percibida leve a moderada y no permite que los PSAP tomen prestadas afirmaciones de dispositivo. El artículo 5 de la ley de la FTC alcanza las afirmaciones engañosas. En California, los audífonos con receta los venden y adaptan dispensadores o audiólogos con licencia (Código de Negocios y Profesiones, arts. 3300 y ss.), mientras los PSAP no tienen derechos legales de adaptación ni de prueba: la devolución depende solo de la política de la tienda. （初译待校）
+
+### 한국어（初译待校）
+
+원문에 있는 사실만으로 쓴 핵심 요약: PSAP의 지위는 의도된 용도에 달려 있다 — 정상 청력 사용자를 향한 환경 증폭은 소비재이지만, 청력 손실을 보정한다는 주장을 하면 보청기가 된다. 2022년 OTC 보청기 최종 규칙(87 Fed. Reg. 50698; 21 CFR 800.30)은 경도~중등도 손실을 자각하는 성인만을 위한 기기 범주를 만들었을 뿐 PSAP가 기기 효능을 빌려 쓰는 길을 열어주지 않는다. FTC법 제5조는 기만적 주장을 다룬다. 캘리포니아에서는 처방 보청기를 사업·직업법 제3300조 이하의 면허 있는 배급자나 청능사만 판매·적합할 수 있고, PSAP에는 법정 적합·시험 권리가 없어 반품은 매장 정책만 따른다. （초역 대기 중 / 初译待校）
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi, chỉ dùng sự kiện đã có trong nguyên văn: tư cách của PSAP phụ thuộc vào công dụng dự định — khuếch đại bán cho người nghe bình thường là hàng tiêu dùng, còn bất kỳ tuyên bố bù trừ nghe kém nào cũng biến nó thành máy trợ thính. Quy tắc cuối cùng về máy trợ thính OTC năm 2022 (87 Fed. Reg. 50698; 21 CFR 800.30) chỉ tạo ra một nhóm thiết bị cho người lớn tự cảm thấy nghe kém nhẹ đến trung bình, và không cho PSAP mượn các tuyên bố thiết bị. Điều 5 luật FTC xử lý các tuyên bố lừa dối. Tại California, máy trợ thính kê đơn chỉ được bán và hiệu chỉnh bởi người phân phối hoặc chuyên gia thính học có giấy phép theo Bộ luật Kinh doanh và Nghề nghiệp, Điều 3300 trở đi, còn PSAP không có quyền hiệu chỉnh hay dùng thử theo luật — việc đổi trả chỉ theo chính sách của cửa hàng. （初译待校）
+
+### हिन्दी（初译待校）
+
+केवल मूल पाठ के तथ्यों पर आधारित मुख्य सारांश: PSAP की स्थिति इच्छित उपयोग पर निर्भर करती है — सामान्य श्रवण वालों के लिए बेचा गया प्रवर्धन उपभोक्ता उत्पाद है, किंतु श्रवण हानि की भरपाई का कोई भी दावा उसे श्रवण यंत्र बना देता है। 2022 का OTC श्रवण यंत्र अंतिम नियम (87 Fed. Reg. 50698; 21 CFR 800.30) केवल हल्की से मध्यम हानि महसूस करने वाले वयस्कों के लिए उपकरण-श्रेणी बनाता है और PSAP को उपकरण दावे उधार लेने नहीं देता। FTC अधिनियम धारा 5 भ्रामक दावों तक पहुँचती है। California में prescription श्रवण यंत्र केवल लाइसेंसधारी वितरक या audiologist ही बेच और fit कर सकते हैं (Business and Professions Code धारा 3300 व आगे), जबकि PSAP के लिए कोई वैधानिक fitting या trial अधिकार नहीं है — वापसी केवल दुकान की नीति से चलती है। （初译待校）
