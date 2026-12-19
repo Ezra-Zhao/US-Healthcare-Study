@@ -44,3 +44,28 @@ Giấy phép hành nghề y tại California do Hội đồng Y khoa California 
 
 ---
 *声明：本文为个人学习笔记，不构成医疗建议。来源：FSMB/NBME USMLE 内容大纲与 Bulletin of Information；Medical Board of California 执照要求。*
+
+
+## 补译增量（2026-12-19 02:55轮）
+
+中文引导：本节为存量补译增量，只复述原文已有事实做五语核心摘要，不新增任何剂量。原文要点：USMLE 内容大纲（FSMB/NBME）把生殖与妊娠置于同一系统域、跨 Step 1/2 CK/3 考查，Step 1 偏机制、Step 2 CK 偏临床决策；GnRH 脉冲分泌决定下丘脑–垂体–性腺轴的反馈节律，hCG 在着床后由合体滋养层分泌并维持黄体；妊娠生理适应的总钥匙是血容量（血浆量）扩张大于红细胞量、GFR 与心输出量上升、外周阻力下降；加州医生执照由加州医委会（Medical Board of California）核发，现行口径为首次参加任一 Step 起 10 年内通过全部 Step，国际毕业生另须 ECFMG 认证与 PTL（Postgraduate Training License）。
+
+### English
+
+Core summary: the USMLE content outline (FSMB/NBME) places reproduction and pregnancy in one system domain across Step 1, Step 2 CK, and Step 3, with Step 1 weighted toward mechanisms and Step 2 CK toward clinical decisions. Pulsatile GnRH secretion drives the feedback rhythm of the hypothalamic–pituitary–gonadal axis, and after implantation hCG secreted by the syncytiotrophoblast maintains the corpus luteum. The master key to pregnancy physiology is plasma volume expanding more than red-cell mass, with higher GFR and cardiac output and lower peripheral resistance. California physician licensure is issued by the Medical Board of California; the current framing requires passing all Steps within 10 years of the first Step attempt, and international graduates additionally need ECFMG certification and a Postgraduate Training License (PTL).
+
+### Español (traducción preliminar, pendiente de revisión — 初译待校)
+
+Resumen central: el esquema de contenido del USMLE (FSMB/NBME) ubica reproducción y embarazo en un mismo dominio de sistemas a través de Step 1, Step 2 CK y Step 3, con Step 1 inclinado a los mecanismos y Step 2 CK a las decisiones clínicas. La secreción pulsátil de GnRH rige el ritmo de retroalimentación del eje hipotálamo–hipófisis–gónadas, y tras la implantación la hCG del sincitiotrofoblasto mantiene el cuerpo lúteo. La clave maestra de la fisiología del embarazo es que el volumen plasmático se expande más que la masa eritrocitaria, con filtrado glomerular y gasto cardíaco aumentados y resistencia periférica disminuida. La licencia médica de California la emite el Medical Board of California; el marco vigente exige aprobar todos los Step dentro de los 10 años desde el primer intento, y los graduados internacionales necesitan además la certificación ECFMG y la licencia de formación de posgrado (PTL).
+
+### 한국어 — 초역, 교정 대기 중 (初译待校)
+
+핵심 요약: USMLE 내용 개요(FSMB/NBME)는 생식과 임신을 하나의 계통 영역으로 Step 1, Step 2 CK, Step 3에 걸쳐 출제하며, Step 1은 기전, Step 2 CK는 임상 의사결정에 무게를 둔다. GnRH의 박동 분비가 시상하부-뇌하수체-생식샘 축의 피드백 리듬을 결정하고, 착상 후 합포체영양막이 분비하는 hCG가 황체를 유지한다. 임신 생리의 총 열쇠는 혈장량 증가가 적혈구량 증가를 상회하고, GFR과 심박출량이 오르며, 말초저항이 떨어지는 것이다. 캘리포니아 의사 면허는 캘리포니아 의학위원회(Medical Board of California)가 발급하며, 현행 기준은 첫 Step 응시 후 10년 안에 전 단계를 합격하는 것이고, 국제 졸업자는 ECFMG 인증과 전공의 수련용 PTL이 추가로 필요하다.
+
+### Tiếng Việt — bản dịch sơ bộ, chờ hiệu đính (初译待校)
+
+Tóm tắt cốt lõi: đề cương USMLE (FSMB/NBME) đặt sinh sản và thai kỳ trong cùng một lĩnh vực hệ thống qua Step 1, Step 2 CK và Step 3, với Step 1 thiên về cơ chế và Step 2 CK thiên về quyết định lâm sàng. Tiết GnRH theo nhịp điều khiển nhịp phản hồi của trục hạ đồi–tuyến yên–tuyến sinh dục, và sau làm tổ, hCG do hợp bào nuôi tiết ra duy trì hoàng thể. Chìa khóa tổng của sinh lý thai kỳ là thể tích huyết tương tăng hơn khối hồng cầu, kèm GFR và cung lượng tim tăng và kháng ngoại vi giảm. Giấy phép hành nghề y California do Hội đồng Y khoa California (Medical Board of California) cấp; khung hiện hành yêu cầu đậu mọi Step trong vòng 10 năm kể từ lần thi Step đầu tiên, và sinh viên tốt nghiệp quốc tế cần thêm chứng nhận ECFMG và giấy phép đào tạo sau đại học (PTL).
+
+### हिन्दी — प्रारंभिक अनुवाद, समीक्षा लंबित (初译待校)
+
+मूल सारांश: USMLE सामग्री रूपरेखा (FSMB/NBME) प्रजनन और गर्भावस्था को Step 1, Step 2 CK और Step 3 में एक ही तंत्र क्षेत्र में रखती है — Step 1 में क्रियाविधि और Step 2 CK में नैदानिक निर्णयों पर ज़ोर है। GnRH की स्पंदनशील स्राव हाइपोथैलेमस–पीयूष–जननग्रंथि अक्ष की प्रतिक्रिया-लय तय करती है, और आरोपण के बाद सिंसाइटियोट्रोफोब्लास्ट का hCG कॉर्पस ल्यूटियम बनाए रखता है। गर्भावस्था शरीरक्रिया की मुख्य कुंजी है plasma आयतन की वृद्धि का लाल कोशिका द्रव्यमान से अधिक होना, साथ में GFR और हृदय निर्गम में वृद्धि और परिधीय प्रतिरोध में कमी। कैलिफ़ोर्निया चिकित्सक लाइसेंस Medical Board of California जारी करता है; वर्तमान ढाँचे में पहले Step प्रयास से 10 वर्षों के भीतर सभी Step उत्तीर्ण करना आवश्यक है, और अंतरराष्ट्रीय स्नातकों को ECFMG प्रमाणन तथा Postgraduate Training License (PTL) भी चाहिए।

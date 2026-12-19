@@ -43,3 +43,28 @@ Các câu an toàn xoay quanh ba trục. Chống chỉ định cứng của bupr
 सुरक्षा प्रश्न तीन रेखाओं पर टिके हैं। Bupropion के कठोर contraindications हैं seizure disorder तथा bulimia या anorexia nervosa का वर्तमान या पूर्व निदान; MAOI के साथ उपयोग label अनुसार होता है। Seizure इतिहास वाला व्यक्ति bupropion माँगे तो मानक कदम है रोकना और prescriber के पास अन्य वर्ग हेतु लौटाना। Varenicline को अद्यतन रूप में पढ़ें: दिसंबर 2016 में, EAGLES परीक्षण के बाद, FDA ने neuropsychiatric घटनाओं पर boxed warning हटा दिया; label में warnings बने हैं। NRT के बिंदु उत्पाद-चयन व उपयोग-शिक्षा में हैं। California अलग से: NAPLEX व CPJE के बाद California State Board of Pharmacy लाइसेंस देता है; Business and Professions Code § 4052.9 Board की standardized procedure के तहत धूम्रपान-त्याग हेतु nicotine replacement उत्पाद furnish करने की अनुमति देता है, साथ में primary care provider को सूचना या record, और provider न हो तो रोगी को लिखित सूचना; परामर्श दायित्व 16 CCR § 1707.2 में है।
 
 > 声明：个人学习笔记，不构成医疗建议。 / Disclaimer: Personal study notes, not medical advice.
+
+
+## 补译增量（2026-12-19 02:55轮）
+
+中文引导：本节为存量补译增量，只复述原文已有事实做五语核心摘要，不新增任何剂量。原文要点：一线戒烟药分三类——尼古丁替代治疗（NRT，长效贴剂打底加短效剂型按需，联合优于单用）、伐尼克兰（α4β2 受体部分激动剂）、安非他酮缓释制剂（非尼古丁类）；USPSTF 2021 对非妊娠成人推荐行为干预加药物治疗（A 级），妊娠人群药物治疗证据不足（I 级声明）；安非他酮硬禁忌为癫痫发作障碍与神经性贪食/厌食诊断；FDA 于 2016 年 12 月在 EAGLES 试验后移除伐尼克兰神经精神黑框警告；加州《商业与职业法典》第 4052.9 条授权药师按标准化程序提供戒烟用尼古丁替代产品，咨询义务见 16 CCR § 1707.2。
+
+### English
+
+Core summary: first-line smoking-cessation drugs fall into three classes — nicotine replacement therapy (NRT, a long-acting patch base plus short-acting forms as needed, combination outperforming a single product), varenicline (a partial agonist at the α4β2 receptor), and sustained-release bupropion (a non-nicotine agent). USPSTF 2021 recommends behavioral intervention plus pharmacotherapy for nonpregnant adults (grade A), while pharmacotherapy evidence in pregnancy is insufficient (an I statement). Bupropion's hard contraindications are a seizure disorder and a diagnosis of bulimia or anorexia nervosa. In December 2016, after the EAGLES trial, FDA removed varenicline's neuropsychiatric boxed warning. In California, Business and Professions Code § 4052.9 authorizes pharmacists to furnish nicotine replacement products for cessation under a standardized procedure, and the consultation duty sits at 16 CCR § 1707.2.
+
+### Español (traducción preliminar, pendiente de revisión — 初译待校)
+
+Resumen central: los fármacos de primera línea para dejar de fumar se dividen en tres clases: terapia de reemplazo de nicotina (NRT, parche de acción prolongada como base más formas de acción corta según necesidad; la combinación supera al producto único), vareniclina (agonista parcial del receptor α4β2) y bupropión de liberación prolongada (agente sin nicotina). USPSTF 2021 recomienda intervención conductual más farmacoterapia en adultos no embarazadas (grado A), mientras que en el embarazo la evidencia farmacológica es insuficiente (declaración I). Las contraindicaciones firmes del bupropión son el trastorno convulsivo y el diagnóstico de bulimia o anorexia nerviosa. En diciembre de 2016, tras el ensayo EAGLES, la FDA retiró el recuadro de advertencia neuropsiquiátrica de la vareniclina. En California, el Código de Negocios y Profesiones § 4052.9 autoriza a los farmacéuticos a suministrar productos de reemplazo de nicotina para cesación bajo un procedimiento estandarizado, y el deber de consulta está en 16 CCR § 1707.2.
+
+### 한국어 — 초역, 교정 대기 중 (初译待校)
+
+핵심 요약: 1차 금연 약물은 세 계열로 나뉜다 — 니코틴 대체요법(NRT, 지속형 패치를 기본으로 속효성 제형을 필요 시 추가하며 병용이 단독보다 우수), 바레니클린(α4β2 수용체 부분 작용제), 서방형 부프로피온(비니코틴 계열). USPSTF 2021은 임신하지 않은 성인에게 행동 중재와 약물치료 병용을 권고하고(A등급), 임신부의 약물치료는 근거가 불충분하다(I 선언). 부프로피온의 강한 금기는 발작 장애와 폭식증·거식증 진단이다. FDA는 2016년 12월 EAGLES 시험 이후 바레니클린의 신경정신계 박스형 경고를 삭제했다. 캘리포니아에서는 사업·직업법전 § 4052.9가 표준 절차에 따라 약사가 금연용 니코틴 대체 제품을 제공할 수 있게 하고, 상담 의무는 16 CCR § 1707.2에 있다.
+
+### Tiếng Việt — bản dịch sơ bộ, chờ hiệu đính (初译待校)
+
+Tóm tắt cốt lõi: thuốc cai thuốc lá hàng đầu chia ba nhóm — liệu pháp thay thế nicotine (NRT, miếng dán tác dụng dài làm nền cộng dạng tác dụng ngắn khi cần, phối hợp tốt hơn dùng đơn lẻ), varenicline (chất chủ vận từng phần tại thụ thể α4β2) và bupropion giải phóng kéo dài (thuốc không chứa nicotine). USPSTF 2021 khuyến cáo can thiệp hành vi cộng dược trị cho người lớn không mang thai (mức A), trong khi bằng chứng dược trị trong thai kỳ chưa đủ (tuyên bố I). Chống chỉ định cứng của bupropion là rối loạn co giật và chẩn đoán chứng ăn ói hoặc chán ăn tâm thần. Tháng 12 năm 2016, sau thử nghiệm EAGLES, FDA đã gỡ cảnh báo hộp đen về tâm thần kinh của varenicline. Tại California, Bộ luật Kinh doanh và Nghề nghiệp § 4052.9 cho phép dược sĩ cung cấp sản phẩm thay thế nicotine để cai thuốc theo quy trình chuẩn hóa, và nghĩa vụ tư vấn nằm tại 16 CCR § 1707.2.
+
+### हिन्दी — प्रारंभिक अनुवाद, समीक्षा लंबित (初译待校)
+
+मूल सारांश: धूम्रपान-त्याग की प्रथम-पंक्ति औषधियाँ तीन वर्गों में बँटती हैं — निकोटिन प्रतिस्थापन चिकित्सा (NRT, आधार के रूप में दीर्घ-अभिनय patch और आवश्यकता पर लघु-अभिनय रूप; संयोजन एकल उत्पाद से बेहतर है), varenicline (α4β2 receptor का partial agonist) और sustained-release bupropion (गैर-निकोटिन औषधि)। USPSTF 2021 गैर-गर्भवती वयस्कों हेतु व्यवहार-हस्तक्षेप और औषधि के संयोजन की सिफ़ारिश करता है (श्रेणी A), जबकि गर्भावस्था में औषधि-साक्ष्य अपर्याप्त है (I कथन)। Bupropion के कठोर contraindications हैं seizure disorder तथा bulimia या anorexia nervosa का निदान। दिसंबर 2016 में, EAGLES परीक्षण के बाद, FDA ने varenicline की neuropsychiatric boxed warning हटा दी। California में Business and Professions Code § 4052.9 मानकीकृत प्रक्रिया के तहत pharmacists को त्याग हेतु nicotine replacement उत्पाद furnish करने की अनुमति देता है, और परामर्श दायित्व 16 CCR § 1707.2 में है।
