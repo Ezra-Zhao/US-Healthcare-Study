@@ -235,3 +235,31 @@ Tiếng Việt: Bài viết này chỉ là ghi chú học tập cá nhân, khôn
 
 हिन्दी: यह लेख केवल व्यक्तिगत अध्ययन नोट है और विधिक, चिकित्सा या करियर सलाह नहीं है। किसी विशिष्ट मामले के लिए कृपया AHIMA, CAHIIM और नियामक संस्थाओं के चालू वर्ष के प्रकाशन देखें।
 
+
+## 补译增量（2026-12-19 23:55轮）
+
+本节为存量补译：只把上文已有事实用六语各作核心摘要复述一遍，不新增事实，不写剂量。
+
+### 中文引导
+
+健康信息管理（HIM）管病历与健康数据的全生命周期，发证机构是 AHIMA，两张核心证书是副学士层级、偏技术执行的 RHIT（注册健康信息技师）与本科及以上层级、偏管理与治理的 RHIA（注册健康信息管理师）。定性先行：美国没有联邦 HIM 执照，加州也没有 HIM 从业州执照——两张证书是行业认证而非政府执业许可，分量来自雇主与行业共识。报考没有凭经验直考的通道：RHIT 须完成 CAHIIM 认证的副学士项目（在读生可在最后一个学期提前报考，证书在学位授予后生效），RHIA 须完成 CAHIIM 认证的本科、硕士或学士后项目，备考第一步是先在 CAHIIM 名录里核对自己项目的认证状态。
+
+### English
+
+Health Information Management (HIM) covers the full life cycle of medical records and health data, and its certifying body is AHIMA. The two core credentials are the RHIT (Registered Health Information Technician), an associate-degree-level credential oriented to technical execution, and the RHIA (Registered Health Information Administrator), a bachelor's-level-and-above credential oriented to management and governance. The threshold point: there is no federal HIM license in the United States and no California state license for HIM practice — both credentials are industry certifications, not government practice licenses, and their weight comes from employers and industry consensus. There is no experience-only route to either exam: the RHIT requires completing a CAHIIM-accredited associate program (students may test early in their final term, with the credential effective once the degree is conferred), and the RHIA requires a CAHIIM-accredited bachelor's, master's, or post-baccalaureate program, so the first preparation step is to verify your program's accreditation status in the CAHIIM directory.
+
+### Español（初译待校）
+
+La gestión de información en salud (HIM) cubre el ciclo de vida completo de los historiales médicos y los datos de salud, y su organismo certificador es AHIMA. Las dos credenciales centrales son el RHIT (técnico registrado en información de salud), de nivel de grado asociado y orientado a la ejecución técnica, y el RHIA (administrador registrado en información de salud), de nivel de licenciatura o superior y orientado a la gestión y la gobernanza. El punto de partida: en Estados Unidos no existe una licencia federal de HIM ni una licencia estatal de California para ejercerla — ambas son certificaciones del sector, no licencias gubernamentales de práctica, y su peso proviene de los empleadores y del consenso de la industria. No hay vía de acceso solo por experiencia: el RHIT exige completar un programa de grado asociado acreditado por CAHIIM (el alumnado puede examinarse anticipadamente en su último período, con efecto de la credencial al conferirse el título), y el RHIA exige un programa de licenciatura, maestría o posgrado acreditado por CAHIIM, de modo que el primer paso de preparación es verificar el estado de acreditación del propio programa en el directorio de CAHIIM.
+
+### 한국어（初译待校）
+
+건강정보관리(HIM)는 진료기록과 건강 데이터의 전 생애주기를 다루며, 인증 기관은 AHIMA입니다. 두 핵심 자격은 준학사 수준으로 기술 실행 중심인 RHIT(등록 건강정보 기술자)와 학사 이상 수준으로 관리와 거버넌스 중심인 RHIA(등록 건강정보 관리자)입니다. 출발점은 정성입니다. 미국에는 연방 HIM 면허가 없고 캘리포니아에도 HIM 종사 주 면허가 없습니다. 두 자격 모두 정부가 발급하는 종사 허가가 아닌 업계 인증이며, 그 무게는 고용주와 업계의 공감대에서 옵니다. 경력만으로 응시하는 길은 없습니다. RHIT는 CAHIIM 인증 준학사 프로그램 이수가 필요하고(재학생은 마지막 학기에 조기 응시할 수 있으며 자격은 학위 수여 후 효력이 생깁니다), RHIA는 CAHIIM 인증 학사·석사·학사후 프로그램이 필요하므로, 준비의 첫 단계는 CAHIIM 명부에서 본인 프로그램의 인증 상태를 확인하는 것입니다.
+
+### Tiếng Việt（初译待校）
+
+Quản lý thông tin y tế (HIM) bao quát toàn bộ vòng đời của hồ sơ bệnh án và dữ liệu sức khỏe, và tổ chức cấp chứng chỉ là AHIMA. Hai chứng chỉ cốt lõi là RHIT (Kỹ thuật viên thông tin y tế đã đăng ký), ở cấp cao đẳng, thiên về thực thi kỹ thuật, và RHIA (Quản trị viên thông tin y tế đã đăng ký), ở cấp đại học trở lên, thiên về quản lý và quản trị. Điểm định tính phải nói trước: Hoa Kỳ không có giấy phép HIM cấp liên bang và California cũng không có giấy phép hành nghề HIM cấp bang — cả hai đều là chứng chỉ ngành, không phải giấy phép hành nghề của nhà nước, và trọng lượng của chúng đến từ nhà tuyển dụng cùng sự đồng thuận của ngành. Không có đường thi chỉ dựa vào kinh nghiệm: RHIT đòi hỏi hoàn thành chương trình cao đẳng được CAHIIM công nhận (sinh viên có thể thi sớm trong học kỳ cuối, chứng chỉ có hiệu lực khi bằng được cấp), còn RHIA đòi hỏi chương trình đại học, thạc sĩ hoặc sau đại học được CAHIIM công nhận, vì vậy bước chuẩn bị đầu tiên là kiểm tra tình trạng công nhận của chương trình của mình trong danh mục CAHIIM.
+
+### हिन्दी（初译待校）
+
+स्वास्थ्य सूचना प्रबंधन (HIM) चिकित्सा अभिलेखों और स्वास्थ्य डेटा के पूरे जीवन-चक्र को संभालता है, और इसकी प्रमाणन संस्था AHIMA है। दो मुख्य प्रमाणपत्र हैं: RHIT (पंजीकृत स्वास्थ्य सूचना तकनीशियन), सहयोगी-डिग्री स्तर का, तकनीकी क्रियान्वयन की ओर उन्मुख, और RHIA (पंजीकृत स्वास्थ्य सूचना प्रशासक), स्नातक या उससे ऊपर के स्तर का, प्रबंधन और शासन की ओर उन्मुख। प्रारंभिक वर्गीकरण यह है: अमेरिका में कोई संघीय HIM लाइसेंस नहीं है और कैलिफ़ोर्निया में HIM अभ्यास का कोई राज्य लाइसेंस नहीं है — दोनों ही उद्योग प्रमाणपत्र हैं, सरकारी अभ्यास-अनुज्ञा नहीं, और उनका वज़न नियोक्ताओं तथा उद्योग की सहमति से आता है। केवल अनुभव के आधार पर परीक्षा का कोई मार्ग नहीं है: RHIT के लिए CAHIIM-मान्यता प्राप्त सहयोगी कार्यक्रम पूरा करना आवश्यक है (विद्यार्थी अंतिम सत्र में जल्दी परीक्षा दे सकते हैं, प्रमाणपत्र डिग्री प्रदान होने पर प्रभावी होता है), और RHIA के लिए CAHIIM-मान्यता प्राप्त स्नातक, स्नातकोत्तर या स्नातकोत्तर-पश्चात कार्यक्रम चाहिए, इसलिए तैयारी का पहला कदम CAHIIM निर्देशिका में अपने कार्यक्रम की मान्यता-स्थिति सत्यापित करना है।
