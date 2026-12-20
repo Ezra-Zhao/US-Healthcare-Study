@@ -1,0 +1,10 @@
+You are an independent fact-checker. For each claim, answer CONFIRMED or FLAG with a one-line reason. Do not rewrite. No drug dosage is claimed anywhere.
+H1 AAO public position: no scientific evidence that blue-light glasses ease digital eye strain; main drivers are reduced blinking and viewing habits, not blue light itself.
+H2 21 CFR 801.410 requires eyeglass and sunglass lenses to be impact-resistant, tested e.g. by the drop ball test.
+H3 FTC Eyeglass Rule, 16 CFR Part 456: after an eye exam the prescription must be given to the patient automatically, free and without asking; patient may fill it anywhere; seller may not condition release on in-store purchase.
+H4 FTC general advertising law: health/performance claims must be truthful and substantiated; unsubstantiated efficacy claims risk being deceptive.
+H5 California dispensing framework is broadly Business and Professions Code sections 2550 et seq. (registered dispensing opticians) and 3000 et seq. (optometry).
+H6 Coating care facts: dry wiping is a leading source of coating scratches; rinse grit off first; heat (e.g. a sun-baked car) can crack or lift coatings; scratch-resistant means resistant, not scratch-proof.
+H7 Illustrative arithmetic only: 120+60+40=220; 220-15=205.
+H8 Backfill NAPLEX: Cockcroft-Gault CrCl = [(140-age) x weight(kg)] / [72 x SCr(mg/dL)], x0.85 for females; in AKI non-steady-state SCr the equation overestimates renal function; eGFR (CKD-EPI 2021 race-free, mL/min/1.73m2) is a staging tool and many labels dose by CrCl, not interchangeable.
+H9 Backfill home health: Social Security Act 1861(m) defines home health services (part-time/intermittent, physician-established plan of care); Medicare Conditions of Participation are at 42 CFR Part 484 (patient rights, assessment/care plan, QAPI, infection control, personnel, records).

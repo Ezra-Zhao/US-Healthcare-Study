@@ -31,3 +31,34 @@
 **हिन्दी（初译待校）**: निर्णय-स्तर को चार चरणों में याद करें। पहला, AKI को CKD से अलग करें: AKI में पहले कारण का इलाज करें, renal रूप से साफ़ होने वाली narrow-therapeutic-index दवाओं (aminoglycosides, और concentration monitoring से निर्देशित vancomycin) को रोकें या घटाएँ, और खुराक एकल CrCl बिंदु से नहीं, प्रवृत्ति से तय करें। दूसरा, CKD में label की bands के अनुसार खुराक घटाएँ या अंतराल बढ़ाएँ और सक्रिय metabolites के संचय-जोखिम की फिर जाँच करें। तीसरा, dialysis रोगी अलग band हैं: खुराक अक्सर dialysis के बाद रखी जाती है, और dialyzable दवाओं के लिए supplement मूल्यांकन चाहिए। चौथा, medication सूची में stacked nephrotoxicity हमेशा फिर देखें — NSAID + ACE inhibitor/ARB + diuretic का 'triple whammy' पारंपरिक परीक्षित संयोजन है। California संबंध: pharmacists को California Board of Pharmacy लाइसेंस देता है, और NAPLEX के अलावा उन्हें CPJE (California का jurisprudence परीक्षण) भी पास करना होता है; अस्पतालों और clinics में collaborative practice के तहत खुराक-समायोजन Business and Professions Code धारा 4052 शृंखला के प्राधिकार और protocols के अनुसार होना चाहिए — 'गणना कर सकता है' और 'समायोजन का अधिकार है' अलग-अलग याद करें।
 
 > 声明：个人学习笔记，不构成医疗建议。 / Disclaimer: Personal study notes, not medical advice.
+
+
+---
+
+## 补译增量（2026-12-20 03:55轮）
+
+### 中文引导
+
+NAPLEX 肾功能核心（本篇不给具体药物剂量）：CrCl 用 Cockcroft-Gault 公式——[(140－年龄)×体重(kg)]÷[72×血清肌酐(mg/dL)]，女性再乘 0.85；三陷阱：体重选择（肥胖时调整体重是常见考法提示，以说明书与机构规程为准）、AKI 时血清肌酐未达稳态公式会高估真实肾功能、eGFR（多以 CKD-EPI 2021 无种族公式报告，单位 mL/min/1.73m²）是分期工具而许多说明书剂量分档仍写 CrCl，两者不可直接互换；来源口径为 NABP 的 NAPLEX 能力声明与 KDIGO 的 CKD/AKI 分期框架。
+
+### English
+
+Core point (no drug doses in the note): CrCl uses Cockcroft-Gault — [(140 - age) x weight (kg)] / [72 x serum creatinine (mg/dL)], multiplied by 0.85 for females; three traps are weight selection (adjusted body weight in obesity is a common tested cue; follow the label and institutional protocol), non-steady-state serum creatinine in AKI, where the equation overestimates true renal function, and eGFR (usually the race-free CKD-EPI 2021 equation, in mL/min/1.73 m2) as a staging tool while many labels still dose by CrCl — the two are not directly interchangeable; sources are NABP's NAPLEX competency statements and the KDIGO CKD/AKI frameworks.
+
+### Español (初译待校)
+
+Punto central (sin dosis de fármacos): el CrCl usa Cockcroft-Gault — [(140 − edad) x peso (kg)] / [72 x creatinina sérica (mg/dL)], por 0,85 en mujeres; tres trampas: la elección del peso (peso ajustado en obesidad es pista frecuente; siga la etiqueta y el protocolo), la creatinina no estabilizada en AKI, donde la ecuación sobreestima la función renal real, y el eGFR (normalmente CKD-EPI 2021 sin raza, en mL/min/1,73 m²) como herramienta de estadificación mientras muchas etiquetas dosifican por CrCl: no son intercambiables; fuentes: competencias del NAPLEX de NABP y marcos KDIGO de CKD/AKI.
+
+### 한국어 (初译待校)
+
+핵심(구체 약물 용량은 다루지 않음): CrCl은 Cockcroft-Gault 공식 [(140－나이)×체중(kg)]÷[72×혈청 크레아티닌(mg/dL)]을 쓰고 여성은 0.85를 곱합니다. 함정 셋: 체중 선택(비만 시 조정 체중이 흔한 출제 힌트, 설명서와 기관 규정을 따를 것), AKI에서 혈청 크레아티닌이 정상 상태가 아니면 공식이 실제 신기능을 과대평가한다는 점, eGFR(보통 CKD-EPI 2021 무인종 공식, mL/min/1.73m²)은 병기 도구인데 많은 설명서는 여전히 CrCl로 용량 구간을 적어 둘은 직접 바꿔 쓸 수 없다는 점. 출처는 NABP의 NAPLEX 역량 명세와 KDIGO의 CKD/AKI 틀입니다.
+
+### Tiếng Việt (初译待校)
+
+Điểm cốt lõi (không nêu liều thuốc cụ thể): CrCl dùng công thức Cockcroft-Gault — [(140 − tuổi) x cân nặng (kg)] / [72 x creatinine huyết thanh (mg/dL)], nhân 0,85 ở nữ; ba bẫy là lựa chọn cân nặng (cân nặng điều chỉnh khi béo phì là gợi ý thi thường gặp; theo nhãn thuốc và quy trình cơ sở), creatinine chưa đạt trạng thái ổn định trong AKI khiến công thức đánh giá quá cao chức năng thận thật, và eGFR (thường là CKD-EPI 2021 không yếu tố chủng tộc, mL/min/1,73 m²) là công cụ phân giai đoạn trong khi nhiều nhãn vẫn phân liều theo CrCl — hai chỉ số không hoán đổi trực tiếp; nguồn là tuyên bố năng lực NAPLEX của NABP và khung CKD/AKI của KDIGO.
+
+### हिन्दी (初译待校)
+
+मुख्य बिंदु (दवाओं की खुराक नहीं दी गई): CrCl के लिए Cockcroft-Gault — [(140 − आयु) x वज़न (kg)] / [72 x सीरम क्रिएटिनिन (mg/dL)], महिलाओं में × 0.85; तीन जाल हैं वज़न का चुनाव (मोटापे में समायोजित वज़न आम परीक्षित संकेत है; लेबल व संस्थागत प्रोटोकॉल मानें), AKI में असंतुलित क्रिएटिनिन जहाँ समीकरण वास्तविक गुर्दा-कार्य को अधिक आँकता है, और eGFR (आमतौर पर नस्ल-मुक्त CKD-EPI 2021, mL/min/1.73 m²) एक चरण-निर्धारण उपकरण है जबकि कई लेबल अब भी CrCl से खुराक लिखते हैं — दोनों सीधे अदला-बदली योग्य नहीं; स्रोत NABP के NAPLEX क्षमता कथन और KDIGO के CKD/AKI ढाँचे हैं।
+
+> 本增量只复述原文已有事实与数字，不新增事实；原文只增不删。
