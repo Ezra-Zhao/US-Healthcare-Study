@@ -31,3 +31,17 @@
 ---
 
 声明：本文为个人学习笔记，不构成医疗建议。 / Personal study notes only; not medical advice.
+
+## 补译增量（2026-12-19 21:55轮）
+
+**中文引导**：本节为存量补译增量，只复述上文已有事实，不新增内容：DME 被拒先分三类——事先被拒补文书重提、交付后拒付按通知理由补页、交付前签过 ABN 仍可要求正式报账并上诉；正式链条前两级为向 MAC 申请重定（42 C.F.R. §405.940，120 个日历日）与向 QIC 申请复议（§405.960，180 个日历日），每级留凭证、标死线；加州 Medi-Cal 走 TAR 与州公平听证、时限以通知与 DHCS 指引为准。
+
+**English**：DME denials fall into three types first: denied before delivery (fix the documentation and resubmit), denied after delivery (read the stated reason and supply the missing pages), and an ABN signed before delivery (formal claim submission and appeal remain available). The first two formal levels are redetermination by the MAC under 42 C.F.R. section 405.940 within 120 calendar days and reconsideration by a QIC under section 405.960 within 180 calendar days; keep proof of filing and mark every deadline. In California, Medi-Cal DME usually runs through TAR authorization, with the state fair hearing as the state route and deadlines set by the notice and current DHCS guidance.
+
+**Español（初译待校）**：Las denegaciones de DME se dividen primero en tres tipos: denegada antes de la entrega (corrija la documentación y vuelva a presentar), denegada tras la entrega (lea el motivo indicado y aporte las páginas faltantes) y ABN firmado antes de la entrega (siguen disponibles la reclamación formal y la apelación). Los dos primeros niveles formales son la redeterminación ante el MAC según 42 C.F.R. §405.940 en 120 días calendario y la reconsideración ante un QIC según §405.960 en 180 días calendario; conserve constancia de cada presentación y anote cada plazo. En California, el DME de Medi-Cal suele pasar por autorización TAR, con la audiencia estatal justa como vía estatal y plazos según el aviso y la guía vigente de DHCS.
+
+**한국어（初译待校）**：DME 거부는 먼저 세 가지로 나뉩니다. 인도 전 거부는 서류를 보완해 다시 제출하고, 인도 후 거부는 통지에 적힌 사유를 읽고 부족한 쪽을 보완하며, 인도 전에 ABN에 서명했더라도 정식 청구 제출과 이의 제기는 여전히 가능합니다. 정식 절차의 첫 두 단계는 42 C.F.R. §405.940에 따른 MAC의 재결정(120 역일)과 §405.960에 따른 QIC의 재고(180 역일)이며, 매 단계 제출 증빙을 남기고 기한을 표시하십시오. 캘리포니아에서는 Medi-Cal DME가 보통 TAR 승인을 거치고, 주 공정 청문이 주 경로이며 기한은 통지와 현행 DHCS 지침을 따릅니다.
+
+**Tiếng Việt（初译待校）**：Từ chối DME trước hết chia thành ba loại: bị từ chối trước khi giao (bổ sung hồ sơ và nộp lại), bị từ chối sau khi giao (đọc lý do ghi trong thông báo và bổ sung các trang còn thiếu), và đã ký ABN trước khi giao (vẫn có thể yêu cầu nộp hồ sơ chính thức và kháng nghị). Hai cấp chính thức đầu tiên là xác định lại bởi MAC theo 42 C.F.R. §405.940 trong 120 ngày lịch và tái xét bởi QIC theo §405.960 trong 180 ngày lịch; hãy giữ bằng chứng nộp ở mỗi cấp và ghi rõ mọi thời hạn. Ở California, DME của Medi-Cal thường qua ủy quyền TAR, với phiên điều trần công bằng của bang là con đường cấp bang và thời hạn theo thông báo cùng hướng dẫn DHCS hiện hành.
+
+**हिन्दी（初译待校）**：DME अस्वीकृति पहले तीन प्रकारों में बँटती है: डिलीवरी से पहले अस्वीकृति (दस्तावेज़ ठीक करके फिर जमा करें), डिलीवरी के बाद अस्वीकृति (सूचना में लिखा कारण पढ़ें और कमी वाले पृष्ठ जोड़ें), और डिलीवरी से पहले ABN पर हस्ताक्षर (औपचारिक दावा जमा करना और अपील फिर भी उपलब्ध हैं)। पहले दो औपचारिक स्तर 42 C.F.R. §405.940 के तहत MAC द्वारा पुनर्निर्धारण 120 कैलेंडर दिनों में और §405.960 के तहत QIC द्वारा पुनर्विचार 180 कैलेंडर दिनों में हैं; हर जमा का प्रमाण रखें और हर समय-सीमा अंकित करें। कैलिफ़ोर्निया में Medi-Cal DME आमतौर पर TAR प्राधिकरण से गुज़रता है, राज्य निष्पक्ष सुनवाई राज्य मार्ग है और समय-सीमाएँ सूचना व वर्तमान DHCS मार्गदर्शन के अनुसार होती हैं।
