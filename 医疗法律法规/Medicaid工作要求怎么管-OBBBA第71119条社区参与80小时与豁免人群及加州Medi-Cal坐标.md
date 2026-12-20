@@ -64,3 +64,27 @@
 *Ghi chú học tập cá nhân, không phải tư vấn pháp lý hay y tế. (初译待校)*
 *व्यक्तिगत अध्ययन नोट, कानूनी या चिकित्सा सलाह नहीं। (初译待校)*
 ---
+
+## 补译增量（2026-12-20 02:55轮）
+
+> 本节为存量补译增量，只复述上文已有事实，不新增内容：OBBBA（P.L. 119-21）第 71119 条在《社会保障法》第 1902 条新增 (nn) 款，要求州对 Medicaid 扩张成人组在核定与续保时核查社区参与；门槛为每月至少 80 小时（就业、社区服务、工作计划、至少半时就学可组合，或月收入达联邦最低工资×80 小时等值）；法定豁免含孕产妇、19 岁以下者、残障与医疗脆弱者、照顾者等；核查至少每 6 个月一次，执行不晚于 2026 年 12 月 31 日，good-faith 顺延最长至 2028 年 12 月 31 日；加州 Medi-Cal 总量约一千四五百万、扩张成人为数百万量级，核查层与 CalAIM 服务层分开。
+
+### English
+
+Backfill summary (restating only facts already in the article above): Section 71119 of the OBBBA (P.L. 119-21) adds subsection (nn) to section 1902 of the Social Security Act, requiring states to verify community engagement for the Medicaid expansion adult group at determination and renewal. The threshold is at least 80 hours per month — through employment, community service, a qualifying work program, at least half-time education, in any combination, or monthly earnings equal to the federal minimum wage times 80 hours. Statutory exemptions include pregnant and postpartum women, those under 19, people with disabilities and medically frail individuals, and caregivers. Verification runs at least every 6 months; implementation is due no later than December 31, 2026, with a good-faith deferral up to December 31, 2028. In California, Medi-Cal covers on the order of 14–15 million people with several million expansion adults, and the engagement check is a layer separate from CalAIM's service reforms.
+
+### Español（初译待校）
+
+Resumen de traducción complementaria (solo repite hechos ya presentes en el artículo): la sección 71119 de la OBBBA (P.L. 119-21) añade el apartado (nn) a la sección 1902 de la Ley de Seguridad Social y exige verificar la participación comunitaria del grupo adulto de expansión de Medicaid al determinar y renovar la elegibilidad. El umbral es de al menos 80 horas mensuales — empleo, servicio comunitario, programa de trabajo calificado o estudios al menos a medio tiempo, combinables, o ingresos mensuales equivalentes al salario mínimo federal por 80 horas. Las exenciones legales incluyen a embarazadas y mujeres en posparto, menores de 19 años, personas con discapacidad y médicamente frágiles, y cuidadores. La verificación es al menos cada 6 meses; la aplicación vence a más tardar el 31 de diciembre de 2026, con prórroga de buena fe hasta el 31 de diciembre de 2028. En California, Medi-Cal cubre del orden de 14 a 15 millones de personas, con varios millones de adultos de expansión, y este control es una capa distinta de las reformas de servicios de CalAIM. (初译待校)
+
+### 한국어（初译待校）
+
+보충 번역 요약(위 본문에 이미 있는 사실만 되풀이합니다): OBBBA(P.L. 119-21) 제71119조는 사회보장법 제1902조에 (nn)항을 신설해, 주가 Medicaid 확장 성인 그룹의 자격 판정과 갱신 때 지역사회 참여를 확인하도록 합니다. 문턱은 월 80시간 이상으로, 취업, 지역사회 봉사, 인정되는 근로 프로그램, 최소 반일제 재학을 조합하거나, 연방 최저임금×80시간과 같은 월소득으로도 채울 수 있습니다. 법정 면제에는 임산부와 산후 여성, 19세 미만, 장애인과 의학적으로 취약한 사람, 보호자가 포함됩니다. 확인은 최소 6개월마다이며, 시행은 늦어도 2026년 12월 31일까지, 선의의 노력에 따른 순연은 최대 2028년 12월 31일까지입니다. 캘리포니아 Medi-Cal은 약 1,400만–1,500만 명 규모이고 확장 성인이 수백만 명이며, 이 확인 층위는 CalAIM의 서비스 개혁 층위와 별개입니다. (초역, 교정 대기)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt bổ sung bản dịch (chỉ nhắc lại các sự kiện đã có trong bài): Điều 71119 của OBBBA (P.L. 119-21) bổ sung khoản (nn) vào Điều 1902 của Đạo luật An sinh Xã hội, yêu cầu tiểu bang kiểm tra việc tham gia cộng đồng của nhóm người lớn thuộc diện mở rộng Medicaid khi xét và gia hạn tư cách. Ngưỡng là ít nhất 80 giờ mỗi tháng — qua việc làm, phục vụ cộng đồng, chương trình việc làm đủ điều kiện, hoặc đi học ít nhất bán thời gian, có thể kết hợp, hoặc thu nhập tháng bằng lương tối thiểu liên bang nhân 80 giờ. Các nhóm miễn theo luật gồm phụ nữ mang thai và sau sinh, người dưới 19 tuổi, người khuyết tật và người yếu về y tế, và người chăm sóc. Việc kiểm tra diễn ra ít nhất mỗi 6 tháng; thời điểm áp dụng chậm nhất là 31 tháng 12 năm 2026, có thể hoãn thiện chí tới tối đa 31 tháng 12 năm 2028. Tại California, Medi-Cal bao phủ cỡ 14–15 triệu người với vài triệu người lớn thuộc diện mở rộng, và lớp kiểm tra này tách biệt với lớp cải cách dịch vụ CalAIM. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（初译待校）
+
+पूरक अनुवाद सारांश (केवल ऊपर लेख में पहले से मौजूद तथ्य दोहराए गए हैं): OBBBA (P.L. 119-21) की धारा 71119 Social Security Act की धारा 1902 में उपधारा (nn) जोड़ती है, जिसके तहत राज्यों को Medicaid विस्तार वयस्क समूह की पात्रता तय व नवीनीकृत करते समय सामुदायिक भागीदारी सत्यापित करनी होगी। सीमा कम से कम 80 घंटे प्रति माह है — रोज़गार, सामुदायिक सेवा, योग्य कार्य-कार्यक्रम, या कम से कम अर्ध-कालिक शिक्षा के संयोजन से, या संघीय न्यूनतम मज़दूरी × 80 घंटे के बराबर मासिक आय से। वैधानिक छूट में गर्भवती व प्रसवोत्तर महिलाएँ, 19 वर्ष से कम आयु के लोग, दिव्यांग व चिकित्सकीय रूप से दुर्बल व्यक्ति, और देखभालकर्ता शामिल हैं। सत्यापन कम से कम हर 6 महीने में होगा; लागू करना 31 दिसंबर 2026 से देर नहीं, और good-faith स्थगन अधिकतम 31 दिसंबर 2028 तक संभव है। California में Medi-Cal लगभग 14–15 मिलियन लोगों को कवर करता है, विस्तार समूह में कई मिलियन लोग हैं, और यह जाँच-परत CalAIM की सेवा-सुधार परत से अलग है। (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)

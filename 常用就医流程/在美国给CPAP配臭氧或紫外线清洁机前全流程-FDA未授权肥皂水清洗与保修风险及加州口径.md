@@ -42,3 +42,27 @@ Bước một: vệ sinh theo hướng dẫn của hãng máy — rửa tay mặ
 
 
 > 个人学习笔记，不构成法律、税务或医疗建议。Personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-20 02:55轮）
+
+> 本节为存量补译增量，只复述上文已有事实，不新增内容：FDA 从未授权任何臭氧或紫外线产品用于家用清洗 CPAP 面罩、管路与水盒；FDA 2020 年安全通告提醒臭氧可刺激呼吸道并有害肺部、紫外线有眼与皮肤暴露风险；21 C.F.R. § 801.415 把臭氧发生器械的臭氧释放上限设为 0.05 ppm；2023 年 SoClean 相关产品经历以重新标注为中心方向的召回；正确做法是按厂商说明书以温水加温和洗涤剂手洗并阴干、买清洁机前先核保修（臭氧损害可能不在保修内）、耗材按节奏更换；加州无 CPAP 清洁机专门州规，消费者宣称问题走《商业与职业法典》第 17200 条以下的一般规则，器械监管在联邦 FDA 一侧。
+
+### English
+
+Backfill summary (restating only facts already in the article above): the FDA has never cleared or approved any ozone or ultraviolet product for home cleaning of CPAP masks, tubing, or water chambers; its 2020 safety communication warned that ozone can irritate airways and harm the lungs and that UV products carry eye and skin exposure risks; 21 C.F.R. § 801.415 caps ozone output from ozone-generating devices at 0.05 ppm; in 2023 SoClean products went through a recall centered on relabeling; the correct routine is hand-washing with warm water and mild detergent per the manufacturer's manual and air-drying, checking the warranty before buying any cleaner (ozone damage may fall outside coverage), and replacing supplies on schedule; California has no CPAP-cleaner-specific state rule, consumer claims run through the general rules at Business and Professions Code §17200 and following, and device regulation sits with the federal FDA.
+
+### Español（初译待校）
+
+Resumen de traducción complementaria (solo repite hechos ya presentes en el artículo): la FDA nunca ha autorizado ningún producto de ozono o ultravioleta para limpiar en casa mascarillas, tubos o depósitos de CPAP; su comunicación de seguridad de 2020 advirtió que el ozono puede irritar las vías respiratorias y dañar los pulmones, y que los productos UV implican riesgos para ojos y piel; 21 C.F.R. §801.415 limita el ozono emitido por estos aparatos a 0,05 ppm; en 2023 los productos SoClean pasaron por una retirada centrada en el reetiquetado; la práctica correcta es lavar a mano con agua tibia y detergente suave según el manual del fabricante y secar al aire, revisar la garantía antes de comprar cualquier limpiador (el daño por ozono puede quedar fuera de cobertura) y reemplazar los consumibles según el calendario; California no tiene norma estatal específica, las reclamaciones de consumo van por las reglas generales del Código de Negocios y Profesiones §17200 y siguientes, y la regulación del dispositivo corresponde a la FDA federal. (初译待校)
+
+### 한국어（初译待校）
+
+보충 번역 요약(위 본문에 이미 있는 사실만 되풀이합니다): FDA는 가정에서 CPAP 마스크, 튜빙, 물통을 세척하는 용도의 오존·자외선 제품을 단 한 번도 허가한 적이 없습니다. FDA는 2020년 안전 공지에서 오존이 기도를 자극하고 폐에 해로울 수 있으며, 자외선 제품은 눈과 피부 노출 위험이 있다고 경고했습니다. 21 C.F.R. §801.415는 오존 발생 기기의 오존 방출 상한을 0.05ppm으로 정합니다. 2023년 SoClean 제품은 재라벨링 중심의 리콜을 거쳤습니다. 올바른 방법은 제조사 설명서대로 미지근한 물과 순한 세제로 손세척하고 자연 건조하는 것이며, 세척기를 사기 전에 보증을 확인하고(오존 손상은 보증에서 제외될 수 있습니다), 소모품은 주기대로 교체하는 것입니다. 캘리포니아에는 전용 주 규정이 없고, 소비자 청구는 사업 및 직업법 제17200조 이하의 일반 규칙을 따르며, 기기 규제는 연방 FDA 소관입니다. (초역, 교정 대기)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt bổ sung bản dịch (chỉ nhắc lại các sự kiện đã có trong bài): FDA chưa từng cấp phép bất kỳ sản phẩm ozone hoặc tia cực tím nào để vệ sinh tại nhà mặt nạ, ống dẫn hay khoang nước CPAP; thông báo an toàn năm 2020 của FDA cảnh báo ozone có thể kích ứng đường thở và hại phổi, còn sản phẩm UV có rủi ro cho mắt và da; 21 C.F.R. §801.415 giới hạn ozone phát ra từ thiết bị tạo ozone ở mức 0,05 ppm; năm 2023 sản phẩm SoClean trải qua đợt thu hồi tập trung vào ghi nhãn lại; cách đúng là rửa tay bằng nước ấm với chất tẩy nhẹ theo sách hướng dẫn của hãng và phơi khô, kiểm tra bảo hành trước khi mua bất kỳ máy làm sạch nào (hư hỏng do ozone có thể nằm ngoài bảo hành), và thay vật tư theo lịch; California không có quy định bang riêng, khiếu nại tiêu dùng đi theo quy tắc chung tại Bộ luật Kinh doanh và Nghề nghiệp §17200 trở đi, còn quản lý thiết bị thuộc FDA liên bang. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（初译待校）
+
+पूरक अनुवाद सारांश (केवल ऊपर लेख में पहले से मौजूद तथ्य दोहराए गए हैं): FDA ने घर पर CPAP मास्क, ट्यूबिंग या जल-कक्ष की सफ़ाई हेतु किसी भी ओज़ोन या पराबैंगनी उत्पाद को कभी मंज़ूरी नहीं दी; 2020 की सुरक्षा सूचना में FDA ने चेतावनी दी कि ओज़ोन श्वासनली को उत्तेजित कर फेफड़ों को नुक़सान पहुँचा सकता है और UV उत्पादों से आँख व त्वचा का जोखिम है; 21 C.F.R. §801.415 ओज़ोन-उत्पादक उपकरणों की ओज़ोन सीमा 0.05 ppm तय करता है; 2023 में SoClean उत्पाद पुनः-लेबलिंग केंद्रित रिकॉल से गुज़रे; सही तरीका निर्माता मैनुअल अनुसार गुनगुने पानी व हल्के डिटर्जेंट से हाथ से धोकर हवा में सुखाना है, कोई क्लीनर ख़रीदने से पहले वारंटी जाँचना (ओज़ोन क्षति वारंटी से बाहर हो सकती है) और उपभोग्य समय पर बदलना है; California में विशेष राज्य-नियम नहीं है, उपभोक्ता दावे व्यवसाय व पेशा संहिता §17200 आदि सामान्य नियमों से चलते हैं, और उपकरण नियमन संघीय FDA के पास है। (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
