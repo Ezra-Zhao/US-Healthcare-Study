@@ -1,0 +1,15 @@
+You are an independent fact-checker for two Chinese study-note articles (with EN/ES/KO/VI/HI translations) about home humidifiers and Medicare DME rules, plus two appended translation summaries. Judge each numbered assertion strictly: reply CONFIRMED or FLAG with a one-line reason for each.
+
+H1: Section 1861(n) of the Social Security Act (42 U.S.C. 1395x(n)) defines DME as equipment that can withstand repeated use, is primarily and customarily used for a medical purpose, is generally not useful to a person without illness or injury, and is appropriate for home use.
+H2: A stand-alone room humidifier ordinarily fails that DME definition and is not paid by Medicare as DME; a clinician note alone does not create coverage. Section 1862(a)(6) excludes personal comfort items, pointing the same direction.
+H3: PAP (CPAP/bilevel) humidifiers have HCPCS codes E0561 (non-heated humidifier for PAP) and E0562 (heated humidifier for PAP), and are judged as accessories together with the host PAP device.
+H4: DMEPOS suppliers must meet the supplier standards at 42 C.F.R. 424.57.
+H5: IRS Publication 502 treats a humidifier under capital-expense rules: amounts can count as medical expenses when the main purpose of buying/installing it is medical care for a household member; HSA/FSA administrators commonly require a letter of medical necessity.
+H6: FDA and CDC consumer/health materials warn that dirty humidifier tanks and standing water breed mold and bacteria that mist can disperse, and ultrasonic humidifiers can disperse minerals as white dust; distilled or low-mineral water is the standard mitigation.
+H7: California has no humidifier-specific statute; Medi-Cal DME follows DHCS provider manuals and TAR review, and room humidifiers are not presumed covered.
+H8: Fictional teaching math in the articles: approved purchase price $200, deductible met, 200x0.8=160 and 200x0.2=40, summing to 200. Arithmetic is correct.
+H9 (translation summary A, thyroid/NAPLEX): PTU carries an FDA boxed warning for severe liver injury; methimazole has first-trimester teratogenicity concern and is first-line in most situations while PTU is reserved for early pregnancy and thyroid storm; both share agranulocytosis risk; after a levothyroxine dose change TSH is rechecked at the new steady state, about six weeks; California pharmacist consultation duty is at Bus. & Prof. Code 4052.
+H10 (translation summary B, Medication Guides): Medication Guide distribution duties rest on 21 C.F.R. Part 208; REMS authority is FDCA 505-1 (21 U.S.C. 355-1), a Medication Guide can be a REMS element alongside communication plans and ETASU, and isotretinoin's iPLEDGE is the classic example; California adds label rules at Bus. & Prof. Code 4076 and 4076.5 and pharmacist consultation at 16 C.C.R. 1707.2.
+H11 (dose check): The two new humidifier articles contain no specific drug dose (no mg/mcg/IU drug quantities). Answer CONFIRMED if you agree the topic as written requires and states no drug dose, FLAG otherwise.
+
+End with a line: OVERALL: PASS or OVERALL: FAIL.
