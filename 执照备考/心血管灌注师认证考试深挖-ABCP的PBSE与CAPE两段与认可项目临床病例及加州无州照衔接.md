@@ -51,3 +51,19 @@ Khác với dược sĩ hay điều dưỡng, California hiện không có giấ
 ---
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 *Disclaimer: Personal study notes only; not legal, tax, or medical advice.*
+
+## 补译增量（2026-12-20 09:55轮）
+
+本节为存量补译：以下韩语、越南语、印地语摘要只复述本篇原文已有事实，不新增事实；三语均为初译待校。
+
+### 한국어 (초역, 교정 대기)
+
+심혈관 관류사의 전국 자격은 미국심혈관관류위원회(ABCP)의 CCP(Certified Clinical Perfusionist) 인증이며, 요건은 CAAHEP 인증(AC-PE 심사) 관류 교육 프로그램 졸업과 프로그램 기간 중 ABCP 당해 응시자 핸드북이 정한 임상 관류 증례(주로 체외순환 증례) 축적, 그리고 관류 기초과학 시험(PBSE)과 임상 응용 시험(CAPE) 두 단계 필기시험 모두 합격이고, 유지에는 ABCP 규칙에 따른 연간 임상 활동과 보수교육 신고가 필요하며, 캘리포니아에는 독립된 관류사 주 면허가 없어 병원 고용과 자격 심사를 통해 근무하고 CCP가 사실상 진입 요건이며, 비인증 프로그램 졸업자는 ABCP 응시 자격이 없고 본 글은 어떤 관류 처방이나 용량도 쓰지 않습니다.
+
+### Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính)
+
+Chứng chỉ cấp quốc gia của chuyên viên tưới máu tim mạch là CCP (Certified Clinical Perfusionist) của Hội đồng Tưới máu Tim mạch Hoa Kỳ (ABCP), với chuỗi điều kiện gồm tốt nghiệp chương trình đào tạo tưới máu được CAAHEP công nhận qua thẩm định AC-PE, tích lũy số ca tưới máu lâm sàng theo sổ tay thí sinh ABCP hiện hành trong chương trình (chủ yếu là ca bắc cầu tim-phổi), và đỗ cả hai kỳ thi viết là PBSE về khoa học cơ bản và CAPE về ứng dụng lâm sàng, duy trì chứng chỉ cần hoạt động lâm sàng hằng năm và báo cáo giáo dục thường xuyên theo quy tắc ABCP, California không có giấy phép hành nghề bang riêng cho chuyên viên tưới máu nên hành nghề dựa vào tuyển dụng và thẩm định của bệnh viện với CCP là cửa vào trên thực tế, tốt nghiệp chương trình không được công nhận thì không đủ điều kiện thi ABCP, và bài này không ghi bất kỳ chỉ định tưới máu hay liều lượng nào.
+
+### हिन्दी (प्रारंभिक अनुवाद, समीक्षा शेष है)
+
+हृदय-वाहिका परफ़्यूज़निस्ट का राष्ट्रीय प्रमाणपत्र अमेरिकन बोर्ड ऑफ़ कार्डियोवैस्कुलर परफ़्यूज़न (ABCP) का CCP (Certified Clinical Perfusionist) है, जिसकी शृंखला में CAAHEP-मान्यता प्राप्त (AC-PE समीक्षा) परफ़्यूज़न कार्यक्रम से स्नातक होना, कार्यक्रम के दौरान वर्तमान ABCP अभ्यर्थी पुस्तिका के अनुसार नैदानिक परफ़्यूज़न मामले (मुख्यतः बाईपास मामले) जमा करना, और PBSE (मूल विज्ञान) व CAPE (नैदानिक अनुप्रयोग) दोनों लिखित परीक्षाएँ पास करना शामिल है, रखरखाव हेतु ABCP नियमों के अनुसार वार्षिक नैदानिक गतिविधि और सतत शिक्षा रिपोर्टिंग आवश्यक है, कैलिफ़ोर्निया में परफ़्यूज़निस्ट के लिए अलग राज्य लाइसेंस नहीं है इसलिए अभ्यास अस्पताल के रोज़गार और 자격-समीक्षा से चलता है और CCP वस्तुतः प्रवेश-द्वार है, गैर-मान्यता प्राप्त कार्यक्रमों के स्नातक ABCP परीक्षा के पात्र नहीं होते, और इस नोट में कोई परफ़्यूज़न नुस्खा या खुराक नहीं लिखी गई है।

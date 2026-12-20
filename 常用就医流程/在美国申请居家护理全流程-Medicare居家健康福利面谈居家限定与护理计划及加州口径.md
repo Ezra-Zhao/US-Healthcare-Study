@@ -57,3 +57,19 @@ Quy trình thực tế gồm năm bước: (1) nêu nhu cầu chăm sóc tại n
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议。具体个案请咨询持牌专业人士。
 
 > Note: Personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-20 09:55轮）
+
+本节为存量补译：以下韩语、越南语、印地语摘要只复述本篇原文已有事实，不新增事实；三语均为初译待校。
+
+### 한국어 (초역, 교정 대기)
+
+Medicare 가정건강 급여는 사회보장법 §1861(m)을 근거로 하며 환자가 재가 상태(homebound)이고 간헐적인 숙련 간호나 물리·언어치료 같은 숙련 치료가 필요하고 의사(또는 허용된 진료자)가 수립하고 정기적으로 재검토하는 케어 플랜 아래 서비스를 받아야 하며, 가정간호가 필요한 주된 이유와 관련된 대면 진료(face-to-face encounter)가 시작 전 90일 이내 또는 시작 후 30일 이내에 이루어져야 하고 순수한 일상 돌봄만으로는 본 급여에 속하지 않으며, 실제 절차는 다섯 단계로 서비스는 30일 단위 지급 기간으로 조직되고 60일마다 의사가 재인증해야 하며 자격을 갖춘 가정건강 서비스 자체에는 일반적으로 본인부담금이 없지만 내구성 의료장비(DME)에는 별도의 20% 공동보험이 붙고, 캘리포니아에서는 가정건강기관이 건강안전법전 §1725 이하에 따라 CDPH의 주 면허를 받아야 하며 Medi-Cal은 자체 사전승인과 주 규칙을 적용합니다.
+
+### Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính)
+
+Phúc lợi chăm sóc sức khỏe tại nhà của Medicare căn cứ §1861(m) Đạo luật An sinh Xã hội, đòi hỏi bệnh nhân ở tình trạng homebound, cần chăm sóc điều dưỡng có kỹ năng gián đoạn hoặc trị liệu có kỹ năng như vật lý trị liệu hay ngôn ngữ trị liệu, và dịch vụ được cung cấp theo kế hoạch chăm sóc do bác sĩ (hoặc người hành nghề được phép) thiết lập và rà soát định kỳ, cuộc gặp mặt trực tiếp liên quan đến lý do chính cần chăm sóc tại nhà phải diễn ra trong vòng 90 ngày trước hoặc 30 ngày sau khi bắt đầu chăm sóc, giúp đỡ thuần túy sinh hoạt nằm ngoài phúc lợi này, quy trình thực tế gồm năm bước với dịch vụ tổ chức theo chu kỳ thanh toán 30 ngày và tái chứng nhận mỗi 60 ngày, dịch vụ home health đủ điều kiện thường không có khoản đồng trả nhưng thiết bị y tế lâu bền (DME) có đồng bảo hiểm 20% riêng, và tại California cơ quan home health phải có giấy phép bang theo Bộ luật Sức khỏe và An toàn §1725 trở đi do CDPH cấp và giám sát trong khi Medi-Cal áp dụng ủy quyền trước và quy tắc riêng của bang.
+
+### हिन्दी (प्रारंभिक अनुवाद, समीक्षा शेष है)
+
+Medicare का home health लाभ सामाजिक सुरक्षा अधिनियम §1861(m) पर आधारित है, जिसमें रोगी का homebound होना, रुक-रुक कर skilled nursing या भौतिक/वाणी चिकित्सा जैसी skilled सेवा की आवश्यकता, और चिकित्सक (या अनुमत प्रैक्टिशनर) द्वारा बनाई व समय-समय पर समीक्षित plan of care के तहत सेवा मिलना आवश्यक है, देखभाल की मुख्य आवश्यकता से संबंधित face-to-face encounter देखभाल शुरू होने से 90 दिन पहले या 30 दिन बाद के भीतर होना चाहिए, केवल दैनिक-सहायता इस लाभ से बाहर है, व्यावहारिक प्रक्रिया पाँच चरणों की है जिसमें सेवाएँ 30-दिन के भुगतान अवधियों में संगठित होती हैं और हर 60 दिन पुनः प्रमाणन होता है, पात्र home health सेवाओं पर सामान्यतः कोई copayment नहीं होता परंतु DME पर अलग से 20% coinsurance लगता है, और कैलिफ़ोर्निया में home health agencies को स्वास्थ्य व सुरक्षा संहिता §1725 आदि के तहत CDPH का राज्य लाइसेंस चाहिए जबकि Medi-Cal अपने पूर्व-अनुमोदन और राज्य नियम लागू करता है।
