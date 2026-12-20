@@ -54,3 +54,20 @@ Ghi riêng về California: California không có giấy phép CPST cấp bang; 
 
 
 > 声明：个人学习笔记，不构成法律、税务或医疗建议。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+
+## 补译增量（2026-12-19 15:55轮）
+
+本节为存量补译增量，只复述原文已有事实，不新增内容、不写任何药物剂量；后四语（Español／한국어／Tiếng Việt／हिन्दी）为初译待校。
+
+**中文引导**：原文两点——其一，儿童乘客安全技师（CPST）是 Safe Kids Worldwide 运营的全国认证、不是州执照，路径为多日标准化课程加书面与实操考核，核心实操是按说明书安装座椅、识别误装（安全带路径错误、锁止未启用、织带松弛、胸扣过低）并向家长回授，认证周期 2 年、续证需继续教育与社区活动及座椅检核记录；其二，加州衔接单独注明：加州无 CPST 州执照，家长义务在《车辆法典》第 27360 条（8 岁以下后座使用安全座椅或增高垫、2 岁以下原则上面向后乘坐，例外线为 40 磅或 40 英寸），第 27360.5 条定罚则与教育分流。
+
+**English**：The CPST credential is a national certification administered by Safe Kids Worldwide, not a state license: a multi-day standardized course with written and skills testing, whose core skill is installing seats per the manuals, spotting misuse (wrong belt path, lock-off not engaged, loose webbing, chest clip too low), and teaching caregivers by teach-back; the cycle is 2 years, with renewal requiring continuing education, community activity, and recorded seat checks. California, stated separately: there is no CPST state license, and the parental duty sits in Vehicle Code § 27360 (children under 8 in the back seat in a child safety seat or booster; children under 2 rear-facing unless they reach the 40-pound or 40-inch exception line), with § 27360.5 setting penalties and education diversion.
+
+**Español（初译待校）**：La credencial CPST es una certificación nacional administrada por Safe Kids Worldwide, no una licencia estatal: curso estandarizado de varios días con exámenes escritos y de destreza, cuya habilidad central es instalar sillas según los manuales, detectar errores (ruta del cinturón incorrecta, bloqueo no activado, arnés flojo, clip del pecho bajo) y enseñar con demostración de retorno; el ciclo es de 2 años y la renovación exige educación continua, actividad comunitaria y registros de revisiones. California, por separado: no hay licencia estatal de CPST y el deber parental está en el Código de Vehículos § 27360 (menores de 8 años en el asiento trasero con silla o elevador; menores de 2 años orientados hacia atrás salvo la línea de excepción de 40 libras o 40 pulgadas), con sanciones y desvío educativo en el § 27360.5.
+
+**한국어（初译待校）**：CPST는 Safe Kids Worldwide가 운영하는 전국 인증이며 주 면허가 아니다. 경로는 다일 표준 과정과 필기·실기 평가이고, 핵심 실기는 설명서대로 시트를 설치하고 오장착(벨트 경로 오류, 잠금 미작동, 웨빙 느슨함, 가슴 클립 과저)을 찾아내며 보호자에게 되돌려 시범으로 가르치는 것이다. 주기는 2년이고 갱신에는 계속교육, 지역사회 활동, 시트 점검 기록이 필요하다. 캘리포니아는 별도로 적는다: CPST 주 면허는 없고 부모의 의무는 차량법전 제27360조(8세 미만 뒷좌석 아동용 안전시트 또는 부스터, 2세 미만은 40파운드 또는 40인치 예외선에 닿지 않는 한 후향)에 있으며, 제27360.5조가 벌칙과 교육 전환을 정한다.
+
+**Tiếng Việt（初译待校）**：Chứng chỉ CPST là chứng nhận quốc gia do Safe Kids Worldwide quản lý, không phải giấy phép của tiểu bang: lộ trình là khóa học chuẩn hóa nhiều ngày với kiểm tra viết và kỹ năng, kỹ năng cốt lõi là lắp ghế theo hướng dẫn, phát hiện lắp sai (sai đường dây đai, chưa bật khóa, dây nịt lỏng, kẹp ngực quá thấp) và dạy người chăm sóc bằng phương pháp dạy lại; chu kỳ là 2 năm, gia hạn cần giáo dục liên tục, hoạt động cộng đồng và hồ sơ kiểm tra ghế. California ghi riêng: không có giấy phép CPST cấp bang, và nghĩa vụ của cha mẹ nằm ở Bộ luật Phương tiện § 27360 (trẻ dưới 8 tuổi ngồi ghế sau với ghế an toàn hoặc ghế nâng; trẻ dưới 2 tuổi quay mặt về phía sau trừ khi đạt ngưỡng ngoại lệ 40 pound hoặc 40 inch), với § 27360.5 quy định mức phạt và chuyển hướng giáo dục.
+
+**हिन्दी（初译待校）**：CPST Safe Kids Worldwide द्वारा संचालित राष्ट्रीय प्रमाणन है, राज्य लाइसेंस नहीं: मार्ग है बहु-दिवसीय मानकीकृत पाठ्यक्रम और लिखित व कौशल परीक्षा, जिसका मूल कौशल मैनुअल अनुसार सीट लगाना, गलतियाँ पहचानना (गलत बेल्ट मार्ग, लॉक सक्रिय न होना, ढीली वेबिंग, छाती क्लिप बहुत नीचे) और देखभालकर्ताओं को वापस करके दिखाने की विधि से सिखाना है; चक्र 2 वर्ष का है और नवीनीकरण में सतत शिक्षा, सामुदायिक गतिविधि और सीट जाँच अभिलेख आवश्यक हैं। कैलिफ़ोर्निया अलग से: वहाँ CPST राज्य लाइसेंस नहीं है, और माता-पिता का दायित्व वाहन संहिता § 27360 में है (8 वर्ष से कम बच्चे पिछली सीट पर बाल सुरक्षा सीट या बूस्टर में; 2 वर्ष से कम बच्चे 40 पाउंड या 40 इंच अपवाद रेखा तक न पहुँचें तो पीछे की ओर मुख करके), तथा § 27360.5 दंड और शिक्षा विचलन तय करता है।
