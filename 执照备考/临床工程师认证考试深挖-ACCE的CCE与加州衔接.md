@@ -37,3 +37,19 @@ California không cấp giấy phép bang cho kỹ sư lâm sàng: yêu cầu tu
 कैलिफ़ोर्निया क्लिनिकल इंजीनियरों के लिए राज्य लाइसेंस जारी नहीं करता: भर्ती आवश्यकताएँ अस्पताल नौकरी विनिर्देशों (इंजीनियरिंग डिग्री, अनुभव, CCE जैसे प्रमाणपत्र) से तय करते हैं। फिर भी कार्य विनियमित प्रणाली के भीतर होता है — अस्पताल कैलिफ़ोर्निया जन स्वास्थ्य विभाग (CDPH) से लाइसेंस प्राप्त करते हैं और उपकरण रखरखाव व उपकरण-घटना रिपोर्टिंग की Title 22 आवश्यकताओं का पालन करते हैं, साथ ही संघीय स्तर पर FDA उपकरण रिपोर्टिंग (21 C.F.R. भाग 803) और CMS भागीदारी शर्तें लागू होती हैं। परीक्षा ढाँचा: CCE उद्योग प्रमाणन है, अभ्यास लाइसेंस नहीं; प्रमाणन, नियोक्ता आवश्यकताएँ और संस्थागत अनुपालन — तीनों स्तर अलग रखें।
 
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议。
+
+## 补译增量（2026-12-19 16:55轮）
+
+> 本节为存量补译增量：中文引导＋五语核心摘要，只复述上文已有事实，不新增事实、不写任何剂量。后四语标「初译待校」。
+
+中文引导：本篇两点收束——CCE 是 ACCE 体系下面向管理与决策层的行业认证，考医疗技术全生命周期管理，与一线维修的 CBET 分层；加州不发临床工程师州执照，岗位定位靠医院的岗位门槛与 CDPH 许可、Title 22、FDA 器械报告（21 C.F.R. Part 803）与 CMS 参与条件组成的机构合规体系，答题先分清「认证—雇主门槛—机构合规」三层。
+
+English summary: The CCE under the ACCE framework is a management-and-decision credential covering the full hospital technology life cycle, sitting above the bench-repair CBET; California issues no state license for clinical engineers, so the role is positioned by employer job specifications inside institutional compliance — CDPH hospital licensure, Title 22, FDA device reporting (21 C.F.R. Part 803), and CMS Conditions of Participation — and exam answers should keep certification, employer requirements, and institutional compliance as three separate layers.
+
+Español（初译待校）: El CCE, en el marco de ACCE, es una credencial de gestión y decisión sobre todo el ciclo de vida de la tecnología hospitalaria, por encima del CBET de reparación directa; California no emite licencia estatal de ingeniero clínico, y el puesto se ubica por los requisitos del empleador dentro del cumplimiento institucional: licencia hospitalaria de CDPH, Título 22, notificación de dispositivos a la FDA (21 C.F.R. Parte 803) y Condiciones de Participación de CMS.
+
+한국어（初译待校）: CCE는 ACCE 체계에서 병원 기술 전 생애주기를 다루는 관리·의사결정 층 인증으로, 일선 수리의 CBET보다 위에 있다. 캘리포니아는 임상공학기사 주 면허를 발급하지 않으므로, 이 역할은 CDPH 병원 허가, 타이틀 22, FDA 기기 보고(21 C.F.R. Part 803), CMS 참여 조건으로 이루어진 기관 컴플라이언스 안에서 고용주의 직무 요건으로 자리 잡으며, 시험에서는 인증—고용주 요건—기관 컴플라이언스 세 층을 구분한다.
+
+Tiếng Việt（初译待校）: CCE trong khung ACCE là chứng chỉ tầng quản lý và quyết định bao quát toàn bộ vòng đời công nghệ bệnh viện, ở trên CBET sửa chữa trực tiếp; California không cấp giấy phép bang cho kỹ sư lâm sàng, nên vị trí được định bởi yêu cầu tuyển dụng của bệnh viện bên trong hệ thống tuân thủ tổ chức — giấy phép bệnh viện của CDPH, Title 22, báo cáo thiết bị FDA (21 C.F.R. Part 803) và Điều kiện Tham gia CMS.
+
+हिन्दी（初译待校）: ACCE ढाँचे का CCE अस्पताल प्रौद्योगिकी के पूरे जीवन-चक्र पर प्रबंधन और निर्णय स्तर का प्रमाणपत्र है, जो बेंच-मरम्मत CBET से ऊपर है; कैलिफ़ोर्निया क्लिनिकल इंजीनियरों को राज्य लाइसेंस नहीं देता, इसलिए यह भूमिका CDPH अस्पताल लाइसेंस, Title 22, FDA उपकरण रिपोर्टिंग (21 C.F.R. भाग 803) और CMS भागीदारी शर्तों से बने संस्थागत अनुपालन के भीतर नियोक्ता की नौकरी-आवश्यकताओं से तय होती है।
