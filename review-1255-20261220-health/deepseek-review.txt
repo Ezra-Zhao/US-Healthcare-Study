@@ -1,0 +1,10 @@
+H1. CONFIRMED — External infusion pumps are DME under §1861(s)(6), and the four-part DME definition at §1861(n)/42 CFR 414.202 is stated correctly.
+H2. CONFIRMED — Policy Article A52507 treats disposable drug delivery systems (A4305, A4306, A9274) as non-covered for failing the DME definition, with associated drugs/supplies likewise non-covered.
+H3. CONFIRMED — E0779/E0780/E0781/E0791 code descriptors match the stated mechanical, ambulatory, and stationary pump definitions.
+H4. CONFIRMED — L33794 is the External Infusion Pumps LCD covering covered pump drugs and conditions.
+H5. CONFIRMED — Drugs without a covered pump in use are statutorily non-covered, and pumps for infusions begun in a practitioner's office and completed at home are not separately billable as DME.
+H6. CONFIRMED — §1861(iii) and 42 CFR Part 414 Subpart P define a home infusion drug as one administered through an external infusion pump that is DME.
+H7. CONFIRMED — Elastomeric pumps use elastic reservoir contraction, lack motors/programming, are single-use, and flow/temperature sensitivity is accurately described.
+H8. CONFIRMED — PBC epidemiology/labs/AMA and PSC's IBD association and beaded ducts are accurately characterized.
+H9. CONFIRMED — Monocular precaution advice, ANSI Z87.1, 21 CFR 801.410, §1862(a)(7) exclusion, and §1861(s)(8) post-cataract lens coverage are correctly stated.
+H10. CONFIRMED — 7−5=2, and no dosage appears in any claim.
