@@ -41,3 +41,32 @@ Chẩn đoán phân biệt chính là hội chứng Guillain-Barré: diễn ti�
 मुख्य विभेदक गिलेन-बारे सिंड्रोम है: संक्रमण-पश्चात एकल-चरण क्रम जो चार सप्ताह में निम्नतम बिंदु पर पहुँचता है, जबकि CIDP आठ सप्ताह से आगे बढ़ता या पुनरावृत्त होता रहता है। मल्टिपल स्क्लेरोसिस से भेद शारीरिक है: यह परिधीय तंत्रिकापैथी है जिसमें प्रतिवर्त अनुपस्थित हैं, केंद्रीय विमाइलिनीकरण नहीं। प्रबंधन श्रेणियाँ (व्यक्तिगत खुराक नहीं): प्रथम-पंक्ति प्रतिरक्षा उपचार इम्युनोग्लोबुलिन, कॉर्टिकोस्टेरॉइड व प्लाज़्मा विनिमय हैं; क्लासिक विरोधाभास—कॉर्टिकोस्टेरॉइड CIDP में लाभकारी हैं पर गिलेन-बारे में सामान्यतः लाभकारी उपचार नहीं। निष्कर्ष: दुर्बलता में पहले समय-रेखा सुलझाओ—चार सप्ताह में एकल-चरण शिखर गिलेन-बारे, आठ सप्ताह से आगे प्रगति CIDP।
 
 > 声明：个人学习笔记，不构成法律/税务/医疗建议。／ Disclaimer: personal study notes, not legal/tax/medical advice.
+
+
+---
+
+## 补译增量（2026-12-19 18:55轮）
+
+### 中文引导
+
+本节为存量补译，只复述原文已有事实：本例为完全虚构教学病例——46 岁男性四个月进行性四肢无力，近端与远端同时受累，伴手套袜套样麻木、深腱反射普遍减弱至消失、本体感觉减退；神经传导示多灶性脱髓鞘特征（传导速度减慢、传导阻滞、时程离散），脑脊液蛋白升高而细胞数基本正常（蛋白细胞分离）；判读分水岭是病程——进行性超过 8 周先想 CIDP，与 4 周内达最低点的单相病程 Guillain-Barré 综合征相区分，与多发性硬化的分界在病变部位（周围神经脱髓鞘、反射消失，而非中枢脱髓鞘）；处置只到类别层——一线免疫治疗类别含免疫球蛋白、糖皮质激素与血浆置换类别，原文经典对照是糖皮质激素在 CIDP 有益、而在 Guillain-Barré 通常非获益治疗。本节不新增任何药物剂量。
+
+### English
+
+Core summary of the original: this entirely fictional teaching case concerns a 46-year-old man with four months of progressive limb weakness involving proximal and distal muscles together, glove-and-stocking numbness, diffusely reduced to absent deep tendon reflexes, and impaired proprioception; nerve conduction studies show multifocal demyelinating features (slowed conduction, conduction block, temporal dispersion), and CSF shows raised protein with a near-normal cell count (albuminocytologic dissociation). The watershed is the time course — progression beyond eight weeks points first to CIDP, unlike the monophasic Guillain-Barré course reaching its nadir within four weeks, and unlike multiple sclerosis the lesion is peripheral with absent reflexes rather than central demyelination. Management stays at category level: first-line immunotherapy categories include immunoglobulin, corticosteroids, and plasma exchange, with the classic contrast that corticosteroids benefit CIDP but are generally not a beneficial treatment in Guillain-Barré.
+
+### Español（初译待校）
+
+Resumen del original: caso docente totalmente ficticio de un varón de 46 años con cuatro meses de debilidad progresiva proximal y distal a la vez, parestesias en guante y calcetín, reflejos reducidos o ausentes y propiocepción alterada; la neuroconducción muestra desmielinización multifocal y el LCR proteína alta con células casi normales (disociación albuminocitológica). La divisoria es el tiempo: progresión más allá de ocho semanas apunta primero a CIDP, frente al curso monofásico de Guillain-Barré con nadir en cuatro semanas y frente a la esclerosis múltiple, pues la lesión es periférica y sin reflejos. El manejo queda en categorías: inmunoglobulina, corticosteroides e intercambio plasmático, con el contraste clásico de que los corticosteroides benefician en CIDP y generalmente no en Guillain-Barré.
+
+### 한국어（初译待校）
+
+원문 핵심 요약: 전부 가상의 교육 사례로, 46세 남성이 4개월간 근위부와 원위부를 함께 침범하는 진행성 사지 약화를 보였고 장갑·양말형 저림, 심부건반사의 전반적 감소·소실, 고유감각 저하가 동반되었다. 신경전도검사에서 다초점 탈수초 소견(전도 속도 저하, 전도 차단, 시간 분산), 뇌척수액에서 단백 상승과 세포수 정상(단백세포 해리)이 확인되었다. 분수령은 경과다: 8주를 넘는 진행은 먼저 CIDP를 떠올리게 하고, 4주 안에 최저점에 이르는 단상성 Guillain-Barré 경과 및 중추 탈수초인 다발성 경화증과 구별되며, 이 병은 말초 병변에 반사 소실을 동반한다. 처치는 계열 수준으로 면역글로불린, 코르티코스테로이드, 혈장 교환 계열이 1차 면역 치료이며, 코르티코스테로이드는 CIDP에서는 유익하나 Guillain-Barré에서는 일반적으로 유익한 치료가 아니라는 고전적 대비가 있다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi của bài gốc: trường hợp giảng dạy hoàn toàn hư cấu về một người đàn ông 46 tuổi yếu tứ chi tiến triển bốn tháng, cơ gốc chi và ngọn chi cùng bị, kèm tê kiểu găng tay và tất, phản xạ gân xương giảm đến mất và cảm giác bản thể giảm; điện cơ cho thấy mất myelin đa ổ (dẫn truyền chậm, block dẫn truyền, phân tán thời gian), dịch não tủy protein cao mà tế bào gần như bình thường (phân ly đạm-tế bào). Ranh giới là thời gian: tiến triển quá tám tuần nghĩ trước đến CIDP, khác với diễn tiến đơn pha của Guillain-Barré chạm đáy trong bốn tuần và khác với xơ cứng rải rác vì tổn thương ở ngoại biên kèm mất phản xạ chứ không phải mất myelin trung ương. Xử trí chỉ ở mức nhóm: các nhóm miễn dịch hàng đầu gồm immunoglobulin, corticosteroid và thay huyết tương, với đối chiếu kinh điển là corticosteroid có lợi trong CIDP nhưng thường không phải điều trị có lợi trong Guillain-Barré.
+
+### हिन्दी（初译待校）
+
+मूल लेख का सार: यह पूरी तरह काल्पनिक शिक्षण मामला 46 वर्षीय पुरुष का है, जिसमें चार महीनों से प्रगतिशील चतुरंग दुर्बलता है — proximal व distal पेशियाँ एक साथ प्रभावित, दस्ताने-मोज़े पैटर्न की सुन्नता, deep tendon reflexes व्यापक रूप से घटे से अनुपस्थित, और proprioception घटी हुई; nerve conduction में multifocal demyelinating लक्षण (धीमी conduction, conduction block, temporal dispersion) और CSF में protein बढ़ा हुआ परंतु कोशिका-संख्या लगभग सामान्य (albuminocytologic dissociation) है। विभाजक समय-रेखा है — आठ सप्ताह से आगे की प्रगति पहले CIDP की ओर इशारा करती है, चार सप्ताह में निम्नतम बिंदु पर पहुँचने वाले एकल-चरण Guillain-Barré से भिन्न, और multiple sclerosis से भिन्न क्योंकि घाव परिधीय है व reflex अनुपस्थित हैं, केंद्रीय demyelination नहीं। प्रबंधन श्रेणी-स्तर पर है: प्रथम-पंक्ति immunotherapy श्रेणियों में immunoglobulin, corticosteroid व plasma exchange हैं, और क्लासिक विरोधाभास यह है कि corticosteroid CIDP में लाभकारी हैं परंतु Guillain-Barré में सामान्यतः लाभकारी उपचार नहीं।

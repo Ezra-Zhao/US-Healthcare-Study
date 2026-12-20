@@ -57,3 +57,32 @@ Khảo sát chấn thương ban đầu theo ABCDE kèm xử trí đồng thời 
 个人学习笔记，不构成医疗建议。
 
 Personal study notes only; not legal, tax, or medical advice.
+
+
+---
+
+## 补译增量（2026-12-19 18:55轮）
+
+### 中文引导
+
+本节为存量补译，只复述原文已有事实：热射病是核心体温升高合并中枢神经症状，顺序是先快速降温再转运，冷水浸泡为高效降温方式之一，不因等检查延误降温；低体温按核心体温分级，复温时防复温后低血压与心律失常，重度低体温心脏骤停复苏可延长；淹溺先保气道与氧合、不常规腹部冲击排水；烧伤按 ABCDE、九分法与深度分度，吸入性损伤早警戒气道，环形焦痂威胁灌注时考虑焦痂切开；创伤初查 ABCDE 与致命伤同步处置，不稳定患者不送 CT；加州创伤中心由县 EMS 指定、ACS 验证并行，PA 角色依医师监督与机构协议。本节不新增任何药物剂量。
+
+### English
+
+Core summary of the original: heat stroke is raised core temperature with central nervous system symptoms, managed cool first, transport second, with cold-water immersion among the fastest methods and no delay for tests; hypothermia is graded by core temperature, with afterdrop, hypotension, and arrhythmia watched during rewarming and prolonged resuscitation possible in severe hypothermic arrest; drowning care secures airway and oxygenation first without routine abdominal thrusts; burns follow ABCDE, the rule of nines, and depth grading, with early airway vigilance for inhalation injury and escharotomy considered when a circumferential eschar threatens perfusion; the primary trauma survey is ABCDE with simultaneous treatment of life threats, and unstable patients do not go to CT; in California, trauma centers are county-EMS designated with parallel ACS verification, and the PA role follows physician supervision and facility protocol.
+
+### Español（初译待校）
+
+Resumen del original: el golpe de calor es temperatura central elevada con síntomas neurológicos, con enfriar primero y transportar después, inmersión en agua fría entre los métodos más rápidos y sin retraso por pruebas; la hipotermia se clasifica por temperatura central, vigilando hipotensión y arritmias al recalentar; en el ahogamiento mandan vía aérea y oxigenación, sin maniobras abdominales rutinarias; en quemaduras, ABCDE, regla de los nueves, profundidad y escarotomía si la escara circunferencial amenaza la perfusión; la encuesta primaria de trauma es ABCDE y el paciente inestable no va a la TC; en California los centros de trauma los designa el EMS del condado con verificación ACS paralela.
+
+### 한국어（初译待校）
+
+원문 핵심 요약: 열사병은 중심 체온 상승과 중추신경 증상의 조합으로 먼저 식히고 그다음 이송하며, 냉수 침수는 가장 빠른 냉각법 중 하나이고 검사 때문에 냉각을 늦추지 않는다. 저체온증은 중심 체온으로 등급을 나누고 재가온 중 혈압 저하와 부정맥을 감시한다. 익수는 기도와 산소화가 먼저이며 복부 밀어내기를 상례적으로 하지 않는다. 화상은 ABCDE, 9의 법칙과 깊이 분류를 따르고 흡입 손상 시 기도를 일찍 경계하며, 환형 가피가 관류를 위협하면 가피 절개를 생각한다. 외상 1차 조사는 ABCDE이며 불안정한 환자는 CT로 보내지 않는다. 캘리포니아 외상 센터는 카운티 EMS가 지정하고 ACS 검증이 병행되며, PA 역할은 의사 감독과 기관 프로토콜을 따른다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi của bài gốc: sốc nhiệt là thân nhiệt trung tâm tăng kèm triệu chứng thần kinh trung ương, thứ tự làm mát trước, vận chuyển sau, ngâm nước lạnh là một trong các cách nhanh nhất và không trì hoãn vì xét nghiệm; hạ thân nhiệt phân độ theo thân nhiệt trung tâm, khi làm ấm lại phải canh tụt huyết áp và rối loạn nhịp; đuối nước thì đường thở và oxy hóa trước, không làm nghiệm pháp đẩy bụng thường quy; bỏng theo ABCDE, quy tắc số 9 và phân độ sâu, cảnh giác đường thở sớm với tổn thương hít, và cân nhắc rạch vảy bỏng khi vảy vòng tròn đe dọa tưới máu; khảo sát chấn thương ban đầu là ABCDE và bệnh nhân không ổn định thì không đưa đi CT; tại California, trung tâm chấn thương do EMS của quận chỉ định với kiểm chứng ACS song song.
+
+### हिन्दी（初译待校）
+
+मूल लेख का सार: heat stroke में core तापमान बढ़ा हुआ व केंद्रीय तंत्रिका लक्षण होते हैं, क्रम है पहले ठंडा करना फिर ले जाना, ठंडे पानी में डुबोना सबसे तेज़ तरीकों में है और परीक्षणों के लिए ठंडा करना नहीं रोका जाता; hypothermia core तापमान से वर्गीकृत होती है और पुनः-गर्म करने में निम्न रक्तचाप व arrhythmia पर नज़र रखी जाती है; डूबने में पहले वायुमार्ग व oxygenation, नियमित abdominal thrusts नहीं; जलने में ABCDE, rule of nines व गहराई वर्गीकरण, inhalation चोट पर वायुमार्ग की शीघ्र सतर्कता, और circumferential eschar से perfusion ख़तरे में हो तो escharotomy का विचार; प्राथमिक आघात सर्वेक्षण ABCDE है और अस्थिर रोगी CT में नहीं जाता; California में trauma center county EMS द्वारा नामित होते हैं और ACS सत्यापन समानांतर चलता है।
