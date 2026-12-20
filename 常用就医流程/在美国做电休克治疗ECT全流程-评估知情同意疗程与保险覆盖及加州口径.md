@@ -55,3 +55,30 @@ Vào ngày điều trị, kích thích điện ngắn được thực hiện dư
 ---
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+
+## 补译增量（2026-12-20 04:55轮）
+
+### 中文引导
+
+本节为存量补译增量，只复述原文已有事实：ECT 主要用于重度抑郁发作（尤其伴精神病性特征、拒食或高自杀风险）、躁狂与紧张症，第一步是精神科评估而非排程，知情同意为硬环节，加州规则见《福利与机构法典》第 5326 条起；治疗在全身麻醉与肌松下进行、单次仅数分钟，急性期通常每周数次并以标准化量表复核，常见副作用含短暂意识模糊、头痛与治疗期记忆缺口；覆盖走精神科事先授权与医疗必要性审查，并核对 MHPAEA 与加州 SB 855 平价口径。本节不写任何药物剂量。
+
+### English
+
+Supplementary summary restating only facts already in the article above: ECT is used mainly for major depressive episodes (especially with psychotic features, refusal to eat, or high suicide risk), mania, and catatonia; the first step is a psychiatric evaluation, not scheduling; informed consent is a hard gate, with California rules at Welfare and Institutions Code § 5326 et seq.; treatment is delivered under general anesthesia and muscle relaxation and takes only minutes; an acute course runs several times per week and is reviewed with standardized scales; common adverse effects include brief confusion, headache, and memory gaps around the treatment period; coverage runs through psychiatric prior authorization and medical-necessity review, checked against MHPAEA and California SB 855 parity standards. No drug doses are stated.
+
+### Español（初译待校）
+
+Resumen suplementario que solo repite hechos ya presentes en el artículo: la ECT se usa sobre todo en episodios depresivos mayores (en especial con rasgos psicóticos, rechazo de alimentos o alto riesgo de suicidio), manía y catatonía; el primer paso es la evaluación psiquiátrica, no la programación; el consentimiento informado es un requisito duro, con reglas de California en el Código de Bienestar e Instituciones § 5326 y siguientes; el tratamiento se aplica bajo anestesia general y relajación muscular y dura minutos; la fase aguda va varias veces por semana y se revisa con escalas estandarizadas; los efectos adversos comunes incluyen confusión breve, cefalea y lagunas de memoria del período de tratamiento; la cobertura pasa por autorización previa psiquiátrica y revisión de necesidad médica, contrastada con MHPAEA y la paridad de California SB 855. No se indica ninguna dosis. (初译待校)
+
+### 한국어（初译待校）
+
+본 보충 요약은 위 본문에 이미 있는 사실만 다시 적습니다. ECT는 주로 주요우울 삽화(특히 정신병적 양상, 식사 거부, 높은 자살 위험), 조증, 긴장증에 쓰이고, 첫 단계는 일정 잡기가 아니라 정신과 평가이며, 사전동의는 필수 관문으로 캘리포니아 규칙은 복지기관법전 제5326조 이하에 있습니다. 치료는 전신마취와 근이완 하에 수 분간 진행되고, 급성기는 주 수회 시행하며 표준화 척도로 복기합니다. 흔한 부작용은 짧은 혼란, 두통, 치료 전후 기억 공백이며, 보장은 정신과 사전승인과 의학적 필요성 심사를 거치고 MHPAEA와 캘리포니아 SB 855 패리티 기준에 맞춰 확인합니다. 어떤 약물 용량도 쓰지 않습니다. (초역, 교정 대기)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt bổ sung chỉ nhắc lại các sự kiện đã có trong bài trên: ECT chủ yếu dùng cho giai đoạn trầm cảm nặng (nhất là có đặc điểm loạn thần, từ chối ăn hoặc nguy cơ tự sát cao), hưng cảm và căng trương lực; bước đầu tiên là đánh giá tâm thần chứ không phải xếp lịch; đồng ý sau khi được thông tin là cửa ải cứng, với quy tắc California tại Bộ luật Phúc lợi và Thể chế § 5326 trở đi; điều trị thực hiện dưới gây mê toàn thân và giãn cơ, chỉ kéo dài vài phút; đợt cấp diễn ra vài buổi mỗi tuần và được tái khám bằng thang đo chuẩn hóa; tác dụng phụ thường gặp gồm lú lẫn ngắn, đau đầu và khoảng trống trí nhớ quanh thời kỳ điều trị; bảo hiểm đi qua phê duyệt trước của tâm thần và xét duyệt tính cần thiết y khoa, đối chiếu với MHPAEA và luật bình đẳng SB 855 của California. Không ghi liều thuốc nào. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（初译待校）
+
+यह पूरक सारांश केवल ऊपर के लेख में पहले से मौजूद तथ्य दोहराता है: ECT मुख्यतः गंभीर अवसाद प्रकरणों (विशेषकर मनोविकृति लक्षणों, भोजन से इनकार या उच्च आत्महत्या जोखिम के साथ), उन्माद और कैटेटोनिया में उपयोग होता है; पहला कदम शेड्यूलिंग नहीं, मनोचिकित्सा मूल्यांकन है; सूचित सहमति कठोर शर्त है और कैलिफ़ोर्निया के नियम Welfare and Institutions Code § 5326 व आगे में हैं; उपचार सामान्य एनेस्थीसिया व मांसपेशी शिथिलन के तहत कुछ ही मिनट चलता है; तीव्र चरण सप्ताह में कई बार होता है और मानकीकृत पैमानों से समीक्षा होती है; सामान्य दुष्प्रभावों में थोड़ी देर का भ्रम, सिरदर्द और उपचार अवधि के आसपास की स्मृति खामियाँ हैं; कवरेज मनोचिकित्सा पूर्व-अनुमोदन व चिकित्सा आवश्यकता समीक्षा से गुजरता है और MHPAEA तथा कैलिफ़ोर्निया SB 855 समानता मानकों से जाँचा जाता है। कोई दवा dose नहीं दी गई। (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)

@@ -1,0 +1,10 @@
+H1: CONFIRMED — NCSBN test plan places pain assessment/non-pharm comfort under Basic Care and Comfort and pharmacologic pain management under Pharmacological and Parenteral Therapies, both within Physiological Integrity.
+H2: CONFIRMED — Self-report is the primary source when feasible; NRS is 0–10; Wong-Baker FACES is a pediatric self-report tool.
+H3: CONFIRMED — FLACC is a validated behavioral scale for infants and nonverbal children.
+H4: CONFIRMED — CPOT assesses facial expression, body movements, muscle tension, and ventilator compliance/vocalization in critically ill nonverbal adults.
+H5: CONFIRMED — WHO ladder step 1 non-opioids ± adjuvants; step 2 opioids for moderate pain plus non-opioids/adjuvants; step 3 opioids for moderate-severe pain, combinable with earlier steps.
+H6: CONFIRMED — Sedation precedes respiratory depression; listed red flags are standard; naloxone is the opioid antagonist rescue agent.
+H7: CONFIRMED — Reassessment with same scale at expected onset/peak per protocol, with documentation of tool, scores, intervention, timing, and patient goal.
+H8: CONFIRMED — 8 − 4 = 4.
+H9: CONFIRMED — California BRN regulates RNs under the Nursing Practice Act, B&P Code Div. 2 Ch. 6, starting at §2700.
+H10: CONFIRMED — H1–H9 contain no specific drug dose (including naloxone); H6 names naloxone only as a reversal agent without a dose.

@@ -1,0 +1,12 @@
+You are an independent factual reviewer for nursing-exam study notes. For each claim below, reply CONFIRMED or FLAG with a one-line reason. Do not invent blueprint percentages.
+
+H1: In the NCSBN NCLEX Test Plan, pain assessment and non-pharmacological comfort interventions sit under Physiological Integrity > Basic Care and Comfort, and pharmacological pain management sits under Physiological Integrity > Pharmacological and Parenteral Therapies.
+H2: When a patient can self-report, self-report is the primary pain source; the numeric rating scale runs 0 (no pain) to 10 (worst imaginable); the Wong-Baker FACES scale is used with children who point to a face.
+H3: FLACC (Face, Legs, Activity, Cry, Consolability) is a behavioral pain scale used for infants and nonverbal children.
+H4: The CPOT (Critical-Care Pain Observation Tool) is a behavioral pain tool for critically ill non-communicative adults, observing facial expression, body movements, muscle tension, and ventilator compliance or vocalization.
+H5: The WHO analgesic ladder at category level: step 1 non-opioid analgesics (with adjuvants as appropriate); step 2 opioids for moderate pain combined with non-opioids/adjuvants; step 3 opioids for moderate-to-severe pain, combinable with earlier categories.
+H6: With opioids, deepening sedation often precedes respiratory depression; red flags include difficulty arousing, slow/shallow/paused breathing and falling oxygen saturation; naloxone is an opioid antagonist used as a reversal/rescue agent for opioid overdose.
+H7: Pain reassessment should reuse the same scale, occur at the intervention's expected onset/peak per category, orders and facility protocol, and document tool, before/after scores, intervention category, reassessment timing/result and the patient's own pain goal.
+H8: Arithmetic in a fictional teaching case: pain falls from 8 to 4, a drop of 8-4=4 points.
+H9: California registered nursing is regulated by the Board of Registered Nursing under the Nursing Practice Act, Business and Professions Code Division 2 Chapter 6, beginning at section 2700.
+H10: Zero-dose claim: the two new articles state categories of analgesics only and give no specific dose of any drug, including naloxone. Judge whether anything in H1-H9 implies a specific dose.
