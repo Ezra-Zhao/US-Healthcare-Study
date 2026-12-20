@@ -1,0 +1,12 @@
+You are an independent fact reviewer from a different model family. Review each numbered assertion against your knowledge of US Medicare/FDA rules. For each, answer CONFIRMED or FLAG with a one-line reason. Assertions come from two study articles about heating pads (no drug doses anywhere).
+
+H1: CMS NCD 280.1 (DME Reference List) states heating pads are covered if the contractor's medical staff determines the patient's condition is one for which heat applied in the form of a heating pad is therapeutically effective.
+H2: The Medicare benefit category for DME is Social Security Act §1861(s)(6), and the DME definition at §1861(n) requires durability/repeated use, primarily medical purpose, not useful absent illness or injury, and appropriate home use.
+H3: LCD L33784 (Heating Pads and Heat Lamps) and Policy Article A52502 govern details; E0210 is the standard electric heating pad (flexible, resistive elements, fabric cover, NRTL certification under 29 CFR 1910.7).
+H4: E0215 is the moist electric heating pad requiring a water-absorbing/holding element whose water directly contacts the skin; a pad using only air humidity does not meet E0215.
+H5: E0217 is a water-circulating heat pad with pump; A9273 (nonelectric pad/wrap) does not meet the DME definition and is denied noncovered; hydrocollator units E0225/E0239 are institutional equipment denied as statutorily noncovered.
+H6: Heat lamps (E0200, E0205) and infrared heating pad systems (E0221) are not covered for home use under the LCD because home safety/effectiveness is not established.
+H7: Heat-and-massage foam cushion pads are listed in NCD 280.1 as personal comfort items denied under §§1861(n) and 1862(a)(6).
+H8: DMEPOS supplier standards are at 42 CFR 424.57; the CMS-announced Part B annual deductible for 2026 is $283.
+H9: Fictional arithmetic in the article: approved amount $50, deductible met, Medicare pays 50x0.8=$40, patient pays 50x0.2=$10, 40+10=50. Is the arithmetic and the 80/20 Part B DME split correct?
+H10 (dose check): The two new articles contain no drug dose values (no mg/mcg/mL drug quantities); supplemental translation summaries restate only facts already in their source articles. Confirm whether anything in H1-H9 implies a drug dose. Answer CONFIRMED if no dose is implied.
