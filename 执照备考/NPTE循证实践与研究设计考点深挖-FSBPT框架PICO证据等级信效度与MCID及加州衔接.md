@@ -31,3 +31,17 @@
 ---
 
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-19 17:55轮）
+
+中文引导：本节只复述原文已有事实，不新增内容。原文要点：NPTE 由 FSBPT 主办，循证实践题多为临床情境题，先用 PICO 框定问题，再按系统综述与荟萃分析、随机对照试验、队列、病例对照、病例系列的递减顺序识别证据强度，并警惕偏倚与混杂；测量学上区分信度与效度，用敏感度、特异度与似然比判读检查，用 MCID 而非单个 p 值或统计显著性判断对患者的实际意义，且须以对照组的组间效果为准。加州部分：物理治疗受《商业与职业法典》第 2600 条以下与加州物理治疗委员会管理，通过 NPTE 只是执照条件之一。
+
+English summary: The NPTE (FSBPT) tests evidence-based practice through vignettes: frame with PICO, rank designs from systematic reviews and meta-analyses down to case series, watch bias and confounding; distinguish reliability from validity, use sensitivity, specificity and likelihood ratios, and judge importance by the MCID and between-group effects rather than a single p-value. In California, practice is governed by Business and Professions Code section 2600 et seq. and the Physical Therapy Board of California, and passing the NPTE is only one licensure requirement.
+
+Resumen en español: El NPTE (FSBPT) evalúa la práctica basada en evidencia con viñetas: PICO, jerarquía de diseños desde revisiones sistemáticas hasta series de casos, atención a sesgos y confusión; fiabilidad frente a validez, sensibilidad, especificidad y razones de verosimilitud, y la MCID con efectos entre grupos por encima de un solo valor p. En California rigen las secciones 2600 y siguientes del Código de Negocios y Profesiones y la Junta estatal; aprobar el NPTE es solo un requisito. （初译待校）
+
+한국어 요약（初译待校）: NPTE(FSBPT)는 사례형 문항으로 근거 기반 실무를 평가합니다. PICO 구성, 체계적 문헌고찰부터 사례 시리즈까지의 설계 위계, 편향·교란 확인, 신뢰도와 타당도의 구분, 민감도·특이도·우도비, 단일 p값이 아닌 MCID와 집단 간 효과가 핵심입니다. 캘리포니아에서는 사업·전문직법 제2600조 이하와 주 물리치료위원회가 규율하며 NPTE 합격은 면허 조건 중 하나입니다.
+
+Tóm tắt tiếng Việt（初译待校）: NPTE (FSBPT) kiểm tra thực hành dựa trên bằng chứng qua tình huống: khung PICO, thứ bậc thiết kế từ tổng quan hệ thống đến loạt ca, chú ý sai lệch và nhiễu; phân biệt độ tin cậy với độ giá trị, dùng độ nhạy, độ đặc hiệu và tỷ số khả dĩ, và lấy MCID cùng hiệu quả giữa các nhóm thay cho một giá trị p đơn lẻ. Tại California, Điều 2600 trở đi của Bộ luật Kinh doanh và Nghề nghiệp cùng Hội đồng Vật lý trị liệu quản lý hành nghề, và đỗ NPTE chỉ là một điều kiện cấp phép.
+
+हिन्दी सारांश（初译待校）: NPTE (FSBPT) साक्ष्य-आधारित अभ्यास को परिदृश्यों से परखता है: PICO ढाँचा, व्यवस्थित समीक्षा से केस श्रृंखला तक डिज़ाइन क्रम, पूर्वाग्रह व भ्रम पर ध्यान; विश्वसनीयता बनाम वैधता, संवेदनशीलता, विशिष्टता और संभावना अनुपात, और एकल p-मान के बजाय MCID व समूहों-बीच प्रभाव। कैलिफ़ोर्निया में धारा 2600 आदि और राज्य भौतिक चिकित्सा बोर्ड नियमन करते हैं; NPTE उत्तीर्ण करना केवल एक लाइसेंस शर्त है।
