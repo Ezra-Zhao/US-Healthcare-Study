@@ -1,0 +1,12 @@
+H1: CONFIRMED — ASCP BOC PBT is a national certification, eligibility combines HS diploma/equivalent with accredited program (incl. clinical experience) or documented work experience routes and route-specific venipuncture/skin puncture minimums per the BOC eligibility bulletin.
+H2: CONFIRMED — PBT exam is predominantly multiple-choice and its content is heavily preanalytical (two-identifier ID, bedside labeling, order of draw/carryover, tourniquet time/hemoconcentration, hemolysis, safety/standard precautions).
+H3: CONFIRMED — Skin antisepsis with drying, bottle-top disinfection, two sets from two sites by default, volume as key yield determinant, and the butterfly-aerobic-first / syringe-anaerobic-first inoculation order all match standard guidance.
+H4: CONFIRMED — PBT is a certification not a license; California requires the CDPH LFS CPT certificate under H&S Code §1246 et seq., ASCP is a CDPH-approved certifying body, and PBT alone does not authorize practice in California.
+H5: CONFIRMED — ≤3% is the widely used institutional/CLSI-framed contamination benchmark.
+H6: CONFIRMED — Case facts and arithmetic are internally consistent: 72-year-old, POD3 hip fracture, single 38.4 C, one set (aerobic + anaerobic, same site), aerobic-only positivity at ~36 h (1 of 2 bottles), defervescence to 37.2 C, no rigors, clean incision, no indwelling device, stable WBC.
+H7: CONFIRMED — CoNS are skin-resident/common contaminants; single-bottle, single-set, late (~36 h) positivity fits contamination, true bacteremia more often involves multiple sets/bottles, and S. aureus or gram-negative rods are not casually dismissed.
+H8: CONFIRMED — Management is process-level only: no antimicrobial category started/escalated on one bottle, document/communicate, redraw two sets from two sites with full antisepsis if exclusion still needed, collection-process review, and regrade/revoke contamination if redraw grows same organism, fever/rigors recur, or new focus appears.
+H9: FLAG — I cannot independently verify the grep result; the assertion about "no dose patterns" is a claim about tool output rather than article content, and it is unverifiable from the assertions alone (category-level language only is plausible but the grep claim is not confirmable here).
+H10: FLAG — Cross-language substantive consistency across six versions cannot be confirmed from the assertion set alone; it requires direct comparison of the six texts, which is not provided.
+
+OVERALL: FAIL
