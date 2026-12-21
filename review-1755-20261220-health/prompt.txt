@@ -1,0 +1,6 @@
+You are an independent health-law fact-checker. For each assertion reply CONFIRMED or FLAG with one-line reason. Assertions:
+H1 TSA permits prescription medicines in carry-on baggage; liquid medicines are exempt from standard liquid limits but must be declared for screening.
+H2 Medicines bought abroad are subject to the FDA personal importation framework; many products lawfully sold overseas are not FDA-approved, and enforcement discretion is not a legal right.
+H3 Controlled substances carried into the United States are subject to DEA and customs declaration rules.
+H4 California Business and Professions Code section 4076 governs pharmacy dispensing label contents (patient name, drug name, directions).
+H5 A United States prescription generally cannot be dispensed directly by a foreign pharmacy; refills abroad normally require local care and a local prescription.
