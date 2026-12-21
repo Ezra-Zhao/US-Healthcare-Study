@@ -57,3 +57,16 @@ Câu hỏi về kéo giãn trước hết tách kéo qua da và kéo qua xương
 Traction प्रश्न पहले skin और skeletal traction अलग करते हैं। Skin traction (जैसे Buck) त्वचा व नरम ऊतक से बल देता है, हल्के weights, अस्थायी; परीक्षा बिंदु त्वचा अखंडता और bandage तनाव। Skeletal traction pin से सीधे बल देता है, भारी weights, लंबी अवधि; ध्यान pin care पर। सभी traction के तीन mechanics सिद्धांत: weights स्वतंत्र लटके हों — floor या bed frame पर न टिकें, बिना order न हटाएँ — ropes pulley grooves में, बिना गाँठ व घिसाव; pull की रेखा और countertraction संरेखित, स्थिति स्वयं न बदलें; और निरंतरता — traction रुकना अर्थात प्रभाव खत्म और विस्थापन बिगड़ सकता है। Pin care के चार बिंदु: protocol अनुसार pin site सफाई व अवलोकन (लालिमा, drainage या गंध pin-tract infection का संकेत), pin व hardware स्थिर, pin के पास त्वचा में तनाव-श्वेतता नहीं, हर shift neurovascular जाँच जारी। Weights floor पर, rope groove से बाहर, infection संकेत या neurovascular बदलाव पर मानक प्रतिक्रिया: traction व स्थिति बनाए रखें और तुरंत escalate करें।
 
 > 声明：个人学习笔记，不构成法律、税务或医疗建议。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-21 00:55轮）
+
+中文引导：本节为存量补译增量，只复述原文已有事实——石膏护理第一动作是神经血管检查六项（疼痛、苍白、无脉、感觉异常、麻痹、皮温异常），与损伤不成比例的疼痛与被动牵拉痛是筋膜室综合征最早红旗、出现即上报而非加止痛掩盖；未干石膏用手掌托、不覆盖不放硬面，边缘皮肤每班检查、禁止伸入异物；牵引守力学原则、砝码悬空不落地，骨牵引另有骨针护理；加州坐标为 BRN 与《护理执业法》第 2700 条起，评估判断不可委托 UAP。全节无药物剂量。
+
+### 한국어（初译待校）
+핵심 요약: 석고 문제의 첫 동작은 신경혈관 검사 여섯 항목(통증, 창백, 무맥, 감각 이상, 마비, 피부온도 이상)이며, 손상에 비해 과도한 통증과 수동 신장통은 구획증후군의 가장 이른 적신호로, 진통제로 가리지 말고 즉시 상향 보고합니다. 젖은 석고는 손바닥으로 받치고 덮거나 단단한 면에 올려놓지 않으며, 가장자리 피부를 매 근무마다 확인하고 안에 물건을 넣지 않습니다. 견인은 역학 원칙을 지키고 추는 바닥에 닿지 않게 매달며, 골 견인에는 골 핀 간호가 따릅니다. 캘리포니아 좌표는 BRN과 《간호실천법》 제2700조 이하이며, 평가와 판단은 UAP에게 위임할 수 없습니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: động tác đầu tiên trong câu hỏi về bó bột là kiểm tra thần kinh-mạch sáu mục (đau, tái nhợt, mất mạch, dị cảm, liệt và bất thường nhiệt độ da); đau không tương xứng với tổn thương và đau khi kéo giãn thụ động là cờ đỏ sớm nhất của hội chứng khoang, phải báo lên ngay thay vì thêm thuốc giảm đau che lấp. Bột còn ướt phải nâng bằng lòng bàn tay, không phủ kín, không đặt trên mặt cứng; kiểm tra da ở mép bột mỗi ca và không đưa vật lạ vào trong bột. Kéo giãn tuân thủ nguyên tắc cơ học, quả nặng treo lơ lửng không chạm sàn, và kéo xương có chăm sóc đinh xương riêng. Tọa độ California là BRN và Đạo luật Hành nghề Điều dưỡng từ §2700; đánh giá và phán đoán không được ủy quyền cho UAP. (初译待校)
+
+### हिन्दी（初译待校）
+मुख्य सारांश: plaster प्रश्नों में पहला कदम neurovascular जाँच के छह बिंदु हैं (दर्द, पीलापन, नाड़ीहीनता, paresthesia, paralysis और त्वचा-ताप असामान्यता); चोट के अनुपात से अधिक दर्द और passive stretch पर दर्द compartment syndrome के सबसे शुरुआती red flags हैं — उन्हें analgesia से छिपाने के बजाय तुरंत escalate करें। गीला plaster हथेलियों से उठाएँ, ढकें नहीं, कठोर सतह पर न रखें; किनारों की त्वचा हर shift जाँचें और अंदर कोई वस्तु न डालें। Traction में यांत्रिक सिद्धांतों का पालन हो, वज़न लटके रहें, ज़मीन पर न टिकें, और skeletal traction में pin care अलग से होता है। California निर्देशांक: BRN और Nursing Practice Act §2700 से आगे; मूल्यांकन व निर्णय UAP को सौंपे नहीं जा सकते। (初译待校)

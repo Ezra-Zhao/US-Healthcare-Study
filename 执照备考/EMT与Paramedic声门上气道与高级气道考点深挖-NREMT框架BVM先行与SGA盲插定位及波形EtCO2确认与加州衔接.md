@@ -64,3 +64,16 @@ Kỷ luật xác nhận chỉ có một câu cốt lõi: đo CO2 cuối thì th�
 - 한국어: 개인 학습 노트이며 의료 자문이 아닙니다.（초역 · 初译待校）
 - Tiếng Việt: Ghi chú học tập cá nhân, không phải tư vấn y tế.（Bản dịch sơ bộ · 初译待校）
 - हिन्दी: व्यक्तिगत अध्ययन नोट, चिकित्सा सलाह नहीं।（प्रारंभिक अनुवाद · 初译待校）
+
+## 补译增量（2026-12-21 00:55轮）
+
+中文引导：本节为存量补译增量，只复述原文已有事实——NREMT 气道次序以 BVM 与基础辅助气道（OPA 限无咽反射者、NPA）先行；声门上气道盲插置于声门上方、不密封气管、防误吸弱于气管导管；气管插管属 Paramedic 层级，失败即退回 BVM 重新氧合；导管位置确认以波形 EtCO2 为金标准；加州坐标为《健康与安全法典》第 1797 条起 EMS 法与 EMSA／LEMSA 口径。全节无药物剂量。
+
+### 한국어（初译待校）
+핵심 요약: NREMT 기도 순서는 BVM과 기초 보조기도(OPA는 구역반사가 없는 경우만, NPA)가 항상 먼저이며 어떤 고급 기도도 효과적인 BVM 환기를 건너뛸 수 없습니다. 성문상 기도(SGA)는 성문을 보지 않고 맹목 삽입해 성문 위에 자리하며 기도를 밀봉하지 않아 오연 방지 능력은 기관 튜브보다 약합니다. 기관 삽관은 Paramedic 등급 기술이고, 시도가 실패하면 저산소 상태에서 반복하지 말고 BVM으로 돌아가 재산소화합니다. 튜브 위치 확인의 금표준은 파형 EtCO2입니다. 캘리포니아 좌표는 《건강·안전법전》 제1797조 이하 EMS법과 EMSA/LEMSA 범위입니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: thứ tự đường thở của NREMT luôn đặt thông khí bằng bóng-mặt nạ (BVM) cùng đường thở phụ trợ cơ bản (OPA chỉ khi mất phản xạ nôn, NPA) lên trước, và không đường thở nâng cao nào được bỏ qua thông khí BVM hiệu quả. Đường thở trên thanh môn (SGA) được đặt mù, nằm phía trên thanh môn, không bịt kín khí quản nên khả năng chống hít sặc yếu hơn ống nội khí quản. Đặt nội khí quản là kỹ năng cấp Paramedic; khi thất bại phải quay lại BVM và tái oxy hóa thay vì lặp lại trong tình trạng thiếu oxy. Tiêu chuẩn vàng xác nhận vị trí ống là EtCO2 dạng sóng. Tọa độ California là Đạo luật EMS từ §1797 Bộ luật Sức khỏe và An toàn cùng phạm vi EMSA/LEMSA. (初译待校)
+
+### हिन्दी（初译待校）
+मुख्य सारांश: NREMT वायुमार्ग क्रम में BVM वेंटिलेशन और बुनियादी सहायक (OPA केवल gag reflex न होने पर, NPA) हमेशा पहले आते हैं, और कोई advanced airway प्रभावी BVM को छोड़ नहीं सकता। Supraglottic airway (SGA) बिना glottis देखे blindly डाला जाता है, glottis के ऊपर बैठता है, trachea को seal नहीं करता, इसलिए aspiration से सुरक्षा endotracheal tube से कमज़ोर है। Endotracheal intubation Paramedic-स्तर का कौशल है; प्रयास विफल हो तो hypoxia में दोहराने के बजाय BVM पर लौटकर re-oxygenate करें। ट्यूब स्थिति की पुष्टि का स्वर्ण मानक waveform EtCO2 है। California निर्देशांक: Health and Safety Code §1797 से शुरू EMS Act और EMSA/LEMSA दायरा। (初译待校)
