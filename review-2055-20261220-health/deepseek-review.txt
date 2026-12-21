@@ -1,0 +1,14 @@
+H1: CONFIRMED — CDR administers the NDTR credential and the Registration Examination for Dietetic Technicians.
+H2: CONFIRMED — Associate-level ACEND dietetic technician program with supervised practice is the primary route, with a bachelor's degree route per CDR.
+H3: CONFIRMED — Screening, data collection, care-plan implementation under RD, basic education within RD wording, and foodservice work fall within NDTR scope under RD supervision.
+H4: CONFIRMED — Nutrition diagnosis (PES) and MNT design are RD responsibilities, not independent NDTR scope.
+H5: CONFIRMED — Medicare MNT under 42 CFR 410.130–410.132 is limited to RDs/qualified nutrition professionals; NDTR is not an independent provider.
+H6: CONFIRMED — No separate California NDTR license; CDR is national, and Bus. & Prof. Code §2585 et seq. protects the RD title and frames nutrition counseling.
+H7: CONFIRMED — 80−78=2 kg; 2/80=2.5%; (50+25+50)/3≈41.7%.
+H8: CONFIRMED — The division of NDTR screening/documentation versus RD diagnosis/diet-plan/step-up decisions matches the described case.
+H9: CONFIRMED — Summary A restates only the article's SAE hospitalization prong, 7/15-day IND timelines, and Part 56 IRB reporting.
+H10: CONFIRMED — Summary B restates only the article's neurogenic shock vs. occult bleeding, selective spinal motion restriction, and trauma-center transport facts.
+H11: CONFIRMED — No specific drug, supplement, or enteral formula doses are stated; only category-level language.
+H12: FLAG — Cannot verify cross-language substantive consistency from the assertions alone; the review provides no translation evidence for the six versions.
+
+OVERALL: FAIL
