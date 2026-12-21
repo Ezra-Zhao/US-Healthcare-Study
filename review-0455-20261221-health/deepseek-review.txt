@@ -1,0 +1,19 @@
+H1: CONFIRMED — B&P § 733(a) prohibits obstructing a patient's access to a legally prescribed drug/device and makes violation unprofessional conduct subject to discipline.
+
+H2: CONFIRMED — § 733(b)(1) allows refusal based on professional training/judgment where dispensing would be contrary to law or cause a harmful interaction or adverse effect.
+
+H3: CONFIRMED — § 733(b)(2) provides the three out-of-stock options (notify/arrange delivery, transfer to a nearby stocking pharmacy, or return and refer).
+
+H4: CONFIRMED — § 733(b)(3) allows ethical/moral/religious refusal only with prior written notice to the employer, reasonable accommodation without undue hardship (per Gov. Code § 12940(l)), and employer protocols ensuring timely access.
+
+H5: CONFIRMED — § 733(d)–(f) cover the specified contraception categories, no duty to dispense without payment including copayment, and the § 4122 notice describing patient rights.
+
+H6: FLAG — AB 50 (2025) is not the source of the current § 733 text; the section was last amended by earlier legislation (e.g., AB 1358/SB 41-era amendments), so attributing the current text to a September 26, 2025 effective date is unsupported.
+
+H7: CONFIRMED — The Church Amendments (42 U.S.C. § 300a-7) address sterilization/abortion and are not a general federal pharmacist refusal authorization.
+
+H8: CONFIRMED — The arithmetic is internally correct (2−1=1; 4−3=1) and presented as purely illustrative.
+
+H9: CONFIRMED — The flow note separates out-of-stock from refusal and correctly describes the California conscience-refusal outcome as transfer/hand-off preserving timely access.
+
+H10: CONFIRMED — No dosage/dose/frequency appears, and both notes carry the stated personal-study-notes disclaimers (non-medical for the flow note; non-legal/medical for the law note).
