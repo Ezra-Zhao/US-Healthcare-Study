@@ -57,3 +57,15 @@
 **Tiếng Việt（初译待校）：** Đọc thiếu máu từ MCV: hồng cầu nhỏ hướng thiếu sắt (ferritin thấp, RDW cao) so với thalassemia; trong thiếu máu nguyên bào khổng lồ, thiếu B12 có thêm triệu chứng thần kinh và axit methylmalonic tăng, thiếu folate thì không. Bộ bốn tan máu: LDH, bilirubin gián tiếp và hồng cầu lưới tăng, haptoglobin giảm. PT theo đường ngoại sinh, aPTT theo đường nội sinh. USMLE do FSMB và NBME đồng tổ chức; giấy phép California thuộc Hội đồng Y khoa bang.
 
 **हिन्दी（初译待校）：** एनीमिया की शुरुआत MCV से: सूक्ष्म-कोशिकीय में लौह-कमी (फेरिटिन कम, RDW अधिक) बनाम थैलेसीमिया; मेगालोब्लास्टिक में B12 की कमी में तंत्रिका लक्षण और मेथिलमैलोनिक अम्ल बढ़ा होता है, फोलेट में नहीं। हीमोलिसिस चतुष्टय: LDH, अप्रत्यक्ष बिलीरुबिन व रेटिकुलोसाइट बढ़े, हैप्टोग्लोबिन घटा। PT बाह्य मार्ग, aPTT आंतरिक मार्ग। USMLE FSMB व NBME द्वारा; कैलिफ़ोर्निया लाइसेंस मेडिकल बोर्ड के पास।
+
+---
+
+## 补译增量（2026-12-21 07:55轮）
+
+**中文引导：** 本节为存量补译增量，只复述原文已有事实，不新增内容、不写任何药物剂量。原文要点：贫血判读从平均红细胞体积（MCV）三分入手——小细胞性先分铁缺乏（铁蛋白低、红细胞分布宽度升高）与地中海贫血；巨幼细胞性贫血中，维生素 B12 缺乏伴神经症状与甲基丙二酸升高，叶酸缺乏则没有这一组表现。溶血四联为乳酸脱氢酶升高、间接胆红素升高、网织红细胞升高、结合珠蛋白降低。凝血判读上，PT 对应外源性途径、aPTT 对应内源性途径。考试与发照分层：USMLE 由 FSMB 与 NBME 共同主管，加州医师执照由加州医委会（Medical Board of California）核发。
+
+**한국어（初译待校）：** 빈혈 판독은 MCV 삼분법에서 시작합니다. 소구성은 철결핍(페리틴 저하, RDW 상승)과 지중해빈혈을 가르고, 거대적혈모구성에서는 비타민 B12 결핍이 신경 증상과 메틸말론산 상승을 동반하지만 엽산 결핍은 그렇지 않습니다. 용혈 사진은 LDH·간접 빌리루빈·망상적혈구 상승과 합토글로빈 저하입니다. 응고에서는 PT가 외인성 경로, aPTT가 내인성 경로에 대응합니다. USMLE는 FSMB와 NBME가 공동 주관하고, 캘리포니아 의사 면허는 Medical Board of California가 발급합니다.
+
+**Tiếng Việt（初译待校）：** Đọc thiếu máu bắt đầu từ ba nhánh MCV: hồng cầu nhỏ tách thiếu sắt (ferritin thấp, RDW cao) khỏi thalassemia; trong thiếu máu nguyên bào khổng lồ, thiếu vitamin B12 đi kèm triệu chứng thần kinh và axit methylmalonic tăng, còn thiếu folate thì không. Bộ bốn tan máu là LDH tăng, bilirubin gián tiếp tăng, hồng cầu lưới tăng và haptoglobin giảm. Về đông máu, PT ứng với đường ngoại sinh, aPTT ứng với đường nội sinh. USMLE do FSMB và NBME đồng quản lý; giấy phép hành nghề California do Medical Board of California cấp.
+
+**हिन्दी（初译待校）：** एनीमिया का पठन MCV के तीन-विभाजन से शुरू होता है: सूक्ष्म-कोशिकीय में लौह-कमी (फेरिटिन कम, RDW अधिक) को थैलेसीमिया से अलग किया जाता है; मेगालोब्लास्टिक में विटामिन B12 की कमी के साथ तंत्रिका लक्षण और मेथिलमैलोनिक अम्ल बढ़ा होता है, फोलेट की कमी में ऐसा नहीं होता। हीमोलिसिस चतुष्टय है LDH बढ़ा, अप्रत्यक्ष बिलीरुबिन बढ़ा, रेटिकुलोसाइट बढ़े और हैप्टोग्लोबिन घटा। स्कंदन में PT बाह्य मार्ग और aPTT आंतरिक मार्ग से对应 है। USMLE का संचालन FSMB व NBME संयुक्त रूप से करते हैं; कैलिफ़ोर्निया चिकित्सक लाइसेंस Medical Board of California जारी करता है।
