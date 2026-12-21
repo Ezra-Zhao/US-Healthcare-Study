@@ -59,3 +59,13 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (初译待校 / Bản dịch sơ bộ, chờ hiệu đính)
 
 अस्वीकरण: व्यक्तिगत अध्ययन नोट्स; यह कानूनी, कर या चिकित्सा सलाह नहीं है। (初译待校 / प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+## 补译增量（2026-12-21 06:55轮）
+
+中文引导：本节为韩／越／印三语核心摘要补译，只复述原文已有事实——NOTA（42 U.S.C. § 274 起）第 274e 条禁以有价值对价买卖移植用人体器官、合理摘取运输费用除外；OPTN 由 HRSA 监管、UNOS 长期承包运营，分配看医学紧急程度、等待时间与匹配度而不看财富地位；捐献授权属州法 UAGA「第一人授权」，加州在《健康与安全法典》第 7150 条以下，活体捐献须自愿、无对价并经独立活体捐献倡导人评估。
+
+한국어 핵심 요약 (초역, 교정 필요): NOTA(42 U.S.C. § 274 이하) 제274e조는 가치 있는 대가를 받는 이식용 인체 장기 매매를 연방 범죄로 금지하되 적출·운송·의료 처리의 합리적 비용은 예외로 둡니다. OPTN은 HRSA가 감독하고 UNOS가 장기간 위탁 운영하며, 배분은 부나 사회적 지위가 아니라 의학적 긴급도·대기 기간·적합성으로 정해집니다. 기증 승인은 주법인 UAGA의 '본인 우선 승인'이 핵심이고, 캘리포니아 버전은 《보건안전법전》 제7150조 이하에 있으며, 생체 기증은 자발성·무상성과 독립된 생체 기증 옹호인의 평가가 필요합니다.
+
+Tóm tắt cốt lõi tiếng Việt (Bản dịch sơ bộ, chờ hiệu đính): § 274e của NOTA (42 U.S.C. § 274 và tiếp theo) cấm mua bán nội tạng người dùng để ghép với đối giá có giá trị và coi đó là tội liên bang, ngoại trừ các khoản chi hợp lý cho việc lấy tạng, vận chuyển và xử lý y tế. OPTN do HRSA giám sát và UNOS vận hành theo hợp đồng trong nhiều năm; phân bổ dựa trên mức khẩn cấp y khoa, thời gian chờ và độ phù hợp, không dựa trên giàu nghèo hay địa vị. Quyền đồng ý hiến tặng thuộc luật bang UAGA với quy tắc ủy quyền của chính người hiến; phiên bản California nằm tại Bộ luật Sức khỏe & An toàn § 7150 và tiếp theo, còn hiến tặng khi còn sống phải tự nguyện, không đối giá và qua đánh giá của người bênh vực độc lập.
+
+हिन्दी मूल सार (प्रारंभिक अनुवाद, समीक्षा लंबित): NOTA (42 U.S.C. § 274 आदि) की § 274e मूल्यवान प्रतिफल के बदले प्रत्यारोपण हेतु मानव अंगों की खरीद-बिक्री को संघीय अपराध बनाती है, जबकि निकालने, परिवहन और चिकित्सा प्रबंधन के उचित भुगतान अपवाद हैं। OPTN की देखरेख HRSA करती है और UNOS इसे लंबे समय से अनुबंध पर चलाता है; आवंटन धन या सामाजिक स्थिति पर नहीं, चिकित्सीय तात्कालिकता, प्रतीक्षा समय और मेल पर निर्भर करता है। दान की अनुमति राज्य कानून UAGA का प्रथम-व्यक्ति अनुमति नियम है; कैलिफ़ोर्निया संस्करण स्वास्थ्य व सुरक्षा संहिता § 7150 आदि में है, और जीवित दान स्वैच्छिक, बिना प्रतिफल और स्वतंत्र जीवित-दाता अधिवक्ता के मूल्यांकन सहित होना चाहिए।
