@@ -1,0 +1,8 @@
+You are an independent healthcare-law fact-checker. For each assertion reply CONFIRMED or FLAG with one-line reason. Assertions:
+H1 MQSA is codified at 42 U.S.C. 263b with FDA certification of mammography facilities.
+H2 CLIA is 42 U.S.C. 263a and 42 CFR Part 493, covering clinical laboratory certification and proficiency testing.
+H3 California Health & Safety Code 103885 requires reporting of newly diagnosed cancer cases to the California Cancer Registry.
+H4 HIPAA right of access is 45 CFR 164.524 and amendment right is 45 CFR 164.526.
+H5 Information blocking rules under the 21st Century Cures Act are at 45 CFR Part 171.
+H6 California CMIA begins at Civil Code section 56.
+H7 Core needle biopsy samples tissue strips while FNA samples cells; ER/PR/HER2 and grade appear on malignant breast pathology reports; ADH is a high-risk lesion and DCIS is non-invasive.
