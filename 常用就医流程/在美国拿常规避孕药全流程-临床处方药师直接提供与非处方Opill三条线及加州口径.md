@@ -57,3 +57,16 @@ Thanh toán: hầu hết các gói bảo hiểm tư nhân không thuộc diện 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议。具体事项请咨询持牌专业人士。本文不写具体药物剂量。
 >
 > Disclaimer: Personal study notes only; not legal, tax, or medical advice. No dosages are given.
+
+## 补译增量（2026-12-21 14:55轮）
+
+> 本节为存量补译：只复述上文已有事实，不新增事实、不写任何药物剂量。韩／越／印三语为核心摘要（初译待校）。
+
+### 한국어 (초译待校)
+미국의 일반 호르몬 피임에는 세 경로가 있습니다. 임상 처방 경로, 주 전체 프로토콜에 따라 약사가 자가 선별 설문과 혈압 측정 후 직접 제공하는 경로(캘리포니아 근거 《사업·직업법전》 § 4052.3과 16 CCR § 1746.1), 그리고 FDA가 2023년 7월 13일 연령 제한 없이 승인한 비처방 Opill 경로입니다. 세 경로 모두 금기 선별이 관문이며, 통과하지 못하면 임상 평가로 돌아갑니다. 비용 쪽에서는 대부분의 비면제 민간 플랜이 PHSA § 2713(a)(4)와 HRSA 여성 예방서비스 지침에 따라 FDA 승인 피임법을 본인부담 없이 보장하고, 약사는 제공 후 기록을 주며 동의 시 주치의에게 알립니다.
+
+### Tiếng Việt (初译待校)
+Tránh thai nội tiết thường quy tại Hoa Kỳ có ba kênh: kê đơn lâm sàng truyền thống; dược sĩ cung cấp trực tiếp theo quy trình toàn bang sau bảng tự sàng lọc và đo huyết áp (căn cứ tại California là § 4052.3 của Bộ luật Kinh doanh và Nghề nghiệp và 16 CCR § 1746.1); và kênh không cần đơn với Opill được FDA phê duyệt ngày 13 tháng 7 năm 2023 mà không giới hạn tuổi. Cả ba kênh đều qua cổng sàng lọc chống chỉ định, không qua thì quay lại đánh giá lâm sàng. Về chi trả, hầu hết gói tư nhân không thuộc diện miễn trừ bao phủ các phương pháp được FDA phê duyệt mà không chia sẻ chi phí theo PHSA § 2713(a)(4) và Hướng dẫn Dịch vụ Phòng ngừa cho Phụ nữ của HRSA, và sau khi cung cấp, dược sĩ đưa hồ sơ và, với sự đồng ý, thông báo cho bác sĩ chăm sóc chính.
+
+### हिन्दी (初译待校)
+अमेरिका में नियमित हार्मोनल गर्भनिरोधक के तीन मार्ग हैं: पारंपरिक नैदानिक नुस्खा; राज्यव्यापी प्रोटोकॉल के तहत स्व-जांच प्रश्नावली और रक्तचाप माप के बाद फार्मासिस्ट द्वारा सीधा प्रदान (कैलिफ़ोर्निया आधार Business and Professions Code § 4052.3 और 16 CCR § 1746.1); और बिना नुस्खा Opill, जिसे FDA ने 13 जुलाई 2023 को बिना आयु प्रतिबंध के अनुमोदित किया। तीनों मार्गों में प्रतिनिर्देश जांच द्वार है; असफल होने पर नैदानिक मूल्यांकन होता है। भुगतान में, अधिकांश गैर-छूट प्राप्त निजी योजनाएँ PHSA § 2713(a)(4) और HRSA महिला निवारक सेवा दिशानिर्देशों के तहत FDA-अनुमोदित विधियों को बिना लागत-साझाकरण के कवर करती हैं, और प्रदान के बाद फार्मासिस्ट रिकॉर्ड देता है तथा सहमति से प्राथमिक चिकित्सक को सूचित करता है।
