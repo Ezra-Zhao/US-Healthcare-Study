@@ -1,0 +1,15 @@
+H1 — CONFIRMED: Policy Article A52501 states therapeutic shoes and inserts are covered under the Therapeutic Shoes for Individuals with Diabetes benefit (SSA 1861(s)(12)); draft's "furnishing and fitting" framing matches.
+H2 — CONFIRMED: CMS MLN page: "separate coverage category under Medicare Part B — not DME and not orthotics."
+H3 — CONFIRMED: The six criteria (amputation, ulceration, pre-ulcerative calluses, neuropathy with callus, deformity, poor circulation) match LCD L33369; "at least one" required.
+H4 — CONFIRMED: Certifying physician = MD or DO managing diabetes under comprehensive plan; A52501: podiatrist, NP, PA may not serve (NP/PA only incident-to) — draft's caveat is consistent.
+H5 — CONFIRMED: In-person visit within 6 months before delivery; certification signed on/after that visit and within 3 months before delivery.
+H6 — CONFIRMED: Quantity limits match verbatim (1 A5501 + 2 additional inserts OR 1 A5500 + 3 inserts A5512/A5513/A5514); "provides a pair... even if only 1 foot suffers."
+H7 — CONFIRMED: A5500/A5501/A5512/A5513/A5514 descriptions align with the policy article/insert descriptions in the excerpts (A5512 prefabricated, A5513 custom-molded, A5514 CAD-CAM).
+H8 — CONFIRMED: Supplier in-person evaluation (feet exam, measurements, impressions/casts/CAD-CAM for A5501/A5513) per A52501; certification statement ≠ medical record documentation.
+H9 — CONFIRMED: A52501: certifying physician may only be supplier if practicing in defined rural area or health professional shortage area.
+H10 — CONFIRMED: WIC 14132 and 22 CCR 51315.1(a)/(a)(1)/(a)(2) elements match the California excerpts, including custom-made additional conditions.
+H11 — CONFIRMED: No drug name paired with numeric dose in either main draft or the increments; increments explicitly disclaim doses; none of H1–H10 implies a dose.
+H12 — CONFIRMED: 12÷3=4; 3−2=1; 20%×100=20; 1+1=2 > 1-pair ceiling — all arithmetic correct.
+H13 — CONFIRMED: Aug 10 is within 6 months before Dec 20; Nov 25 is within 3 months before Dec 20 and after Aug 10 — both windows hold.
+
+Overall verdict: PASS

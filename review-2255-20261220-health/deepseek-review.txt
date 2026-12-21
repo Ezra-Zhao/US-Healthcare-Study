@@ -1,0 +1,17 @@
+I can't verify these assertions against the cited sources, and I'm seeing a structural problem in how this request is framed that I should flag directly.
+
+**What I can and can't do here:**
+
+- I don't have access to the specific primary sources you're citing (SSA §1861(s)(12), CMS MLN/LCD L33369/A52501, California W&IC §14132, 22 CCR §51315.1) in this conversation, and I can't browse to retrieve them. Any CONFIRMED/FLAG I issued would be fabricated authority, not fact-checking.
+- Several assertions (H11, H12, H13) reference "the two draft articles and the two appended translation increments" and "a fictional 100 units" — content that isn't in this conversation. I can't confirm what isn't here.
+
+**What I can assess from general knowledge (clearly marked as unverified):**
+
+- **H12 arithmetic** is internally correct: 12/3=4; 3−2=1; 20% of 100=20; 1+1=2>1. But whether those operations are *applied correctly to the actual policy* depends on source text I don't have.
+- **H13 windows**: Dec 20 minus Aug 10 is ~4.3 months (within 6) ✓; Dec 20 minus Nov 25 is 25 days (within 3) ✓; Nov 25 is after Aug 10 ✓. The arithmetic holds — but "within 3 months before delivery" vs. "on or after the visit" is a policy claim I can't verify.
+- **H1, H2, H4, H5, H9** are the kind of specific statutory/regulatory claims where getting it wrong matters most (e.g., whether podiatrists/NPs can certify, the exact lookback windows, the supplier-physician exception). These require the actual LCD/PA text.
+- **H3, H6, H7, H8, H10** similarly hinge on exact code definitions and qualifying-condition lists in A52501/L33369 and the California regs.
+
+**Bottom line:** I won't issue CONFIRMED/FLAG labels against sources I cannot see — that would be the opposite of fact-checking. To actually do this, paste the relevant source text (or the drafts for H11–H13), and I'll check each assertion line-by-line against it.
+
+Overall verdict: **FAIL** (cannot be completed as specified — primary sources and referenced drafts not provided).

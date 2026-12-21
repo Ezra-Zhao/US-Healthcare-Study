@@ -1,0 +1,17 @@
+You are an independent fact-checker for US healthcare study notes. For each assertion below, reply CONFIRMED or FLAG with a one-line reason, based on the cited primary sources (SSA, CMS MLN/LCD/Policy Article, California statutes/regulations). Assertions:
+
+H1. Therapeutic shoes for persons with diabetes are a benefit under Social Security Act section 1861(s)(12) (furnishing and fitting of extra-depth or custom-molded shoes with inserts).
+H2. CMS classifies therapeutic shoes as a separate Medicare Part B coverage category, NOT the DME benefit and NOT the orthotics benefit.
+H3. LCD L33369 / Policy Article A52501 list six qualifying foot conditions (prior amputation; prior foot ulceration; prior pre-ulcerative calluses; peripheral neuropathy with evidence of callus formation; foot deformity; poor circulation), at least one of which the certifying physician must document.
+H4. The certifying physician must be the MD or DO managing the patient's diabetes under a comprehensive plan of care; a podiatrist, NP, or PA may not be the certifying physician (outside defined incident-to situations).
+H5. Timing: in-person diabetes-management visit within 6 months before delivery; certification statement signed on or after that visit and within 3 months before delivery.
+H6. Quantity limit per calendar year is one of: 1 pair custom-molded shoes (A5501, inserts included) + 2 additional pairs of inserts; OR 1 pair depth shoes (A5500) + 3 pairs of inserts (A5512/A5513/A5514). A full pair is covered even if only one foot has disease.
+H7. Codes: A5500 = depth shoes; A5501 = custom-molded shoes; A5512 = prefabricated multi-density inserts; A5513 = inserts custom-molded from a positive model of the foot; A5514 = inserts made from a digital/CAD-CAM model.
+H8. The supplier must evaluate in person at selection (foot exam describing abnormalities, measurements; casts/impressions or CAD-CAM images for custom-molded shoes and A5513 inserts) and must verify and document fit at delivery; the certification statement alone is not medical-record documentation.
+H9. The certifying physician generally may not also be the supplier (exceptions: defined rural area or health professional shortage area).
+H10. California: Welfare and Institutions Code section 14132 covers therapeutic shoes and inserts for Medi-Cal beneficiaries with a diabetes diagnosis, subject to utilization controls, to the extent federal financial participation is available; 22 CCR section 51315.1(a) ("Shoe Supplies for Diabetics") sets prior-authorization conditions, with prefabricated items under (a)(1) and custom-made items additionally requiring an (a)(2) condition (neurological manifestations; peripheral circulatory disorders; or treatment/prevention of other foot conditions secondary to diabetes).
+H11. Dose check: the two draft articles and the two appended translation increments contain NO specific drug dose values (no drug name paired with a numeric dose/unit such as mg, mcg, mL dosing). Confirm whether any assertion above implies a drug dose.
+H12. Arithmetic in drafts: 12 months / 3 pairs of inserts = 4 months per pair; 3 pairs - 2 pairs = 1 pair; 20% of a fictional 100 units = 20 units; 1 pair + 1 pair = 2 pairs exceeding a 1-pair annual ceiling. Confirm arithmetic.
+H13. Fictional timing example: delivery Dec 20; in-person visit Aug 10 is within 6 months before delivery; certification signed Nov 25 is within 3 months before delivery and after the visit. Confirm both windows hold.
+
+End with an overall verdict line: PASS or FAIL.
