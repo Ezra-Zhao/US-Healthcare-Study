@@ -47,3 +47,18 @@
 ---
 
 *声明：个人学习笔记，不构成医疗建议；全篇不写任何药物剂量。*
+
+---
+
+## 补译增量（2026-12-22 13:55轮）
+
+中文引导：本节为存量补译增量，只复述原文已有事实——甲氨蝶呤是早期类风湿关节炎的锚定传统合成改善病情药、按达标治疗以复合指标定期评估、口服制剂每周一次是安全红线、升级生物制剂或靶向合成药前须做潜伏结核与乙型肝炎筛查并核对疫苗、JAK 抑制剂带黑框警告、加州另需 CPJE——不新增事实、不写任何药物剂量。
+
+### 한국어（初译待校）
+핵심 요약: 메토트렉세이트는 초기 류마티스관절염의 앵커 전통합성 DMARD이며, 치료는 복합 지표로 정기 평가하는 목표지향 전략을 따르고, 일정 기간 안에 관해 또는 낮은 질병활성도에 이르지 못하면 상향을 결정합니다. 경구 메토트렉세이트는 주 1회 복용이 안전의 붉은 선이며 매일 복용으로 오인하면 치명적일 수 있습니다. 모니터링에는 전혈구검사와 간기능이 포함되고, 음주는 간독성을 키우며, 엽산 보충이 흔히 병용되고, 다른 항엽산제나 비스테로이드성 소염제와의 병용은 독성을 높일 수 있으며, 기형 유발성 때문에 임신 중에는 금기입니다. 생물학적제제나 JAK 억제제 같은 표적합성제로 상향하기 전에는 잠복결핵 선별, 재활성화 위험에 대비한 B형간염 선별, 백신 점검이 필수입니다. JAK 억제제는 중증 감염, 악성종양, 주요 심혈관 사건과 혈전증에 대한 블랙박스 경고를 달고 있으며, 그 근거로 심혈관 위험요인을 가진 고령 환자에서 신호가 나온 대규모 안전성 연구가 인용됩니다. 캘리포니아에서는 전국시험 외에 CPJE가 추가로 필요합니다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: methotrexate là DMARD tổng hợp cổ điển neo giữ trong viêm khớp dạng thấp giai đoạn sớm; điều trị đi theo chiến lược hướng mục tiêu với các chỉ số tổng hợp được đánh giá định kỳ, và quyết định nâng bậc được đưa ra nếu trong một khoảng thời gian xác định chưa đạt lui bệnh hoặc hoạt tính thấp. Methotrexate đường uống mỗi tuần một lần là lằn ranh đỏ về an toàn, và việc nhầm thành mỗi ngày có thể gây tử vong. Theo dõi gồm công thức máu và chức năng gan; rượu làm tăng độc tính gan; folate thường được bổ sung kèm; phối hợp với các thuốc kháng folate khác hoặc thuốc chống viêm không steroid có thể làm tăng độc tính; và thuốc gây quái thai nên chống chỉ định trong thai kỳ. Trước khi nâng lên thuốc sinh học hoặc thuốc tổng hợp trúng đích như thuốc ức chế JAK, bắt buộc sàng lọc lao tiềm ẩn, sàng lọc viêm gan B vì nguy cơ tái hoạt và rà soát vắc-xin. Thuốc ức chế JAK mang cảnh báo hộp đen về nhiễm trùng nặng, ung thư, biến cố tim mạch lớn và huyết khối, với một nghiên cứu an toàn lớn ở bệnh nhân lớn tuổi có yếu tố nguy cơ tim mạch được trích làm cơ sở. California còn yêu cầu thêm CPJE ngoài kỳ thi quốc gia.
+
+### हिन्दी（初译待校）
+मुख्य सारांश: methotrexate प्रारंभिक rheumatoid arthritis का anchor पारंपरिक synthetic DMARD है; उपचार treat-to-target रणनीति का पालन करता है जिसमें composite मापों का नियमित मूल्यांकन होता है, और यदि एक निश्चित अवधि में remission या low disease activity न मिले तो escalation तय होता है। मौखिक methotrexate का सप्ताह में एक बार लेना सुरक्षा की लाल रेखा है, और इसे रोज़ समझना घातक हो सकता है। निगरानी में CBC और liver tests आते हैं; शराब hepatotoxicity बढ़ाती है; folate पूरक आमतौर पर साथ दिया जाता है; अन्य antifolates या NSAIDs के साथ संयोजन toxicity बढ़ा सकता है; और यह teratogenic होने से गर्भावस्था में निषिद्ध है। Biologic या JAK inhibitor जैसे targeted synthetic औषधों पर जाने से पहले latent tuberculosis screening, reactivation जोखिम हेतु hepatitis B screening और vaccine समीक्षा अनिवार्य है। JAK inhibitors पर गंभीर संक्रमण, malignancy, प्रमुख cardiovascular घटनाओं और thrombosis की boxed warning है, जिसका आधार cardiovascular जोखिम-कारक वाले वृद्ध रोगियों का एक बड़ा safety अध्ययन है। कैलिफ़ोर्निया में राष्ट्रीय परीक्षा के अतिरिक्त CPJE भी आवश्यक है।
