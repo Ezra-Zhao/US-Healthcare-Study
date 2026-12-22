@@ -80,3 +80,20 @@ Patient Box में जानबूझकर अप्रासंगिक �
 
 *व्यक्तिगत अध्ययन टिप्पणियाँ। (初译待校)*
 
+---
+
+## 补译增量（2026-12-22 06:55轮）
+
+中文引导：本节为存量补译，只复述原文已有事实、无药物剂量——INBDE 除独立题外有共享同一「患者盒」（Patient Box）的病例组题；读法是先按人口学与主诉、病史与用药、生命体征与检查、图表与影像四步建患者模型再答题，组内各题只调用盒内一部分信息；加州衔接上 INBDE 通过只是牙医执照的一环，仍须满足 Dental Board of California 的临床与法律伦理等要求，具体题量时长以 JCNDE 当期考生指南为准。
+
+### 한국어（初译待校）
+
+핵심 요약: 이 글은 약물 용량을 적지 않습니다. INBDE에는 독립 문항 외에 같은 환자 상자(Patient Box)를 공유하는 사례 기반 문항 세트가 있습니다. 읽는 법은 먼저 환자 모델을 세우는 것입니다. 인구정보와 주소로 연령대와 내원 동기를 정하고, 병력과 복용약에서 항응고제와 비스포스포네이트처럼 관리를 바꾸는 전신 질환과 약물을 표시하고, 활력 징후와 소견에서 이상값을 동그라미 치고, 차트와 영상으로 치아와 병변 범위를 찾습니다. 세트 안의 각 문항은 상자의 일부만 사용하므로 상자를 배경 장식으로 건너뛰는 것이 가장 흔한 실점 원인입니다. 캘리포니아 연결에서는 INBDE 합격이 치과의사 면허의 한 고리일 뿐이며 Dental Board of California의 임상 및 법·윤리 요건을 별도로 충족해야 하고, 문항 수와 시간은 JCNDE의 당시 응시 안내를 따릅니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: bài này không ghi liều thuốc nào. Ngoài các câu độc lập, INBDE còn có các bộ câu hỏi dựa trên ca bệnh (case-based items) chia sẻ cùng một Hộp Bệnh nhân (Patient Box). Cách đọc là xây dựng mô hình bệnh nhân trước: nhân khẩu học và lý do khám chính định khung tuổi và lý do đến khám; tiền sử và thuốc đang dùng đánh dấu các bệnh toàn thân và thuốc làm thay đổi xử trí như thuốc chống đông và bisphosphonate; dấu hiệu sinh tồn và phát hiện được khoanh các giá trị bất thường; biểu đồ và hình ảnh định vị răng và phạm vi tổn thương. Mỗi câu trong bộ chỉ dùng một phần của hộp, vì vậy bỏ qua Patient Box như đồ trang trí là nguyên nhân mất điểm phổ biến nhất. Về phía California, đậu INBDE chỉ là một mắt xích của giấy phép nha sĩ; vẫn phải đáp ứng các yêu cầu lâm sàng và luật, đạo đức của Dental Board of California, và số câu cùng thời lượng theo hướng dẫn thí sinh hiện hành của JCNDE.
+
+### हिन्दी（初译待校）
+
+मूल सारांश: यह लेख कोई औषधि मात्रा नहीं लिखता। स्वतंत्र प्रश्नों के अलावा INBDE में केस-आधारित प्रश्न समूह होते हैं जो एक ही रोगी बॉक्स (Patient Box) साझा करते हैं। पढ़ने की विधि पहले रोगी मॉडल बनाना है: जनसांख्यिकी और मुख्य शिकायत आयु-ढाँचा और आने का कारण तय करती है; इतिहास और दवाएँ उन प्रणालीगत स्थितियों और दवाओं को चिह्नित करती हैं जो प्रबंधन बदलती हैं, जैसे थक्कारोधी और बिसफ़ॉस्फ़ोनेट; जीवन-चिह्नों और निष्कर्षों में असामान्य मान घेरे जाते हैं; चार्ट और छवियाँ दाँत और रोग का विस्तार बताती हैं। समूह का हर प्रश्न बॉक्स का केवल एक भाग उपयोग करता है, इसलिए Patient Box को सजावट समझकर छोड़ देना अंक गंवाने का सबसे आम कारण है। कैलिफ़ोर्निया संबंध में INBDE पास करना दंत चिकित्सक लाइसेंस की केवल एक कड़ी है; Dental Board of California की नैदानिक और कानून व नैतिकता अपेक्षाएँ अलग से पूरी करनी होती हैं, और प्रश्न-संख्या व अवधि JCNDE की वर्तमान अभ्यर्थी मार्गदर्शिका के अनुसार होती है।

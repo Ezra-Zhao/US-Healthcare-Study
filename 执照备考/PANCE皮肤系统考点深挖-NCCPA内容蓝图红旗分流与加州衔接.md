@@ -73,3 +73,21 @@ Các chiều nhiệm vụ cũng áp dụng: bệnh sử và khám kiểm tra hì
 कार्य आयाम यहाँ भी लागू होते हैं: इतिहास व परीक्षण प्राथमिक घाव आकारिकी और वितरण परखते हैं; निदान अभिसरण और biopsy चुनाव परखता है; औषधि विज्ञान खुराक नहीं, वर्ग और प्रतिनिषेध जागरूकता परखता है; स्वास्थ्य रखरखाव धूप से बचाव, त्वचा स्व-परीक्षण और उच्च-जोखिम रोगियों का referral परखता है। तीन गलतियाँ: शुरुआती SJS/TEN को साधारण drug rash मानकर दवा बंद करना और referral टालना; रंजित घाव को केवल आँख से सौम्य कहकर विकसित होते melanoma को चूकना; और दोनों ओर सममित eczema-जैसे परिवर्तन को cellulitis समझना। California: PA लाइसेंस California Physician Assistant Board जारी करता है, और PANCE पास करना व NCCPA प्रमाणन एक मुख्य चरण है; SB 697 (2019) के बाद California के PA लिखित practice agreement के तहत चिकित्सकों के साथ सहयोग से अभ्यास करते हैं, जिसमें दायरा, सहयोग और referral तय होते हैं — यह न मद-दर-मद अनुमोदन है, न पूर्ण स्वतंत्र अभ्यास।
 
 *व्यक्तिगत अध्ययन टिप्पणियाँ; चिकित्सा सलाह नहीं। (初译待校) स्रोत: NCCPA PANCE Content Blueprint; American Academy of Dermatology; SJS/TEN शरीर-पृष्ठ-क्षेत्र वर्गीकरण सहमति (Bastuji-Garin et al.); California Physician Assistant Board और SB 697.*
+
+---
+
+## 补译增量（2026-12-22 06:55轮）
+
+中文引导：本节为存量补译，只复述原文已有事实、无药物剂量——PANCE 皮肤系统先按红旗分流：SJS／TEN 按表皮剥脱体表面积分型（小于 10% 为 SJS、10%–30% 为重叠型、大于 30% 为 TEN），伴黏膜受累、Nikolsky 征阳性或新近高风险药物史先停可疑药并升级转诊；黑色素瘤用 ABCDE 初筛、可疑色素病变首选切除活检取完整厚度、不做浅削活检；加州 PA 执照由 Physician Assistant Board 核发，SB 697 后以书面执业协议约定执业范围。
+
+### 한국어（初译待校）
+
+핵심 요약: 이 글은 약물 용량을 적지 않습니다. PANCE 피부계는 먼저 홍반의 위험부터 나눕니다. Stevens-Johnson 증후군(SJS)과 중독성 표피괴사융해증(TEN)은 표피 박리 체표면적으로 나뉩니다. 10% 미만은 SJS, 10%–30%는 SJS/TEN 중첩형, 30% 초과는 TEN입니다. 점막 침범, Nikolsky 징후 양성, 최근 시작한 고위험 약물력이 있으면 의심 약물을 먼저 중단하고 화상식 지지와 의뢰 경로로 격상합니다. 흑색종은 ABCDE(비대칭, 경계 불규칙, 색상 불균일, 지름 6mm 초과, 변화)로 거르고, 의심되는 색소 병변은 전체 두께를 얻는 절제 생검(Breslow 두께가 병기를 정함)이 우선이며 의심 흑색종에 면도 생검을 하지 않습니다. 캘리포니아 PA 면허는 Physician Assistant Board가 발급하고, SB 697 이후 서면 진료 협약(practice agreement)으로 진료 범위를 정합니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: bài này không ghi liều thuốc nào. Hệ da của PANCE bắt đầu bằng phân loại nguy hiểm: hội chứng Stevens-Johnson (SJS) và hoại tử thượng bì nhiễm độc (TEN) được phân loại theo diện tích bề mặt cơ thể bị bong — dưới 10% là SJS, 10%–30% là thể chồng lấp SJS/TEN, trên 30% là TEN; khi có tổn thương niêm mạc, dấu Nikolsky dương tính hoặc tiền sử thuốc nguy cơ cao mới dùng, hãy ngừng thuốc nghi ngờ trước và nâng cấp theo đường hỗ trợ kiểu bỏng và chuyển tuyến. U hắc tố được sàng lọc bằng ABCDE (không đối xứng, bờ không đều, màu không đồng nhất, đường kính trên 6 mm, tiến triển); tổn thương sắc tố nghi ngờ ưu tiên sinh thiết cắt bỏ lấy toàn bộ độ dày (độ dày Breslow quyết định giai đoạn), không sinh thiết cạo nông với u hắc tố nghi ngờ. Giấy phép PA ở California do Physician Assistant Board cấp, và sau SB 697 phạm vi hành nghề được quy định bằng thỏa thuận hành nghề bằng văn bản (practice agreement).
+
+### हिन्दी（初译待校）
+
+मूल सारांश: यह लेख कोई औषधि मात्रा नहीं लिखता। PANCE त्वचा तंत्र पहले ख़तरे से छाँटता है: Stevens-Johnson सिंड्रोम (SJS) और विषाक्त अधिचर्म नेक्रोलिसिस (TEN) अलग हुए शरीर-पृष्ठ क्षेत्र से वर्गीकृत होते हैं — 10% से कम SJS, 10%–30% SJS/TEN अतिव्यापन, 30% से अधिक TEN; श्लेष्मा भागीदारी, सकारात्मक Nikolsky चिह्न या हाल में शुरू हुई उच्च-जोखिम दवा का इतिहास हो तो संदिग्ध दवा पहले बंद करें और जलन-सदृश सहायता व रेफ़रल मार्ग से ऊपर बढ़ें। मेलानोमा ABCDE (असममिति, अनियमित सीमा, रंग भिन्नता, व्यास 6 मिमी से अधिक, परिवर्तन) से छाना जाता है; संदिग्ध वर्णक घाव के लिए पूर्ण मोटाई देने वाली उच्छेदन बायोप्सी (Breslow मोटाई चरण तय करती है) पसंद की जाती है — संदिग्ध मेलानोमा पर शेव बायोप्सी न करें। कैलिफ़ोर्निया PA लाइसेंस Physician Assistant Board देता है, और SB 697 के बाद अभ्यास का दायरा लिखित अभ्यास समझौते (practice agreement) से तय होता है।
