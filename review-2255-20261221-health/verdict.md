@@ -1,0 +1,2 @@
+# 裁定（2026-12-21 22:55轮，就医仓）
+DeepSeek（deepseek-chat）异模型审 H1–H10＋零剂量专项 Z1：H1–H7、H9、H10、Z1 共 10 条 CONFIRMED；H8 一条 FLAG 经一手源裁定为措辞完整性提示、实质不成立但已顺手补全——加州药房委员会 16 CCR § 1711 原文为调查「as soon as is reasonably possible, but no later than 2 business days from the date the medication error is discovered」，触发点用词正是 discovered 而非审方所称 report，且告知义务的「已被服用／临床显著延误」触发与新文一致；审方指出的「尽快启动」限定语新文原稿未写全，已在流程篇与法规篇中英主文各补入「在合理可能范围内尽快启动」一语后终局 PASS。
