@@ -31,3 +31,21 @@
 ---
 
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+---
+
+## 补译增量（2026-12-22 01:55轮）
+
+中文引导：本节为韩语、越南语、印地语核心摘要补译，只复述上文已有事实，不新增规则、不写任何药物剂量。要点复述：《社会保障法》第 226A 条（42 U.S.C. § 426-1）下 ESRD 的 Medicare 资格不看 65 岁、看投保状态（本人、配偶或父母的工作投保记录）；规律透析自透析开始之月后第三个月第一天起算，第三个月前开始家庭透析自我培训并有望自行完成者可提前到开始之月；透析停止者在停止之月后第 12 个月末终止资格，移植者在移植之月后第 36 个月末终止；ESRD 有 30 个月协调期，期内雇主团体健康计划为主要付款人、Medicare 为次位（第 1862(b)(1)(C) 条），期满后 Medicare 转主要；加州以 Medi-Cal 与 Medicare 储蓄计划衔接保费与自付，个案以 SSA、CMS 与县 Medi-Cal 认定为准。
+
+### 한국어（初译待校）
+
+핵심 요약: 사회보장법 제226A조(42 U.S.C. § 426-1)에 따른 ESRD Medicare 자격은 65세가 아니라 피보험 상태(본인, 배우자 또는 부모의 근로 피보험 기록)로 정해집니다. 규칙적 투석은 투석 시작 달 이후 세 번째 달 첫날부터 자격이 시작되고, 세 번째 달 전에 가정투석 자가훈련을 시작해 스스로 마칠 전망이면 시작 달로 앞당길 수 있습니다. 투석이 중단되면 중단 달 이후 12번째 달 말에, 신장 이식 후에는 이식 달 이후 36번째 달 말에 자격이 종료됩니다. ESRD에는 30개월 조정 기간이 있어 그 기간에는 고용주 단체 건강플랜이 1차, Medicare가 2차 지급자이고(제1862조(b)(1)(C)), 기간이 끝나면 Medicare가 1차로 전환됩니다. 캘리포니아에서는 Medi-Cal과 Medicare 저축 프로그램이 보험료와 본인 부담을 이어 주되, 개별 판정은 SSA, CMS, 카운티 Medi-Cal을 따릅니다. (초역, 교정 대기)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: theo Điều 226A của Đạo luật An sinh Xã hội (42 U.S.C. § 426-1), quyền hưởng Medicare vì ESRD không dựa vào tuổi 65 mà dựa vào tình trạng có bảo hiểm (hồ sơ lao động có đóng bảo hiểm của bản thân, vợ/chồng hoặc cha mẹ). Lọc máu định kỳ bắt đầu hưởng vào ngày đầu tiên của tháng thứ ba sau tháng bắt đầu lọc máu; nếu bắt đầu huấn luyện tự lọc máu tại nhà trước tháng thứ ba và dự kiến tự hoàn thành được, có thể tính từ tháng bắt đầu. Dừng lọc máu thì quyền hưởng kết thúc vào cuối tháng thứ 12 sau tháng dừng; sau ghép thận thì kết thúc vào cuối tháng thứ 36 sau tháng ghép. ESRD có giai đoạn phối hợp 30 tháng, trong đó chương trình sức khỏe nhóm của người sử dụng lao động là bên trả chính và Medicare là bên trả phụ (Điều 1862(b)(1)(C)); hết 30 tháng, Medicare thành bên trả chính. Tại California, Medi-Cal và các Chương trình Tiết kiệm Medicare hỗ trợ phí và chi phí chia sẻ, còn quyết định cá nhân theo SSA, CMS và Medi-Cal của quận. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（初译待校）
+
+मुख्य सार: सामाजिक सुरक्षा अधिनियम की धारा 226A (42 U.S.C. § 426-1) के तहत ESRD हेतु Medicare पात्रता 65 वर्ष पर नहीं, बीमित स्थिति (स्वयं, जीवनसाथी या माता-पिता का कार्य बीमा रिकॉर्ड) पर आधारित है। नियमित डायलिसिस की पात्रता डायलिसिस शुरू होने वाले महीने के बाद तीसरे महीने के पहले दिन से शुरू होती है; तीसरे महीने से पहले home self-dialysis प्रशिक्षण शुरू करके स्वयं पूरा करने की उम्मीद हो तो प्रारंभ महीने से गिनी जा सकती है। डायलिसिस रुकने पर पात्रता रुकने वाले महीने के बाद 12वें महीने के अंत में, और गुर्दा प्रत्यारोपण के बाद प्रत्यारोपण महीने के बाद 36वें महीने के अंत में समाप्त होती है। ESRD में 30 महीने की समन्वय अवधि है, जिसमें employer group health plan प्राथमिक और Medicare द्वितीयक भुगतानकर्ता होता है (धारा 1862(b)(1)(C)); अवधि के बाद Medicare प्राथमिक बन जाता है। California में Medi-Cal व Medicare Savings Programs प्रीमियम व लागत-भागीदारी में सहायता करते हैं, किंतु व्यक्तिगत निर्धारण SSA, CMS व county Medi-Cal के अनुसार होता है। (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
