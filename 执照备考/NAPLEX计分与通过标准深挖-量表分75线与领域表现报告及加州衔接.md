@@ -131,3 +131,15 @@ Nguồn: NABP, NAPLEX/MPJE Candidate Application Bulletin (bản hiện hành); 
 स्रोत: NABP, NAPLEX/MPJE Candidate Application Bulletin (वर्तमान संस्करण); स्केल्ड स्कोर और क्षेत्र-स्तरीय प्रदर्शन पर NABP मार्गदर्शन; NABP, NAPLEX Content Outline (1 मई 2025 से प्रभावी); कैलिफ़ोर्निया व्यवसाय और पेशा संहिता, धारा 4200 और 4200.1; California State Board of Pharmacy की लाइसेंस जानकारी।
 
 *केवल व्यक्तिगत अध्ययन नोट; चिकित्सा सलाह नहीं। इस लेख में किसी दवा की कोई विशिष्ट खुराक या आवृत्ति नहीं है।（初译待校）*
+
+---
+
+## 补译增量（2026-12-22 09:55轮）
+
+中文引导：本节为韩／越／印三语核心摘要（初译待校），只复述原文已有事实：NAPLEX 采用量表分，通过线为量表分 75 分（不是答对 75%）；成绩报告另给领域表现分档供复考定位，加州另须通过 CPJE。
+
+한국어 (초역 · 初译待校): NAPLEX는 척도점수를 사용하며 합격선은 척도점수 75점입니다(정답률 75%가 아닙니다). 성적표에는 재시험 대비를 위한 영역별 성과 구간도 제공되며, 캘리포니아에서는 CPJE를 별도로 통과해야 합니다.
+
+Tiếng Việt (bản dịch sơ bộ · 初译待校): NAPLEX dùng điểm thang (scaled score) và điểm đạt là 75 điểm thang — không phải trả lời đúng 75%. Báo cáo điểm còn cho dải hiệu suất theo lĩnh vực để định hướng ôn lại, và California yêu cầu thêm CPJE.
+
+हिन्दी (प्रारंभिक अनुवाद · 初译待校): NAPLEX scaled score का उपयोग करता है और उत्तीर्ण रेखा scaled score 75 है — यह 75% सही उत्तर नहीं है। Score report पुनः प्रयास की तैयारी के लिए क्षेत्र-वार प्रदर्शन श्रेणियाँ भी देता है, और कैलिफ़ोर्निया में CPJE अलग से उत्तीर्ण करना होता है।
