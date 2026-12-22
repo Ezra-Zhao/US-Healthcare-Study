@@ -119,3 +119,20 @@ Về cơ bản không có lối tắt quanh trình tự vào nghề: hầu hết
 - 한국어 (초역, 교정 대기): NREMT 인증은 시험·등록 자격이며, 캘리포니아에서 실제执业할 권한은 주 및 지역 EMS 면허와 인증에서 나온다.
 - Tiếng Việt (bản dịch sơ bộ): Chứng chỉ NREMT là凭证 thi và đăng ký; quyền hành nghề tại California đến từ giấy phép và công nhận EMS của bang và địa phương.
 - हिन्दी (प्रारंभिक अनुवाद): NREMT प्रमाणन परीक्षा व registry का प्रमाण है; California में अभ्यास का अधिकार राज्य व स्थानीय EMS licensure से आता है।
+
+## 补译增量（2026-12-21 23:55轮）
+
+### 中文（引导）
+本节为前文核心事实的四语浓缩复述（只复述原文已有事实）：EMS 四级阶梯 EMR→EMT→AEMT→Paramedic；NREMT 发全国认证而非执业许可；认知考试为计算机自适应（CAT），EMT 约 70–120 题，结果只有 Pass/Fail；认证 2 年一续，按 NCCP 完成继续教育（EMT 40 小时、Paramedic 60 小时）；加州 EMT 是地方发证的「证书」、Paramedic 是州 EMSA 发的「执照」。
+
+### Español（初译待校）
+La escalera EMS tiene cuatro niveles: EMR → EMT → AEMT → Paramedic. La NREMT emite una certificación nacional, no una licencia de ejercicio. El examen cognitivo es adaptativo por computadora (CAT); el de EMT tiene unas 70–120 preguntas y el resultado es solo aprobado/reprobado. La certificación se renueva cada dos años con educación continua NCCP (40 horas para EMT, 60 para Paramedic). En California, el EMT es un «certificado» emitido localmente y el Paramedic una «licencia» estatal de la EMSA.
+
+### 한국어（初译待校）
+EMS 사다리는 EMR→EMT→AEMT→Paramedic의 4등급입니다. NREMT는 전국 인증을 발급할 뿐 진료 면허가 아닙니다. 인지 시험은 컴퓨터 적응형(CAT)이고 EMT는 약 70–120문항이며 결과는 합격/불합격만 나옵니다. 인증은 2년마다 NCCP 계속교육(EMT 40시간, Paramedic 60시간)으로 갱신합니다. 캘리포니아에서 EMT는 지방 발급 '증서', Paramedic은 주 EMSA 발급 '면허'입니다.
+
+### Tiếng Việt（初译待校）
+Thang EMS có bốn cấp: EMR → EMT → AEMT → Paramedic. NREMT cấp chứng nhận quốc gia, không phải giấy phép hành nghề. Kỳ thi nhận thức là kiểm tra thích ứng trên máy tính (CAT); cấp EMT khoảng 70–120 câu và kết quả chỉ là Đạt/Không đạt. Chứng nhận gia hạn mỗi hai năm bằng giáo dục liên tục NCCP (40 giờ cho EMT, 60 giờ cho Paramedic). Ở California, EMT là «chứng chỉ» do địa phương cấp, còn Paramedic là «giấy phép» của EMSA cấp bang.
+
+### हिन्दी（初译待校）
+EMS सीढ़ी के चार स्तर हैं: EMR → EMT → AEMT → Paramedic। NREMT राष्ट्रीय प्रमाणन देती है, अभ्यास लाइसेंस नहीं। संज्ञानात्मक परीक्षा कंप्यूटर अनुकूली (CAT) है; EMT में लगभग 70–120 प्रश्न होते हैं और परिणाम केवल उत्तीर्ण/अनुत्तीर्ण होता है। प्रमाणन हर दो वर्ष NCCP सतत शिक्षा (EMT 40 घंटे, Paramedic 60 घंटे) से नवीनीकृत होता है। कैलिफ़ोर्निया में EMT स्थानीय रूप से जारी «प्रमाणपत्र» है और Paramedic राज्य EMSA की «लाइसेंस» है।

@@ -144,3 +144,20 @@ INBDE là kỳ thi nha khoa quốc gia tích hợp do JCNDE tổ chức; đạt 
 ### हिन्दी（初译待校）
 
 INBDE, JCNDE द्वारा आयोजित राष्ट्रीय एकीकृत दंत परीक्षा है; इसे उत्तीर्ण करना लाइसेंस-शृंखला में केवल राष्ट्रीय परीक्षा का चरण है और स्वयं लाइसेंस नहीं देता। मुख्य पात्रता मार्ग CODA-मान्यता प्राप्त कार्यक्रम में नामांकन या स्नातक होना है, जबकि विदेश-प्रशिक्षित दंत चिकित्सक प्रमाण-पत्र मूल्यांकन और राज्य-विशिष्ट अतिरिक्त आवश्यकताओं का पालन करते हैं। कैलिफ़ोर्निया में Dental Board of California, Business and Professions Code की धारा 1600 से शुरू होने वाले Dental Practice Act के तहत लाइसेंस देता है, जिसमें सामान्यतः नैदानिक दक्षता का प्रमाण, California Law and Ethics Examination और Live Scan उँगलियों के निशान पृष्ठभूमि जाँच भी चाहिए; आवेदन से पहले बोर्ड की वर्तमान प्रकाशित आवश्यकताओं से जाँचें। (初译待校)
+
+## 补译增量（2026-12-21 23:55轮）
+
+### 中文（引导）
+本节为前文核心事实的四语浓缩复述（只复述原文已有事实）：INBDE 由 JCNDE 主办，2020 年起取代 NBDE 两段考试；两天共 500 题，第一天 360 题、第二天 140 题，第二天须在第一天起 7 天内于同一 Prometric 中心完成；报名经 DENTPIN 与资格审核；INBDE 只是国家级笔试，发照在各州，加州另有临床考试与法律伦理考试（BPC 第 1632 条）。
+
+### Español（初译待校）
+El INBDE, administrado por la JCNDE, reemplazó desde 2020 al antiguo NBDE en dos partes: son 500 preguntas en dos días — 360 el día 1 y 140 el día 2 — y el día 2 debe completarse dentro de los siete días del día 1 en el mismo centro Prometric. La inscripción usa el DENTPIN con verificación de elegibilidad. El INBDE es solo el examen nacional escrito; la licencia la otorgan los estados, y California añade un examen clínico y uno de leyes y ética (BPC § 1632).
+
+### 한국어（初译待校）
+INBDE는 JCNDE가 주관하며 2020년부터 기존 NBDE 2부 시험을 대체했습니다. 이틀간 총 500문항으로 첫날 360문항, 둘째 날 140문항이며, 둘째 날은 첫날부터 7일 안에 같은 Prometric 센터에서 마쳐야 합니다. 응시는 DENTPIN과 자격 심사를 거칩니다. INBDE는 국가급 필기시험일 뿐이고 면허는 각 주가 발급하며, 캘리포니아는 임상시험과 법률·윤리시험(BPC 제1632조)을 추가로 요구합니다.
+
+### Tiếng Việt（初译待校）
+INBDE do JCNDE tổ chức, từ năm 2020 thay thế NBDE hai phần cũ: tổng 500 câu trong hai ngày — ngày 1 là 360 câu, ngày 2 là 140 câu — và ngày 2 phải hoàn thành trong vòng bảy ngày kể từ ngày 1 tại cùng một trung tâm Prometric. Đăng ký qua DENTPIN kèm thẩm định tư cách. INBDE chỉ là kỳ thi viết cấp quốc gia; giấy phép do các bang cấp, và California còn yêu cầu thi lâm sàng cùng thi luật và đạo đức (BPC § 1632).
+
+### हिन्दी（初译待校）
+INBDE का आयोजन JCNDE करता है और इसने 2020 से पुरानी दो-भाग वाली NBDE परीक्षा का स्थान लिया है: दो दिनों में कुल 500 प्रश्न — दिन 1 में 360 और दिन 2 में 140 — और दिन 2 को दिन 1 से सात दिनों के भीतर उसी Prometric केंद्र पर पूरा करना होगा। पंजीकरण DENTPIN और पात्रता-सत्यापन से होता है। INBDE केवल राष्ट्रीय लिखित परीक्षा है; लाइसेंस राज्य देते हैं, और कैलिफ़ोर्निया में नैदानिक परीक्षा तथा कानून व नैतिकता परीक्षा (BPC § 1632) अतिरिक्त है।
