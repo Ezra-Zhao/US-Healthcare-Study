@@ -1,0 +1,10 @@
+H1: CONFIRMED — single-lineage erythroid failure with preserved granulocytic/megakaryocytic lines is the standard PRCA definition and distinguishes it from aplastic anemia.
+H2: CONFIRMED — P antigen tropism, giant proerythroblasts, transient vs chronic course by immune status are all standard.
+H3: CONFIRMED — thymoma is the classic tumor association and LGL leukemia is a recognized clonal cause.
+H4: CONFIRMED — anti-EPO antibody PRCA is a well-documented complication of recombinant EPO therapy in CKD.
+H5: CONFIRMED — DBA is the congenital PRCA, ribosomal protein gene defects, infant presentation with anomalies.
+H6: CONFIRMED — IVIG is the standard treatment category for chronic parvovirus B19 PRCA in immunocompromised hosts.
+H7: CONFIRMED — California licensure is via the Medical Board under Bus & Prof Code §2000 et seq.; USMLE is a national exam.
+H8: CONFIRMED — the 2013 FDA tablet scoring guidance addresses split-portion quality standards for scored tablets and absence of split-evaluation data for unscored tablets.
+H9: CONFIRMED — ACHPN is an HPCC APRN-level credential requiring a graduate nursing degree, distinct from the generalist CHPN.
+H10: CONFIRMED — elevated vs near-absent reticulocytes is a standard first-axis discriminator between hemolysis and production failure.

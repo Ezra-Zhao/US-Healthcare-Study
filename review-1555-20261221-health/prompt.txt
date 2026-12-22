@@ -1,0 +1,12 @@
+You are an independent medical-education fact reviewer. For each claim below, answer CONFIRMED or FLAG with a one-line reason. Do not rewrite the text.
+
+H1: Pure red cell aplasia (PRCA) is defined by progressive normocytic anemia, near-absent reticulocytes, and marrow with markedly reduced/absent erythroid precursors while granulocytic and megakaryocytic lineages are preserved; this single-lineage pattern distinguishes it from aplastic anemia (all three lineages low, globally hypocellular marrow).
+H2: Parvovirus B19 targets erythroid precursors via the P antigen; giant proerythroblasts in marrow are a characteristic clue; immunocompetent hosts usually have transient red cell suppression while immunocompromised hosts (HIV, transplant, chemotherapy) can develop chronic PRCA.
+H3: Thymoma is a classic tumor association of PRCA, and PRCA patients warrant chest imaging to look for thymoma; large granular lymphocyte (LGL) leukemia is another clonal cause.
+H4: Anti-erythropoietin antibody PRCA occurred in CKD patients receiving recombinant erythropoietin, with neutralizing antibodies cross-reacting with endogenous erythropoietin.
+H5: Diamond-Blackfan anemia is the congenital form of PRCA, caused by ribosomal protein gene defects, presenting in infancy often with congenital anomalies.
+H6: Intravenous immunoglobulin (IVIG) is the standard treatment category for chronic parvovirus B19 PRCA in immunocompromised hosts.
+H7: California physician licensure is issued by the Medical Board of California under the Medical Practice Act, Business and Professions Code section 2000 et seq.; the USMLE is a national exam.
+H8: FDA's March 2013 guidance "Tablet Scoring: Nomenclature, Labeling, and Data for Evaluation" holds that scored tablets' split portions should meet finished-product quality standards including dissolution and content uniformity, while unscored tablets have no submitted split-evaluation data. (backfill fidelity claim)
+H9: ACHPN (Advanced Certified Hospice and Palliative Nurse) is an HPCC credential for APRN-level nurses with a graduate nursing degree, distinct from the generalist-level CHPN. (backfill fidelity claim)
+H10: In hemolysis the reticulocyte count is typically elevated, whereas in PRCA it is near-absent; reticulocyte direction is therefore a first dividing axis between production failure and hemolysis.

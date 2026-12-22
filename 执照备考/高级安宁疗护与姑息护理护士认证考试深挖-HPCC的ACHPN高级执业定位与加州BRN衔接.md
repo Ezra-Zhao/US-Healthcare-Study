@@ -57,3 +57,16 @@ California không có "giấy phép điều dưỡng chăm sóc cuối đời" r
 ---
 
 *声明：本文为个人学习笔记，不构成医疗建议；报考资格与考纲以 HPCC 当期考生手册为准。This article is personal study notes, not medical advice; eligibility and exam content follow the current HPCC candidate handbook.*
+
+## 补译增量（2026-12-21 15:55轮）
+
+> 本节为存量补译：只复述上文已有事实，不新增事实、不写任何药物剂量。韩／越／印三语为核心摘要（初译待校）。
+
+### 한국어 (초译待校)
+ACHPN(Advanced Certified Hospice and Palliative Nurse)은 HPCC가 주관하며, 대학원 학위와 APRN 자격(전문간호사, 임상간호전문가 등)을 갖춘 고급 실무 등록간호사를 대상으로 합니다. CHPN이 일반 실무 수준을, ACHPN이 고급 실무 수준을 맡는 분업이며, ACHPN은 증상 관리와 임상 의사결정에 더해 고급 사정, 복잡 사례에서의 다학제 팀 리더십, 근거 기반 실무, 프로그램 수준의 질 향상을 더 무겁게 다룹니다. 응시 자격은 HPCC 당기 수험생 안내서를 따르며 일반적으로 유효한 RN/APRN 면허, 간호 대학원 학위, 시간과 연수로 표기되는 최근의 고급 호스피스·완화 실무 경험이 요구되므로 응시 전 당기 버전으로 항목별 확인이 필요합니다. 시험은 HPCC가 공개한 출제 개요에 따른 컴퓨터 기반 객관식이며 임상 판단, 증상·질병 관리, 심리사회·영적 돌봄, 윤리·소통 등의 영역을 다룹니다. 유지에는 계속교육과 실무 시간을 채우는 HPCC 재인증 절차가 필요합니다. (초역, 교정 대기)
+
+### Tiếng Việt (初译待校)
+ACHPN (Advanced Certified Hospice and Palliative Nurse) do HPCC tổ chức, dành cho điều dưỡng thực hành nâng cao trong chăm sóc cuối đời và giảm nhẹ — điều dưỡng đã đăng ký có bằng sau đại học và tư cách APRN (điều dưỡng thực hành, chuyên gia điều dưỡng lâm sàng). Phân công với CHPN: CHPN hướng tới cấp thực hành phổ thông, ACHPN hướng tới cấp nâng cao, nặng hơn về đánh giá nâng cao, lãnh đạo nhóm liên ngành trong ca phức tạp, thực hành dựa trên chứng cứ và cải tiến chất lượng ở cấp chương trình, bên cạnh quản lý triệu chứng và ra quyết định lâm sàng. Điều kiện dự thi theo sổ tay thí sinh hiện hành của HPCC, thường gồm giấy phép RN/APRN còn hiệu lực, bằng sau đại học điều dưỡng và kinh nghiệm thực hành nâng cao gần đây trong lĩnh vực tính bằng giờ và năm, cần đối chiếu từng mục theo phiên bản hiện hành trước khi nộp đơn. Kỳ thi trắc nghiệm trên máy tính theo đề cương nội dung HPCC công bố, bao gồm phán đoán lâm sàng, quản lý triệu chứng và bệnh, chăm sóc tâm lý xã hội và tinh thần, đạo đức và giao tiếp. Duy trì chứng chỉ cần giáo dục thường xuyên và giờ thực hành theo chu kỳ tái chứng nhận của HPCC. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी (初译待校)
+ACHPN (Advanced Certified Hospice and Palliative Nurse) HPCC द्वारा आयोजित है और धर्मशाला व उपशामक देखभाल में उन्नत स्तर पर कार्यरत नर्सों के लिए है — स्नातकोत्तर डिग्री और APRN स्थिति (नर्स प्रैक्टिशनर, क्लिनिकल नर्स स्पेशलिस्ट) वाली पंजीकृत नर्सें। CHPN से श्रम-विभाजन है: CHPN सामान्य स्तर के लिए और ACHPN उन्नत स्तर के लिए, जिसमें लक्षण-प्रबंधन व नैदानिक निर्णय के साथ उन्नत आकलन, जटिल मामलों में अंतर्विषयी टीम का नेतृत्व, साक्ष्य-आधारित अभ्यास और कार्यक्रम-स्तरीय गुणवत्ता सुधार पर अधिक भार है। पात्रता HPCC की वर्तमान उम्मीदवार पुस्तिका के अनुसार होती है: सामान्यतः वर्तमान RN/APRN लाइसेंस, स्नातकोत्तर नर्सिंग डिग्री और घंटों व वर्षों में व्यक्त हाल का उन्नत अभ्यास अनुभव चाहिए, और आवेदन से पहले वर्तमान संस्करण से प्रत्येक मद जाँचनी चाहिए। परीक्षा HPCC की प्रकाशित content outline पर आधारित कंप्यूटर-आधारित बहुविकल्पीय है, जिसमें clinical judgment, लक्षण व रोग प्रबंधन, psychosocial व spiritual care, ethics व communication जैसे क्षेत्र आते हैं। बनाए रखने के लिए सतत शिक्षा व अभ्यास-घंटों सहित HPCC पुनःप्रमाणन चक्र पूरा करना होता है। (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
