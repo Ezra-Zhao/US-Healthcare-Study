@@ -1,0 +1,13 @@
+H1. CONFIRMED — Matches NCD 240.4.1 criteria (AHI ≥15, or 5–14 with symptoms/comorbidities; PSG or qualifying HST).
+H2. CONFIRMED — Standard Part B capped-rental rule: 13 months of rental then ownership transfers.
+H3. CONFIRMED — CMS 3-month compliance: ≥4 hrs/night on ≥70% of nights in a 30-day period plus face-to-face re-evaluation.
+H4. CONFIRMED — 80/20 after deductible under assignment is correct Part B cost sharing.
+H5. CONFIRMED — IRS Pub 502 lists CPAP and supplies as qualified medical expenses for HSA/FSA.
+H6. CONFIRMED — Four statutory DME tests in §1861(n) are accurately stated.
+H7. CONFIRMED — Benefit category, reasonable-and-necessary, and §1834(a) payment framing are correctly cited.
+H8. CONFIRMED — 42 CFR §424.57 does cover enrollment, physical location, accreditation, and surety bond; correctly omits dollar amount.
+H9. CONFIRMED — Cautious framing is accurate: Medi-Cal covers medically necessary DME with TAR where required, duals go Medicare-first, and unverified specifics are flagged rather than asserted.
+B1. CONFIRMED — All listed items are restatements of the original acid-base article; no new facts or doses introduced.
+B2. CONFIRMED — All listed items restate the original RD/MNT article; no new facts or doses introduced.
+Z1. CONFIRMED — No drug dosages present; enumerated numbers are thresholds, durations, percentages, section citations, and a fictional arithmetic example.
+OVERALL: PASS

@@ -46,3 +46,21 @@ Theo dõi và đánh giá khép lại quy trình: kiểm tra lại A1C và nhậ
 出处：Commission on Dietetic Registration（CDR）RD 考试框架；American Diabetes Association, Standards of Care in Diabetes（现行版）；Academy of Nutrition and Dietetics, Nutrition Care Process。本篇不含药物剂量。
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议。/ Disclaimer: personal study notes only; not legal, tax, or medical advice.
+
+---
+
+## 补译增量（2026-12-22 22:55轮）
+
+中文引导：本节为存量补译，只把原文已有事实再用韩语、越南语、印地语各作一遍核心摘要，不新增事实、不含任何药物剂量。要点复述：RD/RDN 考试由 CDR 负责，糖尿病 MNT 按营养照护过程四步（评估、诊断、干预、监测与评价）出题，诊断用 PES 陈述；干预两件工具是碳水化合物计数（虚构算例 4 份×约 15 克＝60 克）与餐盘法（一半非淀粉类蔬菜、四分之一瘦蛋白、四分之一全谷物或淀粉类）；监测复测 A1C 与血糖日志、核对碳水一致性；加州没有与 RD 完全同构的州执照法，实务以 CDR 国家注册资格为通行资格，不得把国家注册说成加州州执照。
+
+### 한국어（初译待校）
+
+핵심 요약: RD/RDN 시험은 CDR이 주관하고, 당뇨병 MNT는 영양관리과정 네 단계(평가·진단·중재·모니터링 및 평가)로 출제되며 진단은 PES 진술로 씁니다. 핵심 중재 도구는 탄수화물 계수(가상 계산 4선택 × 약 15g = 60g)와 접시법(비전분 채소 절반, 저지방 단백질 4분의 1, 통곡물 또는 전분 4분의 1)입니다. 모니터링에서는 A1C와 혈당 일지를 복측하고 탄수화물 일관성을 확인합니다. 캘리포니아에는 RD와 완전히 같은 주 면허법이 없고 실무에서는 CDR 국가 등록 자격이 통용 자격이며, 국가 등록을 주 면허라고 말하면 안 됩니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: kỳ thi RD/RDN do CDR quản lý, MNT đái tháo đường được kiểm tra theo bốn bước của Quy trình Chăm sóc Dinh dưỡng (đánh giá, chẩn đoán, can thiệp, theo dõi/đánh giá) và chẩn đoán dùng tuyên bố PES. Hai công cụ can thiệp chính là đếm carbohydrate (đếm hư cấu: 4 lựa chọn × khoảng 15 g = 60 g) và phương pháp đĩa ăn (nửa rau không tinh bột, một phần tư protein nạc, một phần tư ngũ cốc nguyên hạt hoặc tinh bột). Theo dõi gồm kiểm tra lại A1C và nhật ký glucose, xác minh tính nhất quán carbohydrate. California không có luật cấp phép bang song song hoàn toàn với RD; thực tế chứng chỉ quốc gia của CDR là 자격 vận hành, và không được gọi đăng ký quốc gia là giấy phép bang California.
+
+### हिन्दी（初译待校）
+
+मुख्य सार: RD/RDN परीक्षा CDR आयोजित करता है, मधुमेह MNT पोषण देखभाल प्रक्रिया के चार चरणों (आकलन, निदान, हस्तक्षेप, निगरानी/मूल्यांकन) से परखी जाती है और निदान PES कथन से लिखा जाता है। दो मुख्य हस्तक्षेप उपकरण हैं कार्बोहाइड्रेट गिनती (काल्पनिक गिनती: 4 चॉइस × लगभग 15 ग्राम = 60 ग्राम) और प्लेट विधि (आधी बिना-स्टार्च सब्ज़ियाँ, एक-चौथाई दुबला प्रोटीन, एक-चौथाई साबुत अनाज या स्टार्च)। निगरानी में A1C व ग्लूकोज़ लॉग पुनः जाँच और कार्बोहाइड्रेट निरंतरता सत्यापन आता है। California में RD के पूर्ण समकक्ष राज्य लाइसेंस कानून नहीं है; व्यवहार में CDR की राष्ट्रीय पंजीकरण योग्यता ही प्रचलित है, और राष्ट्रीय पंजीकरण को राज्य लाइसेंस नहीं कहना चाहिए।

@@ -112,3 +112,21 @@ USMLE को FSMB व NBME संयुक्त रूप से आयोज�
 出处：USMLE Bulletin of Information 与各 Step 内容大纲（FSMB／NBME）；阴离子间隙、Winter 公式与呼吸代偿规则为临床生理学通行判读框架（各实验室参考范围口径不同，答题以题干为准）；加州衔接以 Medical Board of California 公布为准。本篇不含任何药物剂量。
 
 > 声明：本文为个人学习笔记，不构成医疗建议。/ Disclaimer: personal study notes only; not medical advice.
+
+---
+
+## 补译增量（2026-12-22 22:55轮）
+
+中文引导：本节为存量补译，只把原文已有事实再用韩语、越南语、印地语各作一遍核心摘要，不新增事实、不含任何药物剂量。要点复述：判读固定四步——先定 pH 方向、再看谁与 pH 同向定原发紊乱、再验代偿（代偿不把 pH 推过头）、最后算阴离子间隙回看临床背景；AG＝Na⁺－(Cl⁻＋HCO₃⁻)、常用参考约 8–16，高间隙收敛为乳酸、酮酸、肾衰竭、毒物摄入四组，正常间隙走向胃肠道丢碱与肾小管酸中毒等类别；低白蛋白可低估实测间隙；USMLE 由 FSMB 与 NBME 共同主办，加州执照由 Medical Board of California 核发。
+
+### 한국어（初译待校）
+
+핵심 요약: 판독은 고정 네 단계입니다—pH 방향을 먼저 정하고, pH와 함께 움직이는 변수로 원발 장애를 정하며, 보상을 검증하고(보상은 pH를 지나치게 밀지 않습니다), 마지막에 음이온 간격을 계산해 임상 맥락을 봅니다. AG = Na⁺ − (Cl⁻ + HCO₃⁻), 일반 참고 범위는 약 8–16이며, 높은 간격은 젖산, 케토산, 신부전, 독성 섭취 네 범주로 수렴하고, 정상 간격은 위장관 중탄산염 소실과 신세뇨관 산증 범주로 갑니다. 저알부민은 측정 간격을 낮게 보이게 할 수 있습니다. USMLE는 FSMB와 NBME가 공동 주관하고 캘리포니아 의사 면허는 Medical Board of California가 발급합니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: đọc khí máu theo bốn bước cố định—trước hết xác định hướng pH, rồi xem biến số nào di chuyển cùng pH để đặt tên rối loạn nguyên phát, sau đó kiểm chứng bù trừ (bù trừ không đẩy pH vượt quá), cuối cùng tính khoảng trống anion và xem lại bối cảnh lâm sàng. AG = Na⁺ − (Cl⁻ + HCO₃⁻), khoảng tham chiếu thường khoảng 8–16; khoảng trống cao quy về bốn nhóm lactate, ketoacid, suy thận và uống chất độc, khoảng trống bình thường hướng tới mất bicarbonate qua tiêu hóa và các nhóm toan ống thận. Albumin thấp có thể làm khoảng trống đo được thấp giả. USMLE do FSMB và NBME đồng tổ chức; giấy phép hành nghề tại California do Medical Board of California cấp.
+
+### हिन्दी（初译待校）
+
+मुख्य सार: blood gas पठन चार स्थिर चरणों में है—पहले pH की दिशा, फिर pH के साथ चलने वाला चर प्राथमिक विकार बताता है, फिर compensation सत्यापन (compensation pH को overshoot नहीं करता), अंत में anion gap निकालकर नैदानिक संदर्भ। AG = Na⁺ − (Cl⁻ + HCO₃⁻), सामान्य संदर्भ लगभग 8–16; बढ़ा gap lactate, ketoacids, renal failure व विषाक्त सेवन चार श्रेणियों में सिमटता है, सामान्य gap GI bicarbonate हानि व renal tubular acidosis श्रेणियों की ओर जाता है। कम albumin मापा gap घटा दिखा सकता है। USMLE FSMB व NBME संयुक्त रूप से आयोजित करते हैं; California license Medical Board of California देता है।
