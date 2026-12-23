@@ -53,3 +53,19 @@ Vùng ghi điểm thứ hai là các công cụ sàng lọc nhanh và logic ch�
 
 > 声明：本文为个人学习笔记，不构成医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not medical advice.
+
+## 补译增量（2026-12-23 09:55轮）
+
+中文引导：本节只复述原文已有事实——Berg 平衡量表为十四个功能项目、每项零至四分、满分五十六分，低于约四十五分常被引为跌倒风险升高的工作界值；TUG 为起立、步行三米、转身返回坐下全程计时，社区老年人约十三点五秒以上与跌倒风险升高相关；Tinetti（POMA）为平衡十六分加步态十二分、满分二十八分，低于十九分常被引为高风险；三量表共同口径是只给风险分层与干预靶点、不给病因诊断；CDC STEADI 四阶段平衡测试串联站不能保持十秒提示风险升高；加州 PTBC 依《商业与职业法典》第 2600 条起发照，PTA 可在 PT 计划与监督下采集量表数据，判读与计划归 PT。全节无任何药物剂量。
+
+### 한국어（初译待校）
+
+요약: Berg 균형척도는 기능 항목 열네 개를 항목당 0–4점으로 채점해 만점 56점이며, 약 45점 미만은 낙상 위험 증가의 실무 기준값으로 흔히 인용됩니다. TUG는 일어나 3미터를 걷고 돌아와 앉기까지 시간을 재며, 지역사회 노인에서 약 13.5초 이상이 낙상 위험 증가와 관련됩니다. Tinetti(POMA)는 균형 16점과 보행 12점으로 만점 28점이며 19점 미만은 고위험으로 흔히 인용됩니다. 세 척도의 공통점은 위험 층화와 중재 표적만 주고 원인 진단은 주지 않는다는 것입니다. CDC STEADI 4단계 균형검사에서 탠덤 자세를 10초 유지하지 못하면 위험 증가를 시사합니다. 캘리포니아에서는 PTBC가 사업·직업법전 제2600조 이하로 면허를 관리하고, PTA는 PT의 계획과 감독 아래 척도 자료를 수집할 수 있으나 판독과 계획은 PT의 몫입니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt: Thang thăng bằng Berg có mười bốn mục chức năng, mỗi mục chấm từ không tới bốn, tối đa năm mươi sáu điểm; dưới khoảng bốn mươi lăm điểm thường được trích là ngưỡng làm việc cho nguy cơ ngã tăng. TUG bấm giờ toàn bộ quá trình đứng dậy, đi ba mét, quay lại và ngồi xuống; ở người cao tuổi sống tại cộng đồng, khoảng mười ba phẩy năm giây trở lên liên quan nguy cơ ngã tăng. Tinetti (POMA) gồm thăng bằng mười sáu điểm cộng dáng đi mười hai điểm, tối đa hai mươi tám điểm; dưới mười chín điểm thường được trích là nguy cơ cao. Điểm chung của ba thang là chỉ phân tầng nguy cơ và chỉ ra mục tiêu can thiệp, không cho chẩn đoán nguyên nhân. Bài kiểm tra thăng bằng bốn giai đoạn của khung STEADI thuộc CDC: không giữ được tư thế tandem mười giây gợi ý nguy cơ tăng. Tại California, PTBC quản lý giấy phép theo Bộ luật Kinh doanh và Nghề nghiệp § 2600 trở đi; PTA có thể thu thập dữ liệu thang đo theo kế hoạch và giám sát của PT, còn diễn giải và lập kế hoạch thuộc về PT.
+
+### हिन्दी（初译待校）
+
+सारांश: Berg संतुलन मापनी में चौदह कार्यात्मक मद हैं, प्रत्येक शून्य से चार अंक, अधिकतम छप्पन अंक; लगभग पैंतालीस से नीचे गिरने का बढ़ा जोखिम सामान्यतः उद्धृत होता है। TUG में उठना, तीन मीटर चलना, मुड़कर लौटना और बैठना — सब समयबद्ध होता है; समुदाय में रहने वाले वृद्धों में लगभग साढ़े तेरह सेकंड या अधिक बढ़े हुए गिरने के जोखिम से जुड़ा है। Tinetti (POMA) में संतुलन सोलह अंक और चाल बारह अंक, अधिकतम अट्ठाईस अंक; उन्नीस से नीचे सामान्यतः उच्च जोखिम उद्धृत होता है। तीनों मापनियों का साझा बिंदु है कि वे केवल जोखिम-स्तर और हस्तक्षेप-लक्ष्य देती हैं, कारण-निदान नहीं। CDC STEADI चार-चरणीय संतुलन परीक्षण में टैंडम स्थिति दस सेकंड न टिक पाना बढ़ा जोखिम दर्शाता है। कैलिफ़ोर्निया में PTBC व्यवसाय व पेशा संहिता § 2600 आदि के अंतर्गत लाइसेंस नियंत्रित करता है; PTA PT की योजना व पर्यवेक्षण में माप-आँकड़े ले सकता है, परंतु व्याख्या और योजना PT का कार्य है।
