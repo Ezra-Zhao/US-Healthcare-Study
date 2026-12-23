@@ -46,3 +46,13 @@ Từ ngày 1 tháng 1 năm 2023, § 11401 của Đạo luật Giảm lạm phát
 ## 补译增量（2026-12-17 06:55轮）
 
 本篇为本轮存量补译对象（实查口径：就医仓无既有「补译增量」标记篇目中天城文字数最薄弱者，493 字）。六语核心摘要——中文：带状疱疹疫苗走重组疫苗（Shingrix）两针程序、两针间隔以说明书与 ACIP 口径为准，50 岁以上及免疫低下人群为推荐对象；给付侧成人疫苗经 Medicare Part D 覆盖且推荐疫苗无自付（IRA 后口径），加州药房可由药师按州授权接种。English: Shingles vaccination uses the two-dose recombinant vaccine (Shingrix) on the ACIP schedule, recommended for adults 50+ and immunocompromised patients; recommended adult vaccines are covered under Medicare Part D with no cost sharing, and California pharmacists may administer under state authority. Español (初译待校): La vacuna contra el herpes zóster es la recombinante (Shingrix) en dos dosis según ACIP, para mayores de 50 años e inmunodeprimidos; Part D la cubre sin costo compartido y los farmacéuticos de California pueden administrarla. 한국어 (초역, 교정 대기): 대상포진 백신은 ACIP 일정에 따른 재조합 백신(Shingrix) 2회 접종으로, 50세 이상과 면역저하자가 권장 대상이며 Part D에서 본인부담 없이 보장되고 캘리포니아 약사가 주 권한으로 접종할 수 있습니다. Tiếng Việt (bản dịch sơ bộ): Vắc-xin zona là loại tái tổ hợp (Shingrix) hai liều theo lịch ACIP, khuyến cáo cho người từ 50 tuổi và người suy giảm miễn dịch; Part D bao trả không chia sẻ chi phí và dược sĩ California được tiêm theo thẩm quyền bang. हिन्दी (प्रारंभिक अनुवाद): दाद का टीका पुनः संयोजक (Shingrix) दो-खुराक है, ACIP अनुसूची अनुसार 50+ आयु और प्रतिरक्षा-कमज़ोर लोगों के लिए; Part D में बिना लागत-साझाकरण के कवर होता है और कैलिफ़ोर्निया फार्मासिस्ट राज्य अधिकार से लगा सकते हैं।
+
+## 补译增量（2026-12-22 20:55轮）
+
+带状疱疹疫苗 Shingrix 走两针程序，两针之间有间隔要求；费用面看 Medicare Part D 的零分摊口径，加州可在药房接种。流程要点是先确认两针排期、再核对 Part D 覆盖，最后按加州药房接种口径完成接种与记录。
+
+한국어（初译待校）：대상포진 백신 Shingrix는 2회 접종이며 간격 요건이 있습니다. 비용은 Medicare Part D 무분담 기준을 확인하고, 캘리포니아에서는 약국 접종이 가능합니다. 일정, 보장, 접종 기록 순으로 확인하십시오.
+
+Tiếng Việt（初译待校）：Vắc-xin zona Shingrix gồm hai mũi có yêu cầu khoảng cách; chi phí theo diện không chia sẻ chi phí của Medicare Part D, và tại California có thể tiêm ở nhà thuốc. Kiểm tra theo thứ tự: lịch tiêm, bảo hiểm, ghi chép tiêm.
+
+हिन्दी（初译待校）：Shingrix दाद टीका दो खुराकों का है जिनमें अंतराल आवश्यक है; लागत Medicare Part D की शून्य cost-sharing से देखें, और कैलिफ़ोर्निया में pharmacy पर टीका संभव है। क्रम: समय-सारणी, coverage, record।

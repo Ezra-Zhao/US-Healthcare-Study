@@ -87,3 +87,13 @@ Lão khoa trong PANCE mang tính xuyên suốt: đọc câu hỏi qua khung 4Ms 
 ### हिन्दी（初译待校）
 
 PANCE में geriatrics सभी systems को काटती है: पहले 4Ms ढाँचे से पढ़ें — What Matters (रोगी के लक्ष्य व advance directives), Medication (polypharmacy व potentially inappropriate medications), Mentation (delirium, dementia, depression का भेद) और Mobility (चाल, गिरना, frailty)। Prescribing का आधार AGS Beers Criteria (2023) है, जो प्रतिबंध-सूची नहीं, श्रेणी-स्तरीय चेतावनी सूची है: strong anticholinergics व benzodiazepines जैसे जोखिम वर्ग पहचानकर सुरक्षित वर्ग या ग़ैर-दवा योजना अपनाएँ; delirium में पहले संक्रमण, निर्जलीकरण, electrolytes व दवाओं जैसे reversible कारण खोजें। California में PA का नियमन Physician Assistant Board, Business and Professions Code § 3500 से आगे, करता है। केवल श्रेणियाँ, कोई खुराक नहीं। (初译待校)
+
+## 补译增量（2026-12-22 20:55轮）
+
+PANCE 老年医学考点按 NCCPA 蓝图的老年维度展开：4Ms 框架（意愿、药物、精神、活动）是评估骨架，Beers 标准类别与多重用药是高频考点；加州衔接单独注明州执业与处方监管坐标。本篇为备考教学，不含任何药物剂量。
+
+한국어（初译待校）：PANCE 노인 의학은 NCCPA 청사진의 노인 차원을 따라 4Ms 틀(의지, 약물, 정신, 활동)을 뼈대로 하고 Beers 기준 범주와 다약제 복용이 고빈도 출제점입니다. 본문은 시험 교육용이며 약물 용량은 없습니다.
+
+Tiếng Việt（初译待校）：Nội dung lão khoa của PANCE theo chiều lão khoa trong blueprint NCCPA: khung 4Ms là xương sống đánh giá, các nhóm tiêu chuẩn Beers và đa dược là điểm thi tần suất cao. Bài này phục vụ ôn thi, không có liều thuốc.
+
+हिन्दी（初译待校）：PANCE geriatrics NCCPA blueprint के geriatric आयाम के अनुसार 4Ms ढाँचे पर चलता है; Beers criteria श्रेणियाँ व polypharmacy उच्च-आवृत्ति बिंदु हैं। यह परीक्षा-शिक्षण है, इसमें कोई drug dose नहीं है।
