@@ -57,3 +57,13 @@ Cốt lõi của hồ sơ là bộ ba tài liệu. Thứ nhất, bản tường 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议。具体事项请咨询持牌专业人士。
 >
 > Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-22 17:55轮）
+
+中文引导：本节为存量补译，只复述原文已有事实——USMLE 考试便理由 USMLE 项目决定而非加州医委会：Step 1 与 Step 2 CK 随报名向 NBME 一侧提交、Step 3 向 FSMB 一侧提交，法律底座为 ADA，目的是让考试测医学知识与临床推理而非残疾造成的障碍；便利形态含延长时间、增加休息、独立考室、辅助技术与大字版界面，给什么取决于功能限制与考试任务的对应，没有诊断名自动对应便利的对照表；申请核心为三件套——个人陈述、合格专业人员的评估报告、既往便利史，逻辑是闭合「限制—任务—便利」链条；被拒或部分批准通常可补充材料再审；加州衔接上，便利与加州医师执照申请是两条独立线，批准不自动进入执照记录。本节不写任何药物剂量。
+
+한국어（初译待校）: USMLE 시험 편의는 캘리포니아 의료위원회가 아니라 USMLE 프로그램이 결정합니다. Step 1과 Step 2 CK는 NBME 측으로, Step 3는 FSMB 측으로 신청하고 법적 토대는 ADA이며, 목적은 시험이 장애의 장벽이 아니라 의학 지식과 임상 추론을 재게 하는 것입니다. 형태에는 시간 연장, 추가 휴식, 별도 시험실, 보조 기술, 큰 글자가 있고, 무엇이 주어지는지는 기능 제한과 시험 요구의 대응에 달려 진단명과의 자동 대응표는 없습니다. 핵심 서류는 개인 진술, 자격 있는 전문가의 평가, 과거 편의 이력의 세 가지로 '제한—과제—편의' 고리를 닫는 것이 논리이며, 거부나 부분 승인이면 보통 보충 자료로 재심을 청할 수 있습니다. 캘리포니아 의사면허 신청과는 별개 트랙이라 승인이 면허 기록에 자동 반영되지 않습니다.
+
+Tiếng Việt（初译待校）: Điều chỉnh thi USMLE do chương trình USMLE quyết định chứ không phải Hội đồng Y khoa California: Step 1 và Step 2 CK nộp qua phía NBME cùng đăng ký, Step 3 qua phía FSMB, nền tảng pháp lý là ADA, và mục đích là để kỳ thi đo kiến thức y khoa cùng suy luận lâm sàng thay vì rào cản do khuyết tật tạo ra. Các hình thức gồm kéo dài thời gian, thêm nghỉ, phòng riêng, công nghệ hỗ trợ và chữ lớn; điều được cấp tùy vào sự phù hợp giữa hạn chế chức năng và yêu cầu kỳ thi, không có bảng ánh xạ tự động từ tên chẩn đoán. Hồ sơ cốt lõi là bộ ba — tường trình cá nhân, đánh giá của chuyên gia đủ tư cách và lịch sử điều chỉnh trước đây — với logic khép kín chuỗi giới hạn—yêu cầu—điều chỉnh; bị từ chối hoặc chỉ duyệt một phần thường có thể bổ sung tài liệu để xét lại. Tuyến cấp phép hành nghề y California là độc lập, và điều chỉnh được duyệt không tự động vào hồ sơ cấp phép.
+
+हिन्दी（初译待校）: USMLE परीक्षा सुविधाएँ कैलिफ़ोर्निया मेडिकल बोर्ड नहीं, USMLE कार्यक्रम तय करता है: Step 1 व Step 2 CK NBME पक्ष से पंजीकरण के साथ, Step 3 FSMB पक्ष से, कानूनी आधार ADA है, और उद्देश्य यह है कि परीक्षा विकलांगता की बाधा के बजाय चिकित्सा ज्ञान व नैदानिक तर्क मापे। रूपों में विस्तारित समय, अतिरिक्त विराम, अलग कमरा, सहायक तकनीक व बड़े अक्षर शामिल हैं; क्या मिलेगा यह कार्यात्मक सीमा व परीक्षा-मांग के मेल पर निर्भर है, निदान-नाम से कोई स्वचालित नक्शा नहीं। मूल रिकॉर्ड तीन भागों का है — व्यक्तिगत वक्तव्य, योग्य पेशेवर का मूल्यांकन, पूर्व सुविधाओं का इतिहास — और तर्क सीमा—कार्य—सुविधा शृंखला को बंद करना है; अस्वीकृति या आंशिक स्वीकृति पर सामान्यतः पूरक दस्तावेज़ व पुनर्विचार संभव है। California चिकित्सक-लाइसेंस आवेदन अलग मार्ग है, स्वीकृत सुविधा लाइसेंस रिकॉर्ड में स्वतः नहीं आती।
