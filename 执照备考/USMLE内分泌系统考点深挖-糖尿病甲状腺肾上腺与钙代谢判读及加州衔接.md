@@ -44,3 +44,20 @@
 
 ---
 *声明：个人学习笔记，不构成医疗建议。 / Disclaimer: Personal study notes only; not medical advice.*
+
+---
+
+## 补译增量（2026-12-23 12:55轮）
+
+本节为存量补译增量，只复述原文已有事实（韩／越／印核心摘要），不新增事实、不涉及任何药物剂量，原文其余部分未作改动。
+
+### 한국어（初译待校）
+내분비 판독의 축은 되먹임 고리입니다. 원발성 부신기능저하(Addison병)는 코르티솔이 낮고 ACTH가 높으며 알도스테론도 함께 떨어져 저나트륨혈증·고칼륨혈증·피부 색소침착이 흔하고, 중추성은 ACTH가 낮거나 부적절하게 정상이며 알도스테론이 비교적 유지되어 그런 소견이 대개 없습니다. 코르티솔 과다의 선별은 고전적 삼종 검사로 들어가되, 양성 선별은 입구일 뿐 확진이 아닙니다. 칼슘은 칼슘-PTH 쌍으로만 읽습니다. 원발성 부갑상선기능항진증은 외래 고칼슘혈증의 가장 흔한 원인이고, 악성종양 체액성 고칼슘혈증은 PTH가 억제되고 PTHrP가 상승합니다. 프로락틴종은 가장 흔한 기능성 뇌하수체 선종이며, 고프로락틴혈증은 임신과 약물 요인을 먼저 배제합니다. 캘리포니아 의사면허는 Medical Board of California가 발급하고 USMLE 전 Step 합격이 필요하며, 국제 졸업자는 ECFMG 인증 등 추가 요건이 있습니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+Trục đọc nội tiết là vòng phản hồi. Suy thượng thận nguyên phát (bệnh Addison) có cortisol thấp, ACTH cao, aldosterone cũng giảm theo nên thường có hạ natri, tăng kali và sạm da; thể trung ương có ACTH thấp hoặc bình thường không phù hợp, aldosterone được bảo tồn tương đối nên thường không có các dấu hiệu đó. Sàng lọc thừa cortisol dùng bộ ba kinh điển, nhưng sàng lọc dương tính chỉ là cửa vào, không phải chẩn đoán xác định. Canxi chỉ đọc theo cặp canxi–PTH: cường cận giáp nguyên phát là nguyên nhân thường gặp nhất của tăng canxi máu ngoại trú, còn tăng canxi máu thể dịch do ung thư có PTH bị ức chế và PTHrP tăng. U tiết prolactin là u tuyến yên chức năng thường gặp nhất, và tăng prolactin máu phải loại trừ thai kỳ và yếu tố thuốc trước. Giấy phép hành nghề ở California do Medical Board of California cấp, yêu cầu đỗ tất cả các Step của USMLE; tốt nghiệp quốc tế có thêm yêu cầu như chứng nhận ECFMG. (初译待校)
+
+### हिन्दी（初译待校）
+अंतःस्रावी पठन की धुरी प्रतिपुष्टि-चक्र है। प्राथमिक अधिवृक्क अपर्याप्तता (Addison रोग) में कोर्टिसोल घटा, ACTH बढ़ा और ऐल्डोस्टेरोन भी घटा होता है, इसलिए अल्पसोडियम, अतिपोटैशियम व त्वचा का रंग गहरा होना सामान्य है; केंद्रीय रूप में ACTH घटा या अनुचित सामान्य होता है और ऐल्डोस्टेरोन अपेक्षाकृत बचा रहता है, इसलिए ये लक्षण आमतौर पर नहीं होते। कोर्टिसोल-अधिकता की जाँच क्लासिक त्रयी से शुरू होती है, किंतु सकारात्मक जाँच केवल प्रवेश है, निश्चित निदान नहीं। कैल्शियम केवल कैल्शियम–PTH जोड़ी में पढ़ें: प्राथमिक अतिपरावटुता बाह्य-रोगी अतिकैल्शियमता का सबसे सामान्य कारण है, जबकि कैंसर की द्रवीय अतिकैल्शियमता में PTH दबा और PTHrP बढ़ा होता है। प्रोलैक्टिनोमा सबसे सामान्य कार्यात्मक पीयूष ग्रंथ्यर्बुद है, और अतिप्रोलैक्टिनता में पहले गर्भावस्था व दवा-कारक बाहर करें। California में लाइसेंस Medical Board of California देता है और USMLE के सभी Steps उत्तीर्ण करना आवश्यक है; अंतरराष्ट्रीय स्नातकों के लिए ECFMG प्रमाणन जैसे अतिरिक्त नियम हैं। (初译待校)
+
+*声明：个人学习笔记，不构成医疗建议。*
