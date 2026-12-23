@@ -83,3 +83,14 @@ Về chi phí, phần lớn vision plan cấp một hạn mức gọng và tròn
 भुगतान में, अधिकांश vision plan एक चक्र (सामान्यतः हर 12 या 24 माह, policy अनुसार) में frame व लेंस का allowance देते हैं, और sports goggles प्रायः उसी चक्र के eyeglass benefit में गिने जाते हैं — यानी रोज़ के चश्मे का allowance उसी में ख़र्च हो सकता है — या फिर जेब से भुगतान होता है। Prescription sports goggles सुधारात्मक व सुरक्षात्मक उपकरण होने से सामान्यतः HSA/FSA के पात्र ख़र्च में आते हैं, खाता-प्रबंधक के नियमों के अधीन; prescription व रसीद संभालकर रखें। कैलिफ़ोर्निया में school sports हेतु ASTM F803 अनिवार्य करने वाला कोई एकल राज्य-कानून नहीं है; आवश्यकताएँ प्रायः school व league के उपकरण-नियमों से आती हैं।
 
 *व्यक्तिगत अध्ययन नोट; चिकित्सा सलाह नहीं।*
+
+
+## 补译增量（2026-12-23 07:55轮）
+
+中文引导：本节为存量补译增量，只复述上文已有事实，补齐韩语、越南语、印地语核心摘要，不新增任何事实、不涉及任何药物剂量。上文要点：普通眼镜不是防护用品、镜片与镜框在球类与球拍运动中可能碎裂伤眼，运动护目镜须按所选运动核对 ASTM F803 合规标识、聚碳酸酯镜片为通行材质、系带是功能部件；先有现行有效处方再配镜，交付时复核成品度数与瞳距；费用多走视力计划同一周期的镜框镜片额度或自费，处方运动护目镜通常属 HSA／FSA 合格支出；加州没有单一州法强制校内运动执行 ASTM F803，要求多来自学校与联赛的器材规则。
+
+한국어 (초译待校): 일반 안경은 보호구가 아니어서 공·라켓 스포츠에서 렌즈와 프레임이 깨져 눈을 다치게 할 수 있습니다. 스포츠 고글은 선택한 종목에 대해 ASTM F803 준수 표시를 확인하고, 폴리카보네이트 렌즈가 통용 소재이며, 스트랩은 장식이 아닌 기능 부품입니다. 먼저 현행 유효 처방을 받고, 인도 시 완성 렌즈 도수와 동공거리를 다시 확인하십시오. 비용은 대개 시력 플랜 같은 주기의 프레임·렌즈 한도를 쓰거나 자비이며, 처방 스포츠 고글은 통상 HSA/FSA 적격 지출입니다. 캘리포니아에는 교내 스포츠에 ASTM F803을 강제하는 단일 주법이 없고 요구는 대개 학교와 리그의 장비 규칙에서 옵니다.
+
+Tiếng Việt (初译待校): Kính thường không phải dụng cụ bảo hộ; tròng và gọng có thể vỡ và làm tổn thương mắt trong các môn bóng và vợt. Kính bảo hộ thể thao cần kiểm tra nhãn tuân thủ ASTM F803 cho môn đã chọn, tròng polycarbonate là vật liệu thông dụng, và dây đeo là bộ phận chức năng chứ không phải trang trí. Hãy có đơn kính hiện hành còn hiệu lực trước, và khi nhận kính kiểm lại độ tròng thành phẩm cùng khoảng cách đồng tử. Chi phí thường đi vào hạn mức gọng và tròng cùng chu kỳ của chương trình thị lực hoặc tự trả, và kính bảo hộ thể thao theo đơn thường là chi phí hợp lệ của HSA/FSA. California không có một luật bang duy nhất bắt buộc ASTM F803 cho thể thao học đường; yêu cầu chủ yếu đến từ quy định thiết bị của trường và giải đấu.
+
+हिन्दी (初译待校): साधारण चश्मा सुरक्षा उपकरण नहीं है; गेंद व रैकेट खेलों में लेंस व frame टूटकर आँख को चोट पहुँचा सकते हैं। Sports goggles के लिए चुने हुए खेल हेतु ASTM F803 अनुपालन चिह्न जाँचें, polycarbonate लेंस प्रचलित सामग्री है, और strap सजावट नहीं, कार्यात्मक हिस्सा है। पहले वर्तमान वैध prescription लें, और delivery पर तैयार लेंस की power व pupillary distance पुनः जाँचें। लागत प्रायः vision plan के उसी चक्र के frame व लेंस allowance में जाती है या जेब से जाती है, और prescription sports goggles सामान्यतः HSA/FSA के पात्र खर्च हैं। कैलिफ़ोर्निया में school sports हेतु ASTM F803 अनिवार्य करने वाला कोई एकल राज्य-कानून नहीं है; आवश्यकताएँ प्रायः school व league के उपकरण-नियमों से आती हैं।
