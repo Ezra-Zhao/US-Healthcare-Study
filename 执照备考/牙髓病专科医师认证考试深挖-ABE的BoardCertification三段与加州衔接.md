@@ -92,3 +92,19 @@ American Board of Endodontics (ABE) एंडोडॉन्टिक्स व�
 California में दंत लाइसेंस Business and Professions Code के Dental Practice Act के तहत Dental Board of California द्वारा जारी और विनियमित होता है; Diplomate बनना अपने आप California लाइसेंस नहीं देता। साथ ही, California में स्वयं को विशेषज्ञ बताना Dental Board और विज्ञापन कानून की आवश्यकताओं के अनुरूप होना चाहिए: प्रमाणन को लाइसेंस की तरह, या ऐसा जैसे राज्य ने अलग विशेषज्ञ लाइसेंस जारी किया हो, प्रस्तुत नहीं किया जा सकता। व्यवहार में: पहले California दंत लाइसेंस वैध रखें, और प्रमाणन को विशेषज्ञ स्तर की मान्यता समझें, अभ्यास अधिकार नहीं।
 
 व्यक्तिगत अध्ययन नोट है, चिकित्सा सलाह नहीं है। (初译待校)
+
+## 补译增量（2026-12-23 06:55轮）
+
+中文引导：本节为韩语、越南语、印地语核心摘要，只复述原文已有事实，不新增内容，不涉及药物剂量。
+
+### 한국어（初译待校）
+
+American Board of Endodontics(ABE)는 미국치과의사협회(ADA)가 인정하는 근관치료 전문 인증 위원회이며, 위원회 인증은 면허가 아닙니다. 진료 권한은 주정부가 발급하는 치과 면허에서 나오고, 전문 인증은 그 위에 전문 수련과 판단 수준을 증명하는 자발적 단계입니다. 자격 문턱은 유효한 치과 면허와 치과인증위원회(CODA)가 인정한 근관치료 고급 교육 프로그램 수료이며, 임상 경력만으로는 대체할 수 없습니다. 인증은 필기시험, 본인이 맡은 증례집 심사, 구술시험의 세 단계를 순서대로 통과해야 하고, 전부 통과한 사람이 Diplomate입니다. 캘리포니아에서는 Dental Board of California가 Dental Practice Act에 따라 면허를 발급·관리하며, Diplomate가 되었다고 캘리포니아 면허가 나오지는 않고, 전문의 표방은 위원회와 광고 법규를 따라야 합니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+American Board of Endodontics (ABE) là hội đồng chứng nhận chuyên khoa nội nha được Hiệp hội Nha khoa Hoa Kỳ (ADA) công nhận, và chứng chỉ hội đồng không phải là giấy phép hành nghề. Quyền hành nghề đến từ giấy phép nha sĩ do bang cấp; chứng chỉ chuyên khoa là bằng chứng tự nguyện, bổ sung, về đào tạo và phán đoán chuyên khoa xếp trên giấy phép đó. Cửa điều kiện gồm giấy phép nha sĩ còn hiệu lực và hoàn thành chương trình giáo dục nâng cao về nội nha được Commission on Dental Accreditation (CODA) công nhận; kinh nghiệm lâm sàng đơn thuần không thay thế được. Chứng nhận đi qua ba phần theo trình tự — thi viết, xét hồ sơ các ca do chính thí sinh điều trị, và vấn đáp — và người qua cả ba được gọi là Diplomate. Tại California, Dental Board of California cấp và quản lý giấy phép nha sĩ theo Dental Practice Act; trở thành Diplomate không tự cho giấy phép California, và việc xưng là chuyên khoa phải tuân thủ yêu cầu của hội đồng và pháp luật quảng cáo. (初译待校)
+
+### हिन्दी（初译待校）
+
+American Board of Endodontics (ABE) एंडोडॉन्टिक्स विशेषज्ञता का प्रमाणन बोर्ड है जिसे American Dental Association (ADA) ने मान्यता दी है, और बोर्ड प्रमाणन लाइसेंस नहीं है। अभ्यास का अधिकार राज्य द्वारा जारी दंत लाइसेंस से आता है; विशेषज्ञ प्रमाणन उस लाइसेंस के ऊपर विशेषज्ञ प्रशिक्षण व निर्णय-क्षमता का स्वैच्छिक, अतिरिक्त प्रमाण है। पात्रता के लिए सक्रिय दंत लाइसेंस और Commission on Dental Accreditation (CODA) द्वारा मान्यता प्राप्त स्नातक एंडोडॉन्टिक्स कार्यक्रम का पूरा होना चाहिए; केवल नैदानिक अनुभव उसका स्थान नहीं ले सकता। प्रमाणन तीन चरणों से क्रमशः गुज़रता है — लिखित परीक्षा, उम्मीदवार द्वारा स्वयं संभाले गए मामलों के पोर्टफोलियो की समीक्षा, और मौखिक परीक्षा — और तीनों पास करने वाले Diplomate कहलाते हैं। California में Dental Board of California Dental Practice Act के तहत दंत लाइसेंस जारी व विनियमित करता है; Diplomate बनना California लाइसेंस नहीं देता, और विशेषज्ञ के रूप में स्वयं को प्रस्तुत करना बोर्ड व विज्ञापन-कानून की आवश्यकताओं के अनुरूप होना चाहिए। (初译待校)
