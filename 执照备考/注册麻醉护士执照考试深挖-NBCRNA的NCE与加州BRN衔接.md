@@ -118,3 +118,19 @@ Nguồn: sổ tay thí sinh và tài liệu chương trình CPC của NBCRNA; ti
 
 ### हिन्दी (अनुवाद)
 स्रोत: NBCRNA अभ्यर्थी पुस्तिका और CPC कार्यक्रम सामग्री; Council on Accreditation (COA) मानक (1 जनवरी 2022 को या उसके बाद प्रवेश लेने वालों के लिए डॉक्टरेट आवश्यकता); कैलिफ़ोर्निया Business and Professions Code धारा 2825 व आगे और BRN मार्गदर्शन; 42 CFR 482.52। विवरण प्रत्येक संस्था के वर्तमान संस्करण के अनुसार होंगे। व्यक्तिगत अध्ययन नोट्स हैं, चिकित्सा सलाह नहीं; चिकित्सा आपात स्थिति में 911 पर कॉल करें।
+
+
+---
+
+## 补译增量（2026-12-22 19:55轮）
+
+> 本节为存量补译：以下韩语、越南语、印地语摘要只复述本篇原文已有事实，不新增事实（初译待校）。
+
+### 한국어（初译待校）
+CRNA는 APRN 네 역할(NP, CNS, CNM, CRNA) 중 하나로, 먼저 RN 면허를 취득하고 대학원 수준 프로그램을 마친 뒤 국가 인증을 받는다. 근무 현장은 수술 전후·수술실·분만실·통증 관련 시술로 좁고 위험도가 높아 인증과 재인증의 문턱이 높다. 국가 인증시험 NCE는 컴퓨터 적응형, 문항 수 가변, 제한 시간 3시간이며 NBCRNA가 주관한다. 인증 후에는 CPC의 8년 주기로 유지한다. 분업을 구분해야 한다: NBCRNA는 전국 인증을, 캘리포니아 BRN은 캘리포니아에서의 해당 직함 사용 허가를 담당한다. 본편에는 약물 용량이 없다.
+
+### Tiếng Việt（初译待校）
+CRNA là một trong bốn vai trò APRN (NP, CNS, CNM, CRNA): trước hết có giấy phép RN, hoàn thành chương trình sau đại học, rồi qua chứng nhận quốc gia. Hiện trường làm việc hẹp và rủi ro cao—quanh phẫu thuật, phòng mổ, phòng sinh và thủ thuật liên quan đến đau—nên chứng nhận và tái chứng nhận đều nặng. Kỳ thi quốc gia NCE do NBCRNA quản lý, dạng thích ứng trên máy tính, số câu thay đổi, giới hạn 3 giờ. Sau chứng nhận, duy trì theo chu kỳ CPC 8 năm. Phân biệt: NBCRNA quản lý chứng nhận toàn quốc, còn BRN California quản lý việc hành nghề với danh xưng đó tại California. Bài không ghi liều thuốc.
+
+### हिन्दी（初译待校）
+CRNA चार APRN भूमिकाओं (NP, CNS, CNM, CRNA) में एक है: पहले RN लाइसेंस, फिर स्नातकोत्तर कार्यक्रम, फिर राष्ट्रीय प्रमाणन। कार्यक्षेत्र संकरा व उच्च-जोखिम है—शल्य-पूर्व/पश्चात, ऑपरेशन कक्ष, प्रसव कक्ष व दर्द-संबंधी प्रक्रियाएँ—इसलिए प्रमाणन व पुनःप्रमाणन भारी हैं। राष्ट्रीय परीक्षा NCE NBCRNA आयोजित करता है; यह कंप्यूटर-अनुकूली है, प्रश्न संख्या परिवर्तनीय है और समय सीमा 3 घंटे है। प्रमाणन के बाद CPC के 8-वर्षीय चक्र से रखरखाव होता है। विभाजन स्पष्ट रखें: NBCRNA राष्ट्रीय प्रमाणन देता है, कैलिफ़ोर्निया BRN उस उपाधि से राज्य में अभ्यास की अनुमति देता है। इस लेख में दवा की कोई खुराक नहीं है।
