@@ -45,3 +45,21 @@ La segunda vía es la de preparados magistrales de farmacia, a menudo vendidos c
 ---
 
 *声明 / Disclaimer: 个人学习笔记，不构成医疗建议。This is a personal study note, not medical advice.*
+
+## 补译增量（2026-12-24 10:55轮）
+
+### 中文（引导）
+
+本节为补译增量，只复述本篇原文已有事实，不新增内容：绝经激素产品分两轨——FDA 核准药品走处方药与核准标签轨（《联邦食品、药品和化妆品法》第 503(b) 条），标签外使用是医师的临床判断、厂商不得按标签外用途推广；药房按第 503A 条调配的复方「生物同质」制剂未经 FDA 上市前审查、无核准标签，不得宣称与核准药品等效，503A 药房归州药房委员会监管并守 USP 复方章节、503B 外包设施则由 FDA 直接注册与检查；加州坐标为《商业与职业法典》第 4000 条起药房法、16 C.C.R. 第 1707.2 条药师咨询义务与第 1735 条一带复方规则。全节零剂量。
+
+### 한국어（초역, 교정 대기）
+
+요약하면 폐경 호르몬 제품은 두 경로입니다. FDA 승인 의약품은 처방약이며 승인 설명서를 따르고(연방 식품·의약품·화장품법 제503(b)조), 라벨 외 사용은 임상의의 판단이지만 제조사는 홍보할 수 없습니다. 제503A조에 따라 약국이 조제하는 '생체 동일' 제제는 FDA 시판 전 심사를 거치지 않았고 승인 설명서가 없으며 승인 의약품과 동등하다고 주장할 수 없습니다. 503A 약국은 주 약사위원회 감독과 USP 조제 챕터를 따르고, 503B 아웃소싱 시설은 FDA에 직접 등록·검사됩니다. 캘리포니아 좌표는 사업·직업법전 제4000조 이하 약사법, 16 C.C.R. 제1707.2조 약사 상담 의무, 제1735조 부근 조제 규칙입니다.
+
+### Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính)
+
+Tóm lại, sản phẩm hormone mãn kinh chạy trên hai đường ray. Thuốc được FDA phê duyệt là thuốc kê đơn và đi theo nhãn đã phê duyệt (§ 503(b) của Đạo luật Liên bang về Thực phẩm, Dược phẩm và Mỹ phẩm); dùng ngoài nhãn là phán đoán lâm sàng của bác sĩ, nhưng nhà sản xuất không được quảng bá công dụng ngoài nhãn. Chế phẩm 'bioidentical' do nhà thuốc pha chế theo § 503A không qua thẩm định tiền thị trường của FDA, không có nhãn đã phê duyệt và không được tuyên bố tương đương thuốc đã phê duyệt. Nhà thuốc 503A chịu giám sát của hội đồng dược cấp bang và theo các chương pha chế USP, còn cơ sở gia công 503B đăng ký và chịu thanh tra trực tiếp của FDA. Tọa độ California là Luật Dược từ § 4000 Bộ luật Kinh doanh và Nghề nghiệp, nghĩa vụ tư vấn của dược sĩ tại 16 C.C.R. § 1707.2 và quy tắc pha chế quanh § 1735.
+
+### हिन्दी (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+सारांश: रजोनिवृत्ति हार्मोन उत्पाद दो पटरियों पर चलते हैं। FDA-अनुमोदित दवाएँ पर्चे की दवाएँ हैं और अनुमोदित label का पालन करती हैं (संघीय खाद्य, औषधि व प्रसाधन अधिनियम § 503(b)); off-label उपयोग चिकित्सक का नैदानिक निर्णय है, पर निर्माता उसका प्रचार नहीं कर सकता। § 503A के तहत फार्मेसी द्वारा बनाई गई 'bioidentical' तैयारियाँ FDA पूर्व-बाज़ार समीक्षा से नहीं गुज़रीं, उनका कोई अनुमोदित label नहीं है और उन्हें अनुमोदित दवाओं के समतुल्य नहीं कहा जा सकता। 503A फार्मेसियाँ राज्य फार्मेसी बोर्ड की निगरानी में हैं और USP compounding अध्यायों का पालन करती हैं, जबकि 503B सुविधाएँ सीधे FDA में पंजीकृत व निरीक्षित हैं। कैलिफ़ोर्निया निर्देशांक हैं: Business and Professions Code § 4000 से Pharmacy Law, 16 C.C.R. § 1707.2 का फार्मासिस्ट परामर्श दायित्व और § 1735 के आसपास के compounding नियम।
