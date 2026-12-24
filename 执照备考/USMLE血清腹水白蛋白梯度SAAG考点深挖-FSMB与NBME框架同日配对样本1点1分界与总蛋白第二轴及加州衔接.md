@@ -112,3 +112,18 @@ USMLE FSMB व NBME का संयुक्त कार्यक्रम ह
 出处：USMLE Content Outline（FSMB／NBME，消化系统：腹膜腔疾病之腹水、肝脏疾病之门脉高压）；AASLD Practice Guidance／Guideline on ascites（SAAG 定义与同日样本、≥1.1 g/dL 与约 97% 准确度、总蛋白 2.5 g/dL 第二轴、PMN ≥250 cells/µL 与 SBP、低 SAAG 病因类别与限盐利尿反应对照、新发腹水诊断性穿刺与初始腹水检查项目）；Medical Board of California Examinations 页与 Physician's and Surgeon's License 申请信息（USMLE 全部 Step、Step 3 四次尝试、PTL 的 Step 1 与 2 CK、成绩十年效期、12／24 个月研究生培训学分与 ECFMG 要求）。本篇不含任何药物剂量。
 
 > 声明：本文为个人学习笔记，不构成医疗建议。/ Disclaimer: personal study notes only; not medical advice.
+
+---
+
+## 补译增量（2026-12-23 23:55轮）
+
+中文引导：本节为韩语、越南语、印地语核心摘要补译，只复述本篇原文已有事实，不新增内容、不含任何药物剂量。主轴一句话：先用同日配对样本算 SAAG 定门脉高压方向，再用总蛋白分第二轴，PMN 单独管感染，三把尺不能混用。
+
+### 한국어（初译待校）
+핵심 요약: SAAG는 같은 날 채취한 혈청 알부민에서 복수 알부민을 뺀 값입니다. 1.1 g/dL 이상이면 문맥압 항진을 시사하며 판독 정확도는 약 97%이고, 1.1 미만이면 방향이 복막 자체나 전신성 저알부민 쪽으로 바뀝니다. 높은 SAAG 안에서는 복수 총단백이 두 번째 축입니다. 2.5 g/dL 미만이면 간경화 쪽을, 2.5 이상이면 심장성 복수를 먼저 생각합니다. 복수 PMN이 250개/µL 이상이면 자발성 세균성 복막염(SBP) 가능성이 높아 배양 결과를 기다리지 않고 항균 약물 범주로 전환합니다. 가상 계산: 백혈구 400개/µL에 중성구 70%이면 PMN은 400×70%＝280개/µL로 기준을 넘습니다. 낮은 SAAG의 원인 범주에는 복막 암종증, 결핵성 복막염, 췌장성 복수, 신증후군이 있고, 신증후군을 제외한 낮은 SAAG 복수는 대개 염분 제한과 이뇨제 범주 처치에 반응하지 않습니다. 새로 생긴 복수는 진단적 천자를 하며 초기 검사에는 세포 수와 감별, 총단백, SAAG가 들어갑니다. USMLE은 FSMB와 NBME의 공동 사업이고, 캘리포니아 의사 면허는 Medical Board of California가 발급합니다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: SAAG bằng albumin huyết thanh trừ albumin dịch cổ trướng, hai mẫu lấy cùng ngày. Từ 1,1 g/dL trở lên gợi ý tăng áp lực tĩnh mạch cửa với độ chính xác khoảng 97%; dưới 1,1 thì hướng chuyển sang màng bụng tự thân hoặc hạ albumin toàn thân. Trong nhóm SAAG cao, protein toàn phần của dịch cổ trướng là trục thứ hai: dưới 2,5 g/dL ủng hộ hướng xơ gan, từ 2,5 trở lên phải nghĩ trước đến cổ trướng do tim. PMN dịch cổ trướng từ 250 tế bào/µL trở lên làm khả năng viêm phúc mạc vi khuẩn tự phát (SBP) tăng cao, và chuyển sang loại xử trí kháng khuẩn mà không chờ kết quả cấy. Tính hư cấu: bạch cầu 400 tế bào/µL với 70% bạch cầu trung tính cho PMN bằng 400×70%=280 tế bào/µL, vượt ngưỡng. Các loại nguyên nhân SAAG thấp gồm ung thư di căn màng bụng, viêm phúc mạc do lao, cổ trướng do tụy và hội chứng thận hư; cổ trướng SAAG thấp, trừ hội chứng thận hư, thường không đáp ứng với hạn chế muối và loại thuốc lợi tiểu. Cổ trướng mới xuất hiện cần chọc dò chẩn đoán, và xét nghiệm dịch ban đầu gồm đếm tế bào và công thức, protein toàn phần và SAAG. USMLE là chương trình chung của FSMB và NBME, và giấy phép hành nghề y tại California do Medical Board of California cấp.
+
+### हिन्दी（初译待校）
+मुख्य सार: SAAG उसी दिन लिए गए serum albumin से ascites albumin घटाकर बनता है। 1.1 g/dL या अधिक portal hypertension की ओर संकेत करता है, जिसकी सटीकता लगभग 97% है; 1.1 से कम होने पर दिशा peritoneum स्वयं या systemic निम्न-albumin की ओर मुड़ जाती है। उच्च SAAG के भीतर ascites total protein दूसरी धुरी है: 2.5 g/dL से कम cirrhosis की ओर समर्थन करता है, 2.5 या अधिक पर पहले cardiac ascites सोचना चाहिए। ascites PMN 250 कोशिका/µL या अधिक होने पर spontaneous bacterial peritonitis (SBP) की संभावना अधिक होती है और culture परिणाम की प्रतीक्षा किए बिना antibacterial श्रेणी की ओर बढ़ते हैं। काल्पनिक गणना: श्वेत कोशिका 400 कोशिका/µL और neutrophil 70% हों तो PMN = 400×70% = 280 कोशिका/µL, सीमा से ऊपर। निम्न SAAG के कारण-वर्गों में peritoneal carcinomatosis, tuberculous peritonitis, pancreatic ascites और nephrotic syndrome हैं; nephrotic syndrome को छोड़कर निम्न SAAG ascites आमतौर पर नमक-प्रतिबंध और diuretic श्रेणी पर प्रतिक्रिया नहीं देता। नए ascites में diagnostic paracentesis करना चाहिए और प्रारंभिक जाँच में cell count व differential, total protein और SAAG शामिल हैं। USMLE FSMB और NBME का संयुक्त कार्यक्रम है, और California चिकित्सक लाइसेंस Medical Board of California जारी करता है।
