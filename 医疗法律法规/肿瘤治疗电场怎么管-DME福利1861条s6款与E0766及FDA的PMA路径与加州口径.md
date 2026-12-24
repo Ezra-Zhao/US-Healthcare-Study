@@ -57,3 +57,21 @@ Coverage की पहली परत benefit category है: TTFields उप�
 > 声明：本文为个人学习笔记，不构成医疗建议。具体个案请咨询持牌专业人士。
 
 > Note: Personal study notes only; not medical advice.
+
+---
+
+## 补译增量（2026-12-23 15:55轮）
+
+本节为韩／越／印三语核心摘要补译，只复述上文已有事实，不新增内容（全篇零剂量口径不变）；补后本篇六语齐套口径不变。
+
+### 한국어（初译待校）
+
+핵심 요약: 종양치료전장(TTFields)은 약도 방사선치료도 아니라 기기로 작용하는 치료입니다. 휴대용 전장 발생기가 두피에 붙인 절연 변환기 배열을 통해 종양 부위에 저강도 중주파 교류 전장을 지속적으로 가해 종양세포의 유사분열을 방해합니다. 대표 제품 Optune(Novocure)은 FDA의 가장 엄격한 경로인 시판 전 승인(PMA)을 거쳤습니다. 2011년 화학요법이나 방사선치료 후 재발한 교모세포종(GBM)에 먼저 승인됐고, 2015년에는 새로 진단된 GBM으로, 테모졸로마이드와 병용하는 조건으로 확대됐습니다(본 요약은 원문이 전한 승인 연도와 적응증만 되풀이하며 어떤 약물 용량도 적지 않습니다). 보장 쪽 첫 층은 급여 범주입니다. TTFields 기기는 《사회보장법》 제1861조 (s)(6)항의 내구성 의료장비(DME) 급여에 속합니다. 둘째 층은 총괄 문턱으로, 제1862조 (a)(1)(A)항의 「합리적이고 필요」 기준이 여전히 적용되고, 이 항목에는 전국 보장 결정(NCD)이 없어 구체적인 보장선은 DME 행정 계약자의 지역 보장 결정(LCD)과 정책 문서(현행 정책 문서 A52711과 짝을 이루는 LCD, CMS 보장 데이터베이스 현행본 기준)가 쥐며, 새로 진단된 GBM과 재발 GBM의 보장 조건은 서로 달라 LCD 원문을 항목별로 대조해야 합니다. (초역, 감수 대기)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: Trường điện điều trị khối u (TTFields) không phải thuốc cũng không phải xạ trị, mà là một liệu pháp tác động bằng thiết bị: một máy phát trường điện cầm tay, qua các mảng đầu dò cách điện dán trên da đầu, áp liên tục một trường điện xoay chiều cường độ thấp, tần số trung bình lên vùng khối u để can thiệp vào quá trình phân bào của tế bào khối u. Sản phẩm đại diện Optune (Novocure) đã đi qua con đường nghiêm ngặt nhất của FDA — phê duyệt tiền thị trường (PMA): năm 2011 được phê duyệt trước cho u nguyên bào thần kinh đệm (GBM) tái phát sau hóa trị hoặc xạ trị, và năm 2015 mở rộng sang GBM mới chẩn đoán, dùng kết hợp với temozolomide (bản tóm tắt này chỉ lặp lại các năm phê duyệt và chỉ định mà bài gốc đã nêu, không ghi bất kỳ liều thuốc nào). Tầng đầu tiên phía bảo hiểm là loại phúc lợi: thiết bị TTFields thuộc phúc lợi thiết bị y tế bền (DME) của § 1861(s)(6) Đạo luật An sinh Xã hội. Tầng thứ hai là ngưỡng tổng: chuẩn «hợp lý và cần thiết» của § 1862(a)(1)(A) vẫn áp dụng, và hạng mục này không có quyết định bảo hiểm quốc gia (NCD), nên đường bảo hiểm cụ thể do quyết định bảo hiểm địa phương (LCD) của nhà thầu hành chính DME và bài chính sách đi kèm nắm giữ (bài chính sách hiện hành A52711 cùng LCD cặp theo, theo bản hiện hành trong cơ sở dữ liệu bảo hiểm của CMS), với điều kiện bảo hiểm cho GBM mới chẩn đoán và GBM tái phát không giống nhau và phải đối chiếu từng mục với văn bản LCD. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（初译待校）
+
+मूल सारांश: Tumor Treating Fields (TTFields) न दवा है न विकिरण चिकित्सा, बल्कि उपकरण से काम करने वाली चिकित्सा है: एक पोर्टेबल विद्युत-क्षेत्र जनरेटर, खोपड़ी पर चिपके इंसुलेटेड ट्रांसड्यूसर ऐरे के माध्यम से, ट्यूमर स्थल पर लगातार निम्न-तीव्रता, मध्य-आवृत्ति प्रत्यावर्ती विद्युत क्षेत्र देता है और ट्यूमर कोशिकाओं के समसूत्री विभाजन में हस्तक्षेप करता है। प्रतिनिधि उत्पाद Optune (Novocure) FDA के सबसे कठोर मार्ग — Premarket Approval (PMA) — से गुज़रा: 2011 में पहले कीमोथेरेपी या विकिरण के बाद पुनरावृत्त glioblastoma (GBM) के लिए स्वीकृत हुआ, और 2015 में temozolomide के साथ संयोजन में नव-निदानित GBM तक विस्तारित हुआ (यह सारांश केवल मूल लेख के बताए स्वीकृति वर्ष और संकेत दोहराता है, कोई दवा-खुराक नहीं लिखता)। कवरेज पक्ष की पहली परत लाभ श्रेणी है: TTFields उपकरण Social Security Act § 1861(s)(6) के टिकाऊ चिकित्सा उपकरण (DME) लाभ में आता है। दूसरी परत कुल दहलीज़ है: § 1862(a)(1)(A) का «उचित और आवश्यक» मानक फिर भी लागू होता है, और इस मद के लिए कोई National Coverage Determination (NCD) नहीं है, इसलिए ठोस कवरेज रेखा DME प्रशासनिक ठेकेदार के Local Coverage Determination (LCD) और उसकी नीति लेख के पास है (वर्तमान नीति लेख A52711 व उसका साथी LCD, CMS कवरेज डेटाबेस के वर्तमान संस्करण अनुसार), और नव-निदानित व पुनरावृत्त GBM की कवरेज शर्तें एक जैसी नहीं हैं — LCD मूल पाठ से मद-दर-मद मिलान आवश्यक है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
