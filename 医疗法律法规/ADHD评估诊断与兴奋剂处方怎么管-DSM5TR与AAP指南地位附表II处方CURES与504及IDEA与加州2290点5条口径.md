@@ -1,0 +1,115 @@
+# ADHD 评估诊断与兴奋剂处方怎么管：诊断标准、附表 II 处方与学校评估权一次分清
+
+这篇解决什么问题：ADHD 的诊断到底以什么为准、指南算不算数？为什么兴奋剂类药物不能像普通药一样续配？学校凭什么必须回应家长的评估请求？远程评估平台的诊断和门诊诊断是一回事吗？本篇把规范、处方、学校权利与远程执业四层框架分开讲，只讲框架与类别，不写任何药物剂量。
+
+> 选题实查：2026-12-24 本轮写前以文件名实查常用就医流程与医疗法律法规两板块，ADHD、注意缺陷、多动均零专篇，故按原题写儿童 ADHD。本篇与常用就医流程板块《在美国给孩子做ADHD评估与确诊全流程》成对，法规篇讲规则框架，流程篇讲家庭怎么走完评估。
+
+## 一、诊断标准的规范地位：DSM-5-TR 是诊断语言，AAP 指南是流程框架
+
+### 中文
+
+结论先行：DSM-5-TR 与 AAP 指南不是同一层级的东西，前者定「算不算 ADHD」，后者定「临床上按什么顺序评估与处理」。依据：DSM-5-TR 由美国精神医学学会发布，其 ADHD 条目给出症状、起病年龄（若干症状在 12 岁之前出现）、跨场景（两个或更多场景）与功能受损等诊断要件，是诊断编码与临床沟通的共同语言，但它本身不是联邦法规。AAP 2019 年临床实践指南（适用 4 至 18 岁）则把 DSM 标准落进基层医疗流程：启动评估、多信息源量表、排除其他病因、识别共存状况，并强调慢性病照护模式下的随访。实例：虚构教学场景中，一份只写「量表分数偏高」的记录缺少起病与跨场景核对，在保险审核与学校评估两头都会被要求补齐，因为两边认的都是 DSM 要件是否齐全。易错点：把指南当强制性法规、或把量表当诊断标准，都是层级错位。
+
+### English
+
+Bottom line: DSM-5-TR and the AAP guideline sit at different levels — the first defines what counts as ADHD, the second defines the clinical sequence for evaluating and managing it. Basis: DSM-5-TR, published by the American Psychiatric Association, sets the diagnostic elements for ADHD — symptoms, onset (several symptoms before age 12), presence across two or more settings, and functional impairment — and serves as the shared language for diagnostic coding and clinical communication, but it is not itself a federal regulation. The AAP 2019 clinical practice guideline (ages 4 to 18) turns the DSM criteria into a primary-care process: initiating evaluation, multi-informant rating scales, ruling out other causes, identifying coexisting conditions, and follow-up under a chronic-care model. Fictional teaching example: a record stating only "elevated scale scores," without onset and cross-setting checks, will be sent back for completion by both insurance review and a school evaluation, because both test whether the DSM elements are present. Pitfall: treating a guideline as binding law, or a rating scale as the diagnostic standard, confuses the levels.
+
+### Español (初译待校)
+
+Conclusión primero: el DSM-5-TR y la guía de la AAP no están en el mismo nivel: el primero define qué cuenta como TDAH y la segunda, la secuencia clínica para evaluarlo y tratarlo. Base: el DSM-5-TR, publicado por la Asociación Estadounidense de Psiquiatría, fija los elementos diagnósticos del TDAH — síntomas, inicio (varios síntomas antes de los 12 años), presencia en dos o más contextos y deterioro funcional — y sirve como lenguaje común de codificación y comunicación clínica, pero no es en sí una norma federal. La guía de práctica clínica de la AAP de 2019 (de 4 a 18 años) convierte los criterios del DSM en un proceso de atención primaria: iniciar la evaluación, escalas de múltiples informantes, descartar otras causas, identificar condiciones coexistentes y seguimiento. Ejemplo docente ficticio: un registro que solo dice «puntajes altos en escalas», sin verificar inicio ni contextos, será devuelto tanto por la revisión del seguro como por la evaluación escolar. Error frecuente: tratar la guía como ley obligatoria, o la escala como estándar diagnóstico, confunde los niveles.
+
+### 한국어 (初译待校)
+
+결론 먼저: DSM-5-TR과 AAP 지침은 같은 층위가 아닙니다. 전자는 무엇이 ADHD에 해당하는지를 정하고, 후자는 임상에서 어떤 순서로 평가하고 다룰지를 정합니다. 근거: 미국정신의학회가 발간한 DSM-5-TR은 증상, 발병(여러 증상이 12세 이전에 나타남), 두 곳 이상의 장면, 기능 손상 같은 ADHD 진단 요소를 제시하고 진단 코딩과 임상 소통의 공통 언어 역할을 하지만, 그 자체로 연방 법규는 아닙니다. AAP 2019 임상진료지침(4~18세)은 DSM 기준을 일차의료 절차로 옮깁니다. 평가 시작, 여러 정보원의 평가척도, 다른 원인 배제, 공존 상태 확인, 만성질환 관리 모델에 따른 추적이 그것입니다. 가상 교육 예시: 발병과 장면 대조 없이 «척도 점수가 높다»고만 쓴 기록은 보험 심사와 학교 평가 양쪽에서 보완 요구를 받습니다. 흔한 오류: 지침을 강제 법규로 여기거나 척도를 진단 기준으로 여기는 것은 층위를 혼동하는 일입니다.
+
+### Tiếng Việt (初译待校)
+
+Kết luận trước: DSM-5-TR và hướng dẫn của AAP không ở cùng một tầng — tài liệu đầu định nghĩa điều gì được tính là ADHD, tài liệu sau định trình tự lâm sàng để đánh giá và xử lý. Căn cứ: DSM-5-TR do Hiệp hội Tâm thần Hoa Kỳ công bố, nêu các yếu tố chẩn đoán ADHD — triệu chứng, khởi phát (một số triệu chứng trước 12 tuổi), hiện diện ở hai bối cảnh trở lên và suy giảm chức năng — và là ngôn ngữ chung cho mã hóa chẩn đoán và trao đổi lâm sàng, nhưng tự nó không phải quy định liên bang. Hướng dẫn thực hành lâm sàng năm 2019 của AAP (từ 4 đến 18 tuổi) chuyển tiêu chuẩn DSM thành quy trình chăm sóc ban đầu: khởi động đánh giá, thang điểm từ nhiều nguồn, loại trừ nguyên nhân khác, nhận diện tình trạng đồng mắc và theo dõi theo mô hình chăm sóc bệnh mạn tính. Ví dụ dạy học hư cấu: một hồ sơ chỉ ghi «điểm thang cao», thiếu đối chiếu khởi phát và bối cảnh, sẽ bị cả khâu duyệt bảo hiểm lẫn đánh giá của trường yêu cầu bổ sung. Điểm dễ sai: coi hướng dẫn là luật bắt buộc, hoặc coi thang điểm là tiêu chuẩn chẩn đoán, đều là nhầm tầng.
+
+### हिन्दी (初译待校)
+
+पहले निष्कर्ष: DSM-5-TR और AAP मार्गदर्शन एक ही स्तर पर नहीं हैं — पहला तय करता है कि ADHD क्या गिना जाएगा, दूसरा मूल्यांकन व प्रबंधन का नैदानिक क्रम तय करता है। आधार: अमेरिकी मनोचिकित्सा संघ द्वारा प्रकाशित DSM-5-TR ADHD के निदान-तत्व देता है — लक्षण, प्रारंभ (कई लक्षण 12 वर्ष से पहले), दो या अधिक परिवेशों में उपस्थिति और कार्यात्मक हानि — और निदान-कोडिंग व नैदानिक संवाद की साझा भाषा है, परंतु स्वयं संघीय नियमन नहीं है। AAP का 2019 नैदानिक अभ्यास मार्गदर्शन (4 से 18 वर्ष) DSM मानदंडों को प्राथमिक-देखभाल प्रक्रिया में बदलता है: मूल्यांकन शुरू करना, बहु-सूत्र रेटिंग स्केल, अन्य कारणों का बहिष्करण, सहवर्ती स्थितियों की पहचान और दीर्घकालिक-देखभाल मॉडल में अनुवर्ती। काल्पनिक शिक्षण उदाहरण: केवल «स्केल स्कोर ऊँचा» लिखने वाला अभिलेख, प्रारंभ व परिवेश-मिलान के बिना, बीमा-समीक्षा व विद्यालय-मूल्यांकन दोनों से पूर्ति हेतु लौटेगा। आम भूल: मार्गदर्शन को बाध्यकारी कानून या स्केल को निदान-मानक मानना स्तरों का भ्रम है।
+
+## 二、兴奋剂处方框架：附表 II 决定了不能自动续配
+
+### 中文
+
+结论先行：用于 ADHD 的兴奋剂类药物在联邦层面属受控物质，处方规则明显严于普通处方药，核心特征是没有自动续配这回事。依据：《受控物质法》（Controlled Substances Act）把哌甲酯与安非他明类等兴奋剂列入附表 II（Schedule II，见 21 U.S.C. § 812 的附表框架），附表 II 处方依 21 C.F.R. § 1306.12 不得续配（no refills），继续用药须由处方者重新评估后开具新处方；处方者还须遵守州执照与联邦毒品管制局（DEA）登记要求。本节只写框架，不写任何剂量或用药频次。实例：虚构教学场景中，家长要求药房「照旧自动续配」兴奋剂类药物，药房依法只能请其联系处方者开新处方，这不是药房刁难，而是附表 II 的法定结构。易错点：把普通药的续配习惯套到附表 II 药物上，会在取药环节必然碰壁。
+
+### English
+
+Bottom line: stimulant medications used for ADHD are federally controlled substances, and their prescribing rules are far stricter than for ordinary prescriptions — the core feature is that there are no automatic refills. Basis: the Controlled Substances Act places stimulants such as methylphenidate and the amphetamine class in Schedule II (see the schedule framework at 21 U.S.C. § 812), and under 21 C.F.R. § 1306.12 a Schedule II prescription may not be refilled; continued treatment requires a new prescription after prescriber reassessment, and the prescriber must also hold state licensure and federal Drug Enforcement Administration (DEA) registration. This section states the framework only, with no dosages or dosing frequencies. Fictional teaching example: a parent asks the pharmacy to "just refill as usual" a stimulant, and the pharmacy can only direct the family back to the prescriber for a new prescription — that is not pharmacy obstruction but the statutory structure of Schedule II. Pitfall: applying ordinary refill habits to a Schedule II medication guarantees a dead end at the counter.
+
+### Español (初译待校)
+
+Conclusión primero: los estimulantes usados para el TDAH son sustancias controladas a nivel federal y sus reglas de prescripción son mucho más estrictas que las de los fármacos comunes; el rasgo central es que no existen resurtidos automáticos. Base: la Ley de Sustancias Controladas ubica estimulantes como el metilfenidato y la clase de las anfetaminas en la Lista II (Schedule II, véase el marco de listas en 21 U.S.C. § 812), y según 21 C.F.R. § 1306.12 una receta de Lista II no puede resurtirse; continuar el tratamiento exige una receta nueva tras la reevaluación del prescriptor, quien además debe tener licencia estatal y registro federal ante la DEA. Esta sección solo expone el marco, sin dosis ni frecuencias. Ejemplo docente ficticio: un padre pide a la farmacia «resurtir como siempre» un estimulante y la farmacia solo puede remitirlo al prescriptor por una receta nueva; no es obstrucción, es la estructura legal de la Lista II. Error frecuente: aplicar los hábitos de resurtido ordinario a un fármaco de Lista II garantiza un bloqueo en el mostrador.
+
+### 한국어 (初译待校)
+
+결론 먼저: ADHD에 쓰는 각성제 계열 약물은 연방 차원의 규제물질이며 처방 규칙이 일반 처방약보다 훨씬 엄격합니다. 핵심 특징은 자동 리필이 없다는 점입니다. 근거: 《규제물질법》은 메틸페니데이트와 암페타민 계열 같은 각성제를 Schedule II에 둡니다(21 U.S.C. § 812의 스케줄 체계 참조). 21 C.F.R. § 1306.12에 따라 Schedule II 처방은 리필할 수 없고, 치료를 이어 가려면 처방자가 재평가한 뒤 새 처방을 내야 하며, 처방자는 주 면허와 연방 마약단속국(DEA) 등록도 갖춰야 합니다. 이 절은 체계만 적고 용량이나 복용 횟수는 적지 않습니다. 가상 교육 예시: 부모가 약국에 각성제를 «평소처럼 자동 리필»해 달라고 하지만, 약국은 새 처방을 위해 처방자에게 연락하라고 안내할 수밖에 없습니다. 이는 약국의 거절이 아니라 Schedule II의 법적 구조입니다. 흔한 오류: 일반 약의 리필 습관을 Schedule II 약물에 적용하면 조제 창구에서 반드시 막힙니다.
+
+### Tiếng Việt (初译待校)
+
+Kết luận trước: các thuốc kích thích dùng cho ADHD là chất bị kiểm soát ở cấp liên bang, và quy tắc kê đơn chặt hơn nhiều so với thuốc kê đơn thông thường — đặc điểm cốt lõi là không có tái cấp tự động. Căn cứ: Đạo luật Chất bị Kiểm soát xếp các chất kích thích như methylphenidate và nhóm amphetamine vào Danh mục II (Schedule II, xem khung danh mục tại 21 U.S.C. § 812), và theo 21 C.F.R. § 1306.12, đơn thuốc Danh mục II không được tái cấp; muốn tiếp tục điều trị phải có đơn mới sau khi người kê đơn đánh giá lại, đồng thời người kê đơn phải có giấy phép hành nghề của bang và đăng ký liên bang với Cơ quan Phòng chống Ma túy (DEA). Mục này chỉ nêu khung, không nêu liều lượng hay tần suất dùng thuốc. Ví dụ dạy học hư cấu: phụ huynh yêu cầu nhà thuốc «cứ tái cấp như cũ» một thuốc kích thích, nhà thuốc chỉ có thể hướng gia đình liên hệ người kê đơn để lấy đơn mới — đó không phải gây khó dễ, mà là cấu trúc pháp định của Danh mục II. Điểm dễ sai: áp thói quen tái cấp thông thường cho thuốc Danh mục II chắc chắn sẽ bế tắc tại quầy thuốc.
+
+### हिन्दी (初译待校)
+
+पहले निष्कर्ष: ADHD हेतु प्रयुक्त उत्तेजक दवाएँ संघीय स्तर पर नियंत्रित पदार्थ हैं और उनके पर्चे के नियम सामान्य दवाओं से कहीं कठोर हैं — मूल विशेषता यह है कि स्वतः रीफ़िल नहीं होता। आधार: नियंत्रित पदार्थ अधिनियम मेथिलफ़ेनिडेट व ऐम्फ़ेटामीन वर्ग जैसे उत्तेजकों को अनुसूची II में रखता है (21 U.S.C. § 812 का अनुसूची ढाँचा देखें), और 21 C.F.R. § 1306.12 के तहत अनुसूची II पर्चा रीफ़िल नहीं हो सकता; उपचार जारी रखने हेतु prescriber के पुनर्मूल्यांकन के बाद नया पर्चा चाहिए, और prescriber के पास राज्य लाइसेंस व संघीय DEA पंजीकरण भी होना चाहिए। यह खंड केवल ढाँचा देता है, कोई खुराक या आवृत्ति नहीं। काल्पनिक शिक्षण उदाहरण: माता-पिता फ़ार्मेसी से उत्तेजक «हमेशा की तरह रीफ़िल» करने को कहते हैं, फ़ार्मेसी केवल नए पर्चे हेतु prescriber से संपर्क को कह सकती है — यह अड़चन नहीं, अनुसूची II की वैधानिक संरचना है। आम भूल: सामान्य रीफ़िल की आदत अनुसूची II दवा पर लागू करना काउंटर पर निश्चित गतिरोध है।
+
+## 三、州处方监测与学校权利：CURES 查询义务与 Child Find 是两条独立的线
+
+### 中文
+
+结论先行：处方端的州级监测与学校端的评估义务互不替代，一个管开药安全，一个管教育权利。依据：加州处方监测计划名为 CURES（Controlled Substance Utilization Review and Evaluation System），法律坐标在《健康与安全法典》第 11165 条起；第 11165.4 条确立的查询义务属类别性要求——处方者在开具受控物质处方等法定情形下须先查询患者在 CURES 中的处方史，并对持续治疗的患者按州法定期复查，法定例外情形除外，具体以现行条文为准。学校一侧，IDEA 的 Child Find 义务（34 C.F.R. § 300.111）要求学区主动识别、定位与评估所有可能需要特殊教育的残障儿童；家长可书面请求评估，学区要么经家长同意启动评估，要么以事先书面通知说明拒绝理由；第 504 条轨道则保护学生在普通教育内获得便利的权利。易错点：以为医生确诊就自动产生学校计划、或学校评估能替代临床诊断，都是把两条线并成一条。
+
+### English
+
+Bottom line: state prescription monitoring and school evaluation duties do not substitute for each other — one governs prescribing safety, the other educational rights. Basis: California's prescription monitoring program is CURES (Controlled Substance Utilization Review and Evaluation System), anchored at Health and Safety Code section 11165 et seq.; the consultation duty under section 11165.4 is categorical — prescribers must check a patient's CURES prescription history in the statutory situations, including before prescribing a controlled substance, and must re-check periodically for patients on continuing therapy, subject to statutory exceptions and the current text of the law. On the school side, IDEA's Child Find duty (34 C.F.R. § 300.111) requires districts to identify, locate, and evaluate all children who may need special education; a parent may request an evaluation in writing, and the district must either begin the evaluation with parental consent or explain a refusal through prior written notice, while the Section 504 track protects accommodations within general education. Pitfall: assuming a clinical diagnosis automatically creates a school plan, or that a school evaluation replaces a clinical diagnosis, merges two separate lines.
+
+### Español (初译待校)
+
+Conclusión primero: el monitoreo estatal de recetas y el deber escolar de evaluación no se sustituyen: uno regula la seguridad al recetar y el otro, los derechos educativos. Base: el programa de monitoreo de California es CURES, con anclaje legal en el Código de Salud y Seguridad, sección 11165 y siguientes; el deber de consulta de la sección 11165.4 es categórico: el prescriptor debe revisar el historial en CURES en los supuestos legales, incluido antes de recetar una sustancia controlada, y re-verificar periódicamente en terapias continuadas, con las excepciones legales y según el texto vigente. En la escuela, el deber Child Find de IDEA (34 C.F.R. § 300.111) obliga a los distritos a identificar, localizar y evaluar a todo niño que pueda necesitar educación especial; los padres pueden pedir la evaluación por escrito y el distrito debe iniciarla con su consentimiento o explicar la negativa mediante aviso previo por escrito, mientras la vía 504 protege los ajustes en la educación general. Error frecuente: creer que el diagnóstico clínico crea automáticamente un plan escolar, o que la evaluación escolar sustituye al diagnóstico clínico, fusiona dos líneas distintas.
+
+### 한국어 (初译待校)
+
+결론 먼저: 주의 처방 모니터링과 학교의 평가 의무는 서로를 대신하지 않습니다. 하나는 처방 안전을, 다른 하나는 교육 권리를 다룹니다. 근거: 캘리포니아의 처방 모니터링 프로그램은 CURES이며 법적 좌표는 《건강 및 안전 법전》 제11165조 이하입니다. 제11165.4조의 조회 의무는 범주적 요구로, 처방자는 규제물질 처방 전 등 법정 상황에서 CURES의 환자 처방 이력을 먼저 조회해야 하고, 치료가 이어지는 환자는 주법에 따라 정기적으로 다시 확인해야 하며, 법정 예외가 적용됩니다. 학교 쪽에서는 IDEA의 Child Find 의무(34 C.F.R. § 300.111)가 학구에 특수교육이 필요할 수 있는 모든 장애 아동을 찾아내고 평가하도록 요구합니다. 부모는 서면으로 평가를 요청할 수 있고, 학구는 부모 동의를 받아 평가를 시작하거나 사전 서면 통지로 거절 이유를 설명해야 하며, 504 궤도는 일반교육 안에서의 편의 권리를 보호합니다. 흔한 오류: 의사의 확진이 자동으로 학교 계획을 만든다고 여기거나, 학교 평가가 임상 진단을 대신한다고 여기는 것은 두 선을 하나로 합치는 일입니다.
+
+### Tiếng Việt (初译待校)
+
+Kết luận trước: giám sát kê đơn của bang và nghĩa vụ đánh giá của trường không thay thế nhau — một bên quản an toàn kê đơn, một bên quản quyền giáo dục. Căn cứ: chương trình giám sát kê đơn của California là CURES, có tọa độ pháp lý tại Bộ luật Sức khỏe và An toàn, mục 11165 trở đi; nghĩa vụ tra cứu tại mục 11165.4 mang tính nhóm — người kê đơn phải tra lịch sử kê đơn trên CURES trong các tình huống luật định, gồm trước khi kê chất bị kiểm soát, và phải tra lại định kỳ với người bệnh đang điều trị tiếp diễn, trừ các ngoại lệ luật định và theo văn bản hiện hành. Phía trường học, nghĩa vụ Child Find của IDEA (34 C.F.R. § 300.111) yêu cầu học khu chủ động nhận diện, xác định và đánh giá mọi trẻ có thể cần giáo dục đặc biệt; cha mẹ có thể yêu cầu đánh giá bằng văn bản, và học khu phải hoặc bắt đầu đánh giá với sự đồng ý của cha mẹ, hoặc giải thích việc từ chối bằng thông báo trước bằng văn bản, trong khi đường 504 bảo vệ quyền được điều chỉnh trong giáo dục phổ thông. Điểm dễ sai: cho rằng chẩn đoán lâm sàng tự động sinh ra kế hoạch của trường, hoặc đánh giá của trường thay thế chẩn đoán lâm sàng, là gộp hai đường thành một.
+
+### हिन्दी (初译待校)
+
+पहले निष्कर्ष: राज्य पर्चा-निगरानी और विद्यालय मूल्यांकन-कर्तव्य एक-दूसरे के विकल्प नहीं हैं — एक पर्चा-सुरक्षा देखता है, दूसरा शिक्षा-अधिकार। आधार: कैलिफ़ोर्निया का पर्चा-निगरानी कार्यक्रम CURES है, जिसका कानूनी आधार स्वास्थ्य व सुरक्षा संहिता धारा 11165 से आगे है; धारा 11165.4 का परामर्श-कर्तव्य श्रेणीगत है — prescriber को वैधानिक स्थितियों में, नियंत्रित पदार्थ लिखने से पहले सहित, CURES में रोगी का पर्चा-इतिहास देखना होगा और निरंतर उपचार वाले रोगियों की राज्य-कानून अनुसार आवधिक पुनर्जाँच करनी होगी, वैधानिक अपवादों सहित। विद्यालय पक्ष में, IDEA का Child Find कर्तव्य (34 C.F.R. § 300.111) जिलों से अपेक्षा करता है कि वे विशेष शिक्षा की आवश्यकता वाले सभी बच्चों की पहचान व मूल्यांकन करें; माता-पिता लिखित मूल्यांकन-अनुरोध कर सकते हैं और जिले को या तो सहमति से मूल्यांकन शुरू करना होगा या पूर्व लिखित सूचना से इनकार का कारण बताना होगा, जबकि धारा 504 मार्ग सामान्य शिक्षा में सुविधाओं का अधिकार सुरक्षित करता है। आम भूल: नैदानिक निदान से विद्यालय-योजना स्वतः बनती मानना, या विद्यालय-मूल्यांकन को निदान का विकल्प मानना, दो अलग रेखाओं को एक करना है।
+
+## 四、广告与远程评估的边界：执业标准不因线上而降低
+
+### 中文
+
+结论先行：ADHD 评估搬到线上，诊断标准与执业标准一条都不减，广告承诺同样受约束。依据：加州《商业与职业法典》第 2290.5 条把远程医疗（telehealth）定义为用信息与通信技术连接身处不同地点的患者与医疗提供者，并要求远程医疗中的执业标准与当面诊疗相同、提供服务前取得患者知情同意；这意味着只凭一份简短问卷、跳过多信息源量表与病史核对的「快速确诊」，无论在线下还是线上都不符合 AAP 流程与 DSM 要件。广告一侧，宣称保证确诊、保证开具某类药物等表述，会同时触碰医疗广告的真实性要求与处方者独立临床判断的义务，平台模式不能替代处方者的判断。实例：虚构教学场景中，某平台广告承诺「一次视频即确诊并开药」，家长应核对的不是速度，而是该服务是否完成量表、病史与共存状况评估三件。加州口径：远程提供者须持加州相应执照并遵守第 2290.5 条框架。易错点：把「能线上看」误读成「标准可以低」，是远程 ADHD 服务最常见的误解。
+
+### English
+
+Bottom line: moving an ADHD evaluation online lowers neither the diagnostic criteria nor the standard of practice, and advertising promises are constrained as well. Basis: California Business and Professions Code section 2290.5 defines telehealth as using information and communication technologies to connect a patient and a health care provider at different locations, and requires the same standard of care as in-person care, with the patient's informed consent obtained before services are delivered; a "fast diagnosis" built on a short questionnaire alone, skipping multi-informant scales and history checks, therefore meets neither the AAP process nor the DSM elements, online or off. On advertising, claims guaranteeing a diagnosis or guaranteeing a particular medication collide with truthfulness requirements for health care advertising and with the prescriber's duty of independent clinical judgment, which a platform model cannot replace. Fictional teaching example: an advertisement promises "diagnosis and medication in one video visit," and what a parent should check is not speed but whether the service completes rating scales, history, and coexisting-condition assessment. California note: telehealth providers must hold the applicable California license and follow the section 2290.5 framework. Pitfall: reading "available online" as "lower standard allowed" is the most common misunderstanding of remote ADHD services.
+
+### Español (初译待校)
+
+Conclusión primero: trasladar la evaluación del TDAH a internet no reduce ni los criterios diagnósticos ni el estándar de práctica, y las promesas publicitarias también están limitadas. Base: la sección 2290.5 del Código de Negocios y Profesiones de California define la telesalud como el uso de tecnologías de información y comunicación para conectar a paciente y proveedor en lugares distintos, y exige el mismo estándar de atención que en persona, con consentimiento informado previo del paciente; un «diagnóstico rápido» basado solo en un cuestionario breve, sin escalas de múltiples informantes ni revisión de historia, no cumple ni el proceso de la AAP ni los elementos del DSM, en línea o en persona. En publicidad, prometer un diagnóstico o un fármaco concreto choca con los requisitos de veracidad de la publicidad sanitaria y con el deber de juicio clínico independiente del prescriptor, que un modelo de plataforma no puede sustituir. Ejemplo docente ficticio: ante un anuncio de «diagnóstico y medicamento en una sola videollamada», lo que los padres deben verificar no es la velocidad, sino si el servicio completa escalas, historia y evaluación de condiciones coexistentes. Error frecuente: leer «disponible en línea» como «estándar rebajado permitido» es el malentendido más común.
+
+### 한국어 (初译待校)
+
+결론 먼저: ADHD 평가를 온라인으로 옮겨도 진단 기준과 진료 표준은 하나도 낮아지지 않으며, 광고 약속도 마찬가지로 제약을 받습니다. 근거: 캘리포니아 《사업 및 직업 법전》 제2290.5조는 원격의료(telehealth)를 서로 다른 장소에 있는 환자와 의료 제공자를 정보통신기술로 연결하는 것으로 정의하고, 대면 진료와 같은 진료 표준과 서비스 제공 전 환자의 설명동의(informed consent)를 요구합니다. 따라서 짧은 설문만으로 여러 정보원의 척도와 병력 확인을 건너뛴 «빠른 확진»은 온라인이든 오프라인이든 AAP 절차와 DSM 요소 어느 쪽도 충족하지 못합니다. 광고 쪽에서는 확진이나 특정 약물을 보장한다는 표방이 의료 광고의 진실성 요구와 처방자의 독립적 임상 판단 의무에 부딪히며, 플랫폼 모델이 그 판단을 대신할 수 없습니다. 가상 교육 예시: «한 번의 화상 진료로 진단과 약»이라는 광고 앞에서 부모가 확인할 것은 속도가 아니라 척도·병력·공존 상태 평가 세 가지를 마치는 서비스인지 여부입니다. 흔한 오류: «온라인으로 볼 수 있다»를 «표준이 낮아도 된다»로 읽는 것이 원격 ADHD 서비스의 가장 흔한 오해입니다.
+
+### Tiếng Việt (初译待校)
+
+Kết luận trước: đưa đánh giá ADHD lên trực tuyến không làm giảm tiêu chuẩn chẩn đoán hay chuẩn mực hành nghề, và các hứa hẹn quảng cáo cũng bị ràng buộc tương tự. Căn cứ: mục 2290.5 của Bộ luật Kinh doanh và Nghề nghiệp California định nghĩa telehealth là việc dùng công nghệ thông tin và truyền thông để kết nối người bệnh và nhà cung cấp ở các địa điểm khác nhau, và yêu cầu cùng một chuẩn chăm sóc như khám trực tiếp, cùng sự đồng ý sau khi được thông tin của người bệnh trước khi cung cấp dịch vụ; vì vậy một «chẩn đoán nhanh» chỉ dựa trên bảng hỏi ngắn, bỏ qua thang điểm đa nguồn và đối chiếu bệnh sử, sẽ không đáp ứng quy trình của AAP lẫn các yếu tố của DSM, dù trực tuyến hay trực tiếp. Về quảng cáo, cam kết bảo đảm chẩn đoán hoặc bảo đảm một loại thuốc cụ thể va chạm với yêu cầu trung thực của quảng cáo y tế và nghĩa vụ phán đoán lâm sàng độc lập của người kê đơn, điều mà mô hình nền tảng không thể thay thế. Ví dụ dạy học hư cấu: trước quảng cáo «chẩn đoán và thuốc trong một lần khám video», điều cha mẹ cần kiểm tra không phải tốc độ, mà là dịch vụ có hoàn thành thang điểm, bệnh sử và đánh giá tình trạng đồng mắc hay không. Điểm dễ sai: đọc «xem được trực tuyến» thành «được phép hạ chuẩn» là hiểu lầm phổ biến nhất về dịch vụ ADHD từ xa.
+
+### हिन्दी (初译待校)
+
+पहले निष्कर्ष: ADHD मूल्यांकन को ऑनलाइन ले जाने से न निदान-मानदंड घटते हैं, न अभ्यास-मानक, और विज्ञापन-वादों पर भी उतनी ही रोक है। आधार: कैलिफ़ोर्निया व्यवसाय व पेशा संहिता धारा 2290.5 telehealth को भिन्न स्थानों पर स्थित रोगी व स्वास्थ्य-प्रदाता को सूचना व संचार प्रौद्योगिकी से जोड़ने के रूप में परिभाषित करती है, और प्रत्यक्ष देखभाल जैसा ही देखभाल-मानक तथा सेवा से पहले रोगी की सूचित सहमति माँगती है; अतः केवल छोटी प्रश्नावली पर आधारित, बहु-सूत्र स्केल व इतिहास-मिलान छोड़ने वाला «तेज़ निदान» ऑनलाइन हो या प्रत्यक्ष, न AAP प्रक्रिया पूरी करता है न DSM तत्व। विज्ञापन पक्ष में, निदान या किसी विशेष दवा की गारंटी का दावा स्वास्थ्य-विज्ञापन की सत्यता-अपेक्षाओं और prescriber के स्वतंत्र नैदानिक निर्णय-कर्तव्य से टकराता है, जिसे प्लेटफ़ॉर्म मॉडल नहीं बदल सकता। काल्पनिक शिक्षण उदाहरण: «एक वीडियो-भेंट में निदान व दवा» वाले विज्ञापन पर माता-पिता को गति नहीं, यह जाँचना चाहिए कि सेवा स्केल, इतिहास व सहवर्ती-स्थिति मूल्यांकन तीनों पूरे करती है या नहीं। आम भूल: «ऑनलाइन उपलब्ध» को «मानक घटाया जा सकता है» पढ़ना दूरस्थ ADHD सेवाओं की सबसे आम गलतफ़हमी है।
+
+---
+
+出处：DSM-5-TR（美国精神医学学会，2022，ADHD 诊断要件）；AAP 临床实践指南（Wolraich 等，Pediatrics，2019，4–18 岁）；《受控物质法》附表 II 框架（21 U.S.C. § 812）与 21 C.F.R. § 1306.12（附表 II 不得续配）；加州 CURES（《健康与安全法典》第 11165 条起、第 11165.4 条查询义务）；IDEA Child Find（34 C.F.R. § 300.111）与《康复法》第 504 条；加州《商业与职业法典》第 2290.5 条（远程医疗定义、知情同意与同等执业标准）。本篇不含任何药物剂量；场景均为虚构教学场景。
+
+> 声明：本文为个人学习笔记，不构成医疗建议。/ Disclaimer: personal study notes only; not medical advice.
