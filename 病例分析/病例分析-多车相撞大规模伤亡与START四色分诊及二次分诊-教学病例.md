@@ -58,3 +58,22 @@ Gắn thẻ từng người: A đi được nên xanh lá (minor), nhưng lời 
 
 *声明：本文为个人学习笔记，不构成医疗建议。本病例为完全虚构的教学病例。处置只到类别层，不写药物剂量。*
 *来源框架：START／JumpSTART 公开教学框架；NREMT 考试框架；加州现场执行以事发地 LEMSA 大规模伤亡计划为准（California Health & Safety Code Division 2.5, § 1797 et seq.）。*
+
+
+## 补译增量（2026-12-24 12:55轮）
+
+### 中文引导
+
+本节为韩／越／印三语核心摘要增量，只复述原文已有事实：START 先按能否行走做全局分流，再逐人按呼吸、灌注、精神状态（RPM）判读；呼吸频率高于每分钟 30 次、毛细血管再充盈迟于 2 秒或桡动脉搏动摸不到、不能服从简单指令，分别对应各自的分诊类别；幼儿走 JumpSTART 变通；分诊点只做开放气道与控制大出血等类别层最少干预、挂标签计数，完整处置在分诊之后；到院后还要二次分诊复核。加州现场执行以事发地 LEMSA 大规模伤亡计划为准。本节不写任何药物剂量。
+
+### 한국어（初译待校）
+
+요약: START는 먼저 걸을 수 있는지를 기준으로 전체 분리를 하고, 이어서 사람마다 호흡, 관류, 정신 상태(RPM)를 판독한다. 호흡이 분당 30회를 넘거나, 모세혈관 재충만이 2초를 넘거나 요골 맥박이 만져지지 않거나, 간단한 지시를 따르지 못하면 각각의 분류 범주에 해당한다. 어린이는 JumpSTART 변형을 적용한다. 분류 지점에서는 기도 개방과 대출혈 통제 같은 범주 수준의 최소 처치, 표지 부착과 계수만 하고 완전한 처치는 분류 뒤에 한다. 병원 도착 후에는 이차 분류로 다시 확인한다. 캘리포니아 현장 집행은 해당 지역 LEMSA의 대규모 사상자 계획을 따르며, 본 절은 어떤 약물 용량도 쓰지 않는다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt: START tách toàn cục trước theo khả năng đi lại, rồi đọc theo từng người gồm hô hấp, tưới máu và trạng thái tinh thần (RPM). Thở nhanh hơn 30 lần/phút, thời gian đổ đầy mao mạch quá 2 giây hoặc không bắt được mạch quay, và không làm theo được lệnh đơn giản, mỗi dấu hiệu ứng với một nhóm phân loại riêng; trẻ nhỏ dùng biến thể JumpSTART. Tại điểm phân loại chỉ làm can thiệp tối thiểu theo nhóm như mở đường thở và kiểm soát chảy máu lớn, gắn thẻ và đếm, còn điều trị trọn vẹn diễn ra sau phân loại; đến bệnh viện còn phân loại lần hai để kiểm tra lại. Tại California, thực thi tại hiện trường theo kế hoạch thương vong hàng loạt của LEMSA địa phương, và phần này không ghi liều thuốc nào. (初译待校)
+
+### हिन्दी（初译待校）
+
+सार: START पहले चलने की क्षमता के आधार पर वैश्विक छँटाई करता है, फिर प्रति-व्यक्ति श्वसन, perfusion व मानसिक स्थिति (RPM) पढ़ता है। श्वसन 30/मिनट से अधिक, capillary refill 2 सेकंड से अधिक या radial pulse न मिलना, और सरल आदेश न मान पाना — प्रत्येक अपने triage श्रेणी से जुड़ता है; छोटे बच्चों पर JumpSTART रूप लागू होता है। Triage बिंदु पर केवल श्रेणी-स्तरीय न्यूनतम हस्तक्षेप — वायुमार्ग खोलना, बड़े रक्तस्राव का नियंत्रण, टैग व गिनती — होता है, पूर्ण उपचार triage के बाद; अस्पताल पहुँचने पर द्वितीयक triage से पुनः जाँच होती है। California में 현장 क्रियान्वयन स्थानीय LEMSA की mass-casualty योजना के अनुसार होता है, और इस खंड में कोई दवा-dose नहीं लिखी गई है। (初译待校)

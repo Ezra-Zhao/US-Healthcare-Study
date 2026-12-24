@@ -44,3 +44,22 @@ En el plano federal, USP <797> es una norma, no una ley; los dientes de ejecuci�
 संघीय स्तर पर USP <797> एक मानक है, कानून नहीं; प्रवर्तन के दाँत राज्य स्तर पर हैं। कैलिफ़ोर्निया के तीन इंटरफ़ेस हैं। पहला, लाइसेंस: Business and Professions Code § 4127 और आसपास की धाराएँ कहती हैं कि sterile compounding करने वाली फ़ार्मेसी के पास अलग sterile compounding license होना चाहिए, और कैलिफ़ोर्निया में sterile preparations भेजने वाली अन्य-राज्य फ़ार्मेसी को भी कैलिफ़ोर्निया लाइसेंस चाहिए। दूसरा, नियमन: California Code of Regulations Title 16, § 1751 और आगे की धाराएँ USP <797> को प्रशिक्षण, BUD, पर्यावरण मानकों और रिकॉर्ड पर राज्य नियमों में बदलती हैं, और Board of Pharmacy के निरीक्षण इसी परत का हवाला देते हैं। तीसरा, कर्मी: sterile compounding करने वाले फ़ार्मासिस्टों व तकनीशियनों के क्षमता रिकॉर्ड निरीक्षण पर प्रस्तुत करने योग्य होने चाहिए, और NAPLEX में पूछी जाने वाली «हर छह महीने» आवृत्तियाँ कैलिफ़ोर्निया में गिनने योग्य अनुपालन मदें हैं। परीक्षा सुझाव: यदि प्रश्न पूछे कि रेफ्रिजरेटेड BUD 10 दिन से 30 दिन कैसे बढ़े, तो उत्तर हमेशा स्थितियाँ उन्नत करने की ओर जाता है — sterility testing, श्रेणी 3 निगरानी तीव्रता — कभी दोबारा लेबल लगाने की ओर नहीं; BUD स्थितियों का फलन है, इच्छाओं का नहीं। (初译待校)
 
 声明：个人学习笔记，不构成医疗建议。
+
+
+## 补译增量（2026-12-24 12:55轮）
+
+### 中文引导
+
+本节为韩／越／印三语核心摘要增量，只复述原文已有事实：USP〈797〉修订版 2023 年 11 月 1 日生效后，无菌制剂（CSP）旧的低／中／高风险分级废止，改按制备条件分三类，条件越严、监控越足，换来的超越使用期（BUD）越长；人员资质考核与环境监测的频率随类别收紧。加州层面，《商业与职业法典》第 4127 条一线要求无菌制剂药房另持无菌制剂执照，加州法规汇编第 16 篇第 1751 条系列把 USP 要求落成可执法的州规则；想延长 BUD 只能先升级条件，不能改标签。本节不写任何药物剂量。
+
+### 한국어（初译待校）
+
+요약: 개정 USP <797>이 2023년 11월 1일 발효된 뒤 무균 조제제제(CSP)의 구 저·중·고위험 등급은 폐지되고 조제 조건에 따른 세 범주로 바뀌었다. 조건이 엄격하고 모니터링이 충분할수록 사용기한(BUD)이 길어지며, 인력 역량 평가와 환경 모니터링 빈도도 범주에 따라 조여진다. 캘리포니아에서는 Business and Professions Code 제4127조 일선이 무균 조제 약국에 별도의 무균 조제 면허를 요구하고, California Code of Regulations Title 16 제1751조 시리즈가 USP 요구를 집행 가능한 주 규칙으로 만든다. BUD를 늘리려면 라벨을 바꾸는 것이 아니라 조건을 먼저 올려야 하며, 본 절은 어떤 약물 용량도 쓰지 않는다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt: khi USP <797> sửa đổi có hiệu lực ngày 1 tháng 11 năm 2023, phân cấp rủi ro thấp/trung bình/cao cũ của chế phẩm vô trùng pha chế (CSP) bị bãi bỏ và thay bằng ba loại theo điều kiện pha chế; điều kiện càng nghiêm ngặt và giám sát càng đầy đủ thì hạn dùng (BUD) càng dài, tần suất đánh giá năng lực nhân sự và giám sát môi trường cũng siết theo loại. Tại California, Business and Professions Code § 4127 yêu cầu nhà thuốc pha chế vô trùng phải có giấy phép pha chế vô trùng riêng, và California Code of Regulations Title 16, § 1751 và các điều tiếp theo biến yêu cầu của USP thành quy tắc bang có thể thi hành; muốn kéo dài BUD phải nâng điều kiện trước, không phải đổi nhãn, và phần này không ghi liều thuốc nào. (初译待校)
+
+### हिन्दी（初译待校）
+
+सार: संशोधित USP <797> के 1 नवंबर 2023 से लागू होने के बाद compounded sterile preparations (CSP) की पुरानी low/medium/high-risk श्रेणियाँ समाप्त हो गईं और तैयारी की स्थितियों के अनुसार तीन श्रेणियाँ आ गईं; स्थितियाँ जितनी कठोर और निगरानी जितनी पर्याप्त, beyond-use date (BUD) उतनी लंबी, और कर्मी-क्षमता मूल्यांकन व पर्यावरण निगरानी की आवृत्ति भी श्रेणी के साथ कड़ी होती है। California में Business and Professions Code § 4127 sterile compounding pharmacy से अलग sterile compounding license माँगता है, और California Code of Regulations Title 16, § 1751 श्रृंखला USP आवश्यकताओं को लागू-योग्य राज्य नियम बनाती है; BUD बढ़ाने का रास्ता label बदलना नहीं, पहले स्थितियाँ उन्नत करना है, और इस खंड में कोई दवा-dose नहीं लिखी गई है। (初译待校)
