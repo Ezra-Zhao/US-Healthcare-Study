@@ -111,3 +111,18 @@ Bốn cái bẫy được gỡ theo thứ tự. Một, hoán đổi quần thể
 
 *声明：本文为个人学习笔记，不构成医疗建议。本病例为完全虚构的教学病例，人物与数值均为编排。*
 *来源：Antman EM, et al. JAMA. 2000;284(7):835-842（TIMI 七项、量程与 14 天复合终点事件率）；USMLE 内容框架（FSMB／NBME）；加州执照口径以 Medical Board of California 当年规则为准。本篇不写任何药物剂量。*
+
+---
+
+## 补译增量（2026-12-24 14:55轮）
+
+> 本节为存量补译：以下中文引导与韩／越／印核心摘要只复述本篇原文已有事实，不新增事实，全节不写任何药物剂量。本病例为完全虚构教学病例。
+
+中文引导：本篇原文是一个完全虚构的教学病例——虚构患者林先生，六十八岁男性，确诊非 ST 段抬高型心肌梗死（NSTEMI）后逐项数 TIMI 评分：年龄项、危险因素簇（高血压、糖尿病、高胆固醇血症、家族史共四项命中、凑满至少三项记一分）、心电图 ST 段偏移项、二十四小时内三次心绞痛项、心肌标志物升高项各记一分，既往已知冠状动脉狭窄与过去七天内阿司匹林使用两项记零分，合计一加一加零加一加一加零加一等于五分，与原文标题互校一致；原文还点明量程只有零到七分、把四项危险因素误记成四分会算出超过量程的假总分，以及先确诊后评分的次序。以下三语摘要供韩语、越南语、印地语读者先抓住同一计数主线，细节以正文六语为准。
+
+한국어 핵심 요약（初译待校）：본문은 전부 가상의 교육 증례이다. 가상 환자 린 씨는 68세 남성으로, 비ST분절상승 심근경색(NSTEMI) 진단 후 TIMI 점수를 항목별로 셌다. 연령 항목, 위험인자 묶음(고혈압, 당뇨, 고콜레스테롤혈증, 가족력 네 가지가 해당해 최소 세 가지 기준을 채워 1점), 심전도 ST분절 편위 항목, 24시간 내 세 차례의 협심증 항목, 심근 표지자 상승 항목이 각 1점이고, 알려진 관상동맥 협착과 지난 7일 내 아스피린 사용 두 항목은 0점이라, 합계는 1+1+0+1+1+0+1=5점으로 본문 표제와 서로 맞는다. 본문은 또 범위가 0~7점뿐이라는 점, 위험인자 네 가지를 4점으로 잘못 세면 범위를 넘는 가짜 총점이 나온다는 점, 진단 먼저 점수는 그 다음이라는 순서를 짚는다. (초역, 교정 대기)
+
+Tóm tắt cốt lõi tiếng Việt（初译待校）：Bài gốc là một ca dạy học hoàn toàn hư cấu: bệnh nhân hư cấu ông Lin, 68 tuổi, sau khi được chẩn đoán nhồi máu cơ tim không ST chênh lên (NSTEMI) thì đếm điểm TIMI theo từng mục — mục tuổi, mục cụm yếu tố nguy cơ (tăng huyết áp, đái tháo đường, tăng cholesterol máu và tiền sử gia đình, bốn mục trúng, đạt ngưỡng ít nhất ba nên tính một điểm), mục lệch đoạn ST trên điện tâm đồ, mục ba cơn đau thắt ngực trong 24 giờ và mục dấu ấn tim tăng, mỗi mục một điểm; hai mục hẹp mạch vành đã biết và dùng aspirin trong bảy ngày trước tính không điểm; tổng là 1+1+0+1+1+0+1 = 5 điểm, khớp với tiêu đề bài gốc. Bài gốc cũng nêu thang chỉ từ 0 đến 7 điểm, việc đếm nhầm bốn yếu tố nguy cơ thành bốn điểm sẽ cho tổng giả vượt thang, và thứ tự chẩn đoán trước, chấm điểm sau. (Bản dịch sơ bộ)
+
+हिन्दी मुख्य सार（初译待校）：मूल लेख एक पूर्णतः काल्पनिक शिक्षण मामला है: काल्पनिक रोगी श्री Lin, 68 वर्ष, को non-ST elevation MI (NSTEMI) का निदान होने के बाद TIMI score मद-दर-मद गिना गया — आयु मद, risk-factor cluster (hypertension, diabetes, hypercholesterolemia व family history — चार मदें मिलकर कम-से-कम-तीन की सीमा पूरी कर एक अंक), ECG पर ST-segment deviation मद, 24 घंटों में तीन anginal episodes की मद और cardiac markers बढ़े होने की मद, प्रत्येक एक अंक; ज्ञात coronary stenosis व पिछले सात दिनों में aspirin उपयोग — दो मदें शून्य; कुल 1+1+0+1+1+0+1 = 5 अंक, जो मूल लेख के शीर्षक से मेल खाता है। मूल लेख यह भी बताता है कि परास केवल 0 से 7 है, चार risk factors को चार अंक गिनने से परास से बाहर का झूठा योग बनेगा, और क्रम है पहले निदान, फिर score। (प्रारंभिक अनुवाद)
+

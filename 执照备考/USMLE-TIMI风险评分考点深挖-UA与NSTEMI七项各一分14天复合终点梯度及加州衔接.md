@@ -111,3 +111,18 @@ USMLE को FSMB व NBME संयुक्त रूप से चलात�
 
 *声明：个人学习笔记，不构成医疗建议。*
 *来源：Antman EM, et al. JAMA. 2000;284(7):835-842（评分七项与 14 天复合终点事件率）；USMLE 内容框架（FSMB／NBME）；加州执照口径以 Medical Board of California 当年规则为准。本篇不写任何药物剂量。*
+
+---
+
+## 补译增量（2026-12-24 14:55轮）
+
+> 本节为存量补译：以下中文引导与韩／越／印核心摘要只复述本篇原文已有事实，不新增事实，全节不写任何药物剂量。
+
+中文引导：本篇原文的主线是 UA／NSTEMI 的 TIMI 风险评分——评分源于 Antman 等发表于 JAMA 2000 年、以 TIMI 11B 与 ESSENCE 两项试验数据导出的原始研究，只适用于已确诊的不稳定型心绞痛或非 ST 段抬高型心肌梗死患者，不用于未分化胸痛的排除、也不套用于 STEMI；七个条目各记一分、总分零到七分、无加权，其中危险因素一项须在家族史、高血压、高胆固醇血症、糖尿病与当前吸烟五类中凑满至少三类才记一分，阿司匹林一项只问过去七天内是否用过（原文不写剂量）；评分对应 14 天复合终点的风险梯度，考试归属按原文所载 USMLE 内容框架，加州衔接按原文口径另行成账。以下三语摘要供韩语、越南语、印地语读者先抓住同一主线，细节以正文六语为准。
+
+한국어 핵심 요약（初译待校）：본문은 UA/NSTEMI의 TIMI 위험 점수를 다룬다. 이 점수는 Antman 등이 JAMA 2000년에 발표한, TIMI 11B와 ESSENCE 두 시험 데이터에서 도출한 원본 연구에서 나왔으며, 이미 진단이 확정된 불안정형 협심증 또는 비ST분절상승 심근경색 환자에게만 적용된다. 미분화 흉통의 배제에는 쓰지 않고 STEMI에도 적용하지 않는다. 일곱 항목이 각 1점, 총점 0~7점, 가중치는 없다. 위험인자 항목은 가족력, 고혈압, 고콜레스테롤혈증, 당뇨, 현재 흡연 다섯 가지 중 최소 세 가지가 있어야 1점을 받으며, 아스피린 항목은 지난 7일 내 사용 여부만 묻는다(본문은 용량을 쓰지 않는다). 점수는 14일 복합 종점의 위험 기울기에 대응하고, 시험 귀속은 본문이 제시한 USMLE 틀이며, 캘리포니아 연결은 본문 기준으로 별도 정리한다. (초역, 교정 대기)
+
+Tóm tắt cốt lõi tiếng Việt（初译待校）：Bài gốc trình bày thang điểm nguy cơ TIMI cho UA/NSTEMI: thang điểm xuất phát từ nghiên cứu gốc của Antman và cộng sự đăng trên JAMA năm 2000, xây dựng từ dữ liệu hai thử nghiệm TIMI 11B và ESSENCE, và chỉ áp dụng cho bệnh nhân đã được chẩn đoán đau thắt ngực không ổn định hoặc nhồi máu cơ tim không ST chênh lên. Nó không dùng để loại trừ đau ngực chưa phân biệt và không áp dụng cho STEMI. Bảy mục, mỗi mục một điểm, tổng 0 đến 7, không trọng số; mục yếu tố nguy cơ phải có ít nhất ba trong năm loại — tiền sử gia đình, tăng huyết áp, tăng cholesterol máu, đái tháo đường và hút thuốc hiện tại — mới tính một điểm, và mục aspirin chỉ hỏi có dùng trong bảy ngày trước hay không (bài gốc không ghi liều). Điểm số tương ứng với thang nguy cơ của biến cố gộp 14 ngày;Thuộc khung kỳ thi theo khung nội dung USMLE trong bài gốc, và điểm rơi California ghi riêng theo bài gốc. (Bản dịch sơ bộ)
+
+हिन्दी मुख्य सार（初译待校）：मूल लेख UA/NSTEMI के TIMI risk score को रखता है: यह score Antman व सहकर्मियों के JAMA 2000 में प्रकाशित मूल अध्ययन से आया, जो TIMI 11B व ESSENCE दो trials के आँकड़ों से बना, और केवल पहले से निदानित unstable angina या non-ST elevation MI रोगियों पर लागू होता है। यह अविभेदित chest pain के rule-out के लिए नहीं है और STEMI पर लागू नहीं होता। सात मदें, प्रत्येक एक अंक, कुल 0 से 7, कोई weighting नहीं; risk-factor मद के लिए family history, hypertension, hypercholesterolemia, diabetes व current smoking — इन पाँच में से कम से कम तीन होने पर ही एक अंक मिलता है, और aspirin मद केवल पिछले सात दिनों में उपयोग पूछती है (मूल लेख कोई खुराक नहीं लिखता)। Score 14-दिन composite endpoint की जोखिम-श्रेणी से जुड़ता है; परीक्षा-संदर्भ मूल लेख के USMLE ढाँचे अनुसार है और कैलिफ़ोर्निया बिंदु मूल लेख अनुसार अलग लिखा गया है। (प्रारंभिक अनुवाद)
+
