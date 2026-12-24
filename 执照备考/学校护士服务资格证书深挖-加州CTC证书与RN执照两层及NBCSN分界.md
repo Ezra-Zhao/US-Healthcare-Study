@@ -51,3 +51,21 @@ CTC का स्कूल नर्स प्रमाणपत्र दो �
 ---
 
 > 个人学习笔记，不构成医疗或执业建议。资格要求以加州教师资格委员会（CTC）学校护士服务证书与加州护理局（BRN）现行公布为准。
+
+---
+
+## 补译增量（2026-12-24 08:55轮）
+
+本节为原文核心事实的韩语、越南语、印地语浓缩复述（初译待校），只复述原文已有事实：加州公立学校护士的执业身份分两层——第一层是加州护理局（BRN）核发的现行注册护士（RN）执照，第二层是加州教师资格委员会（CTC）核发的学校护士服务证书；CTC 不设全国统一笔试，审核学历与经批准的学校护士培养项目；初步证书有效期五年，正式证书须在初步期内完成余下条件；NBCSN 的 NCSN 是自愿性全国认证、在加州只是加分项，不能替代 CTC 证书；外州迁入者 RN 执照走 BRN 背书、证书走 CTC 审核，两条线不互相替代。
+
+### 한국어（初译待校）
+
+캘리포니아 공립학교 간호사의 실무 신분은 두 층입니다. 첫째 층은 캘리포니아 간호위원회(BRN)가 발급하는 현행 등록간호사(RN) 면허이고, 둘째 층은 캘리포니아 교사자격위원회(CTC)가 발급하는 학교 간호사 서비스 자격증입니다. CTC는 전국 통일 필기시험을 두지 않고 학력과 승인된 학교 간호사 양성 프로그램을 심사합니다. 예비 자격증은 유효 기간이 5년이며, 정식 자격증은 예비 기간 안에 나머지 조건을 마쳐야 합니다. NBCSN의 NCSN은 자발적 전국 인증으로 캘리포니아에서는 가산점일 뿐 CTC 자격증을 대신하지 못합니다. 타주 전입자는 RN 면허를 BRN 승인(endorsement) 경로로, 자격증은 CTC 심사로 각각 따로 진행하며 서로 대신하지 못합니다.
+
+### Tiếng Việt（初译待校）
+
+Danh tính hành nghề của y tá trường học công lập tại California gồm hai tầng: tầng thứ nhất là giấy phép y tá đã đăng ký (RN) còn hiệu lực do Hội đồng Y tá California (BRN) cấp, tầng thứ hai là chứng chỉ dịch vụ y tá trường học do Ủy ban Chứng nhận Giáo viên California (CTC) cấp. CTC không đặt kỳ thi viết thống nhất toàn quốc mà xét học vấn và chương trình đào tạo y tá trường học được phê duyệt. Chứng chỉ sơ bộ có hiệu lực năm năm, và chứng chỉ chính thức đòi hỏi hoàn thành các điều kiện còn lại trong thời kỳ sơ bộ. Chứng nhận NCSN của NBCSN là chứng nhận toàn quốc tự nguyện, tại California chỉ là điểm cộng và không thay thế được chứng chỉ CTC. Người chuyển từ bang khác tới đi đường công nhận của BRN cho giấy phép RN và đường xét duyệt của CTC cho chứng chỉ — hai đường riêng, không thay thế nhau.
+
+### हिन्दी（初译待校）
+
+California के सार्वजनिक विद्यालयों में स्कूल नर्स की अभ्यास-पहचान दो स्तरों में है: पहला स्तर California नर्सिंग बोर्ड (BRN) द्वारा जारी वर्तमान पंजीकृत नर्स (RN) लाइसेंस है, और दूसरा स्तर California शिक्षक प्रमाणन आयोग (CTC) द्वारा जारी स्कूल नर्स सेवा प्रमाणपत्र है। CTC कोई राष्ट्रीय एकीकृत लिखित परीक्षा नहीं रखता; वह शिक्षा और अनुमोदित स्कूल नर्स तैयारी कार्यक्रम की समीक्षा करता है। प्रारंभिक प्रमाणपत्र पाँच वर्ष वैध होता है, और पूर्ण प्रमाणपत्र के लिए प्रारंभिक अवधि में शेष शर्तें पूरी करनी होती हैं। NBCSN का NCSN एक स्वैच्छिक राष्ट्रीय प्रमाणन है, California में केवल अतिरिक्त अंक है और CTC प्रमाणपत्र का स्थान नहीं ले सकता। दूसरे राज्य से आने वालों के लिए RN लाइसेंस BRN endorsement मार्ग से और प्रमाणपत्र CTC समीक्षा से मिलता है — दो अलग मार्ग, जो एक-दूसरे का विकल्प नहीं हैं।
