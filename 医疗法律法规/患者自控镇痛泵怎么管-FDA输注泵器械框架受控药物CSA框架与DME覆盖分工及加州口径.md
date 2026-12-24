@@ -85,3 +85,21 @@ Không có luật riêng cho PCA; ba tầng chia nhau quản. Thiết bị: bơm
 ### हिन्दी（初译待校）
 
 PCA का कोई एकल कानून नहीं है; तीन स्तर शासन करते हैं। उपकरण: infusion pump 21 C.F.R. § 880.5725 के आसपास FDA के चिकित्सा-उपकरण ढाँचे में है, lockout, सीमाएँ और alarm सुरक्षा डिज़ाइन हैं और parameters prescriber तय करता है। दवा: pump में opioid व अन्य नियंत्रित पदार्थ संघीय CSA और DEA पंजीकरण ढाँचे से बँधे हैं — न साझा करना, न स्वयं refill। भुगतान: Medicare pump, दवा और सेवाओं को DME / external infusion pump और home-infusion ढाँचे में अलग-अलग जाँचती है, DME परिभाषा Social Security Act § 1861(n) में है, और वाणिज्यिक योजनाएँ prior authorization का उपयोग करती हैं। California: home infusion pharmacy Board of Pharmacy से licensed है, prescribing संघीय CSA और Health & Safety Code § 11000 से शुरू राज्य controlled-substances कानून दोनों से बँधी है, CURES जाँच (§ 11165.4 के आसपास) सहित; parameter स्वयं बदलना, बची नियंत्रित दवा रखना, और परिवार का button दबाना — तीनों वर्जित हैं। (初译待校)
+
+---
+
+## 补译增量（2026-12-23 16:55轮）
+
+中文引导：本节为存量补译，只复述原文已有事实，不新增数字、法条或剂量。复述两项：其一，患者自控镇痛（PCA）泵没有单行法，靠三层拼图管理——FDA 管器械层输注泵的安全、联邦《受控物质法》（CSA）与 DEA 管药物层受控物质、Medicare 按 DME 与居家输注框架管给付层，泵的锁定、限量与报警是器械安全设计的一部分且参数由处方者设定；其二，加州层面家属代按按钮（by proxy）破坏自控的安全逻辑，是培训时明示的禁忌，患者也不得自行调整泵参数或留存剩余受控药物。以下韩语、越南语、印地语各作一段核心摘要，均标初译待校。
+
+### 한국어（初译待校）
+
+환자 자가조절 진통(PCA) 펌프에는 단일 법률이 없고 세 층이 나눠 관할합니다: FDA는 기기층 수액 펌프의 안전을, 연방 통제물질법(CSA)과 DEA는 약물층 통제물질을, Medicare는 DME와 가정주입 틀로 지급층을 심사합니다. 펌프의 잠금·한도·알람은 기기 안전 설계의 일부이며 파라미터는 처방자가 정합니다. 캘리포니아에서는 가족이 대신 버튼을 누르는 대리 조작(by proxy)이 자가조절의 안전 논리를 깨뜨려 교육에서 명시적으로 금지되고, 환자 스스로 파라미터를 조정하거나 남은 통제약물을 보관해서도 안 됩니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Bơm giảm đau do bệnh nhân tự kiểm soát (PCA) không có luật riêng; ba tầng chia nhau quản lý: FDA quản tầng thiết bị là sự an toàn của bơm truyền, Đạo luật Chất bị Kiểm soát liên bang (CSA) và DEA quản tầng thuốc là các chất bị kiểm soát, và Medicare xét tầng thanh toán theo khung DME và truyền tại nhà. Khóa, giới hạn và báo động của bơm là một phần của thiết kế an toàn thiết bị, và thông số do người kê đơn đặt. Tại California, người nhà nhấn nút thay (by proxy) phá vỡ logic an toàn của tự kiểm soát và là điều cấm được nêu rõ khi huấn luyện; bệnh nhân cũng không được tự chỉnh thông số bơm hay giữ lại thuốc bị kiểm soát còn thừa. (初译待校)
+
+### हिन्दी（初译待校）
+
+रोगी-नियंत्रित दर्द-निवारक (PCA) pump का कोई एकल कानून नहीं है; तीन स्तर शासन बाँटते हैं: FDA उपकरण स्तर पर infusion pump की सुरक्षा, संघीय Controlled Substances Act (CSA) व DEA दवा स्तर पर नियंत्रित पदार्थ, और Medicare DME व home-infusion ढाँचे में भुगतान स्तर देखता है। Pump के lockout, सीमाएँ और alarm उपकरण सुरक्षा डिज़ाइन का हिस्सा हैं और parameters prescriber तय करता है। California में परिवार का button दबाना (by proxy) self-control की सुरक्षा तर्क को तोड़ता है और प्रशिक्षण में स्पष्ट रूप से वर्जित है; रोगी स्वयं pump parameters भी नहीं बदल सकता और बची नियंत्रित दवा भी नहीं रख सकता। (初译待校)
