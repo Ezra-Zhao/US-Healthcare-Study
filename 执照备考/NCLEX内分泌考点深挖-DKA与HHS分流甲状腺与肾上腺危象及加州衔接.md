@@ -31,3 +31,18 @@
 **हिन्दी（初译待校）**: इसके बाद विपरीत दिशाओं वाले संकटों के दो जोड़े याद करें। Thyroid storm hyperthyroidism का decompensated रूप है: तेज़ बुखार, tachycardia और atrial fibrillation, बेचैनी और delirium — पहले रोगी को ठंडा करें (aspirin-आधारित ज्वरनाशक सोच से बचें; salicylates बंधे हुए thyroid hormone को विस्थापित करते हैं, यह पारंपरिक परीक्षा बिंदु है), fluids दें, आदेशानुसार उपचार करें, और संक्रमण जैसे trigger की खोज करें। Myxedema coma इसका उल्टा दर्पण है: hypothermia, hypoventilation और घटी चेतना के साथ decompensated hypothyroidism; रोगी को गर्म रखें, airway की रक्षा करें, और hormone धीरे व सावधानी से दें। Adrenal पक्ष पर, Addisonian crisis (तीव्र adrenal insufficiency) hypotensive shock, hyponatremia, hyperkalemia और hypoglycemia के साथ आता है, और stress में जो आदेश-जाँच कभी नहीं छूटनी चाहिए वह है stress-dose glucocorticoid; इसके विपरीत pheochromocytoma paroxysmal hypertension, सिरदर्द, धड़कन और पसीना देता है, और सर्जरी से पहले alpha blockade beta blockade से पहले आता है — इस क्रम को उलटने से नुक़सान होता है। California संबंध: NCLEX पास करने के बाद California Board of Registered Nursing (BRN) में RN लाइसेंस के लिए आवेदन करें; California Nurse Licensure Compact (NLC) में भाग नहीं लेता, इसलिए किसी अन्य राज्य का multistate लाइसेंस स्वयं California में अभ्यास का अधिकार नहीं देता, और California की अपनी आवश्यकताओं के साथ endorsement आवश्यक है — इस तथ्य को clinical प्रश्नों से अलग रखें।
 
 > 声明：个人学习笔记，不构成医疗建议。 / Disclaimer: Personal study notes, not medical advice.
+
+---
+
+## 补译增量（2026-12-24 01:55轮）
+
+本节为补译增量，只复述原文已有事实，不新增内容，全节不写任何药物剂量：原文把 DKA 与 HHS 按五格对照分流、护士先手在判读与上报；甲状腺风暴与黏液性水肿昏迷是一对反向危象，肾上腺侧 Addison 危象与嗜铬细胞瘤术前先 alpha 后 beta 的顺序不能颠倒；加州衔接单独收口——通过 NCLEX 后向加州注册护士委员会（BRN）申领 RN 执照，加州不参加护士执照互认协定（NLC），他州多州执照本身不在加州生效，须走加州自己的背书（endorsement）要求。
+
+### 한국어（초译 · 初译待校）
+원문의 핵심을 다시 정리합니다. DKA와 HHS는 다섯 칸 대조로 갈라 읽고 간호사의 첫 수는 판독과 보고입니다. 갑상선폭풍과 점액수종 혼수는 서로 반대 방향의 위기 한 쌍이고, 부신 쪽에서는 Addison 위기와 크롬친화세포종의 수술 전 alpha 차단이 beta 차단보다 먼저라는 순서가 뒤집히면 안 됩니다. 캘리포니아 연결은 따로 닫습니다. NCLEX 합격 후 캘리포니아 간호위원회(BRN)에 RN 면허를 신청하고, 캘리포니아는 간호사 면허 상호인정 협정(NLC)에 참여하지 않으므로 타 주의 다주 면허만으로는 캘리포니아에서 효력이 없으며 캘리포니아 자체의 endorsement 요건을 거쳐야 합니다.
+
+### Tiếng Việt（bản dịch sơ bộ · 初译待校）
+Tóm tắt lại cốt lõi của bài gốc: DKA và HHS được tách theo bảng đối chiếu năm ô, và nước đi đầu tiên của điều dưỡng là đọc kết quả và báo cáo. Cơn bão giáp và hôn mê phù niêm là một cặp khủng hoảng ngược chiều; phía thượng thận, cơn Addison và khối u tủy thượng thận có trình tự không thể đảo ngược — chẹn alpha trước chẹn beta trước phẫu thuật. Phần California khép riêng: sau khi đậu NCLEX, nộp đơn xin giấy phép RN tại Hội đồng Điều dưỡng California (BRN); California không tham gia Nurse Licensure Compact (NLC), nên giấy phép đa bang của bang khác tự nó không có hiệu lực tại California và phải qua yêu cầu endorsement riêng của California.
+
+### हिन्दी（प्रारंभिक अनुवाद · 初译待校）
+मूल पाठ के सार को फिर से रखते हैं: DKA और HHS को पाँच-खानों की तुलना से अलग किया जाता है, और नर्स की पहली चाल पढ़ना और रिपोर्ट करना है। Thyroid storm और myxedema coma विपरीत दिशाओं वाले संकटों की एक जोड़ी हैं; adrenal पक्ष पर Addisonian crisis और pheochromocytoma में शल्य-पूर्व alpha blockade का beta blockade से पहले आना — यह क्रम उलटा नहीं जा सकता। California संबंध अलग से बंद होता है: NCLEX पास करने के बाद California Board of Registered Nursing (BRN) में RN लाइसेंस के लिए आवेदन करें; California Nurse Licensure Compact (NLC) में भाग नहीं लेता, इसलिए किसी अन्य राज्य का multistate लाइसेंस स्वयं California में प्रभावी नहीं होता और California की अपनी endorsement आवश्यकताएँ पूरी करनी होती हैं।
