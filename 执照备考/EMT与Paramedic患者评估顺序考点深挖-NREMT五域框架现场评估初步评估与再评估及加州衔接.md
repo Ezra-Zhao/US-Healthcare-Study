@@ -64,3 +64,18 @@ Sau đánh giá sơ cấp mới đến chi tiết, và thứ tự này cũng đ�
 - 한국어: 개인 학습 노트이며 의료 자문이 아닙니다.（초역 · 初译待校）
 - Tiếng Việt: Ghi chú học tập cá nhân, không phải tư vấn y tế.（Bản dịch sơ bộ · 初译待校）
 - हिन्दी: व्यक्तिगत अध्ययन नोट, चिकित्सा सलाह नहीं।（प्रारंभिक अनुवाद · 初译待校）
+
+
+## 补译增量（2026-12-25 07:55轮）
+
+### 中文
+核心摘要（只复述原文已有事实）：NREMT 现行 EMT 考试分五域（现场规模评估与安全、初步评估、次级评估、患者处置与转运、运营），本文不写权重数字；评估是单向链——现场评估在接触患者前完成（防护、现场安全、MOI／NOI、患者人数、增援），初步评估按总体印象、AVPU、主诉与致命威胁、气道、呼吸、循环推进，创伤致命性外出血时控血提到气道之前（XABC），且必须以优先级与转运决定收口；之后才是 OPQRST 与 SAMPLE 病史、按患者类型二选一的次级评估（快速头到脚 DCAP-BTLS 或聚焦检查）与再评估（不稳定约每五分钟、稳定至少每十五分钟，虚构算例转运三十分钟除以五等于六个节点）；加州衔接为第 22 篇第 100066.02 条 EMT 基本范围、EMSA 定标准与 LEMSA 落地、法源《健康与安全法典》第 1797 条起。原文全程不写任何药物剂量。
+
+### 한국어（初译待校）
+핵심 요약: 현행 NREMT EMT 시험은 다섯 영역(현장 규모 파악과 안전, 일차 평가, 이차 평가, 환자 처치와 이송, 운영)으로 나뉘며 이 노트는 가중치 숫자를 쓰지 않습니다. 평가는 단방향 사슬입니다 — 현장 파악은 환자에게 닿기 전에 끝내고(보호구, 현장 안전, MOI/NOI, 환자 수, 증원), 일차 평가는 전체 인상, AVPU, 주호소와 생명 위협, 기도, 호흡, 순환 순으로 진행되며 외상성 치명적 외부 출혈에서는 출혈 통제가 기도보다 앞섭니다(XABC). 일차 평가는 우선순위와 이송 결정으로 반드시 마무리됩니다. 그 뒤에야 OPQRST와 SAMPLE 병력, 환자 유형에 따라 갈리는 이차 평가(빠른 머리-발끝 DCAP-BTLS 또는 집중 검사), 그리고 재평가(불안정 약 5분마다, 안정 최소 15분마다; 가상 예: 이송 30분 ÷ 5 ＝ 6개 지점)가 옵니다. 캘리포니아 연결점은 규정집 제22편 §100066.02의 EMT 기본 범위, EMSA의 기준 설정과 LEMSA의 현장 집행, 법원인 보건안전법전 §1797 이하입니다. 원문은 약물 용량을 전혀 쓰지 않습니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: Kỳ thi EMT hiện hành của NREMT chia năm miền (khảo sát hiện trường và an toàn, đánh giá sơ cấp, đánh giá thứ cấp, điều trị và vận chuyển bệnh nhân, vận hành) và bài này không ghi con số trọng số. Đánh giá là một chuỗi một chiều — khảo sát hiện trường hoàn tất trước khi chạm vào bệnh nhân (bảo hộ, an toàn hiện trường, MOI/NOI, số bệnh nhân, nguồn lực bổ sung); đánh giá sơ cấp tiến theo ấn tượng chung, AVPU, than phiền chính và đe dọa tính mạng, đường thở, hô hấp, tuần hoàn, trong đó xuất huyết ngoài gây tử vong trong chấn thương được kiểm soát trước đường thở (XABC), và phải kết thúc bằng quyết định ưu tiên và vận chuyển. Sau đó mới đến bệnh sử OPQRST và SAMPLE, đánh giá thứ cấp chọn theo loại bệnh nhân (khám nhanh toàn thân DCAP-BTLS hoặc khám tập trung), và đánh giá lại (không ổn định khoảng mỗi năm phút, ổn định ít nhất mỗi mười lăm phút; ví dụ hư cấu: vận chuyển ba mươi phút chia năm bằng sáu điểm). Điểm nối California: Title 22 § 100066.02 về phạm vi cơ bản của EMT, EMSA đặt chuẩn và LEMSA thực thi, trong khung luật từ Health and Safety Code § 1797. Nguyên văn không ghi bất kỳ liều thuốc nào. (初译待校)
+
+### हिन्दी（初译待校）
+मुख्य सारांश: वर्तमान NREMT EMT परीक्षा पाँच क्षेत्रों में बँटी है (दृश्य आकार-आकलन व सुरक्षा, प्राथमिक मूल्यांकन, द्वितीयक मूल्यांकन, रोगी उपचार व परिवहन, संचालन) और यह नोट भारांक के अंक नहीं लिखता। मूल्यांकन एक-दिशीय शृंखला है — दृश्य-आकलन रोगी को छूने से पहले पूरा होता है (सुरक्षा-उपकरण, दृश्य सुरक्षा, MOI/NOI, रोगियों की संख्या, अतिरिक्त संसाधन); प्राथमिक मूल्यांकन सामान्य प्रभाव, AVPU, मुख्य शिकायत व जीवन-खतरे, वायुमार्ग, श्वसन, परिसंचरण के क्रम से चलता है, जिसमें आघातजन्य घातक बाह्य रक्तस्राव का नियंत्रण वायुमार्ग से पहले आता है (XABC), और इसका समापन प्राथमिकता व परिवहन निर्णय से अनिवार्य है। उसके बाद OPQRST व SAMPLE इतिहास, रोगी-प्रकार अनुसार द्वितीयक मूल्यांकन (तीव्र सिर-से-पाँव DCAP-BTLS या केंद्रित परीक्षा), और पुनर्मूल्यांकन (अस्थिर में लगभग हर पाँच मिनट, स्थिर में कम से कम हर पंद्रह मिनट; काल्पनिक उदाहरण: तीस मिनट परिवहन ÷ पाँच = छह बिंदु) आता है। California कड़ी: Title 22 § 100066.02 का EMT मूल दायरा, EMSA मानक तय करता है और LEMSA लागू करता है, विधिक ढाँचा Health & Safety Code § 1797 से। मूल पाठ में कोई दवा-खुराक नहीं है। (初译待校)
