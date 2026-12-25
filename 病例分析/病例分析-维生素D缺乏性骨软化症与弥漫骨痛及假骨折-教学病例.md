@@ -59,3 +59,19 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (初译待校)
 
 अस्वीकरण: व्यक्तिगत अध्ययन नोट्स; यह कानूनी, कर या चिकित्सा सलाह नहीं है। (初译待校)
+
+## 补译增量（2026-12-24 21:55轮）
+
+本节为存量补译增量，只复述原文已有事实（中文引导＋韩／越／印核心摘要），不新增原文之外的事实，全节零剂量。中文引导：本病例为完全虚构教学病例——五十四岁女性两年弥漫骨痛、近端肌无力与摇摆步态，实验室组合（25-羟维生素 D 明显低下、血磷偏低、ALP 与 PTH 升高）与 Looser 带（假骨折）指向骨软化症而非骨质疏松，DEXA 在两病均可降低、不能单靠它分开；鉴别须与多发性骨髓瘤、原发性甲状旁腺功能亢进（高钙＋高 PTH，方向相反）、FGF23 介导的肿瘤性低磷骨软化与 CKD-MBD 分开；处理原则是先补足维生素 D 与钙的缺口、回头查低磷来源，以 ALP 与 PTH 回落为疗效风向标，矿化缺口未补前不套用骨质疏松的抗吸收药框架。
+
+### 한국어 보완 (초역 · 初译待校)
+
+전적으로 가상의 교육 사례입니다. 54세 여성이 2년간의 전신 골통, 근위부 근력 약화와 오리걸음을 보였고, 검사 조합(25-하이드록시비타민 D 현저히 저하, 인 저하, ALP·PTH 상승)과 Looser 대(가성골절)가 골다공증이 아닌 골연화증을 가리킵니다. DEXA는 두 병 모두에서 낮을 수 있어 그것만으로 가를 수 없습니다. 감별에서는 다발성 골수종, 원발성 부갑상선기능항진증(고칼슘+고PTH로 방향이 반대), FGF23 매개 종양성 저인산 골연화증, CKD-MBD와 나눕니다. 관리 원칙은 비타민 D와 칼슘 결핍을 먼저 채우고 저인산의 원인을 거슬러 찾으며, ALP와 PTH의 하락을 반응의 풍향계로 삼는 것이고, 무기질화 결핍이 교정되기 전에는 골다공증의 항흡수 틀을 적용하지 않습니다. 용량은 쓰지 않았습니다.
+
+### Tiếng Việt bổ sung (bản dịch sơ bộ · 初译待校)
+
+Đây là ca bệnh giảng dạy hoàn toàn hư cấu: phụ nữ 54 tuổi, hai năm đau xương lan tỏa, yếu cơ gốc chi và dáng đi lạch bạch; tổ hợp xét nghiệm (25-hydroxyvitamin D giảm rõ, phosphate thấp, ALP và PTH tăng) cùng vùng Looser (giả gãy) chỉ về nhuyễn xương chứ không phải loãng xương, và DEXA có thể thấp ở cả hai bệnh nên không thể chỉ dựa vào nó để phân biệt. Chẩn đoán phân biệt phải tách khỏi đa u tủy, cường cận giáp nguyên phát (canxi cao kèm PTH cao, chiều ngược lại), nhuyễn xương hạ phosphate qua trung gian FGF23 do khối u, và CKD-MBD. Nguyên tắc xử trí là bù trước thiếu hụt vitamin D và canxi, truy lại nguồn mất phosphate, lấy sự giảm xuống của ALP và PTH làm la bàn đáp ứng, và không áp khung chống hủy xương của loãng xương trước khi thiếu hụt khoáng hóa được sửa. Bài không ghi liều lượng nào.
+
+### हिन्दी पूरक (प्रारंभिक अनुवाद · 初译待校)
+
+यह पूर्णतः काल्पनिक शिक्षण मामला है: 54 वर्षीय महिला, दो वर्षों से व्यापक हड्डी-दर्द, समीपस्थ मांसपेशी कमजोरी और डगमगाती चाल; प्रयोगशाला संयोजन (25-hydroxyvitamin D स्पष्टतः कम, phosphate कम, ALP व PTH बढ़े हुए) और Looser zones (छद्म-फ्रैक्चर) osteoporosis की ओर नहीं, osteomalacia की ओर इशारा करते हैं, और DEXA दोनों रोगों में कम हो सकता है, इसलिए केवल उसी से भेद नहीं होता। विभेदक निदान में multiple myeloma, primary hyperparathyroidism (उच्च calcium के साथ उच्च PTH — विपरीत दिशा), FGF23-मध्यस्थ tumor-induced osteomalacia और CKD-MBD से अलग करना होता है। प्रबंधन सिद्धांत: पहले vitamin D व calcium की कमी पूरी करें, phosphate-हानि का स्रोत पीछे जाकर खोजें, ALP व PTH की गिरावट को प्रतिक्रिया का सूचक मानें, और खनिजीकरण की कमी ठीक होने से पहले osteoporosis का antiresorptive ढाँचा न लगाएँ। कोई खुराक नहीं दी गई है।
