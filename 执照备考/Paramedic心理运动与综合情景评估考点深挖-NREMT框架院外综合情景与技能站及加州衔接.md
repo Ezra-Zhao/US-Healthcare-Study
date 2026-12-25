@@ -48,3 +48,19 @@ La elegibilidad y la licencia de California son una cuenta aparte (fuentes: EMSA
 
 > 声明：本文为个人学习笔记，不构成医疗建议；考试与发照事项以 NREMT、EMSA 与所在县 LEMSA 当期官方文本为准。
 > Note: Personal study notes only; not medical advice.
+
+## 补译增量（2026-12-25 05:55轮）
+
+本节为存量补译增量：以下韩、越、印三语只复述原文已有事实，不新增数字、剂量与处置细节，三语均标初译待校。
+
+### 한국어（初译待校）
+
+원문은 Paramedic 심리운동 시험이 EMT 단계와 달리 개별 기술 스테이션에서 연속된 병원 밖 통합 시나리오로 중심이 이동한다고 정리합니다. 응시자는 모의 출동 안에서 현장·환자 평가, 처치 결정, 팀 의사소통, 이송 인계를 마쳐야 하고, 평가자는 채점표에 따라 항목별로 기록하며, 인식하지 못한 치명적 위협이나 환자에게 해가 되는 처치 순서 역전 같은 중대한 안전 오류는 그 스테이션을 바로 불합격으로 만들 수 있습니다. 원문은 정확한 스테이션 구성과 시간, 채점표는 그 시험 주기의 NREMT 현행 지침을 따르므로 현행 공식 응시자 안내서로만 준비하라고 강조합니다. 준비의 세 줄기는 평가가 처치보다 먼저라는 것, 점수를 받아야 할 단계는 소리 내어 말하기(병력 청취, 약물 확인, 금기 확인), 그리고 시간 감각입니다. 캘리포니아 연계에 대해 원문은 NREMT 등록이 면허 자체가 아니라 자격 요건 중 하나일 뿐이며, Paramedic 면허는 EMSA가 발급하고 승인된 교육 프로그램 이수, 현행 NREMT 등록, Live Scan 신원 조회가 필요하고, 실제 업무는 근무지 LEMSA의 현지 인증과 프로토콜의 적용도 받는다고 적습니다. EMT 인증은 카운티 LEMSA가, Paramedic 면허는 주 EMSA가 발급하므로 세 이정표를 나누어 일정을 짜야 한다고 원문은 마무리합니다.
+
+### Tiếng Việt（初译待校）
+
+Bài gốc trình bày kỳ thi tâm lý vận động cấp Paramedic khác cấp EMT ở chỗ trọng tâm dịch chuyển từ các trạm kỹ năng đơn lẻ sang một tình huống tích hợp liên tục ngoài bệnh viện: trong một ca trực mô phỏng, thí sinh phải hoàn thành đánh giá hiện trường và bệnh nhân, quyết định xử trí, giao tiếp nhóm và bàn giao vận chuyển, giám khảo chấm từng mục theo bảng tiêu chí, và lỗi an toàn nghiêm trọng như không nhận ra mối đe dọa tính mạng hay đảo ngược trình tự xử trí gây hại có thể làm rớt cả trạm. Bài gốc nhấn mạnh cấu trúc trạm, thời lượng và tiêu chí chính xác tuân theo hướng dẫn hiện hành của NREMT cho chu kỳ thi đó, nên chỉ ôn theo sổ tay thí sinh chính thức hiện hành. Ba sợi chỉ ôn tập là: đánh giá trước xử trí; nói thành tiếng mọi bước cần chấm điểm như hỏi bệnh sử, kiểm tra thuốc, xác nhận chống chỉ định; và cảm giác thời gian. Về phần California, bài gốc viết rằng đăng ký NREMT chỉ là một điều kiện để xin giấy phép chứ không phải bản thân giấy phép: giấy phép Paramedic do EMSA cấp, đòi hỏi hoàn thành chương trình đào tạo được phê duyệt, giữ đăng ký NREMT còn hiệu lực và qua kiểm tra lý lịch Live Scan, và hành nghề thực tế còn chịu sự công nhận địa phương cùng phác đồ của LEMSA nơi làm việc. Chứng nhận EMT do LEMSA quận cấp trong khi giấy phép Paramedic do EMSA bang cấp, nên phải lên kế hoạch ba cột mốc riêng.
+
+### हिन्दी（初译待校）
+
+मूल लेख बताता है कि Paramedic psychomotor परीक्षा EMT स्तर से इस बात में भिन्न है कि उसका केंद्र एकल कौशल स्टेशनों से हटकर सतत एकीकृत अस्पताल-बाह्य परिदृश्य की ओर जाता है: एक अनुकरणीय प्रतिक्रिया के भीतर अभ्यर्थी को दृश्य व रोगी मूल्यांकन, उपचार निर्णय, दल संचार और परिवहन सौंपना पूरा करना होता है, परीक्षक रूब्रिक के अनुसार बिंदु-दर-बिंदु अंक देते हैं, और अनदेखा जीवन-ख़तरा या रोगी को हानि पहुँचाने वाला उलटा उपचार क्रम जैसी गंभीर सुरक्षा त्रुटियाँ स्टेशन को सीधे असफल कर सकती हैं। मूल लेख ज़ोर देता है कि स्टेशनों की सटीक संरचना, समय और रूब्रिक उस परीक्षा-चक्र हेतु NREMT के वर्तमान मार्गदर्शन के अनुसार चलते हैं, इसलिए केवल वर्तमान आधिकारिक अभ्यर्थी पुस्तिका से तैयारी करें। तैयारी के तीन सूत्र हैं: उपचार से पहले मूल्यांकन; जिन चरणों पर अंक चाहिए उन्हें बोलकर करना, जैसे इतिहास, दवा-जाँच और निषेध-पुष्टि; और समय-बोध। California जुड़ाव पर मूल लेख कहता है कि NREMT पंजीकरण स्वयं लाइसेंस नहीं, पात्रता का एक घटक है: Paramedic लाइसेंस EMSA जारी करता है, जिसके लिए अनुमोदित प्रशिक्षण कार्यक्रम पूरा करना, वर्तमान NREMT पंजीकरण रखना और Live Scan पृष्ठभूमि जाँच से गुज़रना होता है, और वास्तविक अभ्यास कार्यस्थल LEMSA की स्थानीय मान्यता व प्रोटोकॉल के अधीन भी होता है। EMT प्रमाणन काउंटी LEMSA देती है जबकि Paramedic लाइसेंस राज्य EMSA, इसलिए तीन अलग मील-पत्थर बनाने चाहिए।

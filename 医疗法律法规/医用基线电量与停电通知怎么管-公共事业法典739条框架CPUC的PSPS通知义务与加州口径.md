@@ -33,3 +33,18 @@ Tiếng Việt (初译待校)：Cắt điện an toàn công cộng (PSPS) — c
 
 ---
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
+## 补译增量（2026-12-25 05:55轮）
+
+本节为存量补译增量：以下韩、越、印三语只复述原文已有事实，不新增数字、剂量与处置细节，三语均标初译待校。
+
+### 한국어（初译待校）
+
+원문은 캘리포니아의 베이스라인 물량 제도가 《공공사업법전》 제739조의 틀에 서 있으며, CPUC가 기후대별 베이스라인 물량과 요금 구조를 정한다고 정리합니다. 의료 전문가의 증명으로 전기로 작동하는 의료기기에 의존하거나 자격 있는 의료 필요가 있는 가구는 추가 베이스라인 물량을 최저 구간 요금으로 받고 전력회사의 우선 통지 명단에 오릅니다. 원문은 이 혜택이 요금과 정보의 혜택일 뿐 우선 전력 공급권이 아니며, 의료 베이스라인 고객을 먼저 복구한다는 법적 약속은 없고 복구 순서는 수리 안전과 전력망 위상에 따른다고 분명히 합니다. PSPS에 대해서는 CPUC의 결정과 지침이 단계적 사전 통지, 의료 베이스라인 및 생명유지 기기 사용자에 대한 강화된 통지와 반복 연락 시도, 사후 CPUC 보고를 요구한다고 적습니다. 사용자의 권리는 등록과 연락 정보를 최신으로 유지할 것, 경고를 받으면 기기 등급별 백업·이동 계획을 시작할 것, 통지나 집행에 문제가 있으면 CPUC에 민원을 낼 것 세 지점에 있으며, 의료 베이스라인 신분으로 정전 자체를 막을 수는 없다고 원문은 경계를 긋습니다.
+
+### Tiếng Việt（初译待校）
+
+Bài gốc trình bày hệ thống lượng baseline của California dựa trên khung của Điều 739 Bộ luật Tiện ích Công cộng, và CPUC ấn định lượng baseline theo vùng khí hậu cùng cấu trúc giá. Với chứng nhận của chuyên gia y tế rằng hộ gia đình phụ thuộc vào thiết bị y tế chạy điện hoặc có nhu cầu đủ điều kiện, hộ sẽ nhận thêm lượng baseline ở bậc giá thấp nhất và được đưa vào danh sách thông báo ưu tiên của công ty điện. Bài gốc nói rõ bản chất của lợi ích này là về giá và thông tin, không phải quyền ưu tiên cấp điện: không có cam kết pháp lý nào rằng khách hàng Medical Baseline được khôi phục điện trước, và thứ tự khôi phục tuân theo an toàn sửa chữa cùng cấu trúc lưới điện. Về PSPS, các quyết định và hướng dẫn của CPUC yêu cầu thông báo trước theo từng giai đoạn, thông báo tăng cường và liên lạc nhiều lần với khách hàng Medical Baseline và khách hàng dùng thiết bị duy trì sự sống, và báo cáo sau sự kiện cho CPUC. Quyền của người dùng có ba điểm tựa: giữ đăng ký và thông tin liên lạc luôn cập nhật, khởi động phương án dự phòng và di chuyển theo cấp thiết bị khi có cảnh báo, và khiếu nại lên CPUC nếu thông báo hoặc thực thi có thiếu sót; đồng thời bài gốc cũng vạch rõ tư cách Medical Baseline không thể dùng để ngăn việc cắt điện.
+
+### हिन्दी（初译待校）
+
+मूल लेख बताता है कि कैलिफ़ोर्निया की बेसलाइन-मात्रा प्रणाली Public Utilities Code धारा 739 के ढाँचे पर आधारित है, और CPUC जलवायु क्षेत्र के अनुसार बेसलाइन मात्राएँ और दर संरचना तय करता है। चिकित्सा पेशेवर के प्रमाणन पर कि परिवार बिजली-चालित चिकित्सा उपकरणों पर निर्भर है या उसकी योग्य चिकित्सा आवश्यकताएँ हैं, परिवार को सबसे कम स्तर पर अतिरिक्त बेसलाइन मात्राएँ मिलती हैं और वह कंपनी की प्राथमिकता सूचना सूचियों में आ जाता है। मूल लेख स्पष्ट करता है कि यह लाभ दर और सूचना का है, प्राथमिकता बिजली का अधिकार नहीं: ऐसा कोई वैधानिक वादा नहीं है कि Medical Baseline ग्राहकों की बिजली पहले बहाल होगी, और बहाली का क्रम मरम्मत सुरक्षा और ग्रिड संरचना से तय होता है। PSPS के बारे में मूल लेख कहता है कि CPUC के निर्णय व दिशानिर्देश चरणबद्ध अग्रिम सूचना, Medical Baseline और जीवन-सहायक उपकरण ग्राहकों के लिए बढ़ी हुई सूचना व बार-बार संपर्क प्रयास, और घटना के बाद CPUC को रिपोर्ट माँगते हैं। उपयोगकर्ता के अधिकार तीन बिंदुओं पर हैं: नामांकन व संपर्क जानकारी अद्यतित रखना, चेतावनी पर उपकरण-स्तर अनुसार बैकअप व स्थानांतरण योजना शुरू करना, और सूचना या क्रियान्वयन में कमी लगे तो CPUC में शिकायत करना; साथ ही मूल लेख यह सीमा भी खींचता है कि Medical Baseline स्थिति से कटौती को रोका नहीं जा सकता।
