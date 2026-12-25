@@ -64,3 +64,19 @@ Mạch thứ hai là xử trí chảy máu và đảo ngược: trước hết p
 
 *声明：本文为个人学习笔记，不构成医疗建议。*
 *Disclaimer: Personal study notes only; not medical advice.*
+
+## 补译增量（2026-12-25 06:55轮）
+
+本节为存量补译增量：以下韩、越、印三语只复述原文已有事实，不新增数字、剂量与处置细节，三语均标初译待校。
+
+### 한국어（初译待校）
+
+원문은 NAPLEX(북미 약사 면허 시험, NABP 주관)에서 항응고가 약리학과 환자 안전의 고비중 영역이며, 올바른 약물 선택, 올바른 지표 관찰, 상호작용 인지를 묻는다고 정리합니다. 세 부류의 분업은 이렇습니다. 와파린은 경구이고 작용 발현이 느리며 INR로 관찰하고, 주사용 미분획 헤파린은 작용이 빠르며 aPTT나 항-Xa 활성으로 관찰하며, 저분자 헤파린은 통상 관찰하지 않고, 직접 경구 항응고제(DOAC)는 고정 용량으로 통상 관찰은 없지만 신기능과 CYP3A4/P-gp 상호작용을 확인해야 한다고 원문은 적습니다. 시험 함정으로 원문은 와파린이 비타민 K 섭취와 다수의 CYP2C9 상호작용에 영향을 받는다는 점, 헤파린이 HIT(헤파린 유발 혈소판감소증)를 일으킬 수 있어 혈소판 급감과 새 혈전이 함께 오면 먼저 헤파린을 멈추고 비헤파린 항응고로 바꾼다는 점을 듭니다. 출혈 대응은 등급을 먼저 나누고, 역전 대응표(와파린—비타민 K, 다비가트란—이다루시주맙, Xa 인자 억제제—안덱사넷 알파 또는 PCC 전략, 미분획 헤파린—프로타민)를 원문은 제시합니다. 캘리포니아 연계로 원문은 약사 면허가 캘리포니아 약사회에서 발급되고 NAPLEX 외에 CPJE도 합격해야 한다고 적습니다. (초역·待校)
+
+### Tiếng Việt（初译待校）
+
+Nguyên văn 정리 rằng trong NAPLEX (kỳ thi cấp phép dược sĩ Bắc Mỹ, do NABP chủ trì), chống đông là khu vực trọng số cao của dược lý và an toàn bệnh nhân, thi ở việc chọn đúng thuốc, theo dõi đúng chỉ số và nhận đúng tương tác. Ba nhóm phân công như sau: warfarin dùng đường uống, khởi phát chậm, theo dõi bằng INR; heparin không phân đoạn dạng tiêm tác dụng nhanh, theo dõi bằng aPTT hoặc hoạt tính anti-Xa, còn heparin trọng lượng phân tử thấp thường không theo dõi thường quy; thuốc chống đông đường uống trực tiếp (DOAC) dùng liều cố định, không theo dõi thường quy nhưng phải kiểm tra chức năng thận và tương tác CYP3A4/P-gp. Bẫy thi mà nguyên văn nêu: warfarin chịu ảnh hưởng của lượng vitamin K ăn vào và nhiều tương tác CYP2C9; heparin có thể gây HIT (giảm tiểu cầu do heparin), khi tiểu cầu giảm mạnh kèm huyết khối mới thì dừng heparin trước rồi đổi sang chống đông không phải heparin. Về xử trí xuất huyết, nguyên văn chia cấp trước rồi đối chiếu bảng đảo ngược (warfarin với vitamin K, dabigatran với idarucizumab, thuốc ức chế yếu tố Xa với andexanet alfa hoặc chiến lược PCC, heparin không phân đoạn với protamine). Về California, nguyên văn ghi giấy phép dược sĩ do Hội đồng Dược California cấp và ngoài NAPLEX còn phải đậu CPJE. (bản dịch sơ bộ · 初译待校)
+
+### हिन्दी（初译待校）
+
+मूल पाठ 정리 करता है कि NAPLEX (उत्तर अमेरिकी फार्मासिस्ट लाइसेंस परीक्षा, NABP द्वारा) में थक्कारोधी औषध-विज्ञान व रोगी सुरक्षा का उच्च-भार क्षेत्र है, और परीक्षा सही दवा चुनने, सही सूचक देखने और पारस्परिक क्रियाएँ पहचानने पर होती है। तीन वर्गों का विभाजन मूल पाठ यूँ देता है: वारफारिन मौखिक व धीमी शुरुआत वाली है और INR से निगरानी होती है; इंजेक्शन वाली अनफ्रैक्शनेटेड हेपरिन तेज़ असर करती है और aPTT या anti-Xa सक्रियता से निगरानी होती है, जबकि निम्न-आणविक-भार हेपरिन की नियमित निगरानी सामान्यतः नहीं होती; प्रत्यक्ष मौखिक थक्कारोधी (DOAC) निश्चित खुराक वाले हैं, नियमित निगरानी नहीं, परंतु गुर्दा-कार्य व CYP3A4/P-gp पारस्परिक क्रियाएँ जाँचनी होती हैं। परीक्षा-जाल के रूप में मूल पाठ कहता है कि वारफारिन विटामिन K सेवन व अनेक CYP2C9 क्रियाओं से प्रभावित होती है, और हेपरिन HIT (हेपरिन-प्रेरित प्लेटलेट-ह्रास) कर सकती है — प्लेटलेट तीव्र गिरावट व नए थक्के पर पहले हेपरिन रोककर गैर-हेपरिन थक्कारोधी पर जाएँ। रक्तस्राव प्रबंधन में मूल पाठ पहले श्रेणी तय करता है और उलटाव-जोड़ियों की तालिका देता है (वारफारिन—विटामिन K; dabigatran—idarucizumab; फैक्टर Xa अवरोधक—andexanet alfa या PCC रणनीति; अनफ्रैक्शनेटेड हेपरिन—protamine)। कैलिफ़ोर्निया निर्देशांक में मूल पाठ लिखता है कि फार्मासिस्ट लाइसेंस कैलिफ़ोर्निया राज्य फार्मेसी बोर्ड देता है और NAPLEX के अलावा CPJE भी उत्तीर्ण करना होता है। (प्रारंभिक अनुवाद · 初译待校)
