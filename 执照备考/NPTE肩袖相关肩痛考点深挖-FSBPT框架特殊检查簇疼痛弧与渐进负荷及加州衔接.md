@@ -112,3 +112,19 @@ La primera línea es educación más ejercicio de carga progresiva, no reposo co
 出处：FSBPT, NPTE-PT Test Content Outline, effective January 2024（肌肉骨骼系统 44–54／180 题）；JOSPT 2025 rotator cuff related shoulder pain clinical practice guideline 方向（统称、钙化性肌腱病分开、教育与渐进负荷核心）；肩部特殊检查荟萃分析合并估计（Hawkins-Kennedy、Neer、疼痛弧的敏感度与特异度）；Physical Therapy Board of California, Examination Information 页（NPTE-PT 225 题 5 小时、CAL-JAM 50 题与 96 小时、FSBPT 承办与收费、BreEZe 申请）与 California Business and Professions Code §§ 2600 et seq.。本篇不含任何药物剂量。
 
 > 声明：本文为个人学习笔记，不构成医疗建议。/ Disclaimer: personal study notes only; not medical advice.
+
+## 补译增量（2026-12-25 21:55轮）
+
+本节为存量补译增量，只复述上文已有事实，不新增原文之外的数字与判断，全节零药物剂量。
+
+### 한국어（初译待校）
+
+핵심 요약: 현행 우산 용어는 회전근개 관련 어깨 통증이며 영상으로 확인된 석회성 건병증은 분리한다. FSBPT NPTE-PT 개요(2024년 1월 시행)에서 근골격계는 채점 180문항 중 44–54문항으로 가장 크고, 중간값 49문항은 약 27.2%에 해당한다. 특수 검사는 단항이 아니라 검사 묶음과 사후 확률로 읽는다. Hawkins-Kennedy는 민감도 약 79%·특이도 약 59%, Neer는 약 72%·약 60%, 통증호는 약 53%·약 76%이다. 홍반 신호 분류가 먼저이며, 일선 개입 범주는 교육과 점진적 부하 운동이다. SPADI는 통증과 기능장애를 각각 백분율로 바꿔 평균낸다. 캘리포니아 면허는 PTBC가 발급하고 NPTE-PT, CAL-JAM, BreEZe 신청과 지문 배경 심사가 모두 필요하며, 시험 합격만으로 면허가 되지 않는다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: thuật ngữ bao quát hiện hành là đau vai liên quan đến chóp xoay, và bệnh gân vôi hóa được xác nhận bằng hình ảnh được tách riêng. Trong đề cương NPTE-PT của FSBPT hiệu lực từ tháng 1 năm 2024, hệ cơ xương khớp chiếm 44–54 trong 180 câu tính điểm, lớn nhất; điểm giữa 49 câu tương đương khoảng 27,2%. Các test đặc biệt được đọc theo cụm test và xác suất sau test, không theo một test đơn lẻ: Hawkins-Kennedy độ nhạy khoảng 79%, độ đặc hiệu khoảng 59%; Neer khoảng 72% và khoảng 60%; cung đau khoảng 53% và khoảng 76%. Phân luồng dấu hiệu đỏ đi trước, và can thiệp tuyến đầu là giáo dục cùng bài tập tải tiến triển. SPADI chuyển đau và hạn chế chức năng thành phần trăm rồi lấy trung bình. Giấy phép California do PTBC cấp, cần NPTE-PT, CAL-JAM, hồ sơ BreEZe và kiểm tra lý lịch bằng vân tay; đỗ kỳ thi không đồng nghĩa đã có giấy phép. (初译待校)
+
+### हिन्दी（初译待校）
+
+मुख्य सार: वर्तमान छतरी-पद रोटेटर कफ़ से संबंधित कंधा-दर्द है, और इमेजिंग से पुष्ट कैल्सिफ़िक टेंडिनोपैथी अलग रखी जाती है। जनवरी 2024 से प्रभावी FSBPT NPTE-PT रूपरेखा में मस्कुलोस्केलेटल प्रणाली 180 अंकित प्रश्नों में से 44–54 के साथ सबसे बड़ी है; मध्यमान 49 प्रश्न लगभग 27.2% बनता है। विशेष परीक्षण अकेले नहीं, परीक्षण-समूह और उत्तर-संभाव्यता से पढ़े जाते हैं: Hawkins-Kennedy संवेदनशीलता लगभग 79%, विशिष्टता लगभग 59%; Neer लगभग 72% व लगभग 60%; दर्द-चाप लगभग 53% व लगभग 76%। लाल-झंडा छँटाई पहले आती है, और प्रथम-पंक्ति हस्तक्षेप शिक्षा व क्रमिक भार व्यायाम है। SPADI दर्द व कार्य-अक्षमता को प्रतिशत में बदलकर औसत लेता है। कैलिफ़ोर्निया लाइसेंस PTBC देता है; NPTE-PT, CAL-JAM, BreEZe आवेदन और फ़िंगरप्रिंट पृष्ठभूमि-जाँच सभी चाहिए — परीक्षा पास करना लाइसेंस नहीं है। (初译待校)
