@@ -46,3 +46,19 @@ Xử trí được nhớ như **khung phân loại**, không ghi liều. **Trụ
 
 *个人学习笔记，不构成医疗建议。*
 *Personal study notes only; not medical advice.*
+
+## 补译增量（2026-12-25 18:55轮）
+
+中文引导：本节只复述原文已有事实，供韩语、越南语、印地语读者抓核心：虚构病例为 58 岁男性、2 型糖尿病 15 年，eGFR 38 落 G3b、尿 ACR 850 落 A3，合记 G3bA3，尿沉渣安静并合并糖尿病视网膜病变，支持糖尿病肾病这一临床诊断；处置只记四根支柱类别，ADA 框架下 2 型糖尿病确诊即年度筛查、1 型约 5 年后开始。本节不写任何药物剂量。
+
+### 한국어 핵심 요약（初译待校）
+
+가상 사례는 58세 남성, 제2형 당뇨 15년이며 eGFR 38은 G3b, 요 ACR 850은 A3에 해당해 G3bA3로 적는다. 요침사가 조용하고 당뇨망막병증이 동반되어 당뇨병 신장병이라는 임상 진단을 지지하며, 신장 생검은 비전형적인 경우에만 한다. 처치는 용량 없이 네 기둥의 범주로만 적고, ADA 틀에서 선별은 제2형 당뇨에서는 진단 시부터, 제1형에서는 약 5년 후부터 매년 한다. 추적은 한 점이 아니라 eGFR 기울기를 읽는다. (初译待校)
+
+### Tiếng Việt tóm tắt cốt lõi（初译待校）
+
+Trường hợp hư cấu: nam 58 tuổi, đái tháo đường type 2 đã 15 năm, eGFR 38 thuộc G3b và ACR nước tiểu 850 thuộc A3, ghi là G3bA3. Cặn nước tiểu yên lặng kèm bệnh võng mạc đái tháo đường ủng hộ chẩn đoán lâm sàng bệnh thận đái tháo đường, sinh thiết chỉ dành cho biểu hiện không điển hình. Xử trí chỉ ghi theo bốn trụ cột phân loại, không ghi liều; theo khung ADA, sàng lọc hằng năm bắt đầu ngay khi chẩn đoán ở type 2 và sau khoảng năm năm ở type 1. Theo dõi đọc độ dốc eGFR chứ không đọc điểm đơn lẻ. (初译待校)
+
+### हिन्दी मुख्य सार（初译待校）
+
+काल्पनिक मामला: 58 वर्षीय पुरुष, 15 वर्षों से type 2 मधुमेह, eGFR 38 = G3b और मूत्र ACR 850 = A3, संयुक्त रूप से G3bA3। शांत मूत्र अवसाद व साथ में मधुमेहजनित रेटिनोपैथी मधुमेहजनित वृक्क रोग के नैदानिक निदान का समर्थन करते हैं; बायोप्सी असामान्य प्रस्तुतियों के लिए है। प्रबंधन केवल चार स्तंभों की श्रेणियों में है, खुराक बिना; ADA ढाँचे में वार्षिक जाँच type 2 में निदान से और type 1 में लगभग पाँच वर्ष बाद शुरू होती है। अनुवर्ती eGFR की ढलान पढ़ता है। (初译待校)

@@ -112,3 +112,19 @@ USMLE FSMB व NBME का संयुक्त कार्यक्रम ह
 出处：Sterling RK, et al. Development of a simple noninvasive index to predict significant fibrosis in patients with HIV/HCV coinfection. Hepatology. 2006;43(6):1317-1325（FIB-4 公式与 1.45／3.25 原始分界）；Rinella ME, et al. AASLD Practice Guidance on the clinical assessment and management of nonalcoholic fatty liver disease. Hepatology. 2023;77(5):1797-1835（MASLD 路径 1.3／2.67 分界、65 岁低档线 2.0、35 岁以下可靠性边界、复评间隔与 VCTE／ELF 第二步评估）；USMLE Content Outline（FSMB／NBME，消化系统肝脏疾病）；Medical Board of California Examinations 页与 Physician's and Surgeon's License 申请信息（USMLE 全部 Step、Step 3 四次尝试、PTL 的 Step 1 与 2 CK、成绩十年效期、12／24 个月研究生培训学分与 ECFMG 要求）。本篇不含任何药物剂量。
 
 > 声明：本文为个人学习笔记，不构成医疗建议。/ Disclaimer: personal study notes only; not medical advice.
+
+## 补译增量（2026-12-25 18:55轮）
+
+中文引导：本节只复述原文已有事实，供韩语、越南语、印地语读者抓核心：FIB-4 公式为（年龄×AST）÷（血小板×√ALT），Sterling 等 2006 年发表于《Hepatology》；MASLD 路径分界为 1.3 与 2.67，65 岁及以上低档线改为 2.0，原始 HIV／丙型肝炎共感染人群分界为 1.45 与 3.25；虚构算例 50 岁、AST 40、ALT 36、血小板 200 得约 1.67。本节不写任何药物剂量。
+
+### 한국어 핵심 요약（初译待校）
+
+FIB-4 = (나이 × AST) ÷ (혈소판 × √ALT)이며 Sterling 등이 2006년 Hepatology에 발표했다. MASLD 경로의 역치는 1.3과 2.67이고, 65세 이상에서는 저위험선이 2.0으로 바뀌며, 원래 HIV·C형간염 동시감염 코호트의 역치는 1.45와 3.25이다. 가상 산례로 50세, AST 40, ALT 36, 혈소판 200이면 약 1.67이다. 불확정 구간은 음성이 아니며 고위험 구간도 생검 확정은 아니다. (初译待校)
+
+### Tiếng Việt tóm tắt cốt lõi（初译待校）
+
+FIB-4 = (tuổi × AST) ÷ (tiểu cầu × √ALT), do Sterling và cộng sự công bố trên Hepatology năm 2006. Ngưỡng của lộ trình MASLD là 1,3 và 2,67; từ 65 tuổi ngưỡng thấp đổi thành 2,0; ngưỡng gốc ở đoàn hệ đồng nhiễm HIV/viêm gan C là 1,45 và 3,25. Ví dụ hư cấu: 50 tuổi, AST 40, ALT 36, tiểu cầu 200 cho kết quả khoảng 1,67. Dải không xác định không phải kết quả âm tính, dải cao cũng không phải chẩn đoán bằng sinh thiết. (初译待校)
+
+### हिन्दी मुख्य सार（初译待校）
+
+FIB-4 = (age × AST) ÷ (platelets × √ALT), Sterling व साथियों द्वारा 2006 में Hepatology में प्रकाशित। MASLD pathway के thresholds 1.3 व 2.67 हैं; 65 वर्ष व अधिक में low सीमा 2.0 हो जाती है; मूल HIV/hepatitis C coinfection cohort के thresholds 1.45 व 3.25 थे। काल्पनिक उदाहरण: age 50, AST 40, ALT 36, platelets 200 पर परिणाम लगभग 1.67। indeterminate श्रेणी negative नहीं है और high श्रेणी biopsy निदान नहीं है। (初译待校)
