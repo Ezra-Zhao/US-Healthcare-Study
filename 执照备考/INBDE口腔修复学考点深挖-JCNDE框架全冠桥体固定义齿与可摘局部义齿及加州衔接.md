@@ -51,3 +51,24 @@ RPD आधार: Kennedy वर्गीकरण (वर्ग I द्वि�
 ---
 
 *个人学习笔记，不构成法律/税务/医疗建议。Personal study notes only; not legal, tax, or medical advice.*
+
+
+---
+
+## 补译增量（2026-12-26 00:55轮）
+
+中文引导：本节为韩／越／印三语核心摘要增量，只复述原文已有事实——INBDE 修复学先判支持方式再定设计：全冠预备聚合度每侧约 6 度为经典教学值、就位道唯一、边缘随材料而异；临床牙冠过短靠辅助固位沟、延长术或正畸牵引，不靠多加粘接剂；卫生桥体不接触牙槽嵴、只用于后牙非美学区；固定桥基牙评估用 Ante 法则与冠根比（理想 1:2、经典最低约 1:1）；桩核只用于根管治疗后且固位不足的牙，桩不增强牙根；可摘局部义齿用 Kennedy 四分类加 Applegate 规则，直接固位体与间接固位体分工、游离端靠间接固位体抗翘动；加州一端，INBDE 通过之外，Dental Board of California 另要求被认可的临床考试（如 ADEX）或住院医／证书路径、加州法律与伦理考试与指纹背景审查，外国毕业生另需 CODA 认可的高阶站立（advanced standing）项目毕业。本增量不写任何具体给药数字。
+
+### 한국어（初译待校）
+
+핵심 요약: INBDE 보철학은 먼저 지지 방식을 판정하고 그다음 설계를 정합니다. 크라운 삭제의 테이퍼는 측벽당 약 6도가 고전적 교육값이고, 삽입로는 하나이며, 변연은 재료에 따라 달라집니다. 임상 치관이 짧으면 시멘트를 더하는 것이 아니라 보조 유지구, 치관연장술, 교정적 정출을 씁니다. 위생 폰틱은 치조제에 닿지 않고 비심미 구치부에만 씁니다. 고정성 브리지 지대치 평가는 Ante 법칙과 치관-치근 비(이상 1:2, 고전적 최소 약 1:1)를 씁니다. 포스트 앤 코어는 근관치료 후 유지가 부족한 치아에만 쓰며 포스트는 치근을 강화하지 않습니다. 가철성 국소의치는 Kennedy 네 분류와 Applegate 규칙을 쓰고, 직접 유지장치와 간접 유지장치가 분담하며 유리단은 간접 유지장치로 들림을 막습니다. 캘리포니아에서는 INBDE 합격 외에도 Dental Board of California가 승인된 임상시험 또는 레지던시·포트폴리오 경로, 캘리포니아 법·윤리 시험, 지문 배경심사를 추가로 요구하고, 외국 졸업자는 CODA 인증 advanced standing 과정 졸업이 추가로 필요합니다. (초역, 교정 대기)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: phục hình trong INBDE trước hết phân loại nâng đỡ rồi mới chốt thiết kế. Độ thuôn khi sửa soạn mão khoảng 6 độ mỗi phía là giá trị dạy học cổ điển, đường lắp duy nhất, và bờ theo vật liệu. Mão lâm sàng ngắn cần rãnh phụ, kéo dài thân răng hoặc kéo răng chỉnh nha, không phải thêm xi măng. Nhịp vệ sinh không chạm sống hàm và chỉ dùng ở vùng sau không thẩm mỹ. Đánh giá trụ cầu cố định dùng định luật Ante và tỷ lệ thân-chân (lý tưởng 1:2, tối thiểu cổ điển khoảng 1:1). Chốt và cùi chỉ cho răng đã điều trị tủy thiếu lưu giữ, và chốt không làm chân răng chắc hơn. Hàm giả tháo lắp từng phần dùng phân loại Kennedy bốn loại cộng quy tắc Applegate; bộ phận giữ trực tiếp và gián tiếp phân công nhau, đầu tự do chống nhấc nhờ bộ phận giữ gián tiếp. Ở California, ngoài đậu INBDE, Hội đồng Nha khoa California còn yêu cầu kỳ thi lâm sàng được chấp thuận hoặc đường cư trú/hồ sơ, kỳ thi luật và đạo đức California và kiểm tra lý lịch vân tay; sinh viên quốc tế còn cần tốt nghiệp chương trình advanced standing được CODA công nhận. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（初译待校）
+
+मुख्य सारांश: INBDE prosthodontics में पहले सहारा वर्गीकृत होता है, फिर डिज़ाइन तय होता है। क्राउन तैयारी का taper प्रति पक्ष लगभग 6 डिग्री शास्त्रीय शिक्षण मान है, प्रवेश पथ एकल है, और मार्जिन सामग्री के अनुसार बदलता है। छोटी clinical crown में अधिक cement नहीं, बल्कि सहायक खाँचे, crown lengthening या orthodontic extrusion चाहिए। Sanitary pontic रिज को नहीं छूता और केवल गैर-सौंदर्य पश्च क्षेत्र में प्रयुक्त होता है। स्थिर ब्रिज के अवलंबन मूल्यांकन में Ante नियम व crown-root अनुपात (आदर्श 1:2, शास्त्रीय न्यूनतम लगभग 1:1) प्रयुक्त होते हैं। Post and core केवल एंडोडॉन्टिक उपचारित, धारण-हीन दाँतों के लिए है, और post जड़ को मज़बूत नहीं करता। Removable partial denture में Kennedy के चार वर्ग व Applegate नियम लगते हैं; प्रत्यक्ष व अप्रत्यक्ष धारक कार्य बाँटते हैं, और दूरस्थ-विस्तार में उठाव अप्रत्यक्ष धारक रोकता है। California में INBDE उत्तीर्ण करने के अलावा Dental Board of California अनुमोदित clinical परीक्षा या residency/portfolio मार्ग, California कानून-व-नैतिकता परीक्षा और फ़िंगरप्रिंट पृष्ठभूमि मंज़ूरी भी माँगता है; अंतरराष्ट्रीय स्नातकों को CODA-मान्यता प्राप्त advanced standing कार्यक्रम की स्नातकता भी चाहिए। (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
+
+> 个人学习笔记，不构成医疗建议。Personal study notes only; not medical advice.
