@@ -57,3 +57,19 @@ Sau phân tầng là hai cửa. Cửa D-dimer chỉ mở cho xác suất tiền 
 ---
 
 *声明：本文为个人学习笔记，不构成医疗建议。This article is personal study notes and does not constitute medical advice.*
+
+## 补译增量（2026-12-29 01:55轮）
+
+本节为存量补译增量，只复述原文已有事实：PANCE 考肺栓塞重顺序不重背图——先用 Wells 分层，PERC 只用于低概率人群的免查门，八条须全满足；高概率不查 D-dimer 直接影像，年龄校正阈值源自 ADJUST-PE 研究；加州 PA 执照要求通过 PANCE 并取得 NCCPA 认证，执业规则另按加州《医师助理实践法》第 3500 条起走。
+
+### 한국어（초译待校）
+
+요약: PANCE의 폐색전증은 영상 암기가 아니라 순서가 핵심입니다. 먼저 Wells로 층화하고, PERC는 저확률군에서만 쓰며 여덟 조건이 모두 충족돼야 합니다. 고확률군은 D-dimer를 건너뛰고 바로 영상으로 가며, 연령 보정 임계값은 ADJUST-PE 연구에서 왔습니다. 캘리포니아 PA 면허는 PANCE 합격과 NCCPA 인증을 요구하고, 집업 규칙은 별도로 《사업·직업법전》 제3500조 이하를 따릅니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt: Trong PANCE, thuyên tắc phổi được thi theo trình tự chứ không phải nhớ hình ảnh: trước hết phân tầng bằng thang Wells, PERC chỉ dùng cho nhóm xác suất thấp và phải đủ cả tám tiêu chí. Nhóm xác suất cao bỏ qua D-dimer và đi thẳng tới hình ảnh; ngưỡng hiệu chỉnh theo tuổi bắt nguồn từ nghiên cứu ADJUST-PE. Giấy phép PA của California yêu cầu đậu PANCE và có chứng nhận NCCPA, còn quy tắc hành nghề đi theo Physician Assistant Practice Act từ Điều 3500 trở đi.
+
+### हिन्दी（初译待校）
+
+सारांश: PANCE में फुफ्फुसीय अंतःशल्यता छवि-स्मृति से नहीं, क्रम से पूछी जाती है — पहले Wells से स्तरीकरण, PERC केवल निम्न-संभावना समूह में और आठों मानदंड पूरे होने पर ही। उच्च-संभावना समूह D-dimer छोड़कर सीधे इमेजिंग जाता है; आयु-समायोजित सीमा ADJUST-PE अध्ययन से आई है। कैलिफ़ोर्निया PA लाइसेंस के लिए PANCE उत्तीर्ण व NCCPA प्रमाणन आवश्यक है, जबकि व्यवहार-नियम अलग से Physician Assistant Practice Act की धारा 3500 से आगे चलते हैं।
