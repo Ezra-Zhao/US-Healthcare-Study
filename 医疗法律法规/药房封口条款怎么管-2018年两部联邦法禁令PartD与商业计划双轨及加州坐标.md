@@ -58,3 +58,19 @@ Khi bàn về điều khoản bịt miệng, cần phân biệt ba cơ chế kh�
 
 *个人学习笔记，不构成医疗建议。*
 *Personal study notes only; not medical advice.*
+
+## 补译增量（2026-12-29 08:55轮）
+
+中文引导：本节为存量补译，只复述原文已有事实，不新增事实、不复述任何具体剂量数值。核心要点：封口条款禁止药师披露更低的现金价；2018 年两部联邦法分别覆盖商业计划与 Medicare Part D 及 Medicare Advantage 计划；封口条款管信息披露，差价定价管价格形成，回扣式收回管资金流向，三者法律工具不同；禁令只解决能不能说，不直接规定价格；加州以 AB 315 建立 PBM 登记与披露规制、由 DMHC 执行，细节以 DMHC 公开材料为准。
+
+### 한국어（初译待校）
+
+개그 조항은 약사가 더 낮은 현금 가격을 알리는 것을 막는 계약 조항이며, 2018년 두 연방법은 상업 플랜과 Medicare Part D 및 Medicare Advantage 플랜을 각각 다루었습니다. 개그 조항은 정보 공개, 차액 가격은 가격 형성, 클로백은 자금 흐름의 문제로 법적 도구가 서로 다릅니다. 금지 규정은 말할 수 있는지를 풀 뿐 가격 자체를 정하지 않으며, 캘리포니아는 AB 315로 PBM 등록 및 공개 규제를 두고 DMHC가 집행합니다.
+
+### Tiếng Việt（初译待校）
+
+Điều khoản bịt miệng là điều khoản hợp đồng cấm dược sĩ tiết lộ giá tiền mặt thấp hơn; hai luật liên bang năm 2018 lần lượt bao phủ chương trình thương mại và Medicare Part D cùng Medicare Advantage. Điều khoản bịt miệng thuộc về tiết lộ thông tin, định giá chênh lệch thuộc về hình thành giá, thu hồi chênh lệch thuộc về dòng tiền, và công cụ pháp lý cho mỗi cơ chế là khác nhau. Lệnh cấm chỉ giải quyết việc có được nói hay không, không trực tiếp quy định giá; California dùng AB 315 để lập quy chế đăng ký và công bố đối với PBM, do DMHC thực thi.
+
+### हिन्दी（初译待校）
+
+गैग क्लॉज़ वह अनुबंध प्रावधान है जो फ़ार्मासिस्ट को कम नकद कीमत बताने से रोकता था; 2018 के दो संघीय कानून क्रमशः वाणिज्यिक योजनाओं और Medicare Part D तथा Medicare Advantage योजनाओं को कवर करते हैं। गैग क्लॉज़ सूचना प्रकटीकरण से, स्प्रेड प्राइसिंग कीमत निर्माण से और क्लॉबैक धन प्रवाह से जुड़ा है, और प्रत्येक के कानूनी साधन अलग हैं। प्रतिबंध केवल बोलने की अनुमति का प्रश्न सुलझाता है, कीमत स्वयं तय नहीं करता; California में AB 315 ने PBM पंजीकरण और प्रकटीकरण नियमन बनाया, जिसे DMHC लागू करता है।
