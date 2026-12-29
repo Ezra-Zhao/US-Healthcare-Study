@@ -55,3 +55,17 @@ NCLEX असल में क्रियाओं का क्रम परख
 ---
 
 > 声明：个人学习笔记，不构成医疗建议。/ Disclaimer: Personal study notes only; not medical advice.
+
+
+## 补译增量（2026-12-28 18:55轮）
+
+中文引导：本节为存量补译，只复述原文已有事实，核心摘要以韩语、越南语、印地语补足。原文要点：NCLEX 新生儿低血糖先记「谁要筛」——四组高危常规筛查：糖尿病母亲婴儿（IDM）、大于胎龄儿（LGA）、小于胎龄儿（SGA）、晚期早产儿；机制链是母体高血糖经胎盘→胎儿高胰岛素→出生后供应骤断→血糖快速下滑，并连带巨大儿与肩难产、呼吸窘迫、低钙低镁、红细胞增多、高胆红素与肥厚型心肌病（常考「选全部适用」）；阈值口径分两家：AAP 2011 临床报告走操作性阈值＋按小时龄分段＋先喂养复测，PES 口径目标更高、偏向持续性低血糖病因线，两家数字不混用；加州衔接为注册护士执照由 Board of Registered Nursing（BRN）监管。本篇不写任何药物剂量。
+
+### 한국어（初译待校）
+핵심 요약: NCLEX 신생아 저혈당은 먼저 「누구를 검사하는가」를 외웁니다. 정기 선별 대상 고위험군은 네 집단, 즉 당뇨병 산모의 아기(IDM), 재태연령 대비 큰 아기(LGA), 재태연령 대비 작은 아기(SGA), 후기 조산아입니다. 기전 사슬은 모체 고혈당의 태반 통과→태아 고인슐린→출생 후 공급 중단→혈당의 빠른 하락이며, 거대아와 어깨 난산, 호흡 곤란, 저칼슘·저마그네슘, 적혈구 증가, 고빌리루빈, 비대형 심근병증까지 한 묶음으로 따라와 「해당하는 것 모두 선택」 문항으로 자주 나옵니다. 문턱 기준은 두 집으로 나뉩니다. AAP 2011 임상 보고는 운영 문턱＋시간 연령별 구간＋수유 후 재측정의 실무 노선이고, PES 기준은 유지 목표가 더 높고 지속성 저혈당의 원인 노선에 기웁니다. 두 집의 숫자를 섞어 쓰지 마십시오. 캘리포니아 연결점: 등록간호사 면허는 Board of Registered Nursing(BRN)이 감독합니다. 이 글에는 약물 용량을 쓰지 않습니다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: hạ đường huyết sơ sinh trong NCLEX trước hết phải nhớ «ai được sàng lọc» — bốn nhóm nguy cơ cao được sàng lọc thường quy: con của mẹ đái tháo đường (IDM), lớn so với tuổi thai (LGA), nhỏ so với tuổi thai (SGA) và trẻ sinh non muộn. Chuỗi cơ chế: tăng đường huyết của mẹ qua nhau thai → thai nhi tăng insulin → sau sinh nguồn cung cắt đột ngột → đường huyết tụt nhanh, kéo theo thai to và kẹt vai, suy hô hấp, hạ canxi và hạ magiê, đa hồng cầu, tăng bilirubin và bệnh cơ tim phì đại — thường ra dạng câu hỏi «chọn tất cả đáp án đúng». Ngưỡng có hai nhà: Báo cáo lâm sàng AAP 2011 đi theo ngưỡng vận hành, phân đoạn theo giờ tuổi, cho bú rồi đo lại; khung PES đặt mục tiêu duy trì cao hơn và thiên về tuyến nguyên nhân của hạ đường huyết kéo dài — không trộn số của hai nhà. Điểm nối California: giấy phép điều dưỡng đăng ký do Board of Registered Nursing (BRN) quản lý. Bài này không ghi liều thuốc nào.
+
+### हिन्दी（初译待校）
+मुख्य सार: NCLEX नवजात अल्पग्लूकोज़ता में पहले «किसकी जाँच होती है» याद करें — चार उच्च-जोखिम समूह नियमित जाँच पाते हैं: मधुमेह-माता के शिशु (IDM), गर्भावधि-आयु से बड़े (LGA), गर्भावधि-आयु से छोटे (SGA), और देर के अपरिपक्व (late preterm) शिशु। तंत्र-शृंखला है: मातृ अतिग्लूकोज़ता अपरा पार करके → भ्रूणीय अतिइंसुलिनता → जन्म के बाद आपूर्ति का अचानक रुकना → ग्लूकोज़ का तीव्र गिरना, और साथ जुड़े हैं macrosomia व shoulder dystocia, श्वसन संकट, अल्पकैल्शियमता व अल्पमैग्नीशियमता, बहुलोहितकोशिकता, अतिबिलिरुबिनता और hypertrophic cardiomyopathy — अक्सर «select all that apply» प्रश्नों में। सीमा-मानक दो घरों में बँटे हैं: AAP 2011 clinical report परिचालन-सीमाएँ, घंटा-आयु अनुसार खंड और पहले भोजन फिर पुनःमाप का व्यावहारिक मार्ग लेता है; PES ढाँचा उच्च रखरखाव-लक्ष्य रखता है और निरंतर अल्पग्लूकोज़ता की कारण-रेखा की ओर झुकता है — दोनों घरों के अंक न मिलाएँ। California जोड़: पंजीकृत नर्स लाइसेंस Board of Registered Nursing (BRN) के अधीन है। इस लेख में कोई खुराक नहीं है।
