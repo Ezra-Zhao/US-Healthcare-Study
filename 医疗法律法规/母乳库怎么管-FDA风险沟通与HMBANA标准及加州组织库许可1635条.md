@@ -59,3 +59,21 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (初译待校)
 
 अस्वीकरण: व्यक्तिगत अध्ययन नोट्स; यह कानूनी, कर या चिकित्सा सलाह नहीं है। (初译待校)
+
+## 补译增量（2026-12-29 00:55轮）
+
+### 中文引导
+
+本节为补译增量，只复述原文已有事实：美国对捐赠人乳没有联邦层面的母乳库专门许可，FDA 的立场是风险沟通——未经筛查的捐赠人乳有传染病与污染风险，从母乳库以外渠道取得人乳前应先咨询医疗专业人员；日常标准由北美人乳库协会（HMBANA）的自愿性指南与认证撑起，捐赠者须经问卷筛查、血清学检测与用药生活史审查，挤出的乳全程冷链、按捐赠者分批管理，加工锚点是 Holder 巴氏消毒与消毒后培养阴性才放行；州层许可与行业认证才是实际管制骨架，加州走组织库许可路径（原文以第 1635 条为坐标），非正式私下分享没有筛查与消毒保障、机构不得把未经筛查的分享乳给住院婴儿。本节不新增事实，不写任何剂量。
+
+### 한국어（初译待校）
+
+핵심 재진술: 미국에는 기증 모유 은행에 대한 연방 전용 허가가 없고, FDA의 입장은 위험 고지입니다. 선별되지 않은 기증 모유에는 감염·오염 위험이 있으며, 모유 은행 외 경로로 모유를 구하기 전에 의료 전문가와 상담해야 합니다. 일상 표준은 북미모유은행협회(HMBANA)의 자발적 지침과 인증이 지탱합니다. 기증자는 설문 선별, 혈청 검사, 투약·생활력 심사를 거치고, 짜낸 모유는 전 과정 냉장 유통(cold chain)으로 기증자별 배치 관리되며, 가공의 닻은 Holder 저온살균과 살균 후 배양 음성이어야 출고된다는 점입니다. 실제 규제 골격은 주 허가와 업계 인증이며, 캘리포니아는 조직은행 허가 경로(원문은 제1635조를 좌표로 삼음)를 따릅니다. 비공식 사적 공유에는 선별과 살균 보장이 없고, 기관은 선별되지 않은 공유 모유를 입원 영아에게 줄 수 없습니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm lược cốt lõi: Hoa Kỳ không có giấy phép liên bang chuyên biệt cho ngân hàng sữa mẹ hiến tặng, và lập trường của FDA là truyền thông rủi ro — sữa hiến chưa sàng lọc có nguy cơ nhiễm trùng và nhiễm bẩn, và trước khi lấy sữa từ kênh ngoài ngân hàng sữa cần hỏi ý kiến chuyên gia y tế. Chuẩn hằng ngày do Hiệp hội Ngân hàng Sữa mẹ Bắc Mỹ (HMBANA) giữ bằng hướng dẫn tự nguyện và công nhận: người hiến qua sàng lọc bằng bảng hỏi, xét nghiệm huyết thanh và rà soát thuốc cùng tiền sử, sữa vắt ra giữ chuỗi lạnh toàn trình và quản lý theo lô của từng người hiến, với neo xử lý là thanh trùng Holder và nuôi cấy sau thanh trùng âm tính mới được xuất. Khung quản lý thực tế là giấy phép cấp bang cộng công nhận ngành, California đi theo đường giấy phép ngân hàng mô (bài gốc lấy điều 1635 làm tọa độ); chia sẻ riêng không chính thức không có bảo đảm sàng lọc và thanh trùng, và cơ sở không được đưa sữa chia sẻ chưa sàng lọc cho trẻ sơ sinh nằm viện.
+
+### हिन्दी（初译待校）
+
+मूल पुनर्कथन: अमेरिका में donor human milk banks के लिए कोई समर्पित संघीय लाइसेंस नहीं है, और FDA की स्थिति जोखिम-संचार है — बिना जाँच का donor milk संक्रमण व संदूषण का जोखिम रखता है, और milk bank के बाहर के स्रोत से दूध लेने से पहले स्वास्थ्य पेशेवर से परामर्श करना चाहिए। दैनिक मानक Human Milk Banking Association of North America (HMBANA) के स्वैच्छिक दिशानिर्देशों व accreditation से चलते हैं: donors का प्रश्नावली screening, serologic testing और दवा व इतिहास समीक्षा होती है, निकाला दूध पूरी cold chain में donor-wise batches में रखा जाता है, और प्रसंस्करण का आधार Holder pasteurization व उसके बाद culture negative होने पर ही release है। वास्तविक नियामक ढाँचा राज्य लाइसेंस व उद्योग accreditation है; California tissue-bank लाइसेंस मार्ग (मूल लेख में धारा 1635 निर्देशांक है) अपनाता है। अनौपचारिक निजी साझाकरण में जाँच व pasteurization की कोई गारंटी नहीं, और कोई संस्था बिना-जाँच साझा दूध अस्पताल में भर्ती शिशुओं को नहीं दे सकती।
