@@ -63,3 +63,12 @@ Nhóm thứ hai nhận diện qua kháng thể và nhịp lâm sàng. Hội ch�
 ---
 
 > 个人学习笔记，不构成医疗建议。/ Personal study notes; not medical advice.
+## 补译增量（2026-12-29 06:55轮）
+
+本节为补译增量，只复述原文已有事实：副肿瘤综合征靠分泌物或免疫交叉反应隔空致病，先问哪个激素轴被肿瘤冒名顶替再回原发肿瘤；体液性高钙血症看 PTHrP 高而 PTH 受抑、与原发性甲旁亢分叉，SIADH 为等容量性低钠且尿液不适当地浓缩、须先排除甲状腺与肾上腺方向，异位 ACTH 进展快时合并低钾与代谢性碱中毒而典型体型可不明显；Lambert-Eaton 近端无力可随活动短暂改善、与重症肌无力的易疲劳方向相反，副肿瘤小脑变性常先于肿瘤确诊出现；加州医生执照由 Medical Board of California 按全国 USMLE 序列与毕业后培训路径发放。本节不复述任何具体剂量数值。
+
+**한국어（初译待校）**: 종양연관 증후군은 분비물이나 면역 교차 반응으로 멀리서 병을 일으키며, 종양이 어느 호르몬 축을 사칭하는지 먼저 묻고 원발 종양으로 거슬러 올라갑니다. 체액성 고칼슘혈증은 PTHrP가 높고 PTH가 억제되어 원발성 부갑상선기능항진증과 갈리고, SIADH는 체액량 정상인 저나트륨혈증에 소변이 부적절하게 농축되며 갑상선과 부신 방향을 먼저 배제해야 하고, 이소성 ACTH는 진행이 빠르면 저칼륨과 대사성 알칼리증이 겹치고 전형적 체형은 뚜렷하지 않을 수 있습니다. Lambert-Eaton은 몸쪽 약화가 활동으로 잠시 좋아져 중증근무력증의 피로 방향과 반대이고, 종양연관 소뇌 변성은 흔히 종양 확진보다 먼저 나타납니다. 캘리포니아 의사 면허는 Medical Board of California가 전국 USMLE 단계와 졸업 후 수련 경로로 발급합니다. (初译待校)
+
+**Tiếng Việt（初译待校）**: Hội chứng cận u gây bệnh từ xa bằng chất tiết hoặc phản ứng chéo miễn dịch; trước hết hỏi trục hormone nào bị khối u mạo danh rồi truy về u nguyên phát. Tăng canxi máu thể dịch có PTHrP cao mà PTH bị ức chế, tách khỏi cường cận giáp nguyên phát; SIADH là hạ natri đẳng tích với nước tiểu cô đặc không phù hợp, cần loại trừ hướng tuyến giáp và thượng thận trước; ACTH lạc chỗ khi tiến triển nhanh đi kèm hạ kali và nhiễm kiềm chuyển hóa, và thể hình điển hình có thể không rõ. Lambert-Eaton có yếu cơ gốc chi cải thiện thoáng qua khi hoạt động, ngược hướng mỏi của nhược cơ, và thoái hóa tiểu não cận u thường xuất hiện trước khi u được chẩn đoán. Giấy phép bác sĩ California do Medical Board of California cấp theo chuỗi USMLE quốc gia và đào tạo sau tốt nghiệp. (初译待校)
+
+**हिन्दी（初译待校）**: परानवप्लास्टिक सिंड्रोम स्रावों या प्रतिरक्षा क्रॉस-प्रतिक्रिया से दूर से रोग पैदा करते हैं; पहले पूछें कि अर्बुद किस हार्मोन अक्ष का रूप धर रहा है, फिर मूल अर्बुद तक लौटें। द्रवीय अतिकैल्सियमरक्तता में PTHrP ऊँचा और PTH दबा होता है, जो प्राथमिक अतिपैराथायरॉयडता से अलग होता है; SIADH सम-आयतन अल्पसोडियमरक्तता है जिसमें मूत्र अनुचित रूप से सांद्र होता है और पहले थायरॉयड व अधिवृक्क दिशाएँ बाहर करनी होती हैं; स्थानभ्रष्ट ACTH तेज़ी से बढ़ने पर अल्पपोटैशियमरक्तता और उपापचयी क्षारमयता के साथ आता है और विशिष्ट काया स्पष्ट न भी हो। Lambert-Eaton में समीपस्थ दुर्बलता गतिविधि से क्षणिक सुधरती है, मायस्थीनिया की थकानशीलता के विपरीत, और परानवप्लास्टिक अनुमस्तिष्क अपक्षय अक्सर अर्बुद-निदान से पहले आता है। कैलिफ़ोर्निया चिकित्सक लाइसेंस Medical Board of California राष्ट्रीय USMLE शृंखला और स्नातकोत्तर प्रशिक्षण मार्ग से देता है। (初译待校)
