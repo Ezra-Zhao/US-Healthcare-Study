@@ -63,3 +63,18 @@ Xử trí chỉ viết dưới dạng khung các nhóm. Lớp một là bù dị
 ---
 
 > 个人学习笔记，不构成医疗建议。本病例为虚构教学病例。/ Personal study notes; not medical advice. This case is fictional and for teaching only.
+
+---
+
+## 补译增量（2026-12-29 02:55轮）
+
+本节为存量补译增量：用中文引导，补齐韩语、越南语、印地语三种语言的核心摘要，只复述原文已有事实，不新增处置内容，全节不写任何药物剂量。原文要点：完全虚构的教学病例中，高钙先行而甲状旁腺激素（PTH）被压低时，先把原发性甲旁亢推开，鉴别转向 PTHrP 介导的恶性肿瘤体液性高钙血症（HHM）、骨转移局部溶骨与维生素 D 介导三路；PTHrP 升高加鳞癌背景使 HHM 成为首要解释；处置只写类别框架——先补液恢复肾灌注，再按严重度与肾功能决定抑制骨吸收类别，最后回到肿瘤治疗这一病因层，并停用加重高钙的因素；意识与肾功能是严重度的床边标尺；加州走急诊与住院路径，无州级专门规则差异。
+
+### 한국어 (초译待校)
+핵심 요약: 이 가상 교육 증례에서 칼슘이 높은데 부갑상선호르몬(PTH)이 억제되어 있으면 원발성 부갑상선기능항진증을 먼저 밀어내고, 감별은 PTHrP 매개 악성종양 체액성 고칼슘혈증(HHM), 골전이의 국소 골용해, 비타민 D 매개 원인 세 갈래로 돕니다. PTHrP 상승과 편평세포암 배경이 겹치면 HHM이 으뜸 설명이 됩니다. 처치는 범주 틀만 씁니다. 먼저 수액으로 신장 관류를 회복하고, 그다음 중증도와 신기능에 따라 골흡수 억제 범주를 정하며, 마지막에 원인층인 종양 치료로 돌아가고, 고칼슘을 악화시키는 요인은 중단합니다. 의식과 신기능은 중증도의 침상 지표이며, 캘리포니아에서는 응급·입원 경로를 따르고 주 차원의 별도 규칙 차이는 없습니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Tóm tắt cốt lõi: trong ca giảng dạy hư cấu này, khi canxi cao mà hormone tuyến cận giáp (PTH) bị ức chế, trước hết đẩy cường cận giáp nguyên phát sang một bên, và chẩn đoán phân biệt chuyển sang ba đường: tăng canxi máu thể dịch do PTHrP của khối u ác tính (HHM), hủy xương tại chỗ do di căn xương, và các nguyên nhân qua trung gian vitamin D. PTHrP tăng cộng nền ung thư biểu mô vảy khiến HHM là lời giải thích hàng đầu. Xử trí chỉ viết theo khung nhóm: trước hết bù dịch để khôi phục tưới máu thận, rồi tùy mức nặng và chức năng thận mà quyết định nhóm ức chế hủy xương, cuối cùng quay về lớp nguyên nhân là điều trị khối u, đồng thời ngừng các yếu tố làm nặng thêm tăng canxi. Tri giác và chức năng thận là thước đo mức nặng bên giường bệnh; tại California ca này đi theo đường cấp cứu và nội trú, không có khác biệt quy tắc riêng cấp bang. (初译待校)
+
+### हिन्दी (初译待校)
+मुख्य सारांश: इस काल्पनिक शिक्षण-मामले में, जब कैल्सियम ऊँचा हो और parathyroid hormone (PTH) दबा हुआ हो, तो पहले प्राथमिक hyperparathyroidism को किनारे किया जाता है और विभेदक तीन मार्गों की ओर मुड़ता है — PTHrP-माध्यमित घातक अर्बुद की द्रवीय अतिकैल्सियमता (HHM), अस्थि-मेटास्टेसिस से स्थानीय अस्थि-विलय, और vitamin D-माध्यमित कारण। बढ़ा PTHrP और squamous cancer पृष्ठभूमि HHM को प्रमुख व्याख्या बनाते हैं। प्रबंधन केवल श्रेणी-ढाँचे में लिखा है: पहले द्रव देकर गुर्दा-परफ्यूज़न बहाल करना, फिर गंभीरता और गुर्दा-कार्य के अनुसार अस्थि-अवशोषण रोकने वाली श्रेणियाँ तय करना, अंत में कारण-परत अर्थात अर्बुद-उपचार पर लौटना, और बढ़ाने वाले कारकों को रोकना। मानसिक स्थिति और गुर्दा-कार्य गंभीरता के शय्या-पार्श्व मापक हैं; California में यह आपात और भर्ती मार्ग से चलता है, राज्य-स्तरीय विशेष नियम-भेद नहीं है। (初译待校)
