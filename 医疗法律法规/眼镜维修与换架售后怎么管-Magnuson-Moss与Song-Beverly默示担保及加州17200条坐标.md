@@ -65,3 +65,21 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. Hãy tham khảo chuyên gia có giấy phép. (Bản dịch sơ bộ, chờ hiệu đính)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट हैं; कानूनी, कर या चिकित्सा सलाह नहीं हैं। अपने मामले के लिए लाइसेंसधारी पेशेवर से परामर्श करें। (प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित)
+
+## 补译增量（2026-12-28 23:55轮）
+
+### 中文引导
+
+本节为补译增量，只复述原文已有事实：眼镜维修与换架售后在联邦层面没有专门立法，靠《马格努森-莫斯保修法》（15 U.S.C. §2301 以下）的书面保修规则、加州《宋-贝弗利消费者保修法》（《民法典》第 1790 条以下）的适销性默示担保与收费透明三块拼接；未授权收费可依加州《商业与职业法典》第 17200 条与《消费者法律救济法》（《民法典》第 1750 条以下）挑战；责任先分人为损坏、产品缺陷、服务过错三类，升级顺序为店内协商、总部客服、信用卡争议、州消费者保护投诉或小额法庭，报价单、保修卡、维修单三样留全。本节不新增事实，不写任何剂量。
+
+### 한국어（初译待校）
+
+핵심 재진술: 안경 수리·테 교체 사후 문제에는 연방 전용법이 없고, 《매그누슨-모스 보증법》(15 U.S.C. §2301 이하)의 서면 보증 규칙, 캘리포니아 《송-베벌리 소비자보증법》(《민법전》 제1790조 이하)의 상품성 묵시 보증, 그리고 요금 투명성의 세 조각으로 처리합니다. 승인 없는 청구는 캘리포니아 《사업·직업법전》 제17200조와 《소비자법률구제법》(《민법전》 제1750조 이하)으로 다툴 수 있습니다. 책임은 먼저 인위적 파손, 제품 결함, 서비스 과실의 셋으로 나누고, 대응 순서는 매장 협의, 본사 고객 서비스, 신용카드 이의 제기, 주 소비자 보호 민원 또는 소액 법원 순입니다. 견적서, 보증 카드, 수리 전표 셋은 온전히 보관하십시오.
+
+### Tiếng Việt（初译待校）
+
+Tóm lược cốt lõi: hậu mãi sửa kính và thay gọng không có luật liên bang chuyên biệt, mà ghép từ ba mảnh: quy tắc bảo hành bằng văn bản của Magnuson-Moss Warranty Act (15 U.S.C. §2301 trở đi), bảo hành ngụ ý về tính thương mại của Song-Beverly Consumer Warranty Act của California (Civil Code §1790 trở đi), và minh bạch giá. Khoản thu không được uỷ quyền có thể bị thách thức theo Business and Professions Code §17200 và Consumers Legal Remedies Act (Civil Code §1750 trở đi) của California. Trách nhiệm trước hết chia ba loại: hư hỏng do người dùng, lỗi sản phẩm và lỗi dịch vụ; trình tự nâng cấp là thương lượng tại cửa hàng, chăm sóc khách hàng của tổng công ty, tranh chấp thẻ tín dụng, khiếu nại bảo vệ người tiêu dùng cấp bang hoặc toà án tiểu ngạch, và phải giữ đủ ba thứ: báo giá, thẻ bảo hành và phiếu sửa chữa.
+
+### हिन्दी（初译待校）
+
+मूल पुनर्कथन: चश्मा मरम्मत और फ़्रेम बदलाव के बिक्री-पश्चात मामलों के लिए कोई समर्पित संघीय कानून नहीं है; व्यवस्था तीन टुकड़ों से बनती है — Magnuson-Moss Warranty Act (15 U.S.C. §2301 आदि) के लिखित warranty नियम, कैलिफ़ोर्निया के Song-Beverly Consumer Warranty Act (Civil Code §1790 आदि) की merchantability की निहित warranty, और मूल्य पारदर्शिता। अनधिकृत शुल्क को कैलिफ़ोर्निया के Business and Professions Code §17200 और Consumers Legal Remedies Act (Civil Code §1750 आदि) के तहत चुनौती दी जा सकती है। ज़िम्मेदारी पहले तीन वर्गों में बाँटें: उपयोगकर्ता की क्षति, उत्पाद दोष और सेवा त्रुटि; उन्नयन क्रम है दुकान पर बातचीत, मुख्यालय ग्राहक सेवा, credit-card विवाद, राज्य उपभोक्ता संरक्षण शिकायत या लघु दावा न्यायालय, और तीन दस्तावेज़ पूरे रखें: अनुमान, warranty card और मरम्मत पर्ची।

@@ -44,3 +44,21 @@ Giao diện của California cũng có ba lớp và đáng học riêng. Một, 
 कैलिफ़ोर्निया का इंटरफ़ेस भी तीन परतों वाला है और अलग से याद करने योग्य है। पहली, व्यक्ति: फ़ार्मासिस्ट लाइसेंस California State Board of Pharmacy जारी करता है; उम्मीदवार राष्ट्रीय स्तर पर NAPLEX पास करता है और राज्य स्तर पर California Pharmacist Jurisprudence Examination (CPJE) भी पास करना होता है — NAPLEX स्वयं कैलिफ़ोर्निया कानून नहीं पूछता, इसलिए संघीय <795> मानक और राज्य प्रवर्तन नियम दो अलग खाते हैं। दूसरी, नियम: California Code of Regulations Title 16, § 1735 और आगे की धाराएँ pharmacy compounding का राज्य प्रवेश-द्वार हैं, जो compounding records, labeling और गुणवत्ता आवश्यकताओं को निरीक्षण-योग्य पाठ में बदलती हैं; sterile compounding के लिए अतिरिक्त § 1751 श्रृंखला और Business and Professions Code § 4127 का sterile compounding license है, जबकि nonsterile compounding का अपना अलग compounding license नहीं है — फिर भी compounding का कार्य स्वयं § 1735 श्रृंखला और Board निरीक्षण के अधीन रहता है, इसलिए «अलग लाइसेंस नहीं» को कभी «राज्य नियम नहीं» न पढ़ें। तीसरी, लेबल: compounded तैयारी के लेबल पर यह पहचान, BUD और भंडारण स्थितियाँ लिखी होनी चाहिए, और परामर्श में फ़ार्मासिस्ट को तीन बातें स्पष्ट करनी चाहिए — यह compounded दवा है, लेबल की तारीख़ तक इसे समाप्त करें, और लेबल अनुसार ही रखें। जब भी NAPLEX के प्रश्न में कोई मरीज़ refrigerated compounded liquid को हफ़्तों कमरे के तापमान वाली अलमारी में रखता है, तो परखे जाने वाले बिंदु लगभग हमेशा निरस्त BUD आधार और फ़ार्मासिस्ट का परामर्श दायित्व होते हैं, बची हुई potency का अनुमान नहीं। (初译待校)
 
 声明：个人学习笔记，不构成医疗建议。
+
+## 补译增量（2026-12-28 23:55轮）
+
+### 中文引导
+
+本节为补译增量，只复述原文已有事实：非无菌制剂对应 USP〈795〉、修订版 2023 年 11 月 1 日生效；无制剂专属稳定性数据时默认超越使用期（BUD）四档——不含防腐剂的水性制剂冷藏不超过 14 天、含防腐剂的水性制剂不超过 35 天、非水性液体不超过 90 天、固体及其他非水性剂型不超过 180 天，且 BUD 不得超过任一原料效期；文件双轨为主配方记录与当次配制记录，另有书面指定的负责人管培训、规程与投诉调查；加州药师执照由州药房委员会核发、州层另考 CPJE，第 16 篇第 1735 条系列为配制州规则入口，非无菌配制不另设配制执照不等于没有州规则。本节不新增事实，不写任何剂量。
+
+### 한국어（初译待校）
+
+핵심 재진술: 비무균 조제는 USP 〈795〉에 대응하고 개정판은 2023년 11월 1일 발효했습니다. 제제별 안정성 자료가 없으면 기본 사용기한(BUD) 네 등급이 적용됩니다. 방부제 없는 수성 제제는 냉장 14일 이내, 방부제 있는 수성 제제는 35일 이내, 비수성 액제는 90일 이내, 고형제 등 비수성 제형은 180일 이내이며, BUD는 어떤 원료의 유효기간도 넘을 수 없습니다. 기록은 주처방 기록과 개별 조제 기록의 이중 체계이고, 교육·절차·불만 조사를 맡는 지정 책임자가 따로 있습니다. 캘리포니아 약사 면허는 주 약사회(Board of Pharmacy)가 발급하고 주 차원에서 CPJE를 따로 치르며, 제16편 제1735조 시리즈가 조제의 주 규칙 입구입니다. 비무균 조제에 별도 조제 면허가 없다는 말이 주 규칙이 없다는 뜻은 아닙니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm lược cốt lõi: pha chế không vô trùng ứng với USP 〈795〉, bản sửa đổi có hiệu lực ngày 1 tháng 11 năm 2023. Khi không có dữ liệu ổn định riêng cho chế phẩm, bốn mức hạn dùng mặc định (BUD) được áp dụng: chế phẩm nước không chất bảo quản để lạnh không quá 14 ngày, chế phẩm nước có chất bảo quản không quá 35 ngày, chất lỏng không nước không quá 90 ngày, dạng rắn và các dạng không nước khác không quá 180 ngày, và BUD không được vượt hạn dùng của bất kỳ nguyên liệu nào. Hồ sơ đi theo hai đường: hồ sơ công thức chính và hồ sơ pha chế của từng lần, cùng một người phụ trách được chỉ định bằng văn bản lo đào tạo, quy trình và điều tra khiếu nại. Tại California, giấy phép dược sĩ do Hội đồng Dược của bang cấp, cấp bang còn phải thi CPJE, và loạt điều 1735 của Title 16 là cửa vào quy tắc bang về pha chế; pha chế không vô trùng không có giấy phép pha chế riêng không có nghĩa là không có quy tắc bang.
+
+### हिन्दी（初译待校）
+
+मूल पुनर्कथन: nonsterile compounding USP 〈795〉 से जुड़ा है, संशोधित अध्याय 1 नवंबर 2023 से प्रभावी है। तैयारी-विशिष्ट stability data न हो तो चार default beyond-use date (BUD) स्तर लागू होते हैं — बिना preservative वाली aqueous तैयारी refrigerated 14 दिन से अधिक नहीं, preservative वाली aqueous 35 दिन से अधिक नहीं, nonaqueous liquids 90 दिन से अधिक नहीं, solids व अन्य nonaqueous रूप 180 दिन से अधिक नहीं, और BUD किसी भी घटक की expiry से आगे नहीं जा सकती। अभिलेख दोहरी प्रणाली में हैं: master formulation record और प्रत्येक बार का compounding record, साथ में प्रशिक्षण, प्रक्रियाओं और शिकायत जाँच के लिए लिखित रूप से नामित ज़िम्मेदार व्यक्ति। कैलिफ़ोर्निया में pharmacist license राज्य Board of Pharmacy देता है, राज्य स्तर पर अलग से CPJE देना होता है, और Title 16 की धारा 1735 शृंखला compounding के राज्य नियमों का प्रवेश है; nonsterile compounding का अलग license न होना राज्य नियमों के न होने के बराबर नहीं है।
