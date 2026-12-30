@@ -59,3 +59,19 @@ La lectura de campo sigue un orden fijo: primero seguridad de la escena y mecani
 > 声明：本文为个人学习笔记，不构成医疗建议；具体处置请遵循所在 LEMSA 现行协议与医疗控制指令，并咨询持牌医师。文中算例均为虚构示意；本文不写任何药物剂量。
 
 > Disclaimer: personal study notes only; not medical advice.
+
+## 补译增量（2026-12-30 13:55轮）
+
+本节为存量补译增量，只复述原文已有事实：头部创伤在 NREMT 框架里先分原发性脑损伤（撞击瞬间发生、院前不可逆）与继发性脑损伤（低氧、低血压、颅内压升高与二氧化碳异常在其后叠加、院前可改变）；严重度用 GCS 分层，十三至十五分轻度、九至十二分中度、八分及以下重度，且八分及以下同时提示不能保护气道；防继发伤三道门为氧合门、按脑外伤基金会第四版指南年龄分层的血压门与通气门，颅内压升高的哨兵为 Cushing 三联征、瞳孔异常与 GCS 运动项下降；孤立头部外伤一般不造成低血压，硬膜外血肿可有清醒期；加州一侧以《健康与安全法典》第一千七百九十七条起的 EMS 法为框架，EMSA 定州标准、LEMSA 定本地创伤分诊与去向协议。
+
+### 한국어 (初译待校)
+
+NREMT 틀에서 머리 손상은 먼저 일차성 뇌손상(충격 순간에 생기며 병원 전 단계에서 되돌릴 수 없음)과 이차성 뇌손상(저산소, 저혈압, 두개내압 상승, 이산화탄소 이상이 그 뒤에 겹치며 병원 전 처치로 바꿀 수 있는 부분)으로 나뉩니다. 중증도는 GCS로 층을 나누어 십삼에서 십오 점은 경도, 구에서 십이 점은 중등도, 팔 점 이하는 중증이며, 팔 점 이하는 기도를 보호하지 못한다는 신호이기도 합니다. 이차 손상을 막는 세 관문은 산소화 관문, 뇌손상재단 제4판 지침의 연령별 혈압 관문, 환기 관문이고, 두개내압 상승의 파수꾼은 Cushing 삼징, 동공 이상, GCS 운동 항목 하락입니다. 고립된 머리 손상은 대개 저혈압을 만들지 않고, 경막외 혈종에는 명료기가 있을 수 있습니다. 캘리포니아에서는 건강·안전법전 제1797조부터의 EMS법이 틀이며, EMSA가 주 표준을, LEMSA가 지역 외상 분류와 이송지 협약을 정합니다. (초역, 교정 대기 중입니다.)
+
+### Tiếng Việt (初译待校)
+
+Trong khung NREMT, chấn thương đầu trước hết chia thành tổn thương não nguyên phát, xảy ra ngay lúc va chạm và không đảo ngược được trước bệnh viện, và tổn thương não thứ phát, do thiếu oxy, tụt huyết áp, tăng áp lực nội sọ và bất thường carbon dioxide chồng lên sau đó, là phần mà chăm sóc trước bệnh viện thay đổi được. Mức độ nặng được phân tầng bằng GCS: mười ba đến mười lăm điểm là nhẹ, chín đến mười hai điểm là trung bình, tám điểm trở xuống là nặng, và tám điểm trở xuống cũng báo hiệu không bảo vệ được đường thở. Ba cổng chống tổn thương thứ phát là cổng oxy hóa, cổng huyết áp phân tầng theo tuổi của hướng dẫn Quỹ Chấn thương Não bản thứ tư, và cổng thông khí; lính canh của tăng áp lực nội sọ là tam chứng Cushing, bất thường đồng tử và điểm vận động GCS giảm. Chấn thương đầu đơn độc thường không gây tụt huyết áp, và máu tụ ngoài màng cứng có thể có khoảng tỉnh. Ở California, khung pháp lý là luật EMS từ điều 1797 của Bộ luật Sức khỏe và An toàn, EMSA đặt chuẩn của bang và LEMSA đặt quy trình phân loại chấn thương cùng điểm đến tại địa phương. (Bản dịch sơ bộ, chờ hiệu đính.)
+
+### हिन्दी (初译待校)
+
+NREMT ढाँचे में सिर की चोट पहले primary brain injury, जो टक्कर के क्षण होती है और prehospital रूप से उलटी नहीं जा सकती, और secondary brain injury, जो उसके बाद hypoxia, hypotension, बढ़े हुए intracranial pressure और carbon dioxide की असामान्यता से जुड़ती है और जिसे field care बदल सकती है, में बँटती है। गंभीरता GCS से तय होती है: तेरह से पंद्रह अंक हल्की, नौ से बारह मध्यम, आठ या उससे कम गंभीर, और आठ या कम साथ ही airway की रक्षा न कर पाने का संकेत भी है। Secondary injury के तीन द्वार हैं: oxygenation द्वार, Brain Trauma Foundation के चौथे संस्करण के आयु-अनुसार blood pressure द्वार, और ventilation द्वार; बढ़ते intracranial pressure के प्रहरी Cushing triad, pupil असामान्यता और GCS motor अंक का गिरना हैं। अकेली सिर की चोट आमतौर पर hypotension नहीं करती, और epidural hematoma में lucid interval हो सकता है। California में ढाँचा Health and Safety Code धारा 1797 से शुरू EMS Act है; EMSA राज्य मानक तय करता है और LEMSA स्थानीय trauma triage व destination protocol तय करता है। (प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित है।)
