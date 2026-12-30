@@ -47,3 +47,19 @@ ABB, अर्थात् American Board of Bioanalysis, निदेशक-प
 ---
 
 > 声明：个人学习笔记，不构成医疗建议。
+
+## 补译增量（2026-12-30 00:55轮）
+
+中文引导：本节为韩／越／印三语核心摘要补译，只复述上文已有事实，不新增内容：高复杂度实验室主任资格看 42 C.F.R. 第 493.1443 条的学历与经验梯度、职责看第 493.1445 条；ABB 的 HCLD 只解决联邦与认证一端，加州还要过 LFS 州执照关。
+
+### 한국어（初译待校）
+
+핵심 요약: CLIA는 검사 복잡도로 실험실을 등급화하며 고복잡도 검사 책임자의 문턱이 가장 높고, 그 자격은 42 C.F.R. § 493.1443에 규정되어 있습니다. 이 조항은 학위, 전문 훈련, 실험실 경력을 조합하는 여러 경로를 제시하며, 읽는 법은 「학위 수준이 낮을수록 요구 경력이 길어진다」는 사다리입니다. 책임자는 명목상 직위가 아니며 § 493.1445가 검사 품질과 인력 역량 보장, 품질 체계 수립·유지, 결과의 정확성과 신뢰성에 대한 전반적 책임을 열거합니다. ABB(American Board of Bioanalysis)의 HCLD는 자주 쓰이는 책임자 인증 중 하나로, 응시 조건과 형식과 수수료는 ABB 당기 안내서가 기준입니다. 캘리포니아 연계는 따로입니다. 임상검사실은 공중보건부 Laboratory Field Services(LFS)가 허가·감독하고 주법 근거는 사업·직업법 제1200조부터이며, 주 요건은 CLIA 연방 최저선보다 낮을 수 없습니다. 즉 HCLD만으로는 부족하고 캘리포니아에서 책임자로 일하려면 LFS의 주 면허 관문까지 갖춰야 합니다. (초역, 감수 대기)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: CLIA phân cấp phòng xét nghiệm theo độ phức tạp của xét nghiệm, và giám đốc xét nghiệm độ phức tạp cao phải đáp ứng ngưỡng cao nhất, quy định tại 42 C.F.R. § 493.1443. Điều khoản này đưa ra nhiều lộ trình kết hợp bằng cấp, đào tạo chuyên môn và kinh nghiệm phòng xét nghiệm, và cách đọc đúng là bậc thang "trình độ bằng cấp càng thấp thì số năm kinh nghiệm yêu cầu càng dài", đối chiếu văn bản từng mục để xác nhận lộ trình của mình. Giám đốc không phải chức danh danh nghĩa: § 493.1445 liệt kê các trách nhiệm, gồm bảo đảm chất lượng xét nghiệm và năng lực nhân viên, xây dựng và duy trì hệ thống chất lượng, và bảo đảm kết quả chính xác, đáng tin cậy. Chứng chỉ HCLD của ABB (American Board of Bioanalysis) là một trong các chứng nhận giám đốc thường dùng, với điều kiện dự thi, hình thức và lệ phí theo sổ tay hiện hành của ABB. Liên kết California phải ghi riêng: phòng xét nghiệm lâm sàng do Laboratory Field Services (LFS) thuộc Sở Y tế Công cộng California cấp phép và giám sát, trên cơ sở pháp lý bắt đầu tại Bus. & Prof. Code § 1200, và yêu cầu của bang không được thấp hơn mức sàn liên bang CLIA — đạt HCLD mới chỉ xong phía liên bang và chứng nhận, muốn làm giám đốc tại California còn phải qua cửa cấp phép của LFS. (Bản dịch sơ bộ, chờ hiệu đính.)
+
+### हिन्दी（初译待校）
+
+मूल सारांश: CLIA प्रयोगशालाओं को परीक्षण-जटिलता के अनुसार वर्गीकृत करता है, और उच्च-जटिलता परीक्षण के निदेशक की सबसे ऊँची सीमा 42 C.F.R. § 493.1443 में है। यह धारा डिग्री, विशेष प्रशिक्षण और प्रयोगशाला अनुभव को जोड़ने वाले कई मार्ग देती है, और इसे पढ़ने का सही तरीका वह सीढ़ी है कि "डिग्री का स्तर जितना कम, आवश्यक अनुभव उतना लंबा", साथ में नियम-पाठ को बिंदु-दर-बिंदु मिलाकर अपना मार्ग पुष्ट करना। निदेशक नाममात्र का पद नहीं है: § 493.1445 उसकी ज़िम्मेदारियाँ सूचीबद्ध करती है, जिनमें परीक्षण-गुणवत्ता व कर्मियों की सक्षमता सुनिश्चित करना, गुणवत्ता प्रणाली स्थापित करना व बनाए रखना, और परिणामों की सटीकता व विश्वसनीयता सुनिश्चित करना शामिल है। ABB (American Board of Bioanalysis) की HCLD निदेशक-प्रमाणन के लिए प्रायः उपयोग होने वाली योग्यताओं में से एक है, जिसकी पात्रता-शर्तें, प्रारूप और शुल्क ABB की वर्तमान पुस्तिका से चलते हैं। California संबंध अलग रखें: नैदानिक प्रयोगशालाओं को जनस्वास्थ्य विभाग की Laboratory Field Services (LFS) लाइसेंस देती है, जिसका राज्य आधार Bus. & Prof. Code § 1200 से शुरू होता है, और राज्य आवश्यकताएँ CLIA की संघीय न्यूनतम सीमा से नीचे नहीं हो सकतीं — HCLD केवल संघीय व प्रमाणन पक्ष सुलझाती है, California में निदेशक बनने के लिए LFS की राज्य-लाइसेंस बाधा भी पार करनी होती है। (प्रारंभिक अनुवाद, समीक्षा लंबित।)
