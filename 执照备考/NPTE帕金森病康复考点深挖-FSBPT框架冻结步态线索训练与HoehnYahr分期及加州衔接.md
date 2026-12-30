@@ -55,3 +55,19 @@ Can thiệp được ghi theo nhóm, không phải đơn kê cá nhân. Nhóm m�
 加州物理治疗执照由加州物理治疗委员会（Physical Therapy Board of California, PTBC）依《商业与职业法典》第 2600 条以下《物理治疗执业法》发照：申请人须先经 PTBC 认定资格，再向 FSBPT 注册 NPTE，并通过加州法律考试（California Law Examination，考加州物理治疗法规）。《商业与职业法典》第 2620.1 条的直接访问框架允许患者在限定范围内（现行口径为 45 天或 12 次就诊，孰先）未经医师转诊直接找 PT，超出即须转回有诊断权的医师——帕金森病这类需医师侧持续调药与鉴别诊断的病种，PT 的角色是评估、训练与红旗回转，诊断与处方不在 PT 权限内。专科进阶可自愿报考 ABPTS 的神经专科认证（NCS），非法照要件。来源：FSBPT（NPTE 与内容大纲）、PTBC 官网与《商业与职业法典》第 2600 条以下、第 2620.1 条。
 
 *个人学习笔记，不构成医疗建议。Personal study notes, not medical advice.*
+
+## 补译增量（2026-12-29 17:55轮）
+
+本节为存量补译增量，只复述原文已有事实，不新增内容：Hoehn & Yahr 五级分期与 3 级分水岭、MDS-UPDRS 四部分与 FOG-Q 和 TUG 及 Mini-BESTest 的评估分工、开关期排程账、向后跌与非典型帕金森综合征回转、外部线索与大幅度训练类别、三条红旗分流、加州 PTBC 发照与第 2620.1 条直接访问框架，以下为韩语、越南语、印地语核心摘要（初译待校）。
+
+### 한국어 핵심 요약（初译待校）
+
+Hoehn & Yahr 병기는 5단계입니다. 1단계 편측, 2단계 양측이나 균형 유지, 3단계 자세 불안정(당김 검사 양성)이나 독립 생활 가능 — 시험에 가장 자주 나오는 분수령, 4단계 중증 장애이나 기립·보행 가능, 5단계 도움 없이는 침상 또는 휠체어 생활이며, 수정판에는 1.5와 2.5단계가 있습니다. 평가는 MDS-UPDRS(4개 부분), 동결보행 설문(FOG-Q)과 직접 관찰, TUG와 이중과제 TUG, Mini-BESTest가 나눠 맡습니다. 증상은 약물 주기에 따라 출렁이므로 일정과 재평가는 '온' 시기에 맞추고 복약 시점을 기록해야 합니다. 뒤로 넘어지는 낙상이 전형적이며, 초기부터 뒤로 반복 낙상하고 수직 주시 장애가 있으면 비전형 파킨슨증후군을 의심해 의사 측으로 되돌립니다. 중재는 외부 단서(시각·청각·촉각·구두), 진폭 기반 훈련, 큰 호로 도는 방향 전환이 범주이고, 운동은 약물을 대체하지 않습니다. 캘리포니아 물리치료 면허는 PTBC가 사업·직업법 §2600 이하에 따라 발급하고 NPTE와 캘리포니아 법률 시험이 필요하며, §2620.1의 직접 접근은 45일 또는 12회 방문 중 먼저 도래하는 한도 안에서 허용됩니다. (初译待校)
+
+### Tiếng Việt tóm tắt cốt lõi（初译待校）
+
+Giai đoạn Hoehn & Yahr có 5 mức: giai đoạn 1 một bên; giai đoạn 2 hai bên nhưng thăng bằng còn tốt; giai đoạn 3 mất ổn định tư thế (test kéo sau dương tính) nhưng vẫn sống độc lập — ranh giới hay được hỏi nhất; giai đoạn 4 tàn tật nặng nhưng còn đứng hoặc đi được; giai đoạn 5 nằm giường hoặc ngồi xe lăn nếu không có trợ giúp; bản sửa đổi có thêm 1.5 và 2.5. Đánh giá do MDS-UPDRS (bốn phần), bảng hỏi đóng băng dáng đi (FOG-Q) kèm quan sát trực tiếp, TUG và TUG nhiệm vụ kép, và Mini-BESTest chia nhau đảm nhận. Triệu chứng dao động theo chu kỳ thuốc, nên lịch trị liệu và đo lại cần rơi vào giai đoạn "on" và phải ghi thời điểm dùng thuốc. Ngã về phía sau là điển hình; ngã sau lặp lại từ sớm kèm rối loạn nhìn dọc gợi ý hội chứng parkinson không điển hình và cần chuyển lại phía bác sĩ. Can thiệp gồm gợi ý bên ngoài (thị giác, thính giác, xúc giác, lời nói), luyện biên độ và quay người theo vòng cung lớn; vận động không thay thế thuốc. Tại California, giấy phép vật lý trị liệu do PTBC cấp theo Bộ luật Kinh doanh & Nghề nghiệp § 2600 trở đi, cần NPTE và kỳ thi luật California, và quyền tiếp cận trực tiếp theo § 2620.1 được phép trong giới hạn 45 ngày hoặc 12 lần thăm khám, tùy điều nào đến trước. (初译待校)
+
+### हिन्दी मुख्य सारांश（初译待校）
+
+Hoehn & Yahr के पाँच चरण हैं: चरण 1 एकतरफ़ा; चरण 2 द्विपक्षीय पर संतुलन बना हुआ; चरण 3 postural instability (pull test सकारात्मक) पर स्वतंत्र जीवन — सबसे अधिक पूछी जाने वाली विभाजक रेखा; चरण 4 गंभीर अक्षमता पर खड़ा/चल सकता है; चरण 5 बिना सहायता बिस्तर या wheelchair; संशोधित संस्करण में 1.5 व 2.5 भी हैं। मूल्यांकन MDS-UPDRS (चार भाग), Freezing of Gait Questionnaire व प्रत्यक्ष अवलोकन, TUG व dual-task TUG, और Mini-BESTest में बँटा है। लक्षण दवा-चक्र के साथ घटते-बढ़ते हैं, इसलिए कार्यक्रम व पुनः-माप "on" अवधि में रखें और दवा का समय लिखें। पीछे गिरना विशिष्ट है; शुरुआत से बार-बार पीछे गिरना व vertical gaze समस्या हो तो atypical parkinsonism की ओर सोचकर चिकित्सक पक्ष को वापस भेजें। हस्तक्षेपों में बाहरी संकेत (दृश्य, श्रवण, स्पर्श, मौखिक), amplitude-आधारित प्रशिक्षण व चौड़े arc से मुड़ना शामिल हैं; व्यायाम दवा का विकल्प नहीं है। California में PT लाइसेंस PTBC Business and Professions Code § 2600 आदि के तहत देता है, NPTE व California Law Examination आवश्यक हैं, और § 2620.1 के तहत direct access 45 दिनों या 12 visits — जो पहले आए — की सीमा में अनुमत है। (初译待校)
