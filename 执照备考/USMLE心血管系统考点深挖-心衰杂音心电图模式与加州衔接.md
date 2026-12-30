@@ -50,3 +50,21 @@ Ghi chú riêng California: đậu cả ba Step của USMLE mới chỉ hoàn th
 > 고지（初译待校）: 개인 학습 노트이며 의료 조언이 아닙니다. 사례는 모두 가상 교습 사례입니다.
 > Tuyên bố (初译待校): Ghi chú học tập cá nhân; không phải tư vấn y tế. Mọi ca bệnh đều hư cấu phục vụ giảng dạy.
 > अस्वीकरण (初译待校): व्यक्तिगत अध्ययन नोट; चिकित्सा सलाह नहीं है। सभी मामले काल्पनिक शिक्षण मामले हैं।
+
+---
+
+## 补译增量（2026-12-29 22:55轮）
+
+> 本节为存量补译：韩／越／印三语核心摘要（初译待校），只复述原文已有事实，不新增内容、不写剂量；其余语言以原文为准。
+
+### 한국어（初译待校）
+
+핵심 요약: USMLE는 FSMB와 NBME가 공동 주관하고 Step 1은 합격/불합격제로 바뀌었으며 심혈관 시스템은 Step 1과 Step 2 CK 모두 비중이 크다. 세 개의 사슬로 공부한다. 첫째 심부전 분류 사슬: 박출률 감소형(HFrEF, 수축 기능장애, 확장성 심근병이 전형)과 박출률 보존형(HFpEF, 이완 기능장애, 동심성 비후·고혈압·대동맥판 협착이 배경)을 가르고, 체징 어휘를 묶음으로 익힌다 — S3 갤럽은 용량 과부하와 수축 부전, S4는 뻣뻣한 심실과 이완 문제, 경정맥 확장과 간경정맥 역류와 하지 부종은 우심 이야기, 기좌호흡과 발작성 야간 호흡곤란은 좌심 이야기이며 BNP/NT-proBNP가 호흡곤란 감별의 축 검사다. 둘째 잡음 사슬: 부위·시기·방사·수기 네 단계로 판막을 정하는데 대동맥판 협착은 목동맥으로 방사하는 수축기 분출성 잡음으로 발살바 시 약해지고, 비후성 심근병 잡음은 서거나 발살바 시 강해져 정반대 대조를 이루며, 승모판 탈출은 수축 중기 클릭을 동반한다. 셋째 심전도 패턴 사슬: 리듬을 먼저, 형태를 다음에 — PR 연장은 방실 전도, 넓은 QRS는 실내 전도나 심실 기원, ST·T 변화는 허혈 층위를 말한다. 캘리포니아: 시험은 입장권일 뿐이고 면허는 캘리포니아 의학위원회 절차를 따로 따른다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: USMLE do FSMB và NBME đồng tổ chức, Step 1 đã chuyển sang đậu/rớt, và hệ tim mạch chiếm trọng số cao ở cả Step 1 và Step 2 CK. Học theo ba chuỗi. Một, chuỗi phân loại suy tim: phân suất tống máu giảm (HFrEF, rối loạn chức năng tâm thu, bệnh cơ tim giãn là điển hình) đối với phân suất tống máu bảo tồn (HFpEF, rối loạn chức năng tâm trương, nền là phì đại đồng tâm, tăng huyết áp và hẹp van động mạch chủ); học từ vựng dấu hiệu theo bộ — T3 gallop chỉ quá tải thể tích và suy tâm thu, T4 chỉ tâm thất cứng và vấn đề tâm trương, tĩnh mạch cổ nổi, phản hồi gan-cổ và phù chi dưới kể chuyện tim phải, khó thở khi nằm và khó thở kịch phát về đêm kể chuyện tim trái, BNP/NT-proBNP là xét nghiệm trục để phân biệt nguyên nhân khó thở. Hai, chuỗi tiếng thổi: bốn bước vị trí, thì, hướng lan và nghiệm pháp để định van — hẹp van động mạch chủ là tiếng thổi tâm thu dạng phụt lan lên động mạch cảnh và yếu đi khi Valsalva; bệnh cơ tim phì đại cũng là tiếng thổi tâm thu nhưng mạnh lên khi đứng hoặc Valsalva, ngược hẳn van động mạch chủ, tạo thành cặp đối chiếu kinh điển; sa van hai lá có tiếng click giữa tâm thu. Ba, chuỗi mẫu hình điện tâm đồ: nhận nhịp trước, hình thái sau — PR kéo dài nói về dẫn truyền nhĩ-thất, QRS rộng nói về dẫn truyền trong thất hoặc nguồn gốc thất, thay đổi ST và T nói về tầng thiếu máu cục bộ. California: kỳ thi chỉ là vé vào cửa, giấy phép đi theo thủ tục của Hội đồng Y khoa California riêng.
+
+### हिन्दी（初译待校）
+
+मूल सार: USMLE FSMB व NBME का संयुक्त आयोजन है, Step 1 उत्तीर्ण/अनुत्तीर्ण हो चुका है, और हृदय-वाहिका तंत्र Step 1 व Step 2 CK दोनों में उच्च भार रखता है। तीन शृंखलाओं से पढ़ें। पहली, हृदय-विफलता वर्गीकरण शृंखला: घटी हुई निष्कासन-अंश (HFrEF, सिस्टोलिक दोष, विस्तारित कार्डियोमायोपैथी प्रतिरूप) बनाम संरक्षित निष्कासन-अंश (HFpEF, डायस्टोलिक दोष, पृष्ठभूमि में संकेंद्रित अतिवृद्धि, उच्च रक्तचाप व महाधमनी-कपाट संकुचन); चिह्न-शब्दावली समूहों में सीखें — S3 गैलप आयतन-अधिभार व सिस्टोलिक विफलता, S4 कठोर निलय व डायस्टोलिक समस्या, ग्रीवा-शिरा विस्तार, यकृत-ग्रीवा प्रतिवाह व पैर-शोफ दायाँ-हृदय कथा, लेटने पर श्वासकष्ट व रात्रि आकस्मिक श्वासकष्ट बायाँ-हृदय कथा कहते हैं, BNP/NT-proBNP श्वासकष्ट-विभेदन की धुरी जाँच है। दूसरी, बड़बड़ाहट शृंखला: स्थान, चरण, विकिरण व युक्ति — चार चरणों से कपाट तय करें; महाधमनी-कपाट संकुचन सिस्टोलिक निष्कासन बड़बड़ाहट है जो कैरोटिड तक जाती है और Valsalva से घटती है, जबकि अतिवृद्ध कार्डियोमायोपैथी की बड़बड़ाहट खड़े होने/Valsalva से बढ़ती है — ठीक विपरीत शास्त्रीय युग्म; माइट्रल कपाट भ्रंश में मध्य-सिस्टोलिक क्लिक होता है। तीसरी, ECG पैटर्न शृंखला: पहले लय, फिर आकार — PR विस्तार AV चालन, चौड़ा QRS अंतःनिलय चालन या निलयी उत्पत्ति, ST व T परिवर्तन इस्कीमिया-स्तर बताते हैं। कैलिफ़ोर्निया: परीक्षा केवल प्रवेश-टिकट है, लाइसेंस कैलिफ़ोर्निया चिकित्सा बोर्ड की अलग प्रक्रिया से चलता है।
