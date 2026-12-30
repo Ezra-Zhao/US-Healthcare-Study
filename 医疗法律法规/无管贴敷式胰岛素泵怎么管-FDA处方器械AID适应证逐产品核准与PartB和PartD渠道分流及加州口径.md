@@ -53,3 +53,19 @@ En la capa de pago no hay una respuesta nacional única, solo una regla de bifur
 来源：FDA 2022 年 1 月 Omnipod 5 许可（1 型、6 岁以上）与 2024-08-26 扩大许可（2 型、18 岁以上；审评研究 289 人、13 周）公开信息；CMS Medicare Part B DME 与 Part D 渠道一般框架。
 
 > 声明：个人学习笔记，不构成医疗建议；本文不写任何药物剂量。
+
+## 补译增量（2026-12-29 21:55轮）
+
+本节为存量补译增量，只复述原文已有事实，不新增内容：无管贴敷式胰岛素泵按处方医疗器械监管、AID 适应证逐产品逐人群经 FDA 审查、Omnipod 5 先后获许可覆盖 1 型与 2 型糖尿病、器械参数只认标签且不等于药物剂量、支付渠道分流（带管泵多走 Part B 的 DME 福利、贴敷泵多走 Part D 药房渠道、CGM 另有覆盖类别须分开核查）、不良事件走 FDA MedWatch 与召回按通知换机、加州 Medi-Cal 渠道划分以 DHCS 当期政策为准，以下为韩语、越南语、印地语核心摘要（初译待校）。
+
+### 한국어 핵심 요약（初译待校）
+
+무튜브 패치 인슐린 펌프는 미국에서 처방 의료기기로 규제됩니다. 펌프·일회용 Pod·컨트롤러(또는 휴대폰 앱)가 하나의 시스템을 이루고, 자동 인슐린 주입(AID) 기능은 지속혈당측정(CGM)과 상호 운용되어야 하며, 적응증은 FDA가 제품별·대상군별로 심사합니다. Omnipod 5는 2022년 1월 1형 당뇨에 허가됐고 2024년 8월 2형 당뇨 성인으로 확대 허가되어, 두 유형을 모두 커버하는 첫 AID 시스템이 됐습니다. 기기 파라미터는 라벨만 인정하며 약물 용량과 동일시할 수 없습니다. 지급 채널은 갈립니다. 튜브형 펌프와 소모품은 통상 Medicare Part B의 DME 급여로 확인하고, 많은 패치 펌프는 Part D 약국 채널로 처리되며, CGM은 자체 보장 범주가 있어 채널이 다르면 따로 확인하고 따로 재공급합니다. 기기 이상 사례는 FDA MedWatch로 보고하고 리콜은 공지에 따라 공급 중단 없이 기기를 교체하는 방식으로 대응합니다. 캘리포니아 Medi-Cal의 채널 구분은 DHCS 당기 정책을 따릅니다. (初译待校)
+
+### Tiếng Việt tóm tắt cốt lõi（初译待校）
+
+Máy bơm insulin miếng dán không ống được quản lý tại Hoa Kỳ như thiết bị y tế kê đơn: bơm, Pod dùng một lần và bộ điều khiển (hoặc ứng dụng điện thoại) tạo thành một hệ thống, chức năng phân phối insulin tự động (AID) phải tương tác với thiết bị theo dõi đường huyết liên tục (CGM), và chỉ định được FDA xét duyệt theo từng sản phẩm, từng nhóm đối tượng. Omnipod 5 được phê duyệt vào tháng 1 năm 2022 cho tiểu đường loại 1 và mở rộng vào tháng 8 năm 2024 cho người lớn mắc tiểu đường loại 2, trở thành hệ thống AID đầu tiên bao phủ cả hai loại. Thông số thiết bị chỉ lấy từ nhãn và không được đồng nhất với liều thuốc. Kênh thanh toán phân nhánh: bơm có ống và vật tư thường xét theo phúc lợi DME của Medicare Part B, nhiều bơm miếng dán đi qua kênh nhà thuốc Part D, và CGM có hạng mục chi trả riêng nên khi khác kênh phải xác minh và tái cung ứng riêng. Sự cố bất lợi của thiết bị báo cáo qua FDA MedWatch, và thu hồi làm theo thông báo, đổi thiết bị mà không gián đoạn nguồn cung. Cách chia kênh của Medi-Cal tại California tuân theo chính sách hiện hành của DHCS. (初译待校)
+
+### हिन्दी मुख्य सारांश（初译待校）
+
+बिना ट्यूब पैच इंसुलिन पंप संयुक्त राज्य में पर्चा चिकित्सा उपकरणों के रूप में विनियमित हैं: पंप, एकल-उपयोग Pod और नियंत्रक (या फोन ऐप) एक प्रणाली बनाते हैं, स्वचालित इंसुलिन वितरण (AID) कार्य को सतत ग्लूकोज़ मॉनिटर (CGM) के साथ अंतर-संचालित होना चाहिए, और संकेत FDA द्वारा उत्पाद-दर-उत्पाद व जनसंख्या-दर-जनसंख्या परखे जाते हैं। Omnipod 5 को जनवरी 2022 में प्रकार 1 मधुमेह हेतु स्वीकृति मिली और अगस्त 2024 में प्रकार 2 मधुमेह वाले वयस्कों तक विस्तार मिला, जिससे यह दोनों प्रकारों को कवर करने वाला पहला AID प्रणाली बना। उपकरण मापदंड केवल लेबल से लिए जाते हैं और उन्हें औषधि मात्रा के बराबर नहीं माना जा सकता। भुगतान चैनल बँटते हैं: ट्यूब वाले पंप व उनकी आपूर्तियाँ प्रायः Medicare Part B के DME लाभ से जाँची जाती हैं, कई पैच पंप Part D फार्मेसी चैनल से चलते हैं, और CGM की अपनी कवरेज श्रेणी है, इसलिए चैनल भिन्न हों तो अलग सत्यापन व पुनः आपूर्ति होती है। उपकरण प्रतिकूल घटनाएँ FDA MedWatch से रिपोर्ट होती हैं, और रिकॉल पर सूचना अनुसार आपूर्ति रोके बिना उपकरण बदला जाता है। California में Medi-Cal का चैनल विभाजन DHCS की वर्तमान नीति के अनुसार है। (初译待校)
