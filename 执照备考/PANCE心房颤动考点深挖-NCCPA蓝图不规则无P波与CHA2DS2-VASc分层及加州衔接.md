@@ -57,3 +57,21 @@ Xử trí rung nhĩ ổn định chạy trên hai đường song song, mất m�
 ---
 
 *声明：本文为个人学习笔记，不构成医疗建议。This article is personal study notes and does not constitute medical advice.*
+
+## 补译增量（2026-12-30 14:55轮）
+
+### 中文引导
+
+本节为韩语、越南语、印地语核心摘要补译，只复述原文已有事实：房颤认病看无 P 波与 RR 间期绝对不规则，先分稳定性、不稳定直接走同步电复律类别；稳定者双轨并行——心室率控制类别与按 CHA2DS2-VASc 分层的卒中预防，抗血小板类别不能替代抗凝类别；复律前后的时间算术按原文口径；加州衔接为 PAB 把 PANCE 与 NCCPA 认证列为执照要件、执业另按第 3500 条起。
+
+### 한국어（초译待校）
+
+핵심 요약: 심방세동 인지의 닻은 P파 소실과 절대적으로 불규칙한 RR 간격이며, 첫 단계는 안정성 판단으로, 혈역학적으로 불안정하면 동기화 심율동전환 계열로 직행합니다. 안정적인 환자는 심실 박동수 조절 계열과 CHA2DS2-VASc 층화에 따른 뇌졸중 예방의 두 갈래를 병행하고, 항혈소판 계열은 항응고 계열을 대체할 수 없습니다. 심율동전환 전후의 시간 계산은 원문 기준을 따릅니다. 캘리포니아에서는 Physician Assistant Board가 PANCE 합격과 NCCPA 인증을 면허 요건으로 삼고, 집업은 제3500조 이하를 따릅니다. (초역, 교정 필요)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: mỏ neo nhận biết rung nhĩ là mất sóng P và khoảng RR không đều tuyệt đối; bước đầu tiên là đánh giá ổn định, và bất ổn huyết động thì đi thẳng tới nhóm chuyển nhịp điện đồng bộ. Bệnh nhân ổn định đi hai đường song song: nhóm kiểm soát tần số thất và phòng đột quỵ theo phân tầng CHA2DS2-VASc; nhóm kháng tiểu cầu không thay thế được nhóm kháng đông. Phép tính thời gian quanh chuyển nhịp theo đúng quy định trong bài gốc. Tại California, Physician Assistant Board yêu cầu đậu PANCE cùng chứng nhận NCCPA để cấp phép, và hành nghề theo Điều 3500 trở đi. (Bản dịch sơ bộ, cần hiệu đính)
+
+### हिन्दी（初译待校）
+
+मुख्य सार: AF की पहचान का आधार P तरंगों का अभाव और पूर्णतः अनियमित RR अंतराल है; पहला कदम स्थिरता का आकलन है, और hemodynamic अस्थिरता हो तो मार्ग सीधे synchronized cardioversion श्रेणी में जाता है। स्थिर रोगी में दो पटरियाँ साथ चलती हैं — ventricular rate control श्रेणी और CHA2DS2-VASc स्तरीकरण से stroke-रोकथाम; antiplatelet श्रेणियाँ anticoagulation का विकल्प नहीं हैं। Cardioversion के आसपास का समय-गणित मूल लेख के अनुसार ही है। California में Physician Assistant Board लाइसेंस के लिए PANCE उत्तीर्ण व NCCPA प्रमाणन माँगता है, और व्यवहार धारा 3500 आगे से चलता है। (प्रारंभिक अनुवाद, संशोधन आवश्यक)
