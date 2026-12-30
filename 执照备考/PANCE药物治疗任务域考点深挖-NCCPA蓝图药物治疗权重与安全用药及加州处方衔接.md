@@ -56,3 +56,19 @@ Yếu tố phân định điểm số trong dược trị liệu là đường a
 
 > 来源：NCCPA《PANCE 内容蓝图》（2025 版，任务轴药物治疗约 15%）；美国老年医学会 AGS Beers Criteria®（2023 年版）；加州医师助理委员会（Physician Assistant Board）发照口径、《商业与职业法典》第 3502 条一带执业协议框架、《健康与安全法典》第 11165.4 条 CURES 查询义务。
 > 声明：个人学习笔记，不构成医疗建议。全文不写任何药物剂量与频次。
+
+## 补译增量（2026-12-30 03:55轮）
+
+本节为存量补译增量，只复述原文已有事实，供韩语、越南语、印地语读者抓取核心坐标：PANCE 共 300 题，NCCPA 2025 版蓝图任务轴中药物治疗约占 15%（约 45 题），考法是把药物类别放进病例做选择而非孤立背药名；安全线按先人后药判读——老年人过 AGS Beers 标准（2023 年版）、妊娠先问胎儿风险框架、肝肾功能决定类别取舍，相互作用考类别级经典风险，选药后还要答得出监测指标；加州报考须 ARC-PA 认可项目毕业、经 Physician Assistant Board 发照，开药权限落在第 3502 条一带执业协议内，管制药另须 DEA 登记并按《健康与安全法典》第 11165.4 条查 CURES。
+
+### 한국어（초역 · 初译待校）
+
+PANCE는 총 300문항이며 NCCPA 2025년 청사진의 과제 축에서 약물치료는 약 15%(약 45문항)를 차지하고, 약 이름을 따로 외우는 것이 아니라 약물 계열을 증례 안에서 선택하는 능력을 묻습니다. 안전선은 약보다 사람이 먼저입니다. 노인은 AGS Beers 기준(2023년판), 임신은 태아 위험 틀, 간·신장 기능은 계열 선택을 좌우하고, 상호작용은 계열 단위의 고전적 위험을 묻고, 약을 고른 뒤에는 모니터링 지표까지 답해야 합니다. 캘리포니아 응시는 ARC-PA 인증 프로그램 졸업과 Physician Assistant Board 면허가 필요하고, 처방 권한은 제3502조 일대의 실행 협약 안에 있으며, 규제약물은 DEA 등록과 《보건안전법》 제11165.4조에 따른 CURES 조회가 추가로 필요합니다.
+
+### Tiếng Việt（bản dịch sơ bộ · 初译待校）
+
+PANCE gồm 300 câu hỏi, và trong khung NCCPA bản 2025, dược trị liệu chiếm khoảng 15% trục nhiệm vụ (khoảng 45 câu), kiểm tra khả năng chọn nhóm thuốc trong ca bệnh chứ không phải học thuộc tên thuốc rời rạc. Đường an toàn đọc theo thứ tự bệnh nhân trước, thuốc sau: người cao tuổi đo bằng tiêu chí Beers của AGS (bản 2023), thai kỳ hỏi khung nguy cơ cho thai trước, chức năng gan thận quyết định lựa chọn nhóm thuốc, tương tác kiểm tra nguy cơ kinh điển ở cấp nhóm, và sau khi chọn thuốc phải nêu được chỉ số theo dõi. Tại California, thí sinh phải tốt nghiệp chương trình được ARC-PA công nhận và nhận giấy phép từ Physician Assistant Board; quyền kê thuốc nằm trong thỏa thuận hành nghề quanh Điều 3502, thuốc kiểm soát cần thêm đăng ký DEA và tra cứu CURES theo Điều 11165.4 của Health and Safety Code.
+
+### हिन्दी（प्रारंभिक अनुवाद · 初译待校）
+
+PANCE में 300 प्रश्न होते हैं और NCCPA के 2025 ब्लूप्रिंट के कार्य-अक्ष में भेषज-चिकित्सा लगभग 15% (करीब 45 प्रश्न) है; यह अलग-अलग दवा-नाम नहीं, मामले के भीतर दवा-वर्ग चुनने की क्षमता परखता है। सुरक्षा-रेखा का क्रम है पहले रोगी, फिर दवा: बुज़ुर्गों के लिए AGS Beers मानदंड (2023 संस्करण), गर्भावस्था में भ्रूण-जोखिम ढाँचा, यकृत-गुर्दा कार्य से वर्ग-चुनाव, अंतःक्रियाओं में वर्ग-स्तरीय शास्त्रीय जोखिम, और दवा चुनने के बाद निगरानी-माप भी बताना होता है। कैलिफ़ोर्निया में ARC-PA मान्यता-प्राप्त कार्यक्रम से स्नातक और Physician Assistant Board से लाइसेंस चाहिए; दवा लिखने का अधिकार धारा 3502 के आसपास के प्रैक्टिस समझौते में है, नियंत्रित पदार्थों के लिए DEA पंजीकरण और Health and Safety Code धारा 11165.4 के तहत CURES जाँच भी चाहिए।
