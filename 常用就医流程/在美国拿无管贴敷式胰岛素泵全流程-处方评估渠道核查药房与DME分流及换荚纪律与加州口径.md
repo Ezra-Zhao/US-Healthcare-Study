@@ -53,3 +53,19 @@ Bước ba là giao hàng và đào tạo: nhà cung cấp hoặc nhà thuốc g
 来源：FDA 2024-08-26 关于 Omnipod 5 扩用于 2 型糖尿病（18 岁以上）的公开信息（研究 289 人、13 周、单荚最长 3 天、每 5 分钟自动调整）；CMS DME 与 Medicare Part D 渠道一般框架（逐案以计划文件为准）。
 
 > 声明：个人学习笔记，不构成医疗建议；本文不写任何药物剂量。
+
+## 补译增量（2026-12-29 23:55轮）
+
+本节为存量补译增量：只补译中文主文已有的核心事实——带管泵与无管贴敷泵两类分流、贴敷泵多走药房渠道而带管泵多走耐用医疗设备渠道、下单前逐案核查本人计划、单荚最长佩戴数日与换荚纪律、警报与备用注射方案——不改原文、不新增事实，全节零剂量。
+
+### 한국어（初译待校）
+
+인슐린 펌프는 튜브형과 무튜브 패치형 두 종류로 나뉩니다. 튜브형은 통상 내구성 의료 장비(DME) 채널로 확인하고, 패치형은 많은 플랜에서 약국 채널로 처리되므로 주문 전에 본인 플랜에서 채널, 소모품 목록, 본인부담 규칙을 반드시 확인해야 합니다. 패치형의 일회용 Pod는 정해진 착용 기간이 지나거나 떨어지거나 막힘 알람이 울리면 교육받은 순서대로 교체하고, 설명되지 않는 지속 고혈당이나 반복 고장이 있으면 진료팀의 예비 주사 방안으로 전환합니다. 자동 주입 시스템은 지속혈당측정과 짝을 이루며 기기 작동 주기에 따라 조정합니다. 캘리포니아에서는 Medi-Cal과 상업 플랜의 당기 조건이 기준입니다. (초역, 교정 대기)
+
+### Tiếng Việt（初译待校）
+
+Máy bơm insulin chia thành loại có ống và loại miếng dán không ống. Loại có ống thường được xét qua kênh thiết bị y tế lâu bền (DME), còn loại miếng dán ở nhiều chương trình đi qua kênh nhà thuốc, nên trước khi đặt hàng phải xác minh kênh, danh mục vật tư và quy tắc chia sẻ chi phí với chính chương trình của mình. Pod dùng một lần của loại miếng dán phải được thay khi hết thời hạn đeo, khi bong ra hoặc khi báo động tắc nghẽn, theo đúng trình tự đã học; khi tăng đường huyết kéo dài không rõ nguyên nhân hoặc Pod hỏng lặp lại, hãy chuyển sang phương án tiêm dự phòng của đội ngũ điều trị. Hệ thống phân phối tự động ghép với thiết bị theo dõi đường huyết liên tục và điều chỉnh theo chu kỳ hoạt động của thiết bị. Tại California, điều khoản hiện hành của Medi-Cal và các chương trình thương mại là căn cứ. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（初译待校）
+
+इंसुलिन पंप दो प्रकार के हैं: ट्यूब वाले और बिना ट्यूब पैच पंप। ट्यूब वाले प्रायः टिकाऊ चिकित्सा उपकरण (DME) चैनल से जाँचे जाते हैं, जबकि पैच पंप कई योजनाओं में फार्मेसी चैनल से चलते हैं, अतः आदेश से पहले अपने ही योजना से चैनल, आपूर्ति सूची और लागत-साझाकरण सत्यापित करें। पैच पंप का एकल-उपयोग Pod अवधि समाप्त होने, उतर जाने या अवरोध अलार्म पर प्रशिक्षित क्रम से बदलें; अस्पष्टीकृत लगातार उच्च रक्त शर्करा या बार-बार Pod विफलता पर देखभाल टीम की बैकअप इंजेक्शन योजना पर जाएँ। स्वचालित वितरण प्रणाली सतत ग्लूकोज़ मॉनिटर से जुड़ती है और उपकरण-चक्र अनुसार समायोजित होती है। California में Medi-Cal व वाणिज्यिक योजनाओं की वर्तमान शर्तें ही आधार हैं। (प्रारंभिक अनुवाद, समीक्षा लंबित)
