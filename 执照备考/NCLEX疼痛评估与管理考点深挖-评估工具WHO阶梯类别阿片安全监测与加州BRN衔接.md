@@ -82,3 +82,20 @@ Tuyên bố: ghi chép học tập cá nhân, không phải tư vấn y tế; b�
 
 - 来源：NCSBN NCLEX Test Plan 类别口径（ncsbn.org Test Plan 相关页面，疼痛分属 Basic Care and Comfort 的非药物舒适措施与 Pharmacological and Parenteral Therapies 的药物性疼痛管理两类别，本文不写权重数字）；WHO 镇痛阶梯类别层级；FLACC、Wong-Baker FACES 与 CPOT 等评估工具的通行框架；加州《商业与职业法典》第二编第六章（第 2700 条以下）护理实践法与 BRN 框架。
 - 声明：本文为个人学习笔记，不构成医疗建议；文中不写任何药物剂量，考试类别与工具口径以 NCSBN 与各工具权利方当期公布为准。
+
+
+## 补译增量（2026-12-31 09:55轮）
+
+本节为存量补译：用中文引导，把原文已有核心事实再以韩语、越南语、印地语各作一段摘要，方便三语读者先抓住主线；只复述原文已有事实，不新增诊疗结论，不写任何药物剂量。原文两条主线：疼痛评估按人群选工具——能自述者以自述为首选依据，不能自述者走行为观察量表，同一患者前后用同一把尺子，并看功能影响；药物管理按 WHO 镇痛阶梯只讲类别层级，阿片类只讲类别级安全监测与再评估记录闭环，加州坐标为注册护士委员会（BRN）与《商业与职业法典》第 2700 条以下护理实践法。
+
+### 한국어 핵심 요약 (初译待校)
+
+통증 평가의 첫 원칙은 환자가 스스로 보고할 수 있으면 그 자기 보고가 1차 근거이며 간호사의 관찰로 대체하지 않는다는 것입니다. 의사소통이 가능한 성인과 큰 아동은 숫자 평가 척도나 언어 기술 척도를 쓰고, 아동은 Wong-Baker 얼굴 척도를, 스스로 보고할 수 없는 영유아와 아동은 FLACC를, 의사소통이 안 되는 중환자 성인은 CPOT 같은 행동 관찰 도구를 쓰며, 인지 장애도 행동 관찰 노선입니다. 같은 환자에게는 같은 척도를 계속 써야 비교가 되고, 강도뿐 아니라 부위, 양상, 지속 시간, 악화와 완화 요인, 수면과 심호흡과 기침과 보행에 미치는 기능적 영향을 함께 묻습니다. 약물 관리는 WHO 진통 사다리를 범주 층위에서만 따릅니다. 비마약성 진통제 범주에서 시작해 통증 정도에 맞는 마약성 범주로 올라가고, 비약물 조치는 독립된 한 축으로 함께 쓰며, 마약류는 투여 후 진정 정도와 호흡과 산소화 같은 안전 감시와 같은 척도로 하는 재평가 및 기록으로 고리를 닫습니다. 캘리포니아에서는 등록간호가 등록간호위원회(BRN)와 《사업 및 직업 법전》 제2700조 이하의 간호실무법 틀 안에 있습니다.
+
+### Tóm tắt cốt lõi bằng tiếng Việt (初译待校)
+
+Nguyên tắc đầu tiên của đánh giá đau là: khi người bệnh tự báo cáo được, lời tự báo cáo là nguồn chính và điều dưỡng không thay nó bằng quan sát của mình. Người lớn giao tiếp được và trẻ lớn dùng thang số hoặc thang mô tả bằng lời; trẻ em dùng thang khuôn mặt Wong-Baker; trẻ chưa biết nói dùng FLACC; người lớn bệnh nặng không giao tiếp được dùng công cụ hành vi như CPOT; suy giảm nhận thức cũng đi theo đường hành vi. Phải dùng cùng một thang cho cùng một người bệnh theo thời gian, và hỏi không chỉ cường độ mà còn vị trí, tính chất, thời gian, yếu tố làm tăng hoặc giảm cùng tác động chức năng lên giấc ngủ, hít thở sâu, ho và đi lại. Quản lý bằng thuốc đi theo thang giảm đau của WHO chỉ ở cấp nhóm, từ nhóm không opioid lên nhóm opioid theo mức đau; biện pháp không dùng thuốc là một chân độc lập dùng kèm; với opioid chỉ bàn giám sát an toàn ở cấp nhóm, và tái đánh giá bằng cùng thang cùng ghi chép đầy đủ khép vòng. Tại California, điều dưỡng đăng ký nằm trong khung của Board of Registered Nursing (BRN) và Nursing Practice Act từ Điều 2700 trở đi của Bộ luật Kinh doanh và Nghề nghiệp.
+
+### हिन्दी में मुख्य सारांश (初译待校)
+
+दर्द मूल्यांकन का पहला नियम है कि जब रोगी स्वयं बता सके, तो उसकी self-report ही प्राथमिक स्रोत है और नर्स उसे अपने अवलोकन से नहीं बदलती। संवाद करने वाले वयस्क व बड़े बच्चे numeric rating scale या verbal descriptor scale उपयोग करते हैं; बच्चे Wong-Baker FACES scale चुनते हैं; अवाचिक शिशु व बच्चों के लिए FLACC है; संवाद न कर सकने वाले गंभीर वयस्कों के लिए CPOT जैसी behavioral tool है; cognitive impairment में भी व्यवहार-अवलोकन ही मार्ग है। एक ही रोगी पर समय के साथ एक ही scale रखें, और केवल तीव्रता नहीं, स्थान, प्रकृति, अवधि, बढ़ाने-घटाने वाले कारक तथा नींद, गहरी साँस, खाँसी व चलने पर कार्यात्मक प्रभाव भी पूछें। दवा प्रबंधन WHO analgesic ladder को केवल श्रेणी-स्तर पर अपनाता है — non-opioid श्रेणी से शुरू कर दर्द के स्तर के अनुसार opioid श्रेणी तक — गैर-दवा उपाय स्वतंत्र स्तंभ के रूप में साथ चलते हैं, opioids में केवल श्रेणी-स्तरीय सुरक्षा निगरानी होती है, और उसी scale से पुनर्मूल्यांकन व अभिलेखन चक्र बंद करता है। California में registered nursing Board of Registered Nursing (BRN) और Business and Professions Code की धारा 2700 से आगे के Nursing Practice Act के ढाँचे में है।
