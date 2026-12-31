@@ -88,3 +88,19 @@ Notas personales de estudio; no constituyen consejo médico. (初译待校)
 개인 학습 노트이며 의료 조언이 아닙니다. (初译待校)
 Ghi chú học tập cá nhân; không phải tư vấn y tế. (初译待校)
 व्यक्तिगत अध्ययन नोट; चिकित्सा सलाह नहीं है। (初译待校)
+
+## 补译增量（2026-12-30 21:55轮）
+
+中文引导：本节为存量补译增量，只复述原文已有事实，核心摘要以韩语、越南语、印地语补足，供三语读者快速把握本篇三条主线：按 ACC/AHA 2017 分级与一线四类选药、按类别做监测、妊娠禁忌是硬门；全节不写任何药物用法数值。
+
+### 한국어（初译待校）
+
+핵심 요약: NAPLEX 고혈압은 단일 약물 암기가 아니라 분류 판단과 선택 논리로 묻습니다. ACC/AHA 2017 기준 성인의 혈압은 네 단계입니다: 정상은 120/80 미만, 상승은 수축기 120~129에 이완기 80 미만, 1기는 130~139/80~89, 2기는 수축기 140 이상 또는 이완기 90 이상이며, 분류는 한 번의 수치가 아니라 규정에 맞게 잰 여러 수치의 평균으로 합니다. 일차 선택은 네 범주입니다: 티아지드계 이뇨제, ACE 억제제, ARB, 칼슘통로차단제. 같은 계통에 작용하는 ACE 억제제와 ARB는 원칙적으로 병용하지 않는 것이 고빈도 판단 지점입니다. 모니터링은 범주별로 갑니다: 티아지드는 전해질과 신기능, ACE 억제제와 ARB는 칼륨과 신기능을 보며, ACE 억제제의 마른기침과 드물지만 위험한 혈관부종에 주의합니다. 임신 금기는 단단한 문입니다: ACE 억제제와 ARB는 태아 신장 발달 위험 때문에 임신 중 금기이며, 지문에 임신이나 임신 계획이 나오면 두 범주가 든 선택지는 원칙적으로 바로 제외합니다. 캘리포니아에서는 주 약사위원회가 시험과 면허를 관할하고 NAPLEX는 NABP가 시행하며, 약사 권한의 주 법 좌표는 상업·직업법전 제4052조입니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: Trong NAPLEX, tăng huyết áp được hỏi như bài toán phán đoán phân loại và logic chọn thuốc, không phải học thuộc một thuốc duy nhất. Theo hướng dẫn ACC/AHA 2017, huyết áp người lớn có bốn mức: bình thường dưới 120/80; tăng (elevated) khi tâm thu 120–129 và tâm trương dưới 80; giai đoạn 1 là 130–139/80–89; giai đoạn 2 là tâm thu từ 140 trở lên hoặc tâm trương từ 90 trở lên, và phân loại dựa trên trung bình nhiều lần đo đúng quy cách chứ không dựa trên một lần đo. Bốn nhóm thuốc hàng đầu là lợi tiểu thiazide, thuốc ức chế ACE, thuốc chẹn thụ thể angiotensin (ARB) và thuốc chẹn kênh calci. Thuốc ức chế ACE và ARB tác động trên cùng một hệ nên về nguyên tắc không phối hợp với nhau — điểm phán đoán rất hay gặp. Theo dõi đi theo nhóm: thiazide cần chú ý điện giải đồ và chức năng thận; thuốc ức chế ACE và ARB cần theo dõi kali và chức năng thận, đồng thời lưu ý ho khan liên quan đến thuốc ức chế ACE và phù mạch tuy hiếm nhưng nguy hiểm. Cửa thai kỳ là cửa cứng: thuốc ức chế ACE và ARB chống chỉ định trong thai kỳ vì nguy cơ đối với sự phát triển thận của thai nhi, nên hễ đề bài nhắc thai kỳ hoặc dự định mang thai thì các lựa chọn chứa hai nhóm này về nguyên tắc bị loại ngay. Tại California, Hội đồng Dược bang quản lý kỳ thi và cấp phép, NAPLEX do NABP tổ chức, và tọa độ luật bang cho thẩm quyền dược sĩ là Điều 4052 của Bộ luật Kinh doanh và Nghề nghiệp. (初译待校)
+
+### हिन्दी（初译待校）
+
+मुख्य सार: NAPLEX में उच्च रक्तचाप किसी एक औषधि की स्मृति से नहीं, वर्गीकरण-निर्णय और चयन-तर्क से पूछा जाता है। ACC/AHA 2017 के अनुसार वयस्क रक्तचाप चार स्तरों में है: सामान्य 120/80 से कम; बढ़ा हुआ (elevated) सिस्टोलिक 120–129 व डायस्टोलिक 80 से कम; चरण 1, 130–139/80–89; चरण 2, सिस्टोलिक कम से कम 140 या डायस्टोलिक कम से कम 90 — और वर्गीकरण एक बार की रीडिंग से नहीं, सही ढंग से ली गई कई रीडिंगों के औसत से होता है। प्रथम-पंक्ति की चार श्रेणियाँ हैं: thiazide मूत्रवर्धक, ACE अवरोधक, ARB और calcium channel blocker। एक ही तंत्र पर काम करने वाले ACE अवरोधक और ARB सिद्धांततः एक साथ नहीं दिए जाते — यह उच्च-आवृत्ति निर्णय-बिंदु है। निगरानी श्रेणी अनुसार चलती है: thiazide के साथ इलेक्ट्रोलाइट व गुर्दा-कार्य, ACE अवरोधक व ARB के साथ पोटैशियम व गुर्दा-कार्य देखें, और ACE अवरोधक से जुड़ी सूखी खाँसी व दुर्लभ किंतु ख़तरनाक angioedema पर नज़र रखें। गर्भावस्था का नियम कठोर द्वार है: ACE अवरोधक और ARB भ्रूण के गुर्दा-विकास के जोखिम के कारण गर्भावस्था में वर्जित हैं, और प्रश्न में गर्भावस्था या उसकी योजना आते ही इन दोनों श्रेणियों वाले विकल्प सिद्धांततः तुरंत बाहर हो जाते हैं। California में राज्य फ़ार्मेसी बोर्ड परीक्षा व लाइसेंस देखता है, NAPLEX का आयोजन NABP करता है, और फ़ार्मासिस्ट अधिकार का राज्य-विधि आधार Business and Professions Code की धारा 4052 है। (初译待校)
