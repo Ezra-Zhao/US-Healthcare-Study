@@ -57,3 +57,15 @@ Xử trí chỉ có một đường chính: đường thở trước tiên. Khi 
 ---
 
 *声明（六语）：本文为个人学习笔记，不构成医疗建议。This article is personal study notes and does not constitute medical advice. Este artículo son notas personales de estudio y no constituye consejo médico. 본 글은 개인 학습 노트이며 의료 조언이 아닙니다. Bài viết này là ghi chú học tập cá nhân, không phải tư vấn y tế. यह लेख व्यक्तिगत अध्ययन नोट्स है, चिकित्सा सलाह नहीं है।*
+
+---
+
+## 补译增量（2026-12-31 02:55轮）
+
+中文引导：本节为存量补译增量，只复述原文已有事实——牙源性间隙感染先定位（病源牙根尖与舌骨舌肌附着线的关系决定先犯间隙），路德维希咽峡炎是双侧多间隙弥漫性蜂窝织炎、真正的危险是气道梗阻；处置排序气道先行、影像不抢气道，其后才是引流类别与去除病源；加州牙医执照由加州牙科委员会核发，通过 INBDE 只是要件之一。
+
+한국어（초역·검토 필요）: 치성 간극 감염은 먼저 위치를 특정합니다. 원인 치아 치근단과 악설골근 부착선의 관계가 어느 간극이 먼저 침범되는지를 정합니다. 루드비히 협심증은 양측 다중 간극의 미만성 봉와직염이며 진짜 위험은 발열이 아니라 기도 폐쇄입니다. 처치 순서는 기도가 먼저이고 영상은 기도를 앞지르지 않으며, 그 뒤에 배액 범주와 원인 제거가 옵니다. 캘리포니아 치과 면허는 캘리포니아 치과위원회가 발급하며 INBDE 합격은 요건 중 하나일 뿐입니다.
+
+Tiếng Việt (bản dịch sơ bộ, cần hiệu đính): Nhiễm trùng khoảng do răng trước hết phải xác định vị trí: quan hệ giữa chóp chân răng nguồn với đường bám cơ cằm-lưỡi quyết định khoảng nào bị xâm phạm trước. Viêm họng Ludwig là viêm mô tế bào lan tỏa nhiều khoảng hai bên, nguy hiểm thật sự là tắc nghẽn đường thở. Thứ tự xử trí là đường thở trước, chẩn đoán hình ảnh không đi trước đường thở, sau đó mới đến nhóm dẫn lưu và loại bỏ nguồn bệnh. Giấy phép nha sĩ California do Hội đồng Nha khoa California cấp, đậu INBDE chỉ là một trong các yêu cầu.
+
+हिन्दी (प्रारंभिक अनुवाद, समीक्षा आवश्यक): दंतजन्य फ़ैशियल-स्पेस संक्रमण में पहले स्थान निर्धारण होता है: स्रोत दाँत के शीर्ष और मायलोहायॉइड रेखा का संबंध तय करता है कि कौन-सा स्पेस पहले प्रभावित होगा। लुडविग एंजाइना द्विपक्षीय बहु-स्पेस फैला हुआ सेलुलाइटिस है और असली ख़तरा वायुमार्ग अवरोध है, बुख़ार नहीं। प्रबंधन का क्रम है: पहले वायुमार्ग, इमेजिंग वायुमार्ग से आगे नहीं, फिर ड्रेनेज श्रेणी और स्रोत हटाना। कैलिफ़ोर्निया दंत लाइसेंस डेंटल बोर्ड ऑफ़ कैलिफ़ोर्निया जारी करता है; INBDE पास करना आवश्यकताओं में से केवल एक है।
