@@ -50,3 +50,13 @@ Nếu lỗi ở phía nhà cung cấp (trùng lặp, sai hạng mục, chưa tr�
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-30 23:55轮）
+
+本节为存量补译增量，只复述原文已有事实：实际应付金额不能只看机构账单，必须把逐项账单、保险福利说明（EOB）与已付款记录三份文件对齐，先确认服务发生、再确认保险处理、最后确认机构索要金额；网络内服务中收费金额与认可金额之间的差额属合同调整、不得转嫁患者，账单先于 EOB 到达时不要急付；差错按责任方分三路——机构侧要求改账重寄并把争议金额标记为争议中，保险侧走 EOB 与拒赔通知上的内部申诉，联邦《无意外法案》情形走其专门通道与求助热线；加州另有 AB 72 与 AB 716 两层州法保护，投诉前先分清计划归 DMHC 还是加州保险部监管。
+
+한국어（初译待校）: 실제 부담액은 기관 청구서 하나만으로 알 수 없고 항목별 청구서, 보험 급여 설명서(EOB), 이미 낸 돈의 기록 세 가지를 대조해야 하며, 순서는 서비스 확인, 보험 처리 확인, 기관 요구액 확인입니다. 네트워크 내 진료에서 청구액과 인정액의 차이는 계약 조정으로 환자에게 전가할 수 없고, EOB보다 청구서가 먼저 오면 서둘러 내지 마십시오. 오류는 책임 주체에 따라 세 경로로 나뉩니다. 기관 측은 정정 청구서와 분쟁 금액 보류 표시, 보험 측은 EOB와 거부 통지의 내부 이의 신청, 연방 No Surprises Act 상황은 그 전용 경로와 도움 전화입니다. 캘리포니아에는 AB 72와 AB 716의 주법 보호가 별도로 있습니다. (초역, 교정 대기)
+
+Tiếng Việt（初译待校）: Số tiền thực phải trả không thể đọc từ một hóa đơn của nhà cung cấp, mà phải đối chiếu ba tài liệu — hóa đơn chi tiết từng hạng mục, Bảng giải thích quyền lợi (EOB) và hồ sơ những khoản đã trả — theo thứ tự xác nhận dịch vụ đã diễn ra, chương trình xử lý đúng, rồi số tiền nhà cung cấp đòi. Với dịch vụ trong mạng lưới, chênh lệch giữa số tính phí và số được công nhận là điều chỉnh hợp đồng, không được chuyển cho bệnh nhân, và hóa đơn đến trước EOB thì đừng vội trả. Sai sót đi ba đường theo phía chịu trách nhiệm: phía nhà cung cấp thì yêu cầu hóa đơn đã sửa và đánh dấu khoản tranh chấp, phía chương trình thì khiếu nại nội bộ trên EOB và thông báo từ chối, tình huống thuộc Đạo luật No Surprises liên bang thì đi kênh riêng và đường dây trợ giúp của nó; California còn có hai lớp bảo vệ theo luật bang AB 72 và AB 716. (Bản dịch sơ bộ, chờ hiệu đính)
+
+हिन्दी（初译待校）: वास्तविक देय राशि केवल प्रदाता के बिल से नहीं पढ़ी जा सकती; तीन दस्तावेज़ों — मदवार बिल, लाभ स्पष्टीकरण (EOB) और पहले दिए भुगतानों का रिकॉर्ड — का मिलान निश्चित क्रम में करें: पहले सेवा की पुष्टि, फिर योजना के प्रसंस्करण की, अंत में प्रदाता की माँग की। नेटवर्क-भीतर देखभाल में बिल की गई और स्वीकृत राशि का अंतर अनुबंध समायोजन है और रोगी पर नहीं डाला जा सकता, और बिल EOB से पहले आ जाए तो जल्दबाज़ी में भुगतान न करें। त्रुटियाँ ज़िम्मेदार पक्ष के अनुसार तीन रास्तों से जाती हैं: प्रदाता-पक्ष में संशोधित बिल व विवादित राशि पर रोक का चिह्न, योजना-पक्ष में EOB व अस्वीकृति सूचना पर आंतरिक अपील, और संघीय No Surprises Act स्थितियों में उसका विशेष मार्ग व सहायता लाइन; California में AB 72 व AB 716 की राज्य-विधि सुरक्षा अलग से है। (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
