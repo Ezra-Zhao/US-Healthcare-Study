@@ -67,3 +67,19 @@ Sau khi đăng ký, chương trình gửi hóa đơn hằng tháng, và mỗi h�
 来源：CMS《Medicare Prescription Payment Plan》计划指引与 Final CY 2026 Part D Redesign Program Instructions；Medicare.gov「Medicare Prescription Payment Plan」与药费成本说明页；《社会保障法》第 1860D-2 条（详见配对法规篇）。
 
 声明：本文为个人学习笔记，不构成医疗建议；具体事项请咨询持牌医疗专业人士与您的计划客服。 / Disclaimer: Personal study notes only; not medical advice.
+
+## 补译增量（2026-12-31 03:55轮）
+
+本节为存量补译：把原文核心事实以韩／越／印三语摘要补齐（只复述原文已有事实，不新增内容；全节零剂量，不涉及任何药物剂量）。
+
+### 한국어（初译待校）
+
+Medicare Part D 처방약 결제 플랜(MPPP)은 본인 플랜(독립 약제 플랜 또는 약제급여 포함 Medicare Advantage)에 전화·웹사이트·우편 양식으로 플랜 연도 중 언제든 가입할 수 있고, 일찍 가입할수록 잔액이 더 많은 달에 나뉩니다. 가입이 발효되면 보장 Part D 약을 네트워크 약국에서 받을 때 카운터 본인부담이 0이 되고, 본인이 낼 코페이나 코인슈어런스를 플랜이 약국에 대신 지급합니다. 경계는 셋입니다. 보험료는 이 결제 플랜에 포함되지 않고, 비보장 약은 적용되지 않아 카운터에서 전액 내며, 이 플랜은 Part D 약 본인부담만 다룹니다. 수령할 때마다 월 명세를 확인하고 오류가 있으면 바로 플랜에 연락하는 것이 기록 단계입니다.
+
+### Tiếng Việt（初译待校）
+
+Chương trình thanh toán thuốc kê đơn Medicare Part D (MPPP) cho phép đăng ký qua chính chương trình Part D của mình — chương trình thuốc độc lập hoặc Medicare Advantage có bao phủ thuốc — bằng điện thoại, trang web của chương trình hoặc mẫu giấy gửi thư, vào bất cứ lúc nào trong năm chương trình; đăng ký càng sớm, số dư càng được chia ra nhiều tháng. Khi lựa chọn có hiệu lực, tại quầy thuốc trong mạng lưới bạn trả 0 đối với thuốc Part D được bao trả, và chương trình trả cho nhà thuốc khoản đồng trả hoặc đồng bảo hiểm lẽ ra bạn phải trả. Ba giới hạn: phí bảo hiểm không nằm trong chương trình thanh toán này, thuốc không được bao trả thì không đủ điều kiện và phải trả toàn bộ tại quầy, và chương trình chỉ xử lý chia sẻ chi phí thuốc Part D. Sau mỗi lần nhận thuốc, hãy đối chiếu thông tin sao kê tháng của chương trình và gọi ngay nếu có sai sót.
+
+### हिन्दी（初译待校）
+
+Medicare Part D प्रिस्क्रिप्शन भुगतान योजना (MPPP) में अपने ही Part D प्लान — स्वतंत्र दवा प्लान या दवा-कवरेज सहित Medicare Advantage — के माध्यम से फ़ोन, प्लान वेबसाइट या डाक फ़ॉर्म द्वारा योजना-वर्ष में कभी भी नामांकन हो सकता है; जितनी जल्दी नामांकन, उतने अधिक महीनों में शेष राशि बँटती है। चुनाव प्रभावी होने पर नेटवर्क फ़ार्मेसी में कवर Part D दवाओं पर काउंटर पर 0 भुगतान होता है, और आपका copay या coinsurance प्लान फ़ार्मेसी को देता है। तीन सीमाएँ हैं: प्रीमियम इस भुगतान योजना में शामिल नहीं है, गैर-कवर दवाएँ पात्र नहीं हैं और काउंटर पर पूरी चुकानी होती हैं, और यह योजना केवल Part D दवा लागत-साझेदारी संभालती है। हर बार दवा लेने के बाद प्लान के मासिक विवरण की जाँच करें और त्रुटि दिखे तो तुरंत प्लान को कॉल करें।
