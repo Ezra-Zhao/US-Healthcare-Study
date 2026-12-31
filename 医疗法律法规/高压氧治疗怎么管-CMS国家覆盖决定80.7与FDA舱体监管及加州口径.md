@@ -63,3 +63,18 @@ Ngoài chi trả và sản phẩm còn có lớp vận hành cơ sở: buồng �
 来源：CMS 国家覆盖决定第 80.7 条（NCD 80.7）；FDA 高压氧舱医疗器械监管与 HBOT 公开信息；UHMS（Undersea and Hyperbaric Medical Society）适应症清单与机构认证口径；NFPA 99 高压设施要求。
 
 声明：个人学习笔记，不构成医疗建议；具体覆盖、许可与合规判断以 NCD 80.7 现行文本、FDA 器械口径与主管部门当期规则为准。
+
+---
+
+## 补译增量（2026-12-30 19:55轮）
+
+本节为存量补译增量：以韩语、越南语、印地语复述上文已有核心事实，帮助三语读者补齐本篇要点；只复述原文，不新增事实，全节不写任何治疗压力、时长与次数参数。
+
+### 한국어 (초역 · 初译待校)
+핵심 요약: 고압산소치료(HBOT) 규제는 세 문서를 구분해야 합니다. CMS의 국가 보장 결정(NCD) 제80.7조는 Medicare가 어떤 진단과 조건에서 지급하는지를 정하는 지급 규칙으로, 목록에 오른 적응증도 자격 있는 기관, 의사 감독, 표준 치료의 보조 같은 조건이 함께 맞아야 보장됩니다. FDA는 고압산소 챔버를 의료기기로 규제해 시판 전 심사와 제조·표시·시판 후 보고를 맡고 미승인 용도의 홍보 문구도 단속합니다. UHMS의 적응증 목록과 기관 인증은 전문가 합의일 뿐 법규가 아니며 NCD나 FDA 허가를 대신할 수 없습니다. 기관 층에서는 NFPA 99의 고압 시설 장, 전문 훈련을 받은 인력과 치료 전 과정의 의사 감독이 안전 하한선을 이룹니다. 캘리포니아에는 HBOT만의 별도 면허 범주가 없어 면허 있는 의료기관과 의사의 틀 안에서 이뤄지며, Medi-Cal 보장은 DHCS 당기 정책을 따릅니다. (初译待校)
+
+### Tiếng Việt (bản dịch sơ bộ · 初译待校)
+Tóm tắt cốt lõi: quản lý liệu pháp oxy cao áp (HBOT) phải tách ba văn bản. Quyết định Bao phủ Quốc gia (NCD) 80.7 của CMS là quy tắc chi trả, trả lời Medicare trả cho chẩn đoán nào trong điều kiện nào; các chỉ định trong danh sách cũng chỉ được bao phủ khi đồng thời thỏa điều kiện về cơ sở đủ tư cách, bác sĩ giám sát và dùng bổ trợ cho chăm sóc chuẩn. FDA quản lý buồng cao áp như thiết bị y tế, lo thẩm định tiền thị trường, sản xuất, ghi nhãn và báo cáo hậu thị trường, đồng thời quản lời tuyên bố về các mục đích chưa phê duyệt. Danh sách chỉ định và công nhận cơ sở của UHMS là đồng thuận chuyên môn, không phải luật và không thay được quyết định của NCD hay cấp phép của FDA. Ở lớp cơ sở, chương về cơ sở cao áp của NFPA 99, nhân viên được đào tạo chuyên biệt và bác sĩ giám sát suốt quá trình tạo thành nền an toàn. California không có hạng mục giấy phép riêng cho HBOT; điều trị diễn ra trong khung cơ sở y tế và bác sĩ có giấy phép, còn bao phủ Medi-Cal theo chính sách hiện hành của DHCS. (初译待校)
+
+### हिन्दी (प्रारंभिक अनुवाद · 初译待校)
+मुख्य सार: हाइपरबेरिक ऑक्सीजन थेरेपी (HBOT) के नियमन में तीन दस्तावेज़ अलग रखने चाहिए। CMS का National Coverage Determination (NCD) 80.7 भुगतान नियम है, जो बताता है कि Medicare किन निदानों और किन शर्तों पर भुगतान करता है; सूचीबद्ध संकेतों को भी तभी कवर मिलता है जब योग्य सुविधा, चिकित्सक निगरानी और मानक देखभाल के सहायक के रूप में उपयोग जैसी शर्तें साथ पूरी हों। FDA hyperbaric chambers को चिकित्सा उपकरण के रूप में नियंत्रित करता है — premarket समीक्षा, निर्माण, labeling और postmarket रिपोर्टिंग उसी के दायरे में हैं, और अनुमोदन-रहित उपयोगों के दावों पर भी वही नज़र रखता है। UHMS की संकेत-सूची और सुविधा मान्यता पेशेवर सहमति है, क़ानून नहीं, और NCD के निर्णय या FDA की अनुमति का स्थान नहीं ले सकती। सुविधा स्तर पर NFPA 99 का hyperbaric अध्याय, विशिष्ट प्रशिक्षण वाले कर्मी और उपचार भर चिकित्सक निगरानी सुरक्षा का आधार बनते हैं। California में HBOT की अलग license श्रेणी नहीं है; उपचार लाइसेंसधारी सुविधा व चिकित्सक के ढाँचे में होता है और Medi-Cal कवरेज DHCS की वर्तमान नीति के अनुसार चलता है। (初译待校)
