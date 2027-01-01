@@ -61,3 +61,18 @@ Tiếng Việt (初译待校): Tọa độ California, ghi riêng. Thứ nhất,
 ---
 
 出处与声明：出处——CBUNA／SUNA 官网认证与续证资格口径（RN 执照、认可护理项目、两年 RN 经历、近三年八百小时泌尿实践、三年有效期、续证八百小时加三十六接触小时；题量与费用公开来源口径不一、标待核，以当期考生手册为准）；CDC 导管相关尿路感染（CAUTI）预防指南口径；加州《商业与职业法典》护理实践法第 2700 条起与第 2725 条一带、BRN endorsement 与加州未加入 NLC 口径。声明：本文为个人学习笔记，不构成医疗建议；全篇不涉及任何药物剂量，处置只到类别与流程层。
+
+---
+
+## 补译增量（2026-12-31 21:55轮）
+
+中文引导：本节为存量补译增量，只复述原文已有事实，以韩／越／印三语补齐核心摘要；原文其余部分不作删改。本篇要点：CURN 是 CBUNA 颁发的全国性自愿专科认证而非州执照，先有 RN 执照再谈专科；资格口径含近三年八百小时泌尿实践与续证接触小时；复习按评估、梗阻与潴留、失禁与盆底、导管照护与肿瘤筛查四格走，处置只到类别层；无症状菌尿多数情形只观察；加州执业权来自 BRN 的 RN 执照，根在《商业与职业法典》护理实践法第 2700 条起。
+
+### 한국어（初译待校）
+CURN은 CBUNA가 발급하는 전국 단위 자발적 전문 인증이며 주 면허가 아닙니다. RN 면허가 먼저이고 그 위에 전문성을 얹는 구조입니다. 자격 요건에는 최근 3년간의 비뇨 실무 800시간과 갱신 시 접촉 시간이 포함됩니다. 복습은 평가, 폐색과 저류, 요실금과 골반저, 카테터 관리와 종양 선별의 네 칸으로 나누고 처치는 범주 수준까지만 다룹니다. 무증상 세균뇨는 대부분 관찰만 하며, 캘리포니아의 진료 권한은 BRN의 RN 면허에서 나오고 그 근거는 《사업 및 직업법》 간호실무법 제2700조 이하입니다.
+
+### Tiếng Việt（初译待校）
+CURN là chứng nhận chuyên khoa tự nguyện cấp quốc gia do CBUNA cấp, không phải giấy phép của bang. Giấy phép RN đến trước, chuyên khoa chồng lên trên. Điều kiện gồm 800 giờ thực hành tiết niệu trong ba năm gần nhất và số giờ tiếp xúc khi gia hạn. Ôn tập đi theo bốn ô: đánh giá, tắc nghẽn và bí tiểu, tiểu không tự chủ và sàn chậu, chăm sóc ống thông và sàng lọc ung thư, với xử trí chỉ tới mức loại hình. Vi khuẩn niệu không triệu chứng trong đa số tình huống chỉ theo dõi. Quyền hành nghề tại California đến từ giấy phép RN của BRN, gốc ở Nursing Practice Act từ mục 2700 của Business and Professions Code.
+
+### हिन्दी（初译待校）
+CURN, CBUNA द्वारा दिया जाने वाला राष्ट्रीय स्वैच्छिक specialty credential है, राज्य-license नहीं। पहले RN license, फिर उसके ऊपर specialty। योग्यता में पिछले तीन वर्षों के 800 घंटे के urology अभ्यास और नवीनीकरण पर contact hours शामिल हैं। Revision चार खानों में चलता है: assessment, obstruction व retention, incontinence व pelvic floor, catheter care व cancer screening, और प्रबंधन केवल category स्तर तक। Asymptomatic bacteriuria अधिकांश स्थितियों में केवल observation माँगता है। California में practice authority BRN के RN license से आती है, जिसका मूल Business and Professions Code के Nursing Practice Act, section 2700 से आगे, में है।
