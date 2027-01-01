@@ -78,3 +78,22 @@ Tuyên bố miễn trừ: Đây là ghi chép học tập cá nhân, không ph�
 
 अस्वीकरण: यह व्यक्तिगत अध्ययन नोट है और चिकित्सा सलाह नहीं है; अपनी स्थिति के लिए किसी विशेषज्ञ से परामर्श करें।
 
+
+
+---
+
+## 补译增量（2027-01-01 07:55轮）
+
+> 本节为存量补译：以下韩语、越南语、印地语摘要只复述本篇原文已有事实，不新增事实（初译待校）。本篇只写覆盖与选型框架，不写任何药物剂量。
+
+### 한국어（初译待校）
+
+흡수형 실금 용품은 내구성 의료장비(DME)가 아닙니다. DME는 반복 사용을 견디고 몇 년은 써야 한다는 정의(42 C.F.R. 제414.202조)를 일회용품이 충족할 수 없기 때문이며, 오리지널 메디케어는 실금 용품과 성인용 기저귀를 보장하지 않아 비용은 전액 본인 부담입니다. 도뇨관과 외부 집뇨 장치는 다른 장부인 의지·보조기구 급여에 속해 조건을 충족하면 파트 B가 보장할 수 있습니다. 주문 전에 실금의 원인을 먼저 평가받으십시오. 일부 원인은 치료할 수 있습니다. 고르는 법은 누가 어떻게 갈아 주는가로 정합니다. 스스로 화장실에 가고 갈 수 있는 사람은 팬티형이나 패드, 돌봄 제공자의 도움이 필요한 사람은 테이프형이 다루기 쉽고, 밤과 오래 누워 있는 시간에는 방수 패드를 더합니다. 처음부터 상자로 쌓지 말고 작은 포장으로 며칠 시험해 보고, 치수는 체중 추측이 아니라 허리와 엉덩이 둘레로 정하십시오. 비용을 줄이는 길은 셋입니다. 일부 메디케어 어드밴티지 플랜의 비처방(OTC) 수당, IRS 간행물 502 기준에 따른 HSA와 FSA 자금(영수증 보관, 의료 필요성 서면을 요구받을 수 있음), 그리고 캘리포니아 메디칼입니다. 메디칼에서는 실금 의료 용품이 급여이지만 처방과 최근 일 년 이내 담당 의료진의 평가, 승인(TAR), 계약 목록 내 제품이 필요합니다. 사용 중에는 젖으면 바로 갈고, 씻은 뒤 피부를 완전히 말린 다음 입히며, 피부 손상이나 열, 배뇨통, 혈뇨가 있으면 그날 의료진에게 연락하십시오.（初译待校）
+
+### Tiếng Việt（初译待校）
+
+Sản phẩm thấm hút cho chứng không tự chủ không phải thiết bị y tế lâu bền (DME): DME phải chịu được dùng lặp lại và dùng nhiều năm theo định nghĩa tại 42 C.F.R. mục 414.202, điều mà sản phẩm dùng một lần không đáp ứng, và Original Medicare không chi trả vật tư không tự chủ hay tã người lớn, người dùng trả toàn bộ. Ống thông tiểu và thiết bị thu gom bên ngoài thuộc sổ khác, quyền lợi thiết bị giả, và Phần B có thể chi trả khi đáp ứng điều kiện. Trước khi đặt hàng hãy đánh giá nguyên nhân gây không tự chủ trước, vì một số nguyên nhân điều trị được. Cách chọn theo việc ai thay và thay thế nào: người còn tự đi vệ sinh và tự thay được hợp với quần lót dùng một lần hoặc miếng lót, người cần người chăm sóc giúp hợp với loại dán, và ban đêm hay giờ nằm lâu nên cộng tấm lót giường. Đừng tích trữ cả thùng ngay từ đầu; hãy mua gói nhỏ thử vài ngày, và chọn cỡ theo vòng eo và vòng hông chứ không đoán theo cân nặng. Ba đường giảm chi phí hợp lệ: khoản trợ cấp không kê đơn (OTC) của một số chương trình Medicare Advantage, quỹ HSA và FSA theo Ấn phẩm 502 của IRS (giữ biên lai, có thể bị yêu cầu thư chứng minh nhu cầu y tế), và Medi-Cal của California, nơi vật tư y tế cho chứng không tự chủ là một phúc lợi nhưng cần đơn thuốc, đánh giá của bác sĩ điều trị trong vòng một năm gần nhất, phê duyệt (TAR) và sản phẩm trong danh sách hợp đồng. Khi dùng: thay ngay khi ướt, để da khô hoàn toàn sau khi vệ sinh mới mặc lại, và nếu da rách, sốt, tiểu đau hoặc tiểu ra máu thì liên hệ bác sĩ ngay trong ngày.（初译待校）
+
+### हिन्दी（初译待校）
+
+सोखने वाले असंयम उत्पाद टिकाऊ चिकित्सा उपकरण (DME) नहीं हैं: DME को बार-बार उपयोग सहना और वर्षों चलना चाहिए, जैसा कि 42 C.F.R. धारा 414.202 की परिभाषा कहती है, और एक बार उपयोग होने वाला उत्पाद यह पूरी नहीं करता; Original Medicare असंयम सामग्री या वयस्क डायपर को कवर नहीं करता और लागत पूरी तरह जेब से जाती है. मूत्र कैथेटर और बाहरी संग्रह उपकरण अलग खाते, कृत्रिम उपकरण लाभ, में आते हैं और शर्तें पूरी होने पर Part B उन्हें कवर कर सकता है. ऑर्डर से पहले असंयम के कारण का मूल्यांकन कराएँ, क्योंकि कुछ कारणों का इलाज संभव है. चयन इस पर तय करें कि बदलाव कौन और कैसे करता है: जो स्वयं शौचालय जा सके और बदल सके, उसके लिए पुल-ऑन या पैड; जिसे देखभालकर्ता की सहायता चाहिए, उसके लिए टेप-वाला प्रकार आसान रहता है; और रात व लंबे समय बिस्तर पर रहने के लिए अंडरपैड जोड़ें. शुरुआत में डिब्बों में भंडार न करें; छोटा पैक कुछ दिन परखें, और आकार कमर व कूल्हे के माप से चुनें, वज़न के अंदाज़ से नहीं. लागत घटाने के तीन वैध रास्ते हैं: कुछ Medicare Advantage योजनाओं का बिना-पर्ची (OTC) भत्ता, IRS Publication 502 के अनुसार HSA और FSA धन (रसीदें रखें, चिकित्सा आवश्यकता का पत्र माँगा जा सकता है), और California का Medi-Cal, जहाँ असंयम चिकित्सा सामग्री लाभ है पर पर्ची, पिछले एक वर्ष के भीतर इलाज करने वाले चिकित्सक का मूल्यांकन, प्राधिकरण (TAR) और अनुबंधित सूची के उत्पाद चाहिए. उपयोग में: गीला होते ही बदलें, सफ़ाई के बाद त्वचा पूरी तरह सूखने दें, और त्वचा फटना, बुख़ार, पेशाब में दर्द या ख़ून हो तो उसी दिन चिकित्सक से संपर्क करें.（初译待校）
