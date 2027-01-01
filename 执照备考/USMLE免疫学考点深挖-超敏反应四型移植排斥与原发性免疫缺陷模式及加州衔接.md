@@ -59,3 +59,20 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (初译待校)
 
 अस्वीकरण: व्यक्तिगत अध्ययन नोट्स; यह कानूनी, कर या चिकित्सा सलाह नहीं है। (初译待校)
+
+
+## 补译增量（2027-01-01 04:55轮）
+
+本节为存量补译增量，只复述原文已有事实，定性复述、全程零剂量：超敏反应按 Gell-Coombs 机制分四型，先问抗体还是 T 细胞、预存还是新发、什么时程；移植排斥分超急性、急性、慢性三时程，超急性源于预存抗体、重在交叉配型与抗体筛查预防；原发性免疫缺陷靠感染模式定位缺陷环节，晚期补体成分缺陷的标志是反复奈瑟菌感染；加州新生儿筛查含以 TREC 检测筛查重症联合免疫缺陷，医师执照由加州医学委员会核发。
+
+### 한국어 (초译待校)
+
+과민 반응은 겔-쿰스 분류로 면역 기전에 따라 네 가지로 나뉘며, 판독은 항체인지 T세포인지, 미리 있던 항체인지 새로 생긴 것인지, 어느 시간 경과인지를 먼저 묻는 것에서 시작합니다. 이식 거부는 초급성, 급성, 만성의 세 시간 경과로 나뉘고, 초급성은 미리 있던 항체에서 비롯되므로 교차 적합 검사와 항체 선별을 통한 예방이 핵심입니다. 원발성 면역 결핍은 감염 양상으로 결함 부위를 찾으며, 말기 보체 성분 결핍의 표지는 반복되는 수막구균 감염입니다. 캘리포니아 신생아 선별에는 TREC 검사로 중증 복합 면역 결핍을 찾는 항목이 포함되고, 의사 면허는 캘리포니아 의료위원회가 발급합니다. (초역, 교정 대기)
+
+### Tiếng Việt (初译待校)
+
+Quá mẫn được chia theo phân loại Gell-Coombs thành bốn loại theo cơ chế miễn dịch, và cách đọc bắt đầu bằng việc hỏi trước: kháng thể hay tế bào T, kháng thể có sẵn hay mới hình thành, và thuộc tiến trình thời gian nào. Thải ghép chia thành ba tiến trình: siêu cấp, cấp và mạn; thải ghép siêu cấp bắt nguồn từ kháng thể có sẵn, nên phòng ngừa bằng xét nghiệm chéo và sàng lọc kháng thể là then chốt. Suy giảm miễn dịch nguyên phát được định vị khâu khiếm khuyết qua kiểu nhiễm trùng, và dấu hiệu của thiếu hụt thành phần bổ thể muộn là nhiễm não mô cầu tái diễn. Sàng lọc sơ sinh của California có xét nghiệm TREC để tìm suy giảm miễn dịch kết hợp nặng, và giấy phép bác sĩ do Hội đồng Y khoa California cấp. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी (初译待校)
+
+अतिसंवेदनशीलता को Gell-Coombs वर्गीकरण से प्रतिरक्षा तंत्र के अनुसार चार प्रकारों में बाँटा जाता है, और पढ़त इस प्रश्न से शुरू होती है: प्रतिरक्षी या T कोशिका, पहले से मौजूद प्रतिरक्षी या नई बनी, और कौन सी समय-अवधि. प्रत्यारोपण अस्वीकृति तीन समय-अवधियों में बँटती है: अतितीव्र, तीव्र और पुरानी; अतितीव्र पहले से मौजूद प्रतिरक्षियों से उत्पन्न होती है, इसलिए क्रॉस-मैच और प्रतिरक्षी जाँच से रोकथाम ही कुंजी है. प्राथमिक प्रतिरक्षा-कमी में दोषपूर्ण कड़ी संक्रमण के पैटर्न से खोजी जाती है, और देर के पूरक घटकों की कमी का चिह्न बार-बार होने वाला मेनिंगोकोकल संक्रमण है. California की नवजात जाँच में गंभीर संयुक्त प्रतिरक्षा-कमी खोजने के लिए TREC परीक्षण शामिल है, और चिकित्सक लाइसेंस Medical Board of California जारी करता है. (प्रारंभिक अनुवाद, समीक्षा लंबित)
